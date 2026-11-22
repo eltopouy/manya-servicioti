@@ -1,5 +1,5 @@
 {
-  "actualizado": "22/11/2026 11:15",
+  "actualizado": "22/11/2026 11:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "22/11/2026 03:05",
       "fecha_iso": "2026-11-22T03:05:37-03:00",
       "fecha_raw": "22/11/2026 03:05 hs",
-      "antiguedad_horas": 8.2,
+      "antiguedad_horas": 8.7,
       "timestamp": 1795327537.0,
       "peso": 1.25
     },
@@ -104,7 +104,7 @@
       "fecha": "21/11/2026 03:05",
       "fecha_iso": "2026-11-21T03:05:03-03:00",
       "fecha_raw": "21/11/2026 03:05 hs",
-      "antiguedad_horas": 32.2,
+      "antiguedad_horas": 32.7,
       "timestamp": 1795241103.0,
       "peso": 1.25
     },
@@ -116,7 +116,7 @@
       "fecha": "20/11/2026 11:21",
       "fecha_iso": "2026-11-20T11:21:45-03:00",
       "fecha_raw": "20/11/2026 11:21 hs",
-      "antiguedad_horas": 47.9,
+      "antiguedad_horas": 48.4,
       "timestamp": 1795184505.0,
       "peso": 1.05
     },
@@ -128,7 +128,7 @@
       "fecha": "20/11/2026 10:44",
       "fecha_iso": "2026-11-20T10:44:00-03:00",
       "fecha_raw": "20/11/2026 10:44 hs",
-      "antiguedad_horas": 48.5,
+      "antiguedad_horas": 49.0,
       "timestamp": 1795182240.0,
       "peso": 1.25
     },
@@ -140,7 +140,7 @@
       "fecha": "20/11/2026 08:23",
       "fecha_iso": "2026-11-20T08:23:54-03:00",
       "fecha_raw": "20/11/2026 08:23 hs",
-      "antiguedad_horas": 50.9,
+      "antiguedad_horas": 51.4,
       "timestamp": 1795173834.0,
       "peso": 1.05
     },
@@ -152,7 +152,7 @@
       "fecha": "20/11/2026 08:02",
       "fecha_iso": "2026-11-20T08:02:00-03:00",
       "fecha_raw": "20/11/2026 08:02 hs",
-      "antiguedad_horas": 51.2,
+      "antiguedad_horas": 51.7,
       "timestamp": 1795172520.0,
       "peso": 1.2
     },
@@ -164,7 +164,7 @@
       "fecha": "20/11/2026 03:47",
       "fecha_iso": "2026-11-20T03:47:50-03:00",
       "fecha_raw": "20/11/2026 03:47 hs",
-      "antiguedad_horas": 55.5,
+      "antiguedad_horas": 56.0,
       "timestamp": 1795157270.0,
       "peso": 1.25
     },
@@ -176,9 +176,21 @@
       "fecha": "19/11/2026 21:22",
       "fecha_iso": "2026-11-19T21:22:00-03:00",
       "fecha_raw": "19/11/2026 21:22 hs",
-      "antiguedad_horas": 61.9,
+      "antiguedad_horas": 62.4,
       "timestamp": 1795134120.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "El desahogo de los jugadores de Peñarol tras ganar la Tabla Anual: \"Necesitábamos un resultado así para afr...",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSVRfcGJkOUFIa0M5VXA3LTU0VkkyOEV4QTRJY1JhLUg2R08wWTgzRWlJb3Nod01DZThuUmVIT21kWm01RzBSNHZxZWxCRzlMcnBWZElnaVBBU0lSTXE3Y0tscHJTYnpYeTJicHdFOEVkMkZmUEtrTF9aVzdSM2loNEhhM01fMjBfOFNBV0szb0VPYmtvcnN5dm9qdkZyZzFaekZsWWhVWEpfdGsyWkFzRFBjYVYyeUZXcW1kSmVsNjBFNXhRSzNtaFU0UzljYXphc1RHMUpMeDlKb3V6ZnlqMUhQSHh0OTBLRTFHeEJ6MDNGWm1HZllOelB4b21sMjNRR2RzYTRVZ3g0OHfSAZACQVVfeXFMUC1XQ0NlTHZEVjhpRDZ3cWZIbU90ZzNVVkpFRUllNmlfUks5anYwTjNkc2dlazAwc2ZEOGJMckRYZGlQRjhfNldISmVtSlcycXdxdzlsUXg0WTkzOTVwNDhGMDlkNktNQmFOcGlVcjRzMnlaR1FVVnVHS095dlViRVJvVl9uaTNXZ25HZlNmNFlLUTYwaF8yRFduV1poS1Jzb09XcS05azJ4YjdvMUtVc01RN1c4Q21pak1Id3BDMzB0eDVWUnFfY3NPODZyMTBHam5DdGNNRnNSY0REX1JIZk9LQTM5WldXTHBDeUMta2Q2UFRSOU5UWkhIWjZzdXZNeEZ5cElJeHJKUXdVS0E1YU0?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por DSports el 19/11/2026 a las 20:33 hs.",
+      "fuente": "DSports",
+      "fecha": "19/11/2026 20:33",
+      "fecha_iso": "2026-11-19T20:33:06-03:00",
+      "fecha_raw": "19/11/2026 20:33 hs",
+      "antiguedad_horas": 63.2,
+      "timestamp": 1795131186.0,
+      "peso": 1.05
     },
     {
       "titulo": "Ruglio tras el 3-0 de Peñarol: “no tengo fuerzas”, “youtubers pagos” y “cuentas truchas”",
@@ -188,20 +200,8 @@
       "fecha": "19/11/2026 19:57",
       "fecha_iso": "2026-11-19T19:57:00-03:00",
       "fecha_raw": "19/11/2026 19:57 hs",
-      "antiguedad_horas": 63.3,
+      "antiguedad_horas": 63.8,
       "timestamp": 1795129020.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Peñarol: el abrazo de Ignacio Ruglio con Diego Aguirre y el mensaje para Lucas Ferreira",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWFVjME5sdFJGY2VPRUM4VzlRYnJhNEIzLWtkWDY2WnRldnNwd1h3cEQzNm9OX3BWUExfdU1oZDBGZHNvTWUxUmpRVDNuRUZJLXpLT2Z0cDFaRjVaUGVyX2xRdDl4XzBoWUp2TkxsNHJiVVZjQ1RNM1RvZWRCbE9Ra3FRbWRsWkRYWjNyN0ZqMi1lT1psSlllTExxTjlkRWdaUEZyUVRvNjRubVZUbkYtRHMtdDE1OVk4UHVVWTd5eTBRZEVYS21IeE9SNmdNYkHSAfMBQVVfeXFMUEUxNnNpNTR5MlZZLTNXZ2NKTHRxcW9qSmJQb1lWU1Vza0l1R2V6ZTBWMXR6WkNCcmM3bVdDdWUtNUtLa2VHYVE4Y1h4TndnMlg0QnVscEowakFzSzU5YnYydFdVT2kyUTB4X2UzN3pOTFBaU29iTFZnSWdiclZ6RjBrTU1pUWF6R0JxbTNRZl9KSnQyZmh3Q3l2a2tBZGI1M28zRUllUmJ5WHNBVGdDbTBlUmQxQmlvN0VYaGFYb01rcXNOd3gza1UwYnBQdDlteXA5TVBkRTcxTFF2eUM2enoycXNtY3hENl9HcVkyaG5DWmZJ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 19/11/2026 a las 19:38 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "19/11/2026 19:38",
-      "fecha_iso": "2026-11-19T19:38:00-03:00",
-      "fecha_raw": "19/11/2026 19:38 hs",
-      "antiguedad_horas": 63.6,
-      "timestamp": 1795127880.0,
       "peso": 1.2
     }
   ]
