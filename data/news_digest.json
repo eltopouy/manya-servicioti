@@ -1,5 +1,5 @@
 {
-  "actualizado": "22/11/2026 15:15",
+  "actualizado": "22/11/2026 15:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -85,6 +85,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Peñarol: la lista de Damiani rechazó el debate con Evaristo González y le dejó un mensaje",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOUVGRXhRRGFLOU03SmpuTnJoMmpDWThOdVZnNDA0c29lZnV5NndMc09QWjVFR3lsOWk0WlJaOW1mNGRYSmQyc1VPTy1QQjZVUUF1Z1ZzRmtBU3N6b0hSSjY5WVhGN1Jia0tzSnBadlI2VkZkMFVROVN6MXNVZTlsd2x3SnE3amlqekd0NzVacjVYLXhTWDJOaURPUEJOMUVIVW5tTGVMMFlhMnFodVZ6OVhuX3IyVzFDdHZ6SEV6MWRmblZ1VHBkb2RpeVdPN0Q5V3fSAfYBQVVfeXFMUDVfcnpMV0RjcC1ncW5yMkFERmVLS19CNTRTOE1HZ0V2R1RUSEFHZUkyTE52M2FsNlhFVWxtU1lHaWlwNjBjLTZZZmlKT3c0U3VGX3hyRjBJMWpjOEtVUXZ0VVRuWXQ1T19lS0JWanlTbEF6MVNST3hTcHY5Zk1SeXYwbVpzdnNUUU9yVmE4bHVKY29VU3poQXlmSzc4STRiNzlTdm9OMzVJdUNrN2pwN3NQWmxEZ3ZLYkNYTlFMa1dlelVESUNWT2otV0poTk1ZQm5TVWRpbTYzSkYybThITUI3UG82WW8zaE94S1hrTFhlV25hSUlR?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 22/11/2026 a las 13:07 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "22/11/2026 13:07",
+      "fecha_iso": "2026-11-22T13:07:00-03:00",
+      "fecha_raw": "22/11/2026 13:07 hs",
+      "antiguedad_horas": 2.6,
+      "timestamp": 1795363620.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "Diego Aguirre a Ovación: el llamado del contador Damiani que lo emocionó, su relación con el hincha y las elecciones",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaWRZWmFDU1lROWIyeE40SThsV1UySUVGR2U1MjJoWm1VT2dZUnNCQ19XWkJGZXJVcE1fNmdEbXJlSGhLZGFoZHJyU0Q5QjkwM3ZGOU1KbVBWX05tY1ZwQVYwWVlBWU05cjRaejBDbFFaeEZ1Ylpack95TUZESkJwOU81M0pGOWtRcTNrbDNzenF3YmE4RE9UYmY3LVBreU5KWmYzM2RHYjAzRHhOMkZud2g2X1A0TTl0aGFJT3EtUDE0dW00WW5XaWpQSUdheE44Y1ZyRjYtOUpNbE51QkNTbHMwNi1QeFp2R1o4?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 22/11/2026 a las 03:05 hs.",
@@ -92,7 +104,7 @@
       "fecha": "22/11/2026 03:05",
       "fecha_iso": "2026-11-22T03:05:37-03:00",
       "fecha_raw": "22/11/2026 03:05 hs",
-      "antiguedad_horas": 12.2,
+      "antiguedad_horas": 12.7,
       "timestamp": 1795327537.0,
       "peso": 1.25
     },
@@ -104,7 +116,7 @@
       "fecha": "21/11/2026 03:05",
       "fecha_iso": "2026-11-21T03:05:03-03:00",
       "fecha_raw": "21/11/2026 03:05 hs",
-      "antiguedad_horas": 36.2,
+      "antiguedad_horas": 36.7,
       "timestamp": 1795241103.0,
       "peso": 1.25
     },
@@ -116,7 +128,7 @@
       "fecha": "20/11/2026 19:14",
       "fecha_iso": "2026-11-20T19:14:32-03:00",
       "fecha_raw": "20/11/2026 19:14 hs",
-      "antiguedad_horas": 44.0,
+      "antiguedad_horas": 44.5,
       "timestamp": 1795212872.0,
       "peso": 1.25
     },
@@ -128,7 +140,7 @@
       "fecha": "20/11/2026 11:21",
       "fecha_iso": "2026-11-20T11:21:45-03:00",
       "fecha_raw": "20/11/2026 11:21 hs",
-      "antiguedad_horas": 51.9,
+      "antiguedad_horas": 52.4,
       "timestamp": 1795184505.0,
       "peso": 1.05
     },
@@ -140,7 +152,7 @@
       "fecha": "20/11/2026 10:44",
       "fecha_iso": "2026-11-20T10:44:00-03:00",
       "fecha_raw": "20/11/2026 10:44 hs",
-      "antiguedad_horas": 52.5,
+      "antiguedad_horas": 53.0,
       "timestamp": 1795182240.0,
       "peso": 1.25
     },
@@ -152,7 +164,7 @@
       "fecha": "20/11/2026 08:23",
       "fecha_iso": "2026-11-20T08:23:54-03:00",
       "fecha_raw": "20/11/2026 08:23 hs",
-      "antiguedad_horas": 54.9,
+      "antiguedad_horas": 55.4,
       "timestamp": 1795173834.0,
       "peso": 1.05
     },
@@ -164,7 +176,7 @@
       "fecha": "20/11/2026 08:02",
       "fecha_iso": "2026-11-20T08:02:00-03:00",
       "fecha_raw": "20/11/2026 08:02 hs",
-      "antiguedad_horas": 55.2,
+      "antiguedad_horas": 55.7,
       "timestamp": 1795172520.0,
       "peso": 1.2
     },
@@ -176,7 +188,7 @@
       "fecha": "20/11/2026 03:47",
       "fecha_iso": "2026-11-20T03:47:50-03:00",
       "fecha_raw": "20/11/2026 03:47 hs",
-      "antiguedad_horas": 59.5,
+      "antiguedad_horas": 60.0,
       "timestamp": 1795157270.0,
       "peso": 1.25
     },
@@ -188,21 +200,9 @@
       "fecha": "19/11/2026 20:33",
       "fecha_iso": "2026-11-19T20:33:06-03:00",
       "fecha_raw": "19/11/2026 20:33 hs",
-      "antiguedad_horas": 66.7,
+      "antiguedad_horas": 67.2,
       "timestamp": 1795131186.0,
       "peso": 1.05
-    },
-    {
-      "titulo": "Ruglio tras el 3-0 de Peñarol: “no tengo fuerzas”, “youtubers pagos” y “cuentas truchas”",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTi1yUGhvMjhLWm5SdHl4ZlRMZHVuUG1ad2Q3S0tlYkc0Q20yTWRqWENCTUhRaFFDUlJWOXdQOGtNamtHbTRaaFdKWC1hbm1udlpLVm9wQkhWSnl2S2FFaFJaenVCc0JWS1NpdzFGZUZzMlhkbmktQTR4amh4S1IzREtGdlVHWFJIT3NETkFoYWZRMzZOaFBNVjdsaUhuNFJHVFZfbUgxLV93M0RWcElEX1Bwa0dRbVlLZkRlZ09YWmVEV0Nua3dPcWxlY9IB7wFBVV95cUxPWkVyZGJoMUNQcGRRczlCb3dGTy0zQW1ZS01CX3Nsemx2YWszbjZKU0ZNRTN1cXJiV3BkQU9jajBVVXo0eWdKNmdyNmZZSkpxYlc5b0l6YVQ2TDViUlVnckFRWUZnbUlJYUxCd2pxYlh6OFE3ejlxRXQ0ZFMzTWo2cWxNVHhNWVo1WTg5X2VQeThLOFV0TENJd1lBUUhHUXBEZEhZcTFhSlg2WHlzdzJsXzhhTld4SzBQNmVxNlNaWkNYYkRKLXlBbTdqVFhOUWw1RXZyUV85RDRZcEs3a2xtOGhrbFRlVEJrdC14Mi1Gcw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 19/11/2026 a las 19:57 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "19/11/2026 19:57",
-      "fecha_iso": "2026-11-19T19:57:00-03:00",
-      "fecha_raw": "19/11/2026 19:57 hs",
-      "antiguedad_horas": 67.3,
-      "timestamp": 1795129020.0,
-      "peso": 1.2
     }
   ]
 }
