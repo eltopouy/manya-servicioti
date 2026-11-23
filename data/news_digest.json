@@ -1,5 +1,5 @@
 {
-  "actualizado": "23/11/2026 18:45",
+  "actualizado": "23/11/2026 19:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -85,6 +85,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Peñarol 1-0 Wanderers en vivo por la Tercera División: Tiago Martineli abre el marcador para el Mirasol",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVndQVmRzX0RfQmpRMHRLYXg3ZGRidG1ORzdGZGJhYkRjNzk3ZXBKUnNnekFUWHNvRzNIQmtDSzZBZUhTbGlDOTlmZzc0QmREMmdUYUNNSWo2b0tTN2w0N3k3RTZjVVlUU1lNbktiVWo2UHMtbzRvZzFkcHFEUlZTQ28yT3YzNFdvZ1hHbUFCNDFjbFY3MlNsbUJsYWNsQzhfTXlnWVZ5SUZnNmMzWm5BdkNfSlFmSmFfdVNiQzJ5eTEwZUhNdUJKcHoxajRIREtyUDRpUUd6MVAtRlpvWkE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 23/11/2026 a las 18:56 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "23/11/2026 18:56",
+      "fecha_iso": "2026-11-23T18:56:16-03:00",
+      "fecha_raw": "23/11/2026 18:56 hs",
+      "antiguedad_horas": 0.3,
+      "timestamp": 1795470976.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Así se juega la última fecha del Torneo Clausura, con Peñarol definiendo la Tabla Anual y Nacional buscando entrar a la Libertadores: horarios, canchas y árbitros",
       "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPN0UyanQzTDMwZ1VrUktlcjd6TF9nMFZ4OVRZaHVEZHY0TG95TTRDMGU4b18zQVlENnN5MmNZSzFsTXMydUJ5MU5TbGo3YWVXcHVsa2tCZmt5eG5mYWJOOGF3ZzJfSEl0OWFKUFA5MTYyTlh0Um5GdkFaSXdZMGtWeVlJeXBtOHl6Z0hId21IejJTUWh5ZE1YM3BkYUZXUHVBUnppdkVlQzhtY1NFMW9WdVZNZTZnaXJYU0pvN1VodENrWGhBMGpGUmFZTzdudENPZEZ2bFNRRkFBOVNFY1A4Qy00YTNBRjhoeThYbjVJNHBtQ0JXLXl2bVZBNU9rYXM5aktiVy1KM2NLZnFiYjBsMUxSeVhnUHdVU3FiVktrbDRMMzNGOWVYUtIBrgJBVV95cUxQR1REVUNVekV6ZlYwWEFzNmY0SjZQWFYyNENzRWVkcmVEMTlwWGUtN253azV1NE13UTR0OVZJS2xzcmUtN0RGLVowVFJ4Uy1qU2MtdGUtQWc5UUtaZE1wZG5mdEVGNGVvWkdYQ283WXgzb1FiTXJMbk94eUJORGV2ZDJxUFFmNzdvck1fdEs4ODIyTE9fTDRJcnZjaEcydC1va1dqNkdKendzOWVYQllIREt0cGR4SDl5a3plMUV6TmhzeWhXbkJ4YlQtdUYteG5ybGhMbFluVVl1SWxtLUVSN1pTVkE1aHl1dDROelN1ZHJkS0R2cWV5Mk1ndXJhQTRUMTdsNXh5cExDcEJOVm5RNWZ5Nk5KMVlUczRHZ3BUdVV0R0VsbjZCRjMxLWFCUQ?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 23/11/2026 a las 15:14 hs.",
@@ -92,7 +104,7 @@
       "fecha": "23/11/2026 15:14",
       "fecha_iso": "2026-11-23T15:14:00-03:00",
       "fecha_raw": "23/11/2026 15:14 hs",
-      "antiguedad_horas": 3.5,
+      "antiguedad_horas": 4.0,
       "timestamp": 1795457640.0,
       "peso": 1.25
     },
@@ -104,7 +116,7 @@
       "fecha": "23/11/2026 13:30",
       "fecha_iso": "2026-11-23T13:30:00-03:00",
       "fecha_raw": "23/11/2026 13:30 hs",
-      "antiguedad_horas": 5.3,
+      "antiguedad_horas": 5.8,
       "timestamp": 1795451400.0,
       "peso": 1.2
     },
@@ -116,7 +128,7 @@
       "fecha": "23/11/2026 09:20",
       "fecha_iso": "2026-11-23T09:20:32-03:00",
       "fecha_raw": "23/11/2026 09:20 hs",
-      "antiguedad_horas": 9.4,
+      "antiguedad_horas": 9.9,
       "timestamp": 1795436432.0,
       "peso": 1.25
     },
@@ -128,7 +140,7 @@
       "fecha": "22/11/2026 16:31",
       "fecha_iso": "2026-11-22T16:31:26-03:00",
       "fecha_raw": "22/11/2026 16:31 hs",
-      "antiguedad_horas": 26.2,
+      "antiguedad_horas": 26.7,
       "timestamp": 1795375886.0,
       "peso": 1.25
     },
@@ -140,9 +152,21 @@
       "fecha": "22/11/2026 13:07",
       "fecha_iso": "2026-11-22T13:07:00-03:00",
       "fecha_raw": "22/11/2026 13:07 hs",
-      "antiguedad_horas": 29.6,
+      "antiguedad_horas": 30.1,
       "timestamp": 1795363620.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Previo a la definición de la Liga AUF Uruguaya, Matías Arezo y Peñarol celebraron una marca muy especial para el goleador aurinegro",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPT1pBRUM2akZqX3JEUlZaS0JWeWNqTW1HZ245NkpnZVpwcE14LV93S2VoS0N2Y1hJYTFpWU9ELVAzVTl2NTU3ZThHVnZ0cHlvLU9yaVp2N3BhakRSclNiV1daMEpBRTB1WFNPTXhlQmpGcS1IcTFEdHBmS0JMRXlrdXg1WnZMbEJrMGM1X3ZUdC02Uzl2UW16dk5OTm43TkZOWGFrUVAxRjRXSk44aWpSVS1MZTA0T0pPRWJrYUZhOXJzb01VRHZTWTV6VEdCb2xZYlpTa1NDQmJGYkdLbmd6OXRHVzdmdUs3TEpiNEFqZV9pT1hqSmVYajlMTkLSAYICQVVfeXFMTjl0eEpZdFpPd0w5V1dQSDZBdnlSX054S2xWa1czYnJCeTgtNUw5VldaLXNKYU0yZDBXWjVKRElvSzB0S1N0TzBvQUpCa3Y2WEJZRk1KOW1waS1yZ2dmZS1lbEZiNE42Z0xseVdfN3NBY1BVWHBWdi1zNjBZTTFISDNYWnNkSm5tb0xxUHZxNjZ2YnREdVhhazJERnhtQ1RIeExIQ3FaTkxDQm1EcjhjanJMVk9rNEMwbnR4bDRNYUdTby12RGJieW8wSnNrWWZfOW5BQnRuMk44c3FBV1d3dllERk1POFN3NVdnaE9FaDBSaENxdGZFdDdaVERhTXNFYTB3?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 22/11/2026 a las 10:20 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "22/11/2026 10:20",
+      "fecha_iso": "2026-11-22T10:20:00-03:00",
+      "fecha_raw": "22/11/2026 10:20 hs",
+      "antiguedad_horas": 32.9,
+      "timestamp": 1795353600.0,
+      "peso": 1.25
     },
     {
       "titulo": "Diego Aguirre a Ovación: el llamado del contador Damiani que lo emocionó, su relación con el hincha y las elecciones",
@@ -152,7 +176,7 @@
       "fecha": "22/11/2026 03:05",
       "fecha_iso": "2026-11-22T03:05:37-03:00",
       "fecha_raw": "22/11/2026 03:05 hs",
-      "antiguedad_horas": 39.7,
+      "antiguedad_horas": 40.2,
       "timestamp": 1795327537.0,
       "peso": 1.25
     },
@@ -164,7 +188,7 @@
       "fecha": "21/11/2026 03:05",
       "fecha_iso": "2026-11-21T03:05:03-03:00",
       "fecha_raw": "21/11/2026 03:05 hs",
-      "antiguedad_horas": 63.7,
+      "antiguedad_horas": 64.2,
       "timestamp": 1795241103.0,
       "peso": 1.25
     },
@@ -176,33 +200,9 @@
       "fecha": "20/11/2026 17:21",
       "fecha_iso": "2026-11-20T17:21:00-03:00",
       "fecha_raw": "20/11/2026 17:21 hs",
-      "antiguedad_horas": 73.4,
+      "antiguedad_horas": 73.9,
       "timestamp": 1795206060.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Estreno soñado en casa de Peñarol: Germán Pezzella celebró su debut en el Estadio Campeón del Siglo y la conquista de la Tabla Anual",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOblR2ajR3dWVyR24tYlhBSUVhNU45cGptYm81bjhfbWl3bmNlby1CeC1aMHJpZHVsd1J5bFptV1dTOF9ndzBYSUVoWTEwSnhaeVVJYnpDRENDNmRQODEyZ2dOeENKUEJ6YWQ2MGtaNDdKaDBaV09TY1pkWG1DdnQ4U21EZFlES1JFT2RPNVJyalJwMTdGSVZBY21PTEtfR1pQVktBdmNOVkVzUHlUVTFGSmlRQWZTSDJfTzdOY0JFOWVLU2VHOG9PSHF4OFZLODUyUjZKd084d0U3eFl1YkF5cWN4cTJMaDVGNDFuaEFfdzN2dU9oNHNPWWtJONIBgAJBVV95cUxPMHNRVXdmclREbmhETXFhQmJHNTZ2NGl5ODRMQmNTMVEtS1UzVjVPRmRhM3pLNUlnRlNJRGtzSDB3QVZwQVRxbk9yNlVod19pcjVDRkRoaWt1YWEtbjNxU0FWWHd2RE01aXpmb0REcGV3Y3FQeVkxUDR2ODVlaURBcndXN1FrZnRaaVZrdzJFbXJ3cm5JeDJqY04wdWNObnFYRktsUWVvcmFXSUJMVjd3S05RNWZNNnlwUVdYVnhIOWhsUjMtTzU4MnpZc1dhdUNMa2JZSG92MU5DUXhBeklzR0plcHRNNGpEYzJTc3phWW9ua3o3OEZaUGZXenhvb3dW?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 20/11/2026 a las 15:18 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "20/11/2026 15:18",
-      "fecha_iso": "2026-11-20T15:18:00-03:00",
-      "fecha_raw": "20/11/2026 15:18 hs",
-      "antiguedad_horas": 75.5,
-      "timestamp": 1795198680.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol espera rival en la definición del Uruguayo: cuándo se juega Racing-Liverpool y qué fechas se manejan",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQOTJTdWN2bWV2UWNwd2dWUFdCX0YxbVRlaklkc2tqdnFaUWNTWmZ1MlZ5dVNWYk1jSTdNbzBDam5sZzU3bDdwSFRmalhVc0pPN0E3N1RWcDlMbTVrd1pHemw3dzNvbTVScXhDS193aE52MDVNUVFXNVVMbVVWbkhIb2FZOUVLM1p6d3FtMi1yX1dRXzZEN0ExTUMtTFFEcDNZOG04MjVkM29obWhjdnJzOXNSS1pKbHVKUjEwN2xkMkd2UHliRl9MM3lGakJ5aFBGN0RzUVoyMFZydlpzdWlYcTk5ZUp2S1R1VE44dWZzS2hxcHhoYldVWUxYVVVMUdIBgwJBVV95cUxOQV80cmc5cHh6RFdlaGw4TFBwa1VMUU1yNXljRloyRmdKTERSd211ZGhwajk4dnF4THhIUVFTV2tzQmNNcXpQM21CcW5Yb1pZczBzeUJyUEpDeWxEOFdCbjhqajBvWFd4OFBldU1MWTJRNkdIX0JsNkIyUktkTmZEcHVBYTVOemRFbndycmFaOXZUdUdrczA4c0x6ZlZMVmtNT0NFRjhDV3A4WDlGOWg4b3JRZUdONVBPY1dGOHh4Y3c3ZmpIWFBtOUthNkdmckRqa1pRTEFqYm1ueU5sX2ZHd1ctOEx3UUpISWdhU2l5bkIxaXhUaDhqNDQ1UUlXV3ZrR1JR?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Teledoce.com el 20/11/2026 a las 11:21 hs.",
-      "fuente": "Teledoce.com",
-      "fecha": "20/11/2026 11:21",
-      "fecha_iso": "2026-11-20T11:21:45-03:00",
-      "fecha_raw": "20/11/2026 11:21 hs",
-      "antiguedad_horas": 79.4,
-      "timestamp": 1795184505.0,
-      "peso": 1.05
     }
   ]
 }
