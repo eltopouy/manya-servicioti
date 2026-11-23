@@ -1,5 +1,5 @@
 {
-  "actualizado": "23/11/2026 16:15",
+  "actualizado": "23/11/2026 16:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -85,18 +85,6 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Así se juega la última fecha del Torneo Clausura, con Peñarol definiendo la Tabla Anual y Nacional buscando entrar a la Libertadores: horarios, canchas y árbitros",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPN0UyanQzTDMwZ1VrUktlcjd6TF9nMFZ4OVRZaHVEZHY0TG95TTRDMGU4b18zQVlENnN5MmNZSzFsTXMydUJ5MU5TbGo3YWVXcHVsa2tCZmt5eG5mYWJOOGF3ZzJfSEl0OWFKUFA5MTYyTlh0Um5GdkFaSXdZMGtWeVlJeXBtOHl6Z0hId21IejJTUWh5ZE1YM3BkYUZXUHVBUnppdkVlQzhtY1NFMW9WdVZNZTZnaXJYU0pvN1VodENrWGhBMGpGUmFZTzdudENPZEZ2bFNRRkFBOVNFY1A4Qy00YTNBRjhoeThYbjVJNHBtQ0JXLXl2bVZBNU9rYXM5aktiVy1KM2NLZnFiYjBsMUxSeVhnUHdVU3FiVktrbDRMMzNGOWVYUtIBrgJBVV95cUxQR1REVUNVekV6ZlYwWEFzNmY0SjZQWFYyNENzRWVkcmVEMTlwWGUtN253azV1NE13UTR0OVZJS2xzcmUtN0RGLVowVFJ4Uy1qU2MtdGUtQWc5UUtaZE1wZG5mdEVGNGVvWkdYQ283WXgzb1FiTXJMbk94eUJORGV2ZDJxUFFmNzdvck1fdEs4ODIyTE9fTDRJcnZjaEcydC1va1dqNkdKendzOWVYQllIREt0cGR4SDl5a3plMUV6TmhzeWhXbkJ4YlQtdUYteG5ybGhMbFluVVl1SWxtLUVSN1pTVkE1aHl1dDROelN1ZHJkS0R2cWV5Mk1ndXJhQTRUMTdsNXh5cExDcEJOVm5RNWZ5Nk5KMVlUczRHZ3BUdVV0R0VsbjZCRjMxLWFCUQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 23/11/2026 a las 15:14 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "23/11/2026 15:14",
-      "fecha_iso": "2026-11-23T15:14:00-03:00",
-      "fecha_raw": "23/11/2026 15:14 hs",
-      "antiguedad_horas": 1.0,
-      "timestamp": 1795457640.0,
-      "peso": 1.25
-    },
-    {
       "titulo": "Urretaviscaya habló de un sondeo de Peñarol y sugirió que vayan por un compañero",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWkwwZXpwbEIxREpLVFBIMy1ld1dyb0RndnVkSDlGWGpibDY0ZWtoWWlBNnJpUVNkWU5rS2hhOE5henIzYWxFd2ZkOElzTWFfUWUzM2czbEJ0SHFTWm9wSzEtX2ttSEtzbm05VTVrNHhqOVZNMW1lWktwNkFXMW4xY0dCdHVfVno0blAyM0k5RlMzTjYtQXF5anBIb05FLUhhN0c1RlVoMFg5SDVlT2duWlpqMnF5NnNuWm1EUkJma2RFLWMxaWtF0gHrAUFVX3lxTE5WeUpYQ2cyRWQ4MGloYjdCY3d2QkRpSmxGdDRZRnByNVF2UEFjN3hkeVktV052Si04eHJKeWhqXzBGMkVEWWpNMFBDeFpyRm9rdXkwUlVrSjFHM181Vjg5RjFBQTlMNC1TblJMdEJIaDJNNXR1cnVNOHF2ZUdzRV9STmdXbDhSajhmdmFqZFZpeTQzR2p4NlAwc0xkNEQ4M01hazVNV1BydGF6SE9Scmc5WkhFWmxOeUtOUXZwckg2X0lTS0xqV1Z1OF95dktTNkVtMVRWeXh0X0piNlpUUHhQMmptMkNLOUtYYTg?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 23/11/2026 a las 13:30 hs.",
@@ -104,7 +92,7 @@
       "fecha": "23/11/2026 13:30",
       "fecha_iso": "2026-11-23T13:30:00-03:00",
       "fecha_raw": "23/11/2026 13:30 hs",
-      "antiguedad_horas": 2.8,
+      "antiguedad_horas": 3.3,
       "timestamp": 1795451400.0,
       "peso": 1.2
     },
@@ -116,7 +104,7 @@
       "fecha": "23/11/2026 09:20",
       "fecha_iso": "2026-11-23T09:20:32-03:00",
       "fecha_raw": "23/11/2026 09:20 hs",
-      "antiguedad_horas": 6.9,
+      "antiguedad_horas": 7.4,
       "timestamp": 1795436432.0,
       "peso": 1.25
     },
@@ -128,20 +116,8 @@
       "fecha": "22/11/2026 16:31",
       "fecha_iso": "2026-11-22T16:31:26-03:00",
       "fecha_raw": "22/11/2026 16:31 hs",
-      "antiguedad_horas": 23.7,
+      "antiguedad_horas": 24.2,
       "timestamp": 1795375886.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Previo a la definición de la Liga AUF Uruguaya, Matías Arezo y Peñarol celebraron una marca muy especial para el goleador aurinegro",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPT1pBRUM2akZqX3JEUlZaS0JWeWNqTW1HZ245NkpnZVpwcE14LV93S2VoS0N2Y1hJYTFpWU9ELVAzVTl2NTU3ZThHVnZ0cHlvLU9yaVp2N3BhakRSclNiV1daMEpBRTB1WFNPTXhlQmpGcS1IcTFEdHBmS0JMRXlrdXg1WnZMbEJrMGM1X3ZUdC02Uzl2UW16dk5OTm43TkZOWGFrUVAxRjRXSk44aWpSVS1MZTA0T0pPRWJrYUZhOXJzb01VRHZTWTV6VEdCb2xZYlpTa1NDQmJGYkdLbmd6OXRHVzdmdUs3TEpiNEFqZV9pT1hqSmVYajlMTkLSAYICQVVfeXFMTjl0eEpZdFpPd0w5V1dQSDZBdnlSX054S2xWa1czYnJCeTgtNUw5VldaLXNKYU0yZDBXWjVKRElvSzB0S1N0TzBvQUpCa3Y2WEJZRk1KOW1waS1yZ2dmZS1lbEZiNE42Z0xseVdfN3NBY1BVWHBWdi1zNjBZTTFISDNYWnNkSm5tb0xxUHZxNjZ2YnREdVhhazJERnhtQ1RIeExIQ3FaTkxDQm1EcjhjanJMVk9rNEMwbnR4bDRNYUdTby12RGJieW8wSnNrWWZfOW5BQnRuMk44c3FBV1d3dllERk1POFN3NVdnaE9FaDBSaENxdGZFdDdaVERhTXNFYTB3?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 22/11/2026 a las 10:20 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "22/11/2026 10:20",
-      "fecha_iso": "2026-11-22T10:20:00-03:00",
-      "fecha_raw": "22/11/2026 10:20 hs",
-      "antiguedad_horas": 29.9,
-      "timestamp": 1795353600.0,
       "peso": 1.25
     },
     {
@@ -152,7 +128,7 @@
       "fecha": "22/11/2026 03:05",
       "fecha_iso": "2026-11-22T03:05:37-03:00",
       "fecha_raw": "22/11/2026 03:05 hs",
-      "antiguedad_horas": 37.2,
+      "antiguedad_horas": 37.7,
       "timestamp": 1795327537.0,
       "peso": 1.25
     },
@@ -164,20 +140,8 @@
       "fecha": "21/11/2026 03:05",
       "fecha_iso": "2026-11-21T03:05:03-03:00",
       "fecha_raw": "21/11/2026 03:05 hs",
-      "antiguedad_horas": 61.2,
+      "antiguedad_horas": 61.7,
       "timestamp": 1795241103.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Con un año y medio y en el palco: el amuleto secreto de un jugador de Peñarol que ganó la Tabla Anual",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQandWQzlqYjk3NHkzMTVZOU9YOGx4QXRmZFM0enFqS2RxcWxMMkhFcUZGOGQ4RUlNbWU4enExZlFnY2RzcmlkcHhieEs1MjZrZTFlaWhfcWh3MlBTM2MtOVZtQzNDQlFnaHJkbHVfeWVUZlFnOVBlaXFZVXcwcWxGMm9vY3dUWVBLMU9ELU5UNm1NZ1c2WWpTdEpucHljSEcyOThqSTROdGpJekF2eXNaRTZ2dkhvMGpyS0xCck44YzJ6c1ZtTGczX3JVbGY4cTRUMDczX0d30gHbAUFVX3lxTE1kQlpvU0huN0dEcXhYY1d1WlJYUzRlTkFLSXU4NnMyMjJxdXplV2t2eFlDaV9YRWR0THhIZ3JKR1hwNkNFc21MRkpLdkpWdjhOVEFOaUxRaFhJSVdfbVhBdjRvZUFzdUtKa3NJWmNDcERyQ2VPMkZPUW93bHB5el8wcjJyc1dnLXV4cHkxV3F2LVpST092YnhnbkhydC1PV1NmTGhNTGQ0bDRqdGx2cFpucEhCeGRtVzE1ZWNSODhESnZBZTB4TkZtTDZpTWRBSGJQQWt5U3RHSEotdw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 20/11/2026 a las 17:21 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "20/11/2026 17:21",
-      "fecha_iso": "2026-11-20T17:21:00-03:00",
-      "fecha_raw": "20/11/2026 17:21 hs",
-      "antiguedad_horas": 70.9,
-      "timestamp": 1795206060.0,
       "peso": 1.25
     },
     {
@@ -188,7 +152,7 @@
       "fecha": "20/11/2026 15:18",
       "fecha_iso": "2026-11-20T15:18:00-03:00",
       "fecha_raw": "20/11/2026 15:18 hs",
-      "antiguedad_horas": 73.0,
+      "antiguedad_horas": 73.5,
       "timestamp": 1795198680.0,
       "peso": 1.25
     },
@@ -200,9 +164,45 @@
       "fecha": "20/11/2026 11:21",
       "fecha_iso": "2026-11-20T11:21:45-03:00",
       "fecha_raw": "20/11/2026 11:21 hs",
-      "antiguedad_horas": 76.9,
+      "antiguedad_horas": 77.4,
       "timestamp": 1795184505.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Peñarol empató al Nacional de 2020 como el ganador de la Tabla Anual con menos puntos del siglo: los números del carbonero y el curioso dato de Diego Aguirre",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcER6X054N3gzQTJDb090elZoUlJrUVBfaU1MaExNQkZ1VmlDM1pLeWM3MTVRTm0tTUp3Um1WRlFXSnRSaG5kelRvaG51azZhU3NJRmhBZEtLRzRCMDNMdmdEYkhCZGtRSmN4OFFON2Y1ejVxMWFNcjVOQkh6NFZPa1JKa0hIMzlseFRRUV9Rb2pvSjNrX09KSkRxYk1EWTV1ZjZOZk8ydEVIMk8wVFcxbmlUcE9jSE15UE4yQ3dkMUhZVnRUWnBlNWdVaFRUYUt1LTJnSTZXSE1RUWJjdUNjdTdfaS1TTjlOd1FJeXM0MVNHS0pjekM0bXJOaElFT3V4WnBUVU1TVTM4OC12UDZQYzJ4eHlkTGJwREhV0gGgAkFVX3lxTE5OVlNjdjBja1cyTHBtWFF2SmhfSWdSa1RTc0JpZUN6MUdJZmN0UzFqSFNHejMtZXlDYzhZR1poZkJJbnEyMFlxZFRleWNZN3hnSHU4NkoyZUswMGxJUGtBM3JyTlJTUy1vZmZ3aWlYTlVKbWVPZHc0RHgxWXBLM3ozNHAxXzhVWkZ1WmZYRzEycXpucUEtYzFaeFIyR2x5TmNyMXVpLTBkQ1RYZkR6cUszV3hOQ2tXbDNMT1FSSTBIbFNQcjZBZ185cXpyTjNwZWlBcVZCLWxPbUtCdnpaZGQyNzBPVFpVaUlpRmd2dFQ3al9xcjNDVXBFamFMVDFNR1lDZUxOLUdNc3NmaEFidjNwT05qU3c5WU1pemdkRl9GNg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 20/11/2026 a las 10:44 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "20/11/2026 10:44",
+      "fecha_iso": "2026-11-20T10:44:00-03:00",
+      "fecha_raw": "20/11/2026 10:44 hs",
+      "antiguedad_horas": 78.0,
+      "timestamp": 1795182240.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Básquet: Peñarol derrotó a Goes de local y lidera la Liga Uruguaya de forma invicta",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdDlpRkt6dXVMci0tNGg1VkZ4VHVHcGlsQTh3Y182dDVIWFd6c29kTThtekc4ejBBM3NZTldOS0c0YWpNVkRjRjRsQlF3cTh2V2Z4ekd5ZEZ5WGpQdXpGeFZsMnNHRE14RDNqUVpYSmo2NEplMWVMc0tHWW5rdXByR0I0WHhkU19WZmZyT2Zic0FIeUtqeWRoT0U0ZmExcDlKYWl4Mkl0X24ySDFDdGRKRjJrS2ExNlZrUURrV0p4UjliNzhveWh4b0hB?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 20/11/2026 a las 08:02 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "20/11/2026 08:02",
+      "fecha_iso": "2026-11-20T08:02:00-03:00",
+      "fecha_raw": "20/11/2026 08:02 hs",
+      "antiguedad_horas": 80.7,
+      "timestamp": 1795172520.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Leonel Jaime dio un show para Peñarol: las jugadas claves, un golazo, su emoción y el mensaje a los hinchas",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX29wamxXdUxkT05OU2FQck5Tc3lBTnZKbmxnMzZFT1BBRF9kbnZmZW1tWTZBampnNE9FRS10RUtPR3F5SC12ZWs3dldnY002RjVfbFZiUC1oOGRtR09zQVpjVzAybXo5eHpsM1RPMWJmdmlSVE45a3lLN0ZWR09WMkkxRzgxbUdWbHZYcVotLWtUVnhYdmlVTnUxaFFwdk1vd1d3elZ2cGhhQU5LSXRjeGV3eng1RTJtNnRkb0Y3bjVTYmVDY2Z6anBRaFVpX1pLMWRFR3k0T3lHdzFKWHc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 20/11/2026 a las 03:47 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "20/11/2026 03:47",
+      "fecha_iso": "2026-11-20T03:47:50-03:00",
+      "fecha_raw": "20/11/2026 03:47 hs",
+      "antiguedad_horas": 85.0,
+      "timestamp": 1795157270.0,
+      "peso": 1.25
     }
   ]
 }
