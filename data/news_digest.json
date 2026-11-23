@@ -1,5 +1,5 @@
 {
-  "actualizado": "23/11/2026 17:15",
+  "actualizado": "23/11/2026 17:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "23/11/2026 15:14",
       "fecha_iso": "2026-11-23T15:14:00-03:00",
       "fecha_raw": "23/11/2026 15:14 hs",
-      "antiguedad_horas": 2.0,
+      "antiguedad_horas": 2.5,
       "timestamp": 1795457640.0,
       "peso": 1.25
     },
@@ -104,7 +104,7 @@
       "fecha": "23/11/2026 13:30",
       "fecha_iso": "2026-11-23T13:30:00-03:00",
       "fecha_raw": "23/11/2026 13:30 hs",
-      "antiguedad_horas": 3.8,
+      "antiguedad_horas": 4.3,
       "timestamp": 1795451400.0,
       "peso": 1.2
     },
@@ -116,7 +116,7 @@
       "fecha": "23/11/2026 09:20",
       "fecha_iso": "2026-11-23T09:20:32-03:00",
       "fecha_raw": "23/11/2026 09:20 hs",
-      "antiguedad_horas": 7.9,
+      "antiguedad_horas": 8.4,
       "timestamp": 1795436432.0,
       "peso": 1.25
     },
@@ -128,9 +128,21 @@
       "fecha": "22/11/2026 16:31",
       "fecha_iso": "2026-11-22T16:31:26-03:00",
       "fecha_raw": "22/11/2026 16:31 hs",
-      "antiguedad_horas": 24.7,
+      "antiguedad_horas": 25.2,
       "timestamp": 1795375886.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol: la lista de Damiani rechazó el debate con Evaristo González y le dejó un mensaje",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOUVGRXhRRGFLOU03SmpuTnJoMmpDWThOdVZnNDA0c29lZnV5NndMc09QWjVFR3lsOWk0WlJaOW1mNGRYSmQyc1VPTy1QQjZVUUF1Z1ZzRmtBU3N6b0hSSjY5WVhGN1Jia0tzSnBadlI2VkZkMFVROVN6MXNVZTlsd2x3SnE3amlqekd0NzVacjVYLXhTWDJOaURPUEJOMUVIVW5tTGVMMFlhMnFodVZ6OVhuX3IyVzFDdHZ6SEV6MWRmblZ1VHBkb2RpeVdPN0Q5V3fSAfYBQVVfeXFMUDVfcnpMV0RjcC1ncW5yMkFERmVLS19CNTRTOE1HZ0V2R1RUSEFHZUkyTE52M2FsNlhFVWxtU1lHaWlwNjBjLTZZZmlKT3c0U3VGX3hyRjBJMWpjOEtVUXZ0VVRuWXQ1T19lS0JWanlTbEF6MVNST3hTcHY5Zk1SeXYwbVpzdnNUUU9yVmE4bHVKY29VU3poQXlmSzc4STRiNzlTdm9OMzVJdUNrN2pwN3NQWmxEZ3ZLYkNYTlFMa1dlelVESUNWT2otV0poTk1ZQm5TVWRpbTYzSkYybThITUI3UG82WW8zaE94S1hrTFhlV25hSUlR?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 22/11/2026 a las 13:07 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "22/11/2026 13:07",
+      "fecha_iso": "2026-11-22T13:07:00-03:00",
+      "fecha_raw": "22/11/2026 13:07 hs",
+      "antiguedad_horas": 28.6,
+      "timestamp": 1795363620.0,
+      "peso": 1.2
     },
     {
       "titulo": "Previo a la definición de la Liga AUF Uruguaya, Matías Arezo y Peñarol celebraron una marca muy especial para el goleador aurinegro",
@@ -140,7 +152,7 @@
       "fecha": "22/11/2026 10:20",
       "fecha_iso": "2026-11-22T10:20:00-03:00",
       "fecha_raw": "22/11/2026 10:20 hs",
-      "antiguedad_horas": 30.9,
+      "antiguedad_horas": 31.4,
       "timestamp": 1795353600.0,
       "peso": 1.25
     },
@@ -152,7 +164,7 @@
       "fecha": "22/11/2026 03:05",
       "fecha_iso": "2026-11-22T03:05:37-03:00",
       "fecha_raw": "22/11/2026 03:05 hs",
-      "antiguedad_horas": 38.2,
+      "antiguedad_horas": 38.7,
       "timestamp": 1795327537.0,
       "peso": 1.25
     },
@@ -164,7 +176,7 @@
       "fecha": "21/11/2026 03:05",
       "fecha_iso": "2026-11-21T03:05:03-03:00",
       "fecha_raw": "21/11/2026 03:05 hs",
-      "antiguedad_horas": 62.2,
+      "antiguedad_horas": 62.7,
       "timestamp": 1795241103.0,
       "peso": 1.25
     },
@@ -176,7 +188,7 @@
       "fecha": "20/11/2026 17:21",
       "fecha_iso": "2026-11-20T17:21:00-03:00",
       "fecha_raw": "20/11/2026 17:21 hs",
-      "antiguedad_horas": 71.9,
+      "antiguedad_horas": 72.4,
       "timestamp": 1795206060.0,
       "peso": 1.25
     },
@@ -188,21 +200,9 @@
       "fecha": "20/11/2026 15:18",
       "fecha_iso": "2026-11-20T15:18:00-03:00",
       "fecha_raw": "20/11/2026 15:18 hs",
-      "antiguedad_horas": 74.0,
+      "antiguedad_horas": 74.5,
       "timestamp": 1795198680.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol espera rival en la definición del Uruguayo: cuándo se juega Racing-Liverpool y qué fechas se manejan",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQOTJTdWN2bWV2UWNwd2dWUFdCX0YxbVRlaklkc2tqdnFaUWNTWmZ1MlZ5dVNWYk1jSTdNbzBDam5sZzU3bDdwSFRmalhVc0pPN0E3N1RWcDlMbTVrd1pHemw3dzNvbTVScXhDS193aE52MDVNUVFXNVVMbVVWbkhIb2FZOUVLM1p6d3FtMi1yX1dRXzZEN0ExTUMtTFFEcDNZOG04MjVkM29obWhjdnJzOXNSS1pKbHVKUjEwN2xkMkd2UHliRl9MM3lGakJ5aFBGN0RzUVoyMFZydlpzdWlYcTk5ZUp2S1R1VE44dWZzS2hxcHhoYldVWUxYVVVMUdIBgwJBVV95cUxOQV80cmc5cHh6RFdlaGw4TFBwa1VMUU1yNXljRloyRmdKTERSd211ZGhwajk4dnF4THhIUVFTV2tzQmNNcXpQM21CcW5Yb1pZczBzeUJyUEpDeWxEOFdCbjhqajBvWFd4OFBldU1MWTJRNkdIX0JsNkIyUktkTmZEcHVBYTVOemRFbndycmFaOXZUdUdrczA4c0x6ZlZMVmtNT0NFRjhDV3A4WDlGOWg4b3JRZUdONVBPY1dGOHh4Y3c3ZmpIWFBtOUthNkdmckRqa1pRTEFqYm1ueU5sX2ZHd1ctOEx3UUpISWdhU2l5bkIxaXhUaDhqNDQ1UUlXV3ZrR1JR?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Teledoce.com el 20/11/2026 a las 11:21 hs.",
-      "fuente": "Teledoce.com",
-      "fecha": "20/11/2026 11:21",
-      "fecha_iso": "2026-11-20T11:21:45-03:00",
-      "fecha_raw": "20/11/2026 11:21 hs",
-      "antiguedad_horas": 77.9,
-      "timestamp": 1795184505.0,
-      "peso": 1.05
     }
   ]
 }
