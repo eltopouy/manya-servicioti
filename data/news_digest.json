@@ -1,5 +1,5 @@
 {
-  "actualizado": "23/11/2026 13:45",
+  "actualizado": "23/11/2026 14:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "23/11/2026 12:11",
       "fecha_iso": "2026-11-23T12:11:19-03:00",
       "fecha_raw": "23/11/2026 12:11 hs",
-      "antiguedad_horas": 1.6,
+      "antiguedad_horas": 2.1,
       "timestamp": 1795446679.0,
       "peso": 1.25
     },
@@ -104,7 +104,7 @@
       "fecha": "23/11/2026 11:28",
       "fecha_iso": "2026-11-23T11:28:27-03:00",
       "fecha_raw": "23/11/2026 11:28 hs",
-      "antiguedad_horas": 2.3,
+      "antiguedad_horas": 2.8,
       "timestamp": 1795444107.0,
       "peso": 1.25
     },
@@ -116,7 +116,7 @@
       "fecha": "23/11/2026 09:20",
       "fecha_iso": "2026-11-23T09:20:32-03:00",
       "fecha_raw": "23/11/2026 09:20 hs",
-      "antiguedad_horas": 4.4,
+      "antiguedad_horas": 4.9,
       "timestamp": 1795436432.0,
       "peso": 1.25
     },
@@ -128,7 +128,7 @@
       "fecha": "22/11/2026 16:31",
       "fecha_iso": "2026-11-22T16:31:26-03:00",
       "fecha_raw": "22/11/2026 16:31 hs",
-      "antiguedad_horas": 21.2,
+      "antiguedad_horas": 21.7,
       "timestamp": 1795375886.0,
       "peso": 1.25
     },
@@ -140,7 +140,7 @@
       "fecha": "22/11/2026 13:07",
       "fecha_iso": "2026-11-22T13:07:00-03:00",
       "fecha_raw": "22/11/2026 13:07 hs",
-      "antiguedad_horas": 24.6,
+      "antiguedad_horas": 25.1,
       "timestamp": 1795363620.0,
       "peso": 1.2
     },
@@ -152,20 +152,8 @@
       "fecha": "22/11/2026 03:05",
       "fecha_iso": "2026-11-22T03:05:37-03:00",
       "fecha_raw": "22/11/2026 03:05 hs",
-      "antiguedad_horas": 34.7,
+      "antiguedad_horas": 35.2,
       "timestamp": 1795327537.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "La estadísticia que lideró Peñarol tras el cierre de la Tabla Anual y cómo repercutió en la consagración Mirasol",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMi1VNWFlX1hkX2QxZnh3LXh1SU1vNk1GLXNwTjl4SVFQRVdQbWZVZ1VCOTVSMUd1bVBPWlJjZzVGamVpcnRDc25WVVA1T3VIOHRwVzdzY041RjlGZGE0YVAxR0xPRUNBLUFicjBJSDBjeXFGa3dvUjlBUk9HckZaMm9MZExObGNoXzRydl9YVThhbGJaSUdTVV9nMUE4dFMwYURKUTJoV2d2dk0tam5JaGVxUHdCV1BaZ081UDE2T05ZelM3cTNvaW5VSDJnLUgtNmE5aS12VWx0SkFDZXp3c0VLWVJNaEZU?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 21/11/2026 a las 03:05 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "21/11/2026 03:05",
-      "fecha_iso": "2026-11-21T03:05:03-03:00",
-      "fecha_raw": "21/11/2026 03:05 hs",
-      "antiguedad_horas": 58.7,
-      "timestamp": 1795241103.0,
       "peso": 1.25
     },
     {
@@ -176,7 +164,7 @@
       "fecha": "20/11/2026 17:21",
       "fecha_iso": "2026-11-20T17:21:00-03:00",
       "fecha_raw": "20/11/2026 17:21 hs",
-      "antiguedad_horas": 68.4,
+      "antiguedad_horas": 68.9,
       "timestamp": 1795206060.0,
       "peso": 1.25
     },
@@ -188,7 +176,7 @@
       "fecha": "20/11/2026 15:18",
       "fecha_iso": "2026-11-20T15:18:00-03:00",
       "fecha_raw": "20/11/2026 15:18 hs",
-      "antiguedad_horas": 70.5,
+      "antiguedad_horas": 71.0,
       "timestamp": 1795198680.0,
       "peso": 1.25
     },
@@ -200,9 +188,21 @@
       "fecha": "20/11/2026 11:21",
       "fecha_iso": "2026-11-20T11:21:45-03:00",
       "fecha_raw": "20/11/2026 11:21 hs",
-      "antiguedad_horas": 74.4,
+      "antiguedad_horas": 74.9,
       "timestamp": 1795184505.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Peñarol empató al Nacional de 2020 como el ganador de la Tabla Anual con menos puntos del siglo: los números del carbonero y el curioso dato de Diego Aguirre",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcER6X054N3gzQTJDb090elZoUlJrUVBfaU1MaExNQkZ1VmlDM1pLeWM3MTVRTm0tTUp3Um1WRlFXSnRSaG5kelRvaG51azZhU3NJRmhBZEtLRzRCMDNMdmdEYkhCZGtRSmN4OFFON2Y1ejVxMWFNcjVOQkh6NFZPa1JKa0hIMzlseFRRUV9Rb2pvSjNrX09KSkRxYk1EWTV1ZjZOZk8ydEVIMk8wVFcxbmlUcE9jSE15UE4yQ3dkMUhZVnRUWnBlNWdVaFRUYUt1LTJnSTZXSE1RUWJjdUNjdTdfaS1TTjlOd1FJeXM0MVNHS0pjekM0bXJOaElFT3V4WnBUVU1TVTM4OC12UDZQYzJ4eHlkTGJwREhV0gGgAkFVX3lxTE5OVlNjdjBja1cyTHBtWFF2SmhfSWdSa1RTc0JpZUN6MUdJZmN0UzFqSFNHejMtZXlDYzhZR1poZkJJbnEyMFlxZFRleWNZN3hnSHU4NkoyZUswMGxJUGtBM3JyTlJTUy1vZmZ3aWlYTlVKbWVPZHc0RHgxWXBLM3ozNHAxXzhVWkZ1WmZYRzEycXpucUEtYzFaeFIyR2x5TmNyMXVpLTBkQ1RYZkR6cUszV3hOQ2tXbDNMT1FSSTBIbFNQcjZBZ185cXpyTjNwZWlBcVZCLWxPbUtCdnpaZGQyNzBPVFpVaUlpRmd2dFQ3al9xcjNDVXBFamFMVDFNR1lDZUxOLUdNc3NmaEFidjNwT05qU3c5WU1pemdkRl9GNg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 20/11/2026 a las 10:44 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "20/11/2026 10:44",
+      "fecha_iso": "2026-11-20T10:44:00-03:00",
+      "fecha_raw": "20/11/2026 10:44 hs",
+      "antiguedad_horas": 75.5,
+      "timestamp": 1795182240.0,
+      "peso": 1.25
     }
   ]
 }
