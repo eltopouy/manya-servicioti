@@ -1,10 +1,10 @@
 {
-  "actualizado": "24/11/2026 05:45",
+  "actualizado": "24/11/2026 06:15",
   "schema_version": "11.0",
   "fase_partido": "PREVIA",
   "estado_ciclo_vida": "PREVIA",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 107.3,
+  "horas_desde_ultimo_partido": 107.8,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
@@ -1775,9 +1775,9 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 17.9,
-    "sensacion_c": 19.2,
-    "viento_kmh": 5.1,
+    "temperatura_c": 18.6,
+    "sensacion_c": 20.2,
+    "viento_kmh": 4.2,
     "humedad_pct": 88,
     "weather_code": 3,
     "condicion": "Cielo cubierto sobre la Catedral Aurinegra",
@@ -1787,7 +1787,7 @@
       "dias_faltantes": 9,
       "motivo": "Pronóstico horario Open-Meteo disponible a partir de 7 días antes del partido (faltan 9 días)."
     },
-    "actualizado": "24/11/2026 05:45"
+    "actualizado": "24/11/2026 06:15"
   },
   "minuto_a_minuto": [
     {
