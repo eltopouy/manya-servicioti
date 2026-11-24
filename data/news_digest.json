@@ -1,5 +1,5 @@
 {
-  "actualizado": "24/11/2026 03:15",
+  "actualizado": "24/11/2026 03:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "23/11/2026 20:36",
       "fecha_iso": "2026-11-23T20:36:00-03:00",
       "fecha_raw": "23/11/2026 20:36 hs",
-      "antiguedad_horas": 6.7,
+      "antiguedad_horas": 7.2,
       "timestamp": 1795476960.0,
       "peso": 1.2
     },
@@ -104,7 +104,7 @@
       "fecha": "23/11/2026 19:32",
       "fecha_iso": "2026-11-23T19:32:00-03:00",
       "fecha_raw": "23/11/2026 19:32 hs",
-      "antiguedad_horas": 7.7,
+      "antiguedad_horas": 8.2,
       "timestamp": 1795473120.0,
       "peso": 1.25
     },
@@ -116,7 +116,7 @@
       "fecha": "23/11/2026 17:30",
       "fecha_iso": "2026-11-23T17:30:52-03:00",
       "fecha_raw": "23/11/2026 17:30 hs",
-      "antiguedad_horas": 9.7,
+      "antiguedad_horas": 10.2,
       "timestamp": 1795465852.0,
       "peso": 1.25
     },
@@ -128,7 +128,7 @@
       "fecha": "23/11/2026 15:14",
       "fecha_iso": "2026-11-23T15:14:00-03:00",
       "fecha_raw": "23/11/2026 15:14 hs",
-      "antiguedad_horas": 12.0,
+      "antiguedad_horas": 12.5,
       "timestamp": 1795457640.0,
       "peso": 1.25
     },
@@ -140,9 +140,21 @@
       "fecha": "23/11/2026 13:30",
       "fecha_iso": "2026-11-23T13:30:00-03:00",
       "fecha_raw": "23/11/2026 13:30 hs",
-      "antiguedad_horas": 13.8,
+      "antiguedad_horas": 14.3,
       "timestamp": 1795451400.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Ruglio recordó la dura charla con Aguirre tras la derrota de Peñarol con Liverpool: \"Estaba en una silla entregado\"",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV1RRWS1rdXpIRlpVQ1RFdWY1dnNtT0R4Y0o2S3FKSkFOT25TVkxOeHg5QkRUX2Vtb21nbTYxaXY0a2kycWpWek5hY2h1eWdTbktIUjY3QnZUTDhLUExhSDg3QlRlUWZjZXVJNnhJZGtjeXcwMWpQYmtkVVBsOHNZYnoxd1IzdEl5bG4tNjJUUkRHMDBlbEotWm4yZUJfd0lJVjgtdHRWVS1MeW5QMVpGNUNEN0d4MnFZd3VxZHA2Mm9tNldOTTh0QVBHc0JhRG5HMkRfSGZIWkFqQndUa0xqbEJtYW1tM1Jo?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 23/11/2026 a las 12:11 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "23/11/2026 12:11",
+      "fecha_iso": "2026-11-23T12:11:19-03:00",
+      "fecha_raw": "23/11/2026 12:11 hs",
+      "antiguedad_horas": 15.6,
+      "timestamp": 1795446679.0,
+      "peso": 1.25
     },
     {
       "titulo": "Un DT uruguayo en carpeta, charlas con un jugador de selección y plan en formativas: lo que arma Damiani en Peñarol",
@@ -152,7 +164,7 @@
       "fecha": "23/11/2026 09:20",
       "fecha_iso": "2026-11-23T09:20:32-03:00",
       "fecha_raw": "23/11/2026 09:20 hs",
-      "antiguedad_horas": 17.9,
+      "antiguedad_horas": 18.4,
       "timestamp": 1795436432.0,
       "peso": 1.25
     },
@@ -164,7 +176,7 @@
       "fecha": "22/11/2026 16:31",
       "fecha_iso": "2026-11-22T16:31:26-03:00",
       "fecha_raw": "22/11/2026 16:31 hs",
-      "antiguedad_horas": 34.7,
+      "antiguedad_horas": 35.2,
       "timestamp": 1795375886.0,
       "peso": 1.25
     },
@@ -176,7 +188,7 @@
       "fecha": "22/11/2026 13:07",
       "fecha_iso": "2026-11-22T13:07:00-03:00",
       "fecha_raw": "22/11/2026 13:07 hs",
-      "antiguedad_horas": 38.1,
+      "antiguedad_horas": 38.6,
       "timestamp": 1795363620.0,
       "peso": 1.2
     },
@@ -188,20 +200,8 @@
       "fecha": "22/11/2026 10:20",
       "fecha_iso": "2026-11-22T10:20:00-03:00",
       "fecha_raw": "22/11/2026 10:20 hs",
-      "antiguedad_horas": 40.9,
+      "antiguedad_horas": 41.4,
       "timestamp": 1795353600.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Diego Aguirre a Ovación: el llamado del contador Damiani que lo emocionó, su relación con el hincha y las elecciones",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaWRZWmFDU1lROWIyeE40SThsV1UySUVGR2U1MjJoWm1VT2dZUnNCQ19XWkJGZXJVcE1fNmdEbXJlSGhLZGFoZHJyU0Q5QjkwM3ZGOU1KbVBWX05tY1ZwQVYwWVlBWU05cjRaejBDbFFaeEZ1Ylpack95TUZESkJwOU81M0pGOWtRcTNrbDNzenF3YmE4RE9UYmY3LVBreU5KWmYzM2RHYjAzRHhOMkZud2g2X1A0TTl0aGFJT3EtUDE0dW00WW5XaWpQSUdheE44Y1ZyRjYtOUpNbE51QkNTbHMwNi1QeFp2R1o4?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 22/11/2026 a las 03:05 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "22/11/2026 03:05",
-      "fecha_iso": "2026-11-22T03:05:37-03:00",
-      "fecha_raw": "22/11/2026 03:05 hs",
-      "antiguedad_horas": 48.2,
-      "timestamp": 1795327537.0,
       "peso": 1.25
     }
   ]
