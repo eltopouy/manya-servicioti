@@ -1,5 +1,5 @@
 {
-  "actualizado": "24/11/2026 10:45",
+  "actualizado": "24/11/2026 11:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,8 +92,20 @@
       "fecha": "24/11/2026 09:32",
       "fecha_iso": "2026-11-24T09:32:28-03:00",
       "fecha_raw": "24/11/2026 09:32 hs",
-      "antiguedad_horas": 1.2,
+      "antiguedad_horas": 1.7,
       "timestamp": 1795523548.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "La noche fatídica del ex Peñarol Franco Escobar en Argentina: ingresó y a los segundos metió un gol en contra en la derrota y eliminación de Newell's contra Gimnasia",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQVkNSMTItMkZrcEtERlFoUUlhY2xkbUVPUF9QY1NDZmNoc01yMHFfTDMxQVBpV1d4ckxDX20tdW5VMnBKTWI3NkQwMW53VGxwTGRUOTNLZU5zX2dBelBlMXdaTU5JWFYybmV4aHhRbThZeEJfcVJHZlJiMDVEVEJrV3J6a0FvRkhDZGIyUGd5RUpGelZfVThqU21XMXQyc3BHWlE0T2Q4ODdmMEpyVldrQzFsM3VLZHJRVHUzYUtmWEdtU3JZTUhoR1RQWVdLSHNwVXkyV3hMVHMySWthN19IZWNuWEZJbmhqSWo4VHBGUUluMkxyQUZual81d2tfM2pEWW1JMC14d1lwQ2RBbTI5T20yblJCa1ZRLVdrQk9WNWs4ZHM1THpjQzRPZkt1a0FCN2hWVzd30gG7AkFVX3lxTFBuMlZta1RQQkVCbnJSRkJmdVhaS1laU3ZTYVVIbWxvUTNuZUs0VmxxRzdwcDZCV2lpNXlFR0RsNkE3UkNNbS1jVkJvZlQ4bjkzbUZ1QUVUSEl4TTlCTmZQd0JhX0h0LWVXdHBrck1KNkpmeldRbVpKY0xaWVhjWi01S0tNa0dmbVhYZ1dHcEVMY2dMdjZYTkFjcTVuTEo3UXQxVzRZbVR5U09VZU85UWJaaC1STUNjcGdoRXI3OHk5RmNPN2ZCNlEzNzF2emJiSXJnLUs3NF8zbE5faHVzcENUT2RBZGFiMm5rY0JsY2JCWmxPWVBfQU9tbVJvY1NVRktwd1BVRjZMdEJkbHBPS1RUdS0xenFzMXRpZWp2WXVDTTBONTFVcTVocTJ4OXh4UUUwaV9IYXFxN1RIOA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 24/11/2026 a las 09:17 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "24/11/2026 09:17",
+      "fecha_iso": "2026-11-24T09:17:00-03:00",
+      "fecha_raw": "24/11/2026 09:17 hs",
+      "antiguedad_horas": 2.0,
+      "timestamp": 1795522620.0,
       "peso": 1.25
     },
     {
@@ -104,7 +116,7 @@
       "fecha": "24/11/2026 08:45",
       "fecha_iso": "2026-11-24T08:45:00-03:00",
       "fecha_raw": "24/11/2026 08:45 hs",
-      "antiguedad_horas": 2.0,
+      "antiguedad_horas": 2.5,
       "timestamp": 1795520700.0,
       "peso": 1.25
     },
@@ -116,7 +128,7 @@
       "fecha": "24/11/2026 03:47",
       "fecha_iso": "2026-11-24T03:47:18-03:00",
       "fecha_raw": "24/11/2026 03:47 hs",
-      "antiguedad_horas": 7.0,
+      "antiguedad_horas": 7.5,
       "timestamp": 1795502838.0,
       "peso": 1.25
     },
@@ -128,7 +140,7 @@
       "fecha": "24/11/2026 03:47",
       "fecha_iso": "2026-11-24T03:47:18-03:00",
       "fecha_raw": "24/11/2026 03:47 hs",
-      "antiguedad_horas": 7.0,
+      "antiguedad_horas": 7.5,
       "timestamp": 1795502838.0,
       "peso": 1.25
     },
@@ -140,7 +152,7 @@
       "fecha": "23/11/2026 19:32",
       "fecha_iso": "2026-11-23T19:32:00-03:00",
       "fecha_raw": "23/11/2026 19:32 hs",
-      "antiguedad_horas": 15.2,
+      "antiguedad_horas": 15.7,
       "timestamp": 1795473120.0,
       "peso": 1.25
     },
@@ -152,7 +164,7 @@
       "fecha": "23/11/2026 17:30",
       "fecha_iso": "2026-11-23T17:30:52-03:00",
       "fecha_raw": "23/11/2026 17:30 hs",
-      "antiguedad_horas": 17.2,
+      "antiguedad_horas": 17.7,
       "timestamp": 1795465852.0,
       "peso": 1.25
     },
@@ -164,7 +176,7 @@
       "fecha": "23/11/2026 13:30",
       "fecha_iso": "2026-11-23T13:30:00-03:00",
       "fecha_raw": "23/11/2026 13:30 hs",
-      "antiguedad_horas": 21.3,
+      "antiguedad_horas": 21.8,
       "timestamp": 1795451400.0,
       "peso": 1.2
     },
@@ -176,7 +188,7 @@
       "fecha": "23/11/2026 09:20",
       "fecha_iso": "2026-11-23T09:20:32-03:00",
       "fecha_raw": "23/11/2026 09:20 hs",
-      "antiguedad_horas": 25.4,
+      "antiguedad_horas": 25.9,
       "timestamp": 1795436432.0,
       "peso": 1.25
     },
@@ -188,21 +200,9 @@
       "fecha": "22/11/2026 16:31",
       "fecha_iso": "2026-11-22T16:31:26-03:00",
       "fecha_raw": "22/11/2026 16:31 hs",
-      "antiguedad_horas": 42.2,
+      "antiguedad_horas": 42.7,
       "timestamp": 1795375886.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol: la lista de Damiani rechazó el debate con Evaristo González y le dejó un mensaje",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOUVGRXhRRGFLOU03SmpuTnJoMmpDWThOdVZnNDA0c29lZnV5NndMc09QWjVFR3lsOWk0WlJaOW1mNGRYSmQyc1VPTy1QQjZVUUF1Z1ZzRmtBU3N6b0hSSjY5WVhGN1Jia0tzSnBadlI2VkZkMFVROVN6MXNVZTlsd2x3SnE3amlqekd0NzVacjVYLXhTWDJOaURPUEJOMUVIVW5tTGVMMFlhMnFodVZ6OVhuX3IyVzFDdHZ6SEV6MWRmblZ1VHBkb2RpeVdPN0Q5V3fSAfYBQVVfeXFMUDVfcnpMV0RjcC1ncW5yMkFERmVLS19CNTRTOE1HZ0V2R1RUSEFHZUkyTE52M2FsNlhFVWxtU1lHaWlwNjBjLTZZZmlKT3c0U3VGX3hyRjBJMWpjOEtVUXZ0VVRuWXQ1T19lS0JWanlTbEF6MVNST3hTcHY5Zk1SeXYwbVpzdnNUUU9yVmE4bHVKY29VU3poQXlmSzc4STRiNzlTdm9OMzVJdUNrN2pwN3NQWmxEZ3ZLYkNYTlFMa1dlelVESUNWT2otV0poTk1ZQm5TVWRpbTYzSkYybThITUI3UG82WW8zaE94S1hrTFhlV25hSUlR?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 22/11/2026 a las 13:07 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "22/11/2026 13:07",
-      "fecha_iso": "2026-11-22T13:07:00-03:00",
-      "fecha_raw": "22/11/2026 13:07 hs",
-      "antiguedad_horas": 45.6,
-      "timestamp": 1795363620.0,
-      "peso": 1.2
     }
   ]
 }
