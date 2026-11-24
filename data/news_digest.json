@@ -1,5 +1,5 @@
 {
-  "actualizado": "24/11/2026 10:15",
+  "actualizado": "24/11/2026 10:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,8 +92,20 @@
       "fecha": "24/11/2026 09:32",
       "fecha_iso": "2026-11-24T09:32:28-03:00",
       "fecha_raw": "24/11/2026 09:32 hs",
-      "antiguedad_horas": 0.7,
+      "antiguedad_horas": 1.2,
       "timestamp": 1795523548.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol se coronó tricampeón uruguayo en Tercera División tras vencer a Wanderers, luego de ganar el Clausura y la Anual",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSUs2Nmo4MzdyV1BCYk5KSHVFVXlBeWZPbW9ZUndaajN0aG5yUmFlM2R4RVp1TVJnM2psTHN5aGdPd2xuVVlFX2NEUFc4QjhqSGRuclU0UlVUTFE2UElERHZsLXRtUU0xdzVqOFVXZHVwaDlIcGxuSExZRVExWFdwLVBQN2tEclRSbWZVQ3oyNmdyLWRnWl9YVzlLaTUxTjc1c1Y2TWtYTG5lYVg2ZEdIQ3I2UjhMbGYxWDI3NVBhNXU2bFluUjR0U0pQMDlXM092ajR5M09rSzhyRkY3cGYyb0FOUEV3dWxRN1HSAe8BQVVfeXFMUENJWlJmTklGakNrLUY3NnRKNTVyTnBxYndhTTFIempXZ3EwVVd2Q0h3V3p0OW1NdnZzemhhNXkycG5PZUlVNXpHS3AyclNOTl9IM05JREFWZE1PRU1pVl9OZmlaMTQ5SDctdzdVNXZXZjhUNjI3Wk1Dd1loVGx3T0xudENMOFFEM3pkSTh2ZkNVOHFJNENycVZRMllWNEpuamY0RDJrempOOC1YQWFkSlVic3VZeFE4eGl4ZWdoM3NTUXFJZEpEN2gyQnBkZ1lqcEZScDV0U3NGWDIzM1dxTE1ER3NxLVd5WTQyOGE2LUE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 24/11/2026 a las 08:45 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "24/11/2026 08:45",
+      "fecha_iso": "2026-11-24T08:45:00-03:00",
+      "fecha_raw": "24/11/2026 08:45 hs",
+      "antiguedad_horas": 2.0,
+      "timestamp": 1795520700.0,
       "peso": 1.25
     },
     {
@@ -104,7 +116,7 @@
       "fecha": "24/11/2026 03:47",
       "fecha_iso": "2026-11-24T03:47:18-03:00",
       "fecha_raw": "24/11/2026 03:47 hs",
-      "antiguedad_horas": 6.5,
+      "antiguedad_horas": 7.0,
       "timestamp": 1795502838.0,
       "peso": 1.25
     },
@@ -116,7 +128,7 @@
       "fecha": "24/11/2026 03:47",
       "fecha_iso": "2026-11-24T03:47:18-03:00",
       "fecha_raw": "24/11/2026 03:47 hs",
-      "antiguedad_horas": 6.5,
+      "antiguedad_horas": 7.0,
       "timestamp": 1795502838.0,
       "peso": 1.25
     },
@@ -128,7 +140,7 @@
       "fecha": "23/11/2026 19:32",
       "fecha_iso": "2026-11-23T19:32:00-03:00",
       "fecha_raw": "23/11/2026 19:32 hs",
-      "antiguedad_horas": 14.7,
+      "antiguedad_horas": 15.2,
       "timestamp": 1795473120.0,
       "peso": 1.25
     },
@@ -140,20 +152,8 @@
       "fecha": "23/11/2026 17:30",
       "fecha_iso": "2026-11-23T17:30:52-03:00",
       "fecha_raw": "23/11/2026 17:30 hs",
-      "antiguedad_horas": 16.7,
+      "antiguedad_horas": 17.2,
       "timestamp": 1795465852.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Así se juega la última fecha del Torneo Clausura, con Peñarol definiendo la Tabla Anual y Nacional buscando entrar a la Libertadores: horarios, canchas y árbitros",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPN0UyanQzTDMwZ1VrUktlcjd6TF9nMFZ4OVRZaHVEZHY0TG95TTRDMGU4b18zQVlENnN5MmNZSzFsTXMydUJ5MU5TbGo3YWVXcHVsa2tCZmt5eG5mYWJOOGF3ZzJfSEl0OWFKUFA5MTYyTlh0Um5GdkFaSXdZMGtWeVlJeXBtOHl6Z0hId21IejJTUWh5ZE1YM3BkYUZXUHVBUnppdkVlQzhtY1NFMW9WdVZNZTZnaXJYU0pvN1VodENrWGhBMGpGUmFZTzdudENPZEZ2bFNRRkFBOVNFY1A4Qy00YTNBRjhoeThYbjVJNHBtQ0JXLXl2bVZBNU9rYXM5aktiVy1KM2NLZnFiYjBsMUxSeVhnUHdVU3FiVktrbDRMMzNGOWVYUtIBrgJBVV95cUxQR1REVUNVekV6ZlYwWEFzNmY0SjZQWFYyNENzRWVkcmVEMTlwWGUtN253azV1NE13UTR0OVZJS2xzcmUtN0RGLVowVFJ4Uy1qU2MtdGUtQWc5UUtaZE1wZG5mdEVGNGVvWkdYQ283WXgzb1FiTXJMbk94eUJORGV2ZDJxUFFmNzdvck1fdEs4ODIyTE9fTDRJcnZjaEcydC1va1dqNkdKendzOWVYQllIREt0cGR4SDl5a3plMUV6TmhzeWhXbkJ4YlQtdUYteG5ybGhMbFluVVl1SWxtLUVSN1pTVkE1aHl1dDROelN1ZHJkS0R2cWV5Mk1ndXJhQTRUMTdsNXh5cExDcEJOVm5RNWZ5Nk5KMVlUczRHZ3BUdVV0R0VsbjZCRjMxLWFCUQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 23/11/2026 a las 15:14 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "23/11/2026 15:14",
-      "fecha_iso": "2026-11-23T15:14:00-03:00",
-      "fecha_raw": "23/11/2026 15:14 hs",
-      "antiguedad_horas": 19.0,
-      "timestamp": 1795457640.0,
       "peso": 1.25
     },
     {
@@ -164,20 +164,8 @@
       "fecha": "23/11/2026 13:30",
       "fecha_iso": "2026-11-23T13:30:00-03:00",
       "fecha_raw": "23/11/2026 13:30 hs",
-      "antiguedad_horas": 20.8,
+      "antiguedad_horas": 21.3,
       "timestamp": 1795451400.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Ruglio y su mensaje a dos candidatos de Peñarol: “déjense de romper los huevos y júntense”",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTmlZM20tcVc4aWZWLXZEYmNvMTBnQ0ZhdkZfdEc5QVBac1BfcFZYY1drRVdUc2FaWlFLVzNxbV9wN2d0SmpydU8yRWh5ZWU2d2VtYklMcS1BdE1hTUllcExXc1RwNDhhSGJNZ2JPQkJoX01sd2JFX25zODR3N1JhbDJtS3hkVlljeE5teEhURTc4NnFDMXFfeFB3U1JCUGs2OTJELUlYb1p3R3VLaEY3a3ZQTEpqTExRckw2WS0zSHJNSjd0RzdmOFd6RUF2Mm8wR0c00gH3AUFVX3lxTE9PVjVSSzNsMzNiTTZLZkUxVjRoVlRJZUZ6Q181b2dYb1BmNEZWUE5MYUlRMmhxSjZ1VldSR2xyb0pTRFlvazhDLTVKNllLR0dINlBLV19iaENNd2tKRmFxTnpjeFlDNDM2ZS15WjM0QVlUWG01OC1VSGZqSl9GbVI2dzJMWlktYnVBY1F6ZVBTczdnSE8zTVc4ZmZFd1BQN3dZMGRLc09sZ3dWTVhxQm9KTjUyZ0VvS2pIaHNIRG0wWFRkd0ZKRmxQbXJvRm55bE1vRDF2c292bGQxdTRHZ01UYlphMHdlQ0IwbzdDcHdSY1ZrTkltc1E?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 23/11/2026 a las 12:09 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "23/11/2026 12:09",
-      "fecha_iso": "2026-11-23T12:09:00-03:00",
-      "fecha_raw": "23/11/2026 12:09 hs",
-      "antiguedad_horas": 22.1,
-      "timestamp": 1795446540.0,
       "peso": 1.2
     },
     {
@@ -188,7 +176,7 @@
       "fecha": "23/11/2026 09:20",
       "fecha_iso": "2026-11-23T09:20:32-03:00",
       "fecha_raw": "23/11/2026 09:20 hs",
-      "antiguedad_horas": 24.9,
+      "antiguedad_horas": 25.4,
       "timestamp": 1795436432.0,
       "peso": 1.25
     },
@@ -200,9 +188,21 @@
       "fecha": "22/11/2026 16:31",
       "fecha_iso": "2026-11-22T16:31:26-03:00",
       "fecha_raw": "22/11/2026 16:31 hs",
-      "antiguedad_horas": 41.7,
+      "antiguedad_horas": 42.2,
       "timestamp": 1795375886.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol: la lista de Damiani rechazó el debate con Evaristo González y le dejó un mensaje",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOUVGRXhRRGFLOU03SmpuTnJoMmpDWThOdVZnNDA0c29lZnV5NndMc09QWjVFR3lsOWk0WlJaOW1mNGRYSmQyc1VPTy1QQjZVUUF1Z1ZzRmtBU3N6b0hSSjY5WVhGN1Jia0tzSnBadlI2VkZkMFVROVN6MXNVZTlsd2x3SnE3amlqekd0NzVacjVYLXhTWDJOaURPUEJOMUVIVW5tTGVMMFlhMnFodVZ6OVhuX3IyVzFDdHZ6SEV6MWRmblZ1VHBkb2RpeVdPN0Q5V3fSAfYBQVVfeXFMUDVfcnpMV0RjcC1ncW5yMkFERmVLS19CNTRTOE1HZ0V2R1RUSEFHZUkyTE52M2FsNlhFVWxtU1lHaWlwNjBjLTZZZmlKT3c0U3VGX3hyRjBJMWpjOEtVUXZ0VVRuWXQ1T19lS0JWanlTbEF6MVNST3hTcHY5Zk1SeXYwbVpzdnNUUU9yVmE4bHVKY29VU3poQXlmSzc4STRiNzlTdm9OMzVJdUNrN2pwN3NQWmxEZ3ZLYkNYTlFMa1dlelVESUNWT2otV0poTk1ZQm5TVWRpbTYzSkYybThITUI3UG82WW8zaE94S1hrTFhlV25hSUlR?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 22/11/2026 a las 13:07 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "22/11/2026 13:07",
+      "fecha_iso": "2026-11-22T13:07:00-03:00",
+      "fecha_raw": "22/11/2026 13:07 hs",
+      "antiguedad_horas": 45.6,
+      "timestamp": 1795363620.0,
+      "peso": 1.2
     }
   ]
 }
