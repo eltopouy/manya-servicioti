@@ -1,5 +1,5 @@
 {
-  "actualizado": "24/11/2026 12:45",
+  "actualizado": "24/11/2026 13:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -85,6 +85,30 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Ministerio del Interior le recordó a Nacional y Peñarol que no podrán recibir hinchas de Palmeiras y Estudiantes",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZTQwaWVLd3gwdEZ3VFVyRlNSYzVzajdwVWdXR3FjRmdtMTJPZFFIU1BCV1NBM291d0hxRVNXT3I2TGRucjZ5aGZtMVVNcWJWNkh5enpCangtZ1NxSENVTUJzeG5aVjRQTzNhSGpSRmZsYzFyampiNEVYYVJWYUVYczdFYjdIWTFyS0xEeExuWjJJSzJjRmMtU3ZJTHQ1TDdkVGxMV2RVMWkzWVNFYkhZdW5ZSDNEYTlGUWNQZWVXODE1S0JERm52dEcyYXdfR2ZCWUtkdzZhTjdDRHpac0JBQVpUZzc5T2Fk?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 24/11/2026 a las 12:24 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "24/11/2026 12:24",
+      "fecha_iso": "2026-11-24T12:24:14-03:00",
+      "fecha_raw": "24/11/2026 12:24 hs",
+      "antiguedad_horas": 0.9,
+      "timestamp": 1795533854.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol volvió a ser multado por la AUF, esta vez por un hincha que agredió a dos policías en el Campeón del Siglo: deberá pagar casi $ 200.000",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQR3RnTnhGYVlBbEU2SmJDWGZkQzBIdDJTRmR6dU10NUh1SDhmanhzM1ItR1ZFd2JxSnRzR0dMZDZrVjlEdnAwNlNkcURiUGJRYkJiYWJzUnF6NmRNbUF3TXdldDE5TWhMOHFuR0VVZ3VGN1pHY1lJQTNiUTRvMWdaZVFZM2xhMnhJRi1ocVV5ZWs4dU1vMHhYQTVjaWZlT3pKdDJONWZRTndVeGNsTnRXQ1RUOC1xLXhxdkRVbG1iZHIyT1d4S2VyZHV3MWotOTAtMnJ0bWlHZVVseUM0bUd3cmRlN0hCLTJOdUx4SDNzWHBfSUhwQ0Jfd3VNS1RLRlNh0gGGAkFVX3lxTE8ycFlYUXNLZTNKSnRNd3k3R3BMLXViVW04dGJnek1XWmV2eWVqNFdKc1BGUUkyeFRTU1pfeUVRUC0tUEdCWks2Z3kyZ2wzeDZpTWk1SXVOZXpaUmxwM1VFRDlzYlJiZ2xIcW9pZUE5WnBQdW9tTE1oWm1MM242c1dENzMxdl9VclI2SW5KZzI4am5nUFZza2R3aHJ2UGFPNGF4MzdfQm81ejZfWE5ndlhtUGRPV1M0SUxLckN4c3ktQm1sV18yM093WTl4d0lSTTBhZjJVNjQ5YkNrUGl4WFpVOGYzcUdLazFzS05hOFgtdzRpQjMwdDdxTHpNblE3ajdJcC1FWVE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 24/11/2026 a las 10:27 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "24/11/2026 10:27",
+      "fecha_iso": "2026-11-24T10:27:00-03:00",
+      "fecha_raw": "24/11/2026 10:27 hs",
+      "antiguedad_horas": 2.8,
+      "timestamp": 1795526820.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Peñarol y Nacional ya conocen su camino en el Torneo Inicial 2027: así quedaron los grupos y el fixture completo",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTnVwSmY0X0tJVXBSY082a2E2Y0FuZ1lHekcxT202dUVLSEs2YXo2RnZ0dUktb2JjQWlMeVFrLWxibWJyMFQxd1UzSUN6T0VrakhpU0xwNlY1bGtJRWlkTkZKWk5BdUlpUVBHQ0tidkowRmtnN3hPRWI4V3FFZWNHMVlXWU14YTlKNFFzeHp4cDJaYkRocEZoZzJJVFduSmZBTzJxMlBBeWwyZGx2WXhEMWFlT2E0eWc2UV9vZm85VUNFRnZFZWg4ckZramdrS25rTXVfeFNObDdEUEtGNjBSOWRTcjVWNGs?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 24/11/2026 a las 09:32 hs.",
@@ -92,7 +116,7 @@
       "fecha": "24/11/2026 09:32",
       "fecha_iso": "2026-11-24T09:32:28-03:00",
       "fecha_raw": "24/11/2026 09:32 hs",
-      "antiguedad_horas": 3.2,
+      "antiguedad_horas": 3.7,
       "timestamp": 1795523548.0,
       "peso": 1.25
     },
@@ -104,8 +128,20 @@
       "fecha": "24/11/2026 09:17",
       "fecha_iso": "2026-11-24T09:17:00-03:00",
       "fecha_raw": "24/11/2026 09:17 hs",
-      "antiguedad_horas": 3.5,
+      "antiguedad_horas": 4.0,
       "timestamp": 1795522620.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol se coronó tricampeón uruguayo en Tercera División tras vencer a Wanderers, luego de ganar el Clausura y la Anual",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSUs2Nmo4MzdyV1BCYk5KSHVFVXlBeWZPbW9ZUndaajN0aG5yUmFlM2R4RVp1TVJnM2psTHN5aGdPd2xuVVlFX2NEUFc4QjhqSGRuclU0UlVUTFE2UElERHZsLXRtUU0xdzVqOFVXZHVwaDlIcGxuSExZRVExWFdwLVBQN2tEclRSbWZVQ3oyNmdyLWRnWl9YVzlLaTUxTjc1c1Y2TWtYTG5lYVg2ZEdIQ3I2UjhMbGYxWDI3NVBhNXU2bFluUjR0U0pQMDlXM092ajR5M09rSzhyRkY3cGYyb0FOUEV3dWxRN1HSAe8BQVVfeXFMUENJWlJmTklGakNrLUY3NnRKNTVyTnBxYndhTTFIempXZ3EwVVd2Q0h3V3p0OW1NdnZzemhhNXkycG5PZUlVNXpHS3AyclNOTl9IM05JREFWZE1PRU1pVl9OZmlaMTQ5SDctdzdVNXZXZjhUNjI3Wk1Dd1loVGx3T0xudENMOFFEM3pkSTh2ZkNVOHFJNENycVZRMllWNEpuamY0RDJrempOOC1YQWFkSlVic3VZeFE4eGl4ZWdoM3NTUXFJZEpEN2gyQnBkZ1lqcEZScDV0U3NGWDIzM1dxTE1ER3NxLVd5WTQyOGE2LUE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 24/11/2026 a las 08:45 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "24/11/2026 08:45",
+      "fecha_iso": "2026-11-24T08:45:00-03:00",
+      "fecha_raw": "24/11/2026 08:45 hs",
+      "antiguedad_horas": 4.5,
+      "timestamp": 1795520700.0,
       "peso": 1.25
     },
     {
@@ -116,7 +152,7 @@
       "fecha": "24/11/2026 03:47",
       "fecha_iso": "2026-11-24T03:47:18-03:00",
       "fecha_raw": "24/11/2026 03:47 hs",
-      "antiguedad_horas": 9.0,
+      "antiguedad_horas": 9.5,
       "timestamp": 1795502838.0,
       "peso": 1.25
     },
@@ -128,21 +164,9 @@
       "fecha": "24/11/2026 03:47",
       "fecha_iso": "2026-11-24T03:47:18-03:00",
       "fecha_raw": "24/11/2026 03:47 hs",
-      "antiguedad_horas": 9.0,
+      "antiguedad_horas": 9.5,
       "timestamp": 1795502838.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol se coronó tricampeón uruguayo en tercera división, tras vencer a Wanderers",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSHdIQ0hSMVF2RnRmdkVTb1BRNERYWWN5emZNekJEdWxoel9BdW9RWktLWlM1VV9wenFMZm16SjhYVEtMeUFPSVkxSlVYWnNMTnlKbWhJeE1UT0pKaTJkVVVwR0VPVjJpOEdKcHNZTEJKdUpjLTNydENWZ1k5TUdSc0NJRTRnY3A4Zm45U1NLbnJxWjJDS2RuSmFLLWhDUGlEZjBsWTdoY3FzQlYzUHpCNXFUZkE0cGdabFNJY3VpS0FFRUtkNm1VR9IB7AFBVV95cUxOTDFNaktzVzBscGZaRXpuVlA5TmpuZ3IyN3JFdk1JYkNFRFdRUWVUT0RvS0pnVmhPaEsxSDNDWFBlN3cwZzJVQlk5SzF0a09uZWl0WVBBT3hfTnFiVktKN3hXUHVwUzU3Tl9wOHoxRkpEdnB2ZTgzREx4ZUhmWmFvRWh2eUNMYUFjdk1DLWNxYURvUFJWTVA4ZVlGejlTUnlwM2QtSloyU3RvLXQ3eVlWbVFnTEZ1ZDc5YmlmLWgwc1k0R1d6X1lvNXFhOHFhS09BRWM2NDlpVkRHeVhhOEtEWW1kb01FSXRvb0ZyTw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 23/11/2026 a las 20:36 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "23/11/2026 20:36",
-      "fecha_iso": "2026-11-23T20:36:00-03:00",
-      "fecha_raw": "23/11/2026 20:36 hs",
-      "antiguedad_horas": 16.2,
-      "timestamp": 1795476960.0,
-      "peso": 1.2
     },
     {
       "titulo": "Nacional y Peñarol en series separadas: así se jugará el Torneo Inicial 2027 desde enero y ya quedó el fixture",
@@ -152,7 +176,7 @@
       "fecha": "23/11/2026 19:32",
       "fecha_iso": "2026-11-23T19:32:00-03:00",
       "fecha_raw": "23/11/2026 19:32 hs",
-      "antiguedad_horas": 17.2,
+      "antiguedad_horas": 17.7,
       "timestamp": 1795473120.0,
       "peso": 1.25
     },
@@ -164,7 +188,7 @@
       "fecha": "23/11/2026 18:46",
       "fecha_iso": "2026-11-23T18:46:00-03:00",
       "fecha_raw": "23/11/2026 18:46 hs",
-      "antiguedad_horas": 18.0,
+      "antiguedad_horas": 18.5,
       "timestamp": 1795470360.0,
       "peso": 1.2
     },
@@ -176,32 +200,8 @@
       "fecha": "23/11/2026 17:30",
       "fecha_iso": "2026-11-23T17:30:52-03:00",
       "fecha_raw": "23/11/2026 17:30 hs",
-      "antiguedad_horas": 19.2,
+      "antiguedad_horas": 19.7,
       "timestamp": 1795465852.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Urretaviscaya habló de un sondeo de Peñarol y sugirió que vayan por un compañero",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWkwwZXpwbEIxREpLVFBIMy1ld1dyb0RndnVkSDlGWGpibDY0ZWtoWWlBNnJpUVNkWU5rS2hhOE5henIzYWxFd2ZkOElzTWFfUWUzM2czbEJ0SHFTWm9wSzEtX2ttSEtzbm05VTVrNHhqOVZNMW1lWktwNkFXMW4xY0dCdHVfVno0blAyM0k5RlMzTjYtQXF5anBIb05FLUhhN0c1RlVoMFg5SDVlT2duWlpqMnF5NnNuWm1EUkJma2RFLWMxaWtF0gHrAUFVX3lxTE5WeUpYQ2cyRWQ4MGloYjdCY3d2QkRpSmxGdDRZRnByNVF2UEFjN3hkeVktV052Si04eHJKeWhqXzBGMkVEWWpNMFBDeFpyRm9rdXkwUlVrSjFHM181Vjg5RjFBQTlMNC1TblJMdEJIaDJNNXR1cnVNOHF2ZUdzRV9STmdXbDhSajhmdmFqZFZpeTQzR2p4NlAwc0xkNEQ4M01hazVNV1BydGF6SE9Scmc5WkhFWmxOeUtOUXZwckg2X0lTS0xqV1Z1OF95dktTNkVtMVRWeXh0X0piNlpUUHhQMmptMkNLOUtYYTg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 23/11/2026 a las 13:30 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "23/11/2026 13:30",
-      "fecha_iso": "2026-11-23T13:30:00-03:00",
-      "fecha_raw": "23/11/2026 13:30 hs",
-      "antiguedad_horas": 23.3,
-      "timestamp": 1795451400.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Un DT uruguayo en carpeta, charlas con un jugador de selección y plan en formativas: lo que arma Damiani en Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOHQ1T1l5dkd5b254ZnJxeHRBZ3dSdGw3NEM4OE9tSTZkQTRRTEFCMGxQNF9ubndHLU5yTHBtVFlDMDh2YjBOSExsMDFTOEY2Ri1wUGZGZzhqUWNiNHBhRXpWR3V0QXVDYzlrZXdUelFrS3cxLTFKaUo1V1FBdXhYQkg3VEtNdVFTTVhaaFpaaHNWZkE4eG9iX1E0RWZqUXNUNS1BS2JUcFJhYmVqYk5uX2pNYnhHNTNZUEJlTG5fTlZwckJKdjN2TVFHZGdaR1BFb3o0RG13b0d5WnFFWmR1Q3BZVGV5azR0WWc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 23/11/2026 a las 09:20 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "23/11/2026 09:20",
-      "fecha_iso": "2026-11-23T09:20:32-03:00",
-      "fecha_raw": "23/11/2026 09:20 hs",
-      "antiguedad_horas": 27.4,
-      "timestamp": 1795436432.0,
       "peso": 1.25
     }
   ]
