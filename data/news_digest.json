@@ -1,5 +1,5 @@
 {
-  "actualizado": "24/11/2026 11:45",
+  "actualizado": "24/11/2026 12:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "24/11/2026 09:32",
       "fecha_iso": "2026-11-24T09:32:28-03:00",
       "fecha_raw": "24/11/2026 09:32 hs",
-      "antiguedad_horas": 2.2,
+      "antiguedad_horas": 2.7,
       "timestamp": 1795523548.0,
       "peso": 1.25
     },
@@ -104,7 +104,7 @@
       "fecha": "24/11/2026 09:17",
       "fecha_iso": "2026-11-24T09:17:00-03:00",
       "fecha_raw": "24/11/2026 09:17 hs",
-      "antiguedad_horas": 2.5,
+      "antiguedad_horas": 3.0,
       "timestamp": 1795522620.0,
       "peso": 1.25
     },
@@ -116,7 +116,7 @@
       "fecha": "24/11/2026 08:45",
       "fecha_iso": "2026-11-24T08:45:00-03:00",
       "fecha_raw": "24/11/2026 08:45 hs",
-      "antiguedad_horas": 3.0,
+      "antiguedad_horas": 3.5,
       "timestamp": 1795520700.0,
       "peso": 1.25
     },
@@ -128,7 +128,7 @@
       "fecha": "24/11/2026 03:47",
       "fecha_iso": "2026-11-24T03:47:18-03:00",
       "fecha_raw": "24/11/2026 03:47 hs",
-      "antiguedad_horas": 8.0,
+      "antiguedad_horas": 8.5,
       "timestamp": 1795502838.0,
       "peso": 1.25
     },
@@ -140,7 +140,7 @@
       "fecha": "24/11/2026 03:47",
       "fecha_iso": "2026-11-24T03:47:18-03:00",
       "fecha_raw": "24/11/2026 03:47 hs",
-      "antiguedad_horas": 8.0,
+      "antiguedad_horas": 8.5,
       "timestamp": 1795502838.0,
       "peso": 1.25
     },
@@ -152,7 +152,7 @@
       "fecha": "23/11/2026 19:32",
       "fecha_iso": "2026-11-23T19:32:00-03:00",
       "fecha_raw": "23/11/2026 19:32 hs",
-      "antiguedad_horas": 16.2,
+      "antiguedad_horas": 16.7,
       "timestamp": 1795473120.0,
       "peso": 1.25
     },
@@ -164,7 +164,7 @@
       "fecha": "23/11/2026 18:46",
       "fecha_iso": "2026-11-23T18:46:00-03:00",
       "fecha_raw": "23/11/2026 18:46 hs",
-      "antiguedad_horas": 17.0,
+      "antiguedad_horas": 17.5,
       "timestamp": 1795470360.0,
       "peso": 1.2
     },
@@ -176,7 +176,7 @@
       "fecha": "23/11/2026 17:30",
       "fecha_iso": "2026-11-23T17:30:52-03:00",
       "fecha_raw": "23/11/2026 17:30 hs",
-      "antiguedad_horas": 18.2,
+      "antiguedad_horas": 18.7,
       "timestamp": 1795465852.0,
       "peso": 1.25
     },
@@ -188,20 +188,20 @@
       "fecha": "23/11/2026 13:30",
       "fecha_iso": "2026-11-23T13:30:00-03:00",
       "fecha_raw": "23/11/2026 13:30 hs",
-      "antiguedad_horas": 22.3,
+      "antiguedad_horas": 22.8,
       "timestamp": 1795451400.0,
       "peso": 1.2
     },
     {
-      "titulo": "Un DT uruguayo en carpeta, charlas con un jugador de selección y plan en formativas: lo que arma Damiani en Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOHQ1T1l5dkd5b254ZnJxeHRBZ3dSdGw3NEM4OE9tSTZkQTRRTEFCMGxQNF9ubndHLU5yTHBtVFlDMDh2YjBOSExsMDFTOEY2Ri1wUGZGZzhqUWNiNHBhRXpWR3V0QXVDYzlrZXdUelFrS3cxLTFKaUo1V1FBdXhYQkg3VEtNdVFTTVhaaFpaaHNWZkE4eG9iX1E0RWZqUXNUNS1BS2JUcFJhYmVqYk5uX2pNYnhHNTNZUEJlTG5fTlZwckJKdjN2TVFHZGdaR1BFb3o0RG13b0d5WnFFWmR1Q3BZVGV5azR0WWc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 23/11/2026 a las 09:20 hs.",
+      "titulo": "Cruce de encuestas electorales de Peñarol posicionan a Damiani favorito y disputa por el segundo puesto",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPazhwLWh2ZllWVDNPbGRudDB6c0FYX0dmTzEtVjVJTlg3WEdWYVFXVzJPSHFpaTNnNUVjTlpJNTBzeVdWNldlUHlrVGRVblU5Vl9IRlJBRVZkWnA5S2E2TWo5Z0ZsMGl0c1FGRl9GcnZ0MGxJWi1UVWlPN2N0NkRwRGhRay1kM2hTM3ltempJdHJ6TXBJTmd6VEFMaEZFQW1PNTVHczJkS21qdjJWZVkyMjhOUzQ1VEd0Q1NjMWhNXzg3UHliNDBxUGNJYmtDLXNCTVR1MHBmcS1aNlBr?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 22/11/2026 a las 16:31 hs.",
       "fuente": "Ovación Digital (El País)",
-      "fecha": "23/11/2026 09:20",
-      "fecha_iso": "2026-11-23T09:20:32-03:00",
-      "fecha_raw": "23/11/2026 09:20 hs",
-      "antiguedad_horas": 26.4,
-      "timestamp": 1795436432.0,
+      "fecha": "22/11/2026 16:31",
+      "fecha_iso": "2026-11-22T16:31:26-03:00",
+      "fecha_raw": "22/11/2026 16:31 hs",
+      "antiguedad_horas": 43.7,
+      "timestamp": 1795375886.0,
       "peso": 1.25
     }
   ]
