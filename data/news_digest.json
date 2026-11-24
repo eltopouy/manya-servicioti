@@ -1,5 +1,5 @@
 {
-  "actualizado": "24/11/2026 02:45",
+  "actualizado": "24/11/2026 03:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -85,6 +85,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Peñarol se coronó tricampeón uruguayo en tercera división, tras vencer a Wanderers",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSHdIQ0hSMVF2RnRmdkVTb1BRNERYWWN5emZNekJEdWxoel9BdW9RWktLWlM1VV9wenFMZm16SjhYVEtMeUFPSVkxSlVYWnNMTnlKbWhJeE1UT0pKaTJkVVVwR0VPVjJpOEdKcHNZTEJKdUpjLTNydENWZ1k5TUdSc0NJRTRnY3A4Zm45U1NLbnJxWjJDS2RuSmFLLWhDUGlEZjBsWTdoY3FzQlYzUHpCNXFUZkE0cGdabFNJY3VpS0FFRUtkNm1VR9IB7AFBVV95cUxOTDFNaktzVzBscGZaRXpuVlA5TmpuZ3IyN3JFdk1JYkNFRFdRUWVUT0RvS0pnVmhPaEsxSDNDWFBlN3cwZzJVQlk5SzF0a09uZWl0WVBBT3hfTnFiVktKN3hXUHVwUzU3Tl9wOHoxRkpEdnB2ZTgzREx4ZUhmWmFvRWh2eUNMYUFjdk1DLWNxYURvUFJWTVA4ZVlGejlTUnlwM2QtSloyU3RvLXQ3eVlWbVFnTEZ1ZDc5YmlmLWgwc1k0R1d6X1lvNXFhOHFhS09BRWM2NDlpVkRHeVhhOEtEWW1kb01FSXRvb0ZyTw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 23/11/2026 a las 20:36 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "23/11/2026 20:36",
+      "fecha_iso": "2026-11-23T20:36:00-03:00",
+      "fecha_raw": "23/11/2026 20:36 hs",
+      "antiguedad_horas": 6.7,
+      "timestamp": 1795476960.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "Nacional y Peñarol en series separadas: así se jugará el Torneo Inicial 2027 desde enero y ya quedó el fixture",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMjVneF8wWHd3RlFBUVhzVm1FM0tkbUpQcENfSDRQaHFOWUVObmdYWU9lR3lHeWZidkVxT3R1YjhjWTA0SW9xbDFtVmV0ZE4xQ3BzWXpiUHpMejZiakJ5OTlXNE9rTlZCUUUxdy1KMkxBZ1NpeDZtOFBqYU4zaTJtOG5hcDdaVUJUTDdRRkR5Nk9haThTbzNPejdCaURkcUplVTJuOFBaYU1PUFM3WHdhVUVlS0V5R2FGWklGX3FGZVRNRk9YRHBhRERrSGZPY3V0WjNTZ1B3R2xTRXVqU0V2cTN30gHnAUFVX3lxTFBOdDRnOHBVRUxjNkpsRS1SRlBaSU9oVkRhLVczV3FsR2JWOF90OE9Uc0piaTZRZzVwaloxeDJTWjVyRmEzNk5ET0hmVHVZRC1qdXpuTzdqWTEzRkZkUnhCdDFFbkF1c0F2RVNSYnoyNmwxekZETHp0ZlJ6U29kaGVhd3Mta1R6WURHVk5CMUU3SkRjOVUzZlV6VkpIem01TjdrSF9zelY2dHg3cWdoeHNsZVhsa3p4b05nTG5VaDRxYnVKYzZUdDZCMGlNdHpNRzFQZXJyVGY4SU1vbUJoRjFRcDFvRHkzbw?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 23/11/2026 a las 19:32 hs.",
@@ -92,7 +104,7 @@
       "fecha": "23/11/2026 19:32",
       "fecha_iso": "2026-11-23T19:32:00-03:00",
       "fecha_raw": "23/11/2026 19:32 hs",
-      "antiguedad_horas": 7.2,
+      "antiguedad_horas": 7.7,
       "timestamp": 1795473120.0,
       "peso": 1.25
     },
@@ -104,7 +116,7 @@
       "fecha": "23/11/2026 17:30",
       "fecha_iso": "2026-11-23T17:30:52-03:00",
       "fecha_raw": "23/11/2026 17:30 hs",
-      "antiguedad_horas": 9.2,
+      "antiguedad_horas": 9.7,
       "timestamp": 1795465852.0,
       "peso": 1.25
     },
@@ -116,7 +128,7 @@
       "fecha": "23/11/2026 15:14",
       "fecha_iso": "2026-11-23T15:14:00-03:00",
       "fecha_raw": "23/11/2026 15:14 hs",
-      "antiguedad_horas": 11.5,
+      "antiguedad_horas": 12.0,
       "timestamp": 1795457640.0,
       "peso": 1.25
     },
@@ -128,7 +140,7 @@
       "fecha": "23/11/2026 13:30",
       "fecha_iso": "2026-11-23T13:30:00-03:00",
       "fecha_raw": "23/11/2026 13:30 hs",
-      "antiguedad_horas": 13.3,
+      "antiguedad_horas": 13.8,
       "timestamp": 1795451400.0,
       "peso": 1.2
     },
@@ -140,7 +152,7 @@
       "fecha": "23/11/2026 09:20",
       "fecha_iso": "2026-11-23T09:20:32-03:00",
       "fecha_raw": "23/11/2026 09:20 hs",
-      "antiguedad_horas": 17.4,
+      "antiguedad_horas": 17.9,
       "timestamp": 1795436432.0,
       "peso": 1.25
     },
@@ -152,7 +164,7 @@
       "fecha": "22/11/2026 16:31",
       "fecha_iso": "2026-11-22T16:31:26-03:00",
       "fecha_raw": "22/11/2026 16:31 hs",
-      "antiguedad_horas": 34.2,
+      "antiguedad_horas": 34.7,
       "timestamp": 1795375886.0,
       "peso": 1.25
     },
@@ -164,7 +176,7 @@
       "fecha": "22/11/2026 13:07",
       "fecha_iso": "2026-11-22T13:07:00-03:00",
       "fecha_raw": "22/11/2026 13:07 hs",
-      "antiguedad_horas": 37.6,
+      "antiguedad_horas": 38.1,
       "timestamp": 1795363620.0,
       "peso": 1.2
     },
@@ -176,7 +188,7 @@
       "fecha": "22/11/2026 10:20",
       "fecha_iso": "2026-11-22T10:20:00-03:00",
       "fecha_raw": "22/11/2026 10:20 hs",
-      "antiguedad_horas": 40.4,
+      "antiguedad_horas": 40.9,
       "timestamp": 1795353600.0,
       "peso": 1.25
     },
@@ -188,20 +200,8 @@
       "fecha": "22/11/2026 03:05",
       "fecha_iso": "2026-11-22T03:05:37-03:00",
       "fecha_raw": "22/11/2026 03:05 hs",
-      "antiguedad_horas": 47.7,
+      "antiguedad_horas": 48.2,
       "timestamp": 1795327537.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "La estadísticia que lideró Peñarol tras el cierre de la Tabla Anual y cómo repercutió en la consagración Mirasol",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMi1VNWFlX1hkX2QxZnh3LXh1SU1vNk1GLXNwTjl4SVFQRVdQbWZVZ1VCOTVSMUd1bVBPWlJjZzVGamVpcnRDc25WVVA1T3VIOHRwVzdzY041RjlGZGE0YVAxR0xPRUNBLUFicjBJSDBjeXFGa3dvUjlBUk9HckZaMm9MZExObGNoXzRydl9YVThhbGJaSUdTVV9nMUE4dFMwYURKUTJoV2d2dk0tam5JaGVxUHdCV1BaZ081UDE2T05ZelM3cTNvaW5VSDJnLUgtNmE5aS12VWx0SkFDZXp3c0VLWVJNaEZU?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 21/11/2026 a las 03:05 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "21/11/2026 03:05",
-      "fecha_iso": "2026-11-21T03:05:03-03:00",
-      "fecha_raw": "21/11/2026 03:05 hs",
-      "antiguedad_horas": 71.7,
-      "timestamp": 1795241103.0,
       "peso": 1.25
     }
   ]
