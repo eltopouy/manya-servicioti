@@ -1,5 +1,5 @@
 {
-  "actualizado": "24/11/2026 17:15",
+  "actualizado": "24/11/2026 17:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "24/11/2026 12:31",
       "fecha_iso": "2026-11-24T12:31:45-03:00",
       "fecha_raw": "24/11/2026 12:31 hs",
-      "antiguedad_horas": 4.7,
+      "antiguedad_horas": 5.2,
       "timestamp": 1795534305.0,
       "peso": 1.25
     },
@@ -104,20 +104,8 @@
       "fecha": "24/11/2026 12:24",
       "fecha_iso": "2026-11-24T12:24:14-03:00",
       "fecha_raw": "24/11/2026 12:24 hs",
-      "antiguedad_horas": 4.9,
+      "antiguedad_horas": 5.4,
       "timestamp": 1795533854.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "El pedido que el ministro del Interior le recordó a Peñarol y Nacional en el marco de la final de Copa Libertadores por vínculos de sus hinchas con los de Estudiantes y Palmeiras",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPcEhiMDlHX295WGd6M1ZMVFEyRlhxUkZiUWZnMWRFOUpvTG5qWkJwQmpCLThXTnlvem9NTk9hYkNabE1XdUpKY3BULTVQVE9ORzJtRDJ1MGFTX0FfUlppcDg1LXdJc1l1d0ZQZlpwYXNtY3ZiMUI0UlJsTm5FLXFkcWdtOC02cndOdHdWeTBnR0FzRzRtYV9fTi1CNl8xSTVBUWd4VG8xX25jN2VpM2FXWTdxem52NnZTNEp0Q2VoaTloaWFFbFptS3BndFFicDBzV2V3VGFrT3RXeTIybDhHNnlPZERJeDVyNHlqTXgydXVFYjJJTUw1VW0tcnJseVRNVk5BSXkzRzl5Rmt4dW1FamVrX25fazVCS0VsbmNtQWhlQ1BXak9NV1NKU25VMmxGLTZLVGZ0QdIBvAJBVV95cUxNb1MzWndTY1RVMjZycFFNSVQ2MTFGbEc5YUlHenllcEQ4X2EwWVJjcEV0UjZlUE5qVHN6N1JPNDhWWEFrTTVYTUVsQXlFczkySVNqdXUwWFYyd01fM0N6X0JlLXBUNENsc3NuYVA3T0JqdTVhbl81M1lMX1hYb0tabXhuM0cwanFCVi1VTXpIZkg5NlZBNVEtbUpXR0hiSzVBcy1EeWVCbXo1eDNOWk5fcXBBVm4wNUk0NmFKNTFCZXI5Tk83YTFzMjJ5WGZWWTdGWjFTMzVkR2s5OHZkcVBMOXhYeURPemdKLTlIOVJTbkJkVS1tZF9pX1lQVGVFU3NiSDFyTndnSHh3clg0NGFVVUl1QTNBb3BtaHBaczJjZnhDZHBWMmpaRkphWDdzY1dhSmdfSWVuV2VSa3dp?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 24/11/2026 a las 09:52 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "24/11/2026 09:52",
-      "fecha_iso": "2026-11-24T09:52:00-03:00",
-      "fecha_raw": "24/11/2026 09:52 hs",
-      "antiguedad_horas": 7.4,
-      "timestamp": 1795524720.0,
       "peso": 1.25
     },
     {
@@ -128,8 +116,20 @@
       "fecha": "24/11/2026 09:32",
       "fecha_iso": "2026-11-24T09:32:28-03:00",
       "fecha_raw": "24/11/2026 09:32 hs",
-      "antiguedad_horas": 7.7,
+      "antiguedad_horas": 8.2,
       "timestamp": 1795523548.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "La noche fatídica del ex Peñarol Franco Escobar en Argentina: ingresó y a los segundos metió un gol en contra en la derrota y eliminación de Newell's contra Gimnasia",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQVkNSMTItMkZrcEtERlFoUUlhY2xkbUVPUF9QY1NDZmNoc01yMHFfTDMxQVBpV1d4ckxDX20tdW5VMnBKTWI3NkQwMW53VGxwTGRUOTNLZU5zX2dBelBlMXdaTU5JWFYybmV4aHhRbThZeEJfcVJHZlJiMDVEVEJrV3J6a0FvRkhDZGIyUGd5RUpGelZfVThqU21XMXQyc3BHWlE0T2Q4ODdmMEpyVldrQzFsM3VLZHJRVHUzYUtmWEdtU3JZTUhoR1RQWVdLSHNwVXkyV3hMVHMySWthN19IZWNuWEZJbmhqSWo4VHBGUUluMkxyQUZual81d2tfM2pEWW1JMC14d1lwQ2RBbTI5T20yblJCa1ZRLVdrQk9WNWs4ZHM1THpjQzRPZkt1a0FCN2hWVzd30gG7AkFVX3lxTFBuMlZta1RQQkVCbnJSRkJmdVhaS1laU3ZTYVVIbWxvUTNuZUs0VmxxRzdwcDZCV2lpNXlFR0RsNkE3UkNNbS1jVkJvZlQ4bjkzbUZ1QUVUSEl4TTlCTmZQd0JhX0h0LWVXdHBrck1KNkpmeldRbVpKY0xaWVhjWi01S0tNa0dmbVhYZ1dHcEVMY2dMdjZYTkFjcTVuTEo3UXQxVzRZbVR5U09VZU85UWJaaC1STUNjcGdoRXI3OHk5RmNPN2ZCNlEzNzF2emJiSXJnLUs3NF8zbE5faHVzcENUT2RBZGFiMm5rY0JsY2JCWmxPWVBfQU9tbVJvY1NVRktwd1BVRjZMdEJkbHBPS1RUdS0xenFzMXRpZWp2WXVDTTBONTFVcTVocTJ4OXh4UUUwaV9IYXFxN1RIOA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 24/11/2026 a las 09:17 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "24/11/2026 09:17",
+      "fecha_iso": "2026-11-24T09:17:00-03:00",
+      "fecha_raw": "24/11/2026 09:17 hs",
+      "antiguedad_horas": 8.5,
+      "timestamp": 1795522620.0,
       "peso": 1.25
     },
     {
@@ -140,7 +140,7 @@
       "fecha": "24/11/2026 03:47",
       "fecha_iso": "2026-11-24T03:47:18-03:00",
       "fecha_raw": "24/11/2026 03:47 hs",
-      "antiguedad_horas": 13.5,
+      "antiguedad_horas": 14.0,
       "timestamp": 1795502838.0,
       "peso": 1.25
     },
@@ -152,7 +152,7 @@
       "fecha": "24/11/2026 03:47",
       "fecha_iso": "2026-11-24T03:47:18-03:00",
       "fecha_raw": "24/11/2026 03:47 hs",
-      "antiguedad_horas": 13.5,
+      "antiguedad_horas": 14.0,
       "timestamp": 1795502838.0,
       "peso": 1.25
     },
@@ -164,7 +164,7 @@
       "fecha": "23/11/2026 20:36",
       "fecha_iso": "2026-11-23T20:36:00-03:00",
       "fecha_raw": "23/11/2026 20:36 hs",
-      "antiguedad_horas": 20.7,
+      "antiguedad_horas": 21.2,
       "timestamp": 1795476960.0,
       "peso": 1.2
     },
@@ -176,19 +176,19 @@
       "fecha": "23/11/2026 19:32",
       "fecha_iso": "2026-11-23T19:32:00-03:00",
       "fecha_raw": "23/11/2026 19:32 hs",
-      "antiguedad_horas": 21.7,
+      "antiguedad_horas": 22.2,
       "timestamp": 1795473120.0,
       "peso": 1.25
     },
     {
       "titulo": "Finales del Campeonato Uruguayo 2027: Peñarol definirá de local el domingo 6 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSC16cVU1cHdDbGRTZld5VGJmSlNRY1p5dXRQVzZKeFRoTmwxRTd1UWc1RUhXTjdOTkZ0ZUowQVl4OHRiV1dFOWd3c1pCLVQwRmRWNzNuUnFWTnlONDFWVFVrc3VRaFhJV05vRC1DeWhMelJhejlleG1XVm1wckpCVll5VlJwck8tU1gyTExtbjgwY2NQc0EzeFJHZ09zaXFDVGlyODQtMTZXY05NMlhVOUxzWklrQXc0Tnh2OFpTRHlTTDRZY2FmalBCb0w2SEpLdHfSAfYBQVVfeXFMTnNVei1STzJxVnZjT19GcFpKQmIwMkR2VnF1NjVXbWQxVDZRR0NoMEVyZjVrZVpiZFlLVms1THp6VjBGckRkcllsYy1hYU1zOG9OZ0lRcUxkamFLSU94ek1OX01seFd0SEFnbVJHUTZIcnp4eklXV0E1bDdTbXNJdzlaY1FEcWdLRHZYbXhJNDhDSGVaOE13ZHZIdzBfdVQxazhtSldJVlpTUWxCNXFzYmlLNWRmZklsbW1Ca2tkSjlneEgtRkhvWEpoYld1Q2JiMjRHdnpyYk15a1JMY1cxTUZMbmJpOF9VSE9aZ25hamFRcF9OSk1B?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSC16cVU1cHdDbGRTZld5VGJmSlNRY1p5dXRQVzZKeFRoTmwxRTd1UWc1RUhXTjdOTkZ0ZUowQVl4OHRiV1dFOWd3c1pCLVQwRmRWNzNuUnFWTnlONDFWVFVrc3VRaFhJV05vRC1DeWhMelJhejlleG1XVm1wckpCVll5VlJwck8tU1gyTExtbjgwY2NQc0EzeFJHZ09zaXFDVGlyODQtMTZXY05NMlhVOUxzWklrQXc0Tnh2OFpTRHlTTDRZY2FmalBCb0w2SEpLdHc?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 23/11/2026 a las 18:46 hs.",
       "fuente": "FútbolUy (Montevideo Portal)",
       "fecha": "23/11/2026 18:46",
       "fecha_iso": "2026-11-23T18:46:00-03:00",
       "fecha_raw": "23/11/2026 18:46 hs",
-      "antiguedad_horas": 22.5,
+      "antiguedad_horas": 23.0,
       "timestamp": 1795470360.0,
       "peso": 1.2
     },
@@ -200,7 +200,7 @@
       "fecha": "23/11/2026 17:30",
       "fecha_iso": "2026-11-23T17:30:52-03:00",
       "fecha_raw": "23/11/2026 17:30 hs",
-      "antiguedad_horas": 23.7,
+      "antiguedad_horas": 24.2,
       "timestamp": 1795465852.0,
       "peso": 1.25
     }
