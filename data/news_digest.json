@@ -1,5 +1,5 @@
 {
-  "actualizado": "24/11/2026 08:45",
+  "actualizado": "24/11/2026 09:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "24/11/2026 03:47",
       "fecha_iso": "2026-11-24T03:47:18-03:00",
       "fecha_raw": "24/11/2026 03:47 hs",
-      "antiguedad_horas": 5.0,
+      "antiguedad_horas": 5.5,
       "timestamp": 1795502838.0,
       "peso": 1.25
     },
@@ -104,21 +104,9 @@
       "fecha": "24/11/2026 03:47",
       "fecha_iso": "2026-11-24T03:47:18-03:00",
       "fecha_raw": "24/11/2026 03:47 hs",
-      "antiguedad_horas": 5.0,
+      "antiguedad_horas": 5.5,
       "timestamp": 1795502838.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol se coronó tricampeón uruguayo en tercera división, tras vencer a Wanderers",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSHdIQ0hSMVF2RnRmdkVTb1BRNERYWWN5emZNekJEdWxoel9BdW9RWktLWlM1VV9wenFMZm16SjhYVEtMeUFPSVkxSlVYWnNMTnlKbWhJeE1UT0pKaTJkVVVwR0VPVjJpOEdKcHNZTEJKdUpjLTNydENWZ1k5TUdSc0NJRTRnY3A4Zm45U1NLbnJxWjJDS2RuSmFLLWhDUGlEZjBsWTdoY3FzQlYzUHpCNXFUZkE0cGdabFNJY3VpS0FFRUtkNm1VR9IB7AFBVV95cUxOTDFNaktzVzBscGZaRXpuVlA5TmpuZ3IyN3JFdk1JYkNFRFdRUWVUT0RvS0pnVmhPaEsxSDNDWFBlN3cwZzJVQlk5SzF0a09uZWl0WVBBT3hfTnFiVktKN3hXUHVwUzU3Tl9wOHoxRkpEdnB2ZTgzREx4ZUhmWmFvRWh2eUNMYUFjdk1DLWNxYURvUFJWTVA4ZVlGejlTUnlwM2QtSloyU3RvLXQ3eVlWbVFnTEZ1ZDc5YmlmLWgwc1k0R1d6X1lvNXFhOHFhS09BRWM2NDlpVkRHeVhhOEtEWW1kb01FSXRvb0ZyTw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 23/11/2026 a las 20:36 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "23/11/2026 20:36",
-      "fecha_iso": "2026-11-23T20:36:00-03:00",
-      "fecha_raw": "23/11/2026 20:36 hs",
-      "antiguedad_horas": 12.2,
-      "timestamp": 1795476960.0,
-      "peso": 1.2
     },
     {
       "titulo": "Nacional y Peñarol en series separadas: así se jugará el Torneo Inicial 2027 desde enero y ya quedó el fixture",
@@ -128,9 +116,21 @@
       "fecha": "23/11/2026 19:32",
       "fecha_iso": "2026-11-23T19:32:00-03:00",
       "fecha_raw": "23/11/2026 19:32 hs",
-      "antiguedad_horas": 13.2,
+      "antiguedad_horas": 13.7,
       "timestamp": 1795473120.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Finales del Campeonato Uruguayo 2027: Peñarol definirá de local el domingo 6 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSC16cVU1cHdDbGRTZld5VGJmSlNRY1p5dXRQVzZKeFRoTmwxRTd1UWc1RUhXTjdOTkZ0ZUowQVl4OHRiV1dFOWd3c1pCLVQwRmRWNzNuUnFWTnlONDFWVFVrc3VRaFhJV05vRC1DeWhMelJhejlleG1XVm1wckpCVll5VlJwck8tU1gyTExtbjgwY2NQc0EzeFJHZ09zaXFDVGlyODQtMTZXY05NMlhVOUxzWklrQXc0Tnh2OFpTRHlTTDRZY2FmalBCb0w2SEpLdHfSAfYBQVVfeXFMTnNVei1STzJxVnZjT19GcFpKQmIwMkR2VnF1NjVXbWQxVDZRR0NoMEVyZjVrZVpiZFlLVms1THp6VjBGckRkcllsYy1hYU1zOG9OZ0lRcUxkamFLSU94ek1OX01seFd0SEFnbVJHUTZIcnp4eklXV0E1bDdTbXNJdzlaY1FEcWdLRHZYbXhJNDhDSGVaOE13ZHZIdzBfdVQxazhtSldJVlpTUWxCNXFzYmlLNWRmZklsbW1Ca2tkSjlneEgtRkhvWEpoYld1Q2JiMjRHdnpyYk15a1JMY1cxTUZMbmJpOF9VSE9aZ25hamFRcF9OSk1B?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 23/11/2026 a las 18:46 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "23/11/2026 18:46",
+      "fecha_iso": "2026-11-23T18:46:00-03:00",
+      "fecha_raw": "23/11/2026 18:46 hs",
+      "antiguedad_horas": 14.5,
+      "timestamp": 1795470360.0,
+      "peso": 1.2
     },
     {
       "titulo": "Peñarol 1-0 Wanderers: el aurinegro ganó y logró proclamarse tricampeón Uruguayo en la Tercera División",
@@ -140,7 +140,7 @@
       "fecha": "23/11/2026 17:30",
       "fecha_iso": "2026-11-23T17:30:52-03:00",
       "fecha_raw": "23/11/2026 17:30 hs",
-      "antiguedad_horas": 15.2,
+      "antiguedad_horas": 15.7,
       "timestamp": 1795465852.0,
       "peso": 1.25
     },
@@ -152,7 +152,7 @@
       "fecha": "23/11/2026 15:14",
       "fecha_iso": "2026-11-23T15:14:00-03:00",
       "fecha_raw": "23/11/2026 15:14 hs",
-      "antiguedad_horas": 17.5,
+      "antiguedad_horas": 18.0,
       "timestamp": 1795457640.0,
       "peso": 1.25
     },
@@ -164,8 +164,20 @@
       "fecha": "23/11/2026 13:30",
       "fecha_iso": "2026-11-23T13:30:00-03:00",
       "fecha_raw": "23/11/2026 13:30 hs",
-      "antiguedad_horas": 19.3,
+      "antiguedad_horas": 19.8,
       "timestamp": 1795451400.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Ruglio y su mensaje a dos candidatos de Peñarol: “déjense de romper los huevos y júntense”",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTmlZM20tcVc4aWZWLXZEYmNvMTBnQ0ZhdkZfdEc5QVBac1BfcFZYY1drRVdUc2FaWlFLVzNxbV9wN2d0SmpydU8yRWh5ZWU2d2VtYklMcS1BdE1hTUllcExXc1RwNDhhSGJNZ2JPQkJoX01sd2JFX25zODR3N1JhbDJtS3hkVlljeE5teEhURTc4NnFDMXFfeFB3U1JCUGs2OTJELUlYb1p3R3VLaEY3a3ZQTEpqTExRckw2WS0zSHJNSjd0RzdmOFd6RUF2Mm8wR0c00gH3AUFVX3lxTE9PVjVSSzNsMzNiTTZLZkUxVjRoVlRJZUZ6Q181b2dYb1BmNEZWUE5MYUlRMmhxSjZ1VldSR2xyb0pTRFlvazhDLTVKNllLR0dINlBLV19iaENNd2tKRmFxTnpjeFlDNDM2ZS15WjM0QVlUWG01OC1VSGZqSl9GbVI2dzJMWlktYnVBY1F6ZVBTczdnSE8zTVc4ZmZFd1BQN3dZMGRLc09sZ3dWTVhxQm9KTjUyZ0VvS2pIaHNIRG0wWFRkd0ZKRmxQbXJvRm55bE1vRDF2c292bGQxdTRHZ01UYlphMHdlQ0IwbzdDcHdSY1ZrTkltc1E?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 23/11/2026 a las 12:09 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "23/11/2026 12:09",
+      "fecha_iso": "2026-11-23T12:09:00-03:00",
+      "fecha_raw": "23/11/2026 12:09 hs",
+      "antiguedad_horas": 21.1,
+      "timestamp": 1795446540.0,
       "peso": 1.2
     },
     {
@@ -176,7 +188,7 @@
       "fecha": "23/11/2026 09:20",
       "fecha_iso": "2026-11-23T09:20:32-03:00",
       "fecha_raw": "23/11/2026 09:20 hs",
-      "antiguedad_horas": 23.4,
+      "antiguedad_horas": 23.9,
       "timestamp": 1795436432.0,
       "peso": 1.25
     },
@@ -188,20 +200,8 @@
       "fecha": "22/11/2026 16:31",
       "fecha_iso": "2026-11-22T16:31:26-03:00",
       "fecha_raw": "22/11/2026 16:31 hs",
-      "antiguedad_horas": 40.2,
+      "antiguedad_horas": 40.7,
       "timestamp": 1795375886.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Previo a la definición de la Liga AUF Uruguaya, Matías Arezo y Peñarol celebraron una marca muy especial para el goleador aurinegro",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPT1pBRUM2akZqX3JEUlZaS0JWeWNqTW1HZ245NkpnZVpwcE14LV93S2VoS0N2Y1hJYTFpWU9ELVAzVTl2NTU3ZThHVnZ0cHlvLU9yaVp2N3BhakRSclNiV1daMEpBRTB1WFNPTXhlQmpGcS1IcTFEdHBmS0JMRXlrdXg1WnZMbEJrMGM1X3ZUdC02Uzl2UW16dk5OTm43TkZOWGFrUVAxRjRXSk44aWpSVS1MZTA0T0pPRWJrYUZhOXJzb01VRHZTWTV6VEdCb2xZYlpTa1NDQmJGYkdLbmd6OXRHVzdmdUs3TEpiNEFqZV9pT1hqSmVYajlMTkLSAYICQVVfeXFMTjl0eEpZdFpPd0w5V1dQSDZBdnlSX054S2xWa1czYnJCeTgtNUw5VldaLXNKYU0yZDBXWjVKRElvSzB0S1N0TzBvQUpCa3Y2WEJZRk1KOW1waS1yZ2dmZS1lbEZiNE42Z0xseVdfN3NBY1BVWHBWdi1zNjBZTTFISDNYWnNkSm5tb0xxUHZxNjZ2YnREdVhhazJERnhtQ1RIeExIQ3FaTkxDQm1EcjhjanJMVk9rNEMwbnR4bDRNYUdTby12RGJieW8wSnNrWWZfOW5BQnRuMk44c3FBV1d3dllERk1POFN3NVdnaE9FaDBSaENxdGZFdDdaVERhTXNFYTB3?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 22/11/2026 a las 10:20 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "22/11/2026 10:20",
-      "fecha_iso": "2026-11-22T10:20:00-03:00",
-      "fecha_raw": "22/11/2026 10:20 hs",
-      "antiguedad_horas": 46.4,
-      "timestamp": 1795353600.0,
       "peso": 1.25
     }
   ]
