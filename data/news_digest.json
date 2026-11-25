@@ -1,5 +1,5 @@
 {
-  "actualizado": "25/11/2026 09:15",
+  "actualizado": "25/11/2026 09:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -85,6 +85,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "“El estadio se llueve”: encargado de infraestructura de Peñarol denunció problemas en el Campeón del Siglo",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLUh3T0RaQVJtaGo3dlJiZ20xTnVFbnc1aC1SdGJpN1ptRmxIRkJHMWplY2s4MW9ZQ2hSRTZEcDk3LTdGZnY2NWVvSmd2dDVobzM0WElYWlJYQlpSTkplVXJpSU9JWUdVaGlzX3pQRWRxYlJITW8xVEE0U0tCUG9PN3QwWUNHNWRDTElHMjdiNF9LQU5FNDJWSERtUWRfc2tPM3puLW1vQ28ySl9xa3hwby05WW5zdWc2VXBUazN2RzVWQ0xSSDVpZjI2UUJ0VHNxeXRhY21YMjhsTHFR?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 25/11/2026 a las 08:45 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "25/11/2026 08:45",
+      "fecha_iso": "2026-11-25T08:45:25-03:00",
+      "fecha_raw": "25/11/2026 08:45 hs",
+      "antiguedad_horas": 1.0,
+      "timestamp": 1795607125.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Peñarol recibió 13 multas de parte de la AUF y Conmebol por más de 120.000 dólares totales en 2026",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNmR3UXlsT0VGaG85QVd1WXBvd29GSUtWSDhrcmNkRzcybzJnb2Y2ZUI4aG9MNFNLdzlRUUpjLTRWTnpLQ1YwRzNWeV9Hb0pNR1pvQVlEcFJJU0hLUTlsNVA1cFktSkt5YlVJNjlVSW1oNndfcDR2NmNON0ZrLXNCQzd5RlB1ZlRyNkxIa2EtUlVZNzJNRXlPTHZZa2VtZXZWejU0RVVLT19SZUJEYmtZbHpWc0Q4bHpWVm9kRzJhSDJWLThhNGpPWXZKUC0xeDhmVDVwN1Zn?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 25/11/2026 a las 03:31 hs.",
@@ -92,7 +104,7 @@
       "fecha": "25/11/2026 03:31",
       "fecha_iso": "2026-11-25T03:31:33-03:00",
       "fecha_raw": "25/11/2026 03:31 hs",
-      "antiguedad_horas": 5.7,
+      "antiguedad_horas": 6.2,
       "timestamp": 1795588293.0,
       "peso": 1.25
     },
@@ -104,7 +116,7 @@
       "fecha": "24/11/2026 20:58",
       "fecha_iso": "2026-11-24T20:58:57-03:00",
       "fecha_raw": "24/11/2026 20:58 hs",
-      "antiguedad_horas": 12.3,
+      "antiguedad_horas": 12.8,
       "timestamp": 1795564737.0,
       "peso": 1.25
     },
@@ -116,7 +128,7 @@
       "fecha": "24/11/2026 19:59",
       "fecha_iso": "2026-11-24T19:59:00-03:00",
       "fecha_raw": "24/11/2026 19:59 hs",
-      "antiguedad_horas": 13.3,
+      "antiguedad_horas": 13.8,
       "timestamp": 1795561140.0,
       "peso": 1.2
     },
@@ -128,7 +140,7 @@
       "fecha": "24/11/2026 19:44",
       "fecha_iso": "2026-11-24T19:44:00-03:00",
       "fecha_raw": "24/11/2026 19:44 hs",
-      "antiguedad_horas": 13.5,
+      "antiguedad_horas": 14.0,
       "timestamp": 1795560240.0,
       "peso": 1.25
     },
@@ -140,7 +152,7 @@
       "fecha": "24/11/2026 12:31",
       "fecha_iso": "2026-11-24T12:31:45-03:00",
       "fecha_raw": "24/11/2026 12:31 hs",
-      "antiguedad_horas": 20.7,
+      "antiguedad_horas": 21.2,
       "timestamp": 1795534305.0,
       "peso": 1.25
     },
@@ -152,7 +164,7 @@
       "fecha": "24/11/2026 12:24",
       "fecha_iso": "2026-11-24T12:24:14-03:00",
       "fecha_raw": "24/11/2026 12:24 hs",
-      "antiguedad_horas": 20.9,
+      "antiguedad_horas": 21.4,
       "timestamp": 1795533854.0,
       "peso": 1.25
     },
@@ -164,7 +176,7 @@
       "fecha": "24/11/2026 09:52",
       "fecha_iso": "2026-11-24T09:52:00-03:00",
       "fecha_raw": "24/11/2026 09:52 hs",
-      "antiguedad_horas": 23.4,
+      "antiguedad_horas": 23.9,
       "timestamp": 1795524720.0,
       "peso": 1.25
     },
@@ -176,19 +188,7 @@
       "fecha": "24/11/2026 03:47",
       "fecha_iso": "2026-11-24T03:47:18-03:00",
       "fecha_raw": "24/11/2026 03:47 hs",
-      "antiguedad_horas": 29.5,
-      "timestamp": 1795502838.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Cómo le fue a Peñarol en 2026 frente a Racing y Liverpool, sus posibles rivales en las finales",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQnpfQWU2RF9oUTFNOUhoTGJLNUlGMFNQeDMwSndPTjFzWnV6eEFWcUJ1SF9XRi16YU05U05lR01BeEFNeG5rZ3ZXdTB1ZlVIZU85dExRU25HYmRKd2RNYVRLcWtnaWVMQjhuYk92WGpRZEs3MGdZcC1CWXZVSkE4QkhqNWFrSi03TzZwYTFsWWE5dF9mZ2ZWN3M3NmhUcDNsRWUtdTJwaXJBdXVXRTdJWmlmUGFxdGtxVHJ5S3pOQ0NRRXBNU0lZUmdTWmowOTg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 24/11/2026 a las 03:47 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "24/11/2026 03:47",
-      "fecha_iso": "2026-11-24T03:47:18-03:00",
-      "fecha_raw": "24/11/2026 03:47 hs",
-      "antiguedad_horas": 29.5,
+      "antiguedad_horas": 30.0,
       "timestamp": 1795502838.0,
       "peso": 1.25
     },
@@ -200,7 +200,7 @@
       "fecha": "23/11/2026 20:36",
       "fecha_iso": "2026-11-23T20:36:00-03:00",
       "fecha_raw": "23/11/2026 20:36 hs",
-      "antiguedad_horas": 36.7,
+      "antiguedad_horas": 37.2,
       "timestamp": 1795476960.0,
       "peso": 1.2
     }
