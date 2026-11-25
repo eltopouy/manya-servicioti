@@ -1,5 +1,5 @@
 {
-  "actualizado": "25/11/2026 03:45",
+  "actualizado": "25/11/2026 04:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -85,6 +85,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Peñarol recibió 13 multas de parte de la AUF y Conmebol por más de 120.000 dólares totales en 2026",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNmR3UXlsT0VGaG85QVd1WXBvd29GSUtWSDhrcmNkRzcybzJnb2Y2ZUI4aG9MNFNLdzlRUUpjLTRWTnpLQ1YwRzNWeV9Hb0pNR1pvQVlEcFJJU0hLUTlsNVA1cFktSkt5YlVJNjlVSW1oNndfcDR2NmNON0ZrLXNCQzd5RlB1ZlRyNkxIa2EtUlVZNzJNRXlPTHZZa2VtZXZWejU0RVVLT19SZUJEYmtZbHpWc0Q4bHpWVm9kRzJhSDJWLThhNGpPWXZKUC0xeDhmVDVwN1Zn?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 25/11/2026 a las 03:31 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "25/11/2026 03:31",
+      "fecha_iso": "2026-11-25T03:31:33-03:00",
+      "fecha_raw": "25/11/2026 03:31 hs",
+      "antiguedad_horas": 0.7,
+      "timestamp": 1795588293.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Nacional goleó 3-0 a Peñarol en el GPC y quedó como único líder en de la Serie Campeonato del fútbol femenino",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUW1QR3F3UjBOQVZfSHc1UjJkaFg3WlNyRzNySUtqMldLYmhYeFZjUTBnSzNHa3o2c1BBYnc2SUc0enhabVZQcjg2UUstakNkelprdXBWVWRRb242cDN4OVRITjM3Zm5NcDNJWjFGWWFtbWpQRGkyUVdXbDZrX3RPd1RaRkxhbmZ5TVM0ank3MW4tYW00VkVMNjFqSlFiVzIzVUZNUFBibmJudlpLdmQ1RDZZcWxfc2NKLXg3QXM1c0dRUmE4QWdsUm1DcGJFbnhUUE1EZV9JdjZvRXRuZk8zQ0lwT2c?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 24/11/2026 a las 20:58 hs.",
@@ -92,7 +104,7 @@
       "fecha": "24/11/2026 20:58",
       "fecha_iso": "2026-11-24T20:58:57-03:00",
       "fecha_raw": "24/11/2026 20:58 hs",
-      "antiguedad_horas": 6.8,
+      "antiguedad_horas": 7.3,
       "timestamp": 1795564737.0,
       "peso": 1.25
     },
@@ -104,7 +116,7 @@
       "fecha": "24/11/2026 19:59",
       "fecha_iso": "2026-11-24T19:59:00-03:00",
       "fecha_raw": "24/11/2026 19:59 hs",
-      "antiguedad_horas": 7.8,
+      "antiguedad_horas": 8.3,
       "timestamp": 1795561140.0,
       "peso": 1.2
     },
@@ -116,7 +128,7 @@
       "fecha": "24/11/2026 19:44",
       "fecha_iso": "2026-11-24T19:44:00-03:00",
       "fecha_raw": "24/11/2026 19:44 hs",
-      "antiguedad_horas": 8.0,
+      "antiguedad_horas": 8.5,
       "timestamp": 1795560240.0,
       "peso": 1.25
     },
@@ -128,7 +140,7 @@
       "fecha": "24/11/2026 12:31",
       "fecha_iso": "2026-11-24T12:31:45-03:00",
       "fecha_raw": "24/11/2026 12:31 hs",
-      "antiguedad_horas": 15.2,
+      "antiguedad_horas": 15.7,
       "timestamp": 1795534305.0,
       "peso": 1.25
     },
@@ -140,7 +152,7 @@
       "fecha": "24/11/2026 12:24",
       "fecha_iso": "2026-11-24T12:24:14-03:00",
       "fecha_raw": "24/11/2026 12:24 hs",
-      "antiguedad_horas": 15.4,
+      "antiguedad_horas": 15.9,
       "timestamp": 1795533854.0,
       "peso": 1.25
     },
@@ -152,7 +164,7 @@
       "fecha": "24/11/2026 09:52",
       "fecha_iso": "2026-11-24T09:52:00-03:00",
       "fecha_raw": "24/11/2026 09:52 hs",
-      "antiguedad_horas": 17.9,
+      "antiguedad_horas": 18.4,
       "timestamp": 1795524720.0,
       "peso": 1.25
     },
@@ -164,7 +176,7 @@
       "fecha": "24/11/2026 03:47",
       "fecha_iso": "2026-11-24T03:47:18-03:00",
       "fecha_raw": "24/11/2026 03:47 hs",
-      "antiguedad_horas": 24.0,
+      "antiguedad_horas": 24.5,
       "timestamp": 1795502838.0,
       "peso": 1.25
     },
@@ -176,7 +188,7 @@
       "fecha": "24/11/2026 03:47",
       "fecha_iso": "2026-11-24T03:47:18-03:00",
       "fecha_raw": "24/11/2026 03:47 hs",
-      "antiguedad_horas": 24.0,
+      "antiguedad_horas": 24.5,
       "timestamp": 1795502838.0,
       "peso": 1.25
     },
@@ -188,21 +200,9 @@
       "fecha": "23/11/2026 20:36",
       "fecha_iso": "2026-11-23T20:36:00-03:00",
       "fecha_raw": "23/11/2026 20:36 hs",
-      "antiguedad_horas": 31.2,
+      "antiguedad_horas": 31.7,
       "timestamp": 1795476960.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Nacional y Peñarol en series separadas: así se jugará el Torneo Inicial 2027 desde enero y ya quedó el fixture",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMjVneF8wWHd3RlFBUVhzVm1FM0tkbUpQcENfSDRQaHFOWUVObmdYWU9lR3lHeWZidkVxT3R1YjhjWTA0SW9xbDFtVmV0ZE4xQ3BzWXpiUHpMejZiakJ5OTlXNE9rTlZCUUUxdy1KMkxBZ1NpeDZtOFBqYU4zaTJtOG5hcDdaVUJUTDdRRkR5Nk9haThTbzNPejdCaURkcUplVTJuOFBaYU1PUFM3WHdhVUVlS0V5R2FGWklGX3FGZVRNRk9YRHBhRERrSGZPY3V0WjNTZ1B3R2xTRXVqU0V2cTN30gHnAUFVX3lxTFBOdDRnOHBVRUxjNkpsRS1SRlBaSU9oVkRhLVczV3FsR2JWOF90OE9Uc0piaTZRZzVwaloxeDJTWjVyRmEzNk5ET0hmVHVZRC1qdXpuTzdqWTEzRkZkUnhCdDFFbkF1c0F2RVNSYnoyNmwxekZETHp0ZlJ6U29kaGVhd3Mta1R6WURHVk5CMUU3SkRjOVUzZlV6VkpIem01TjdrSF9zelY2dHg3cWdoeHNsZVhsa3p4b05nTG5VaDRxYnVKYzZUdDZCMGlNdHpNRzFQZXJyVGY4SU1vbUJoRjFRcDFvRHkzbw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 23/11/2026 a las 19:32 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "23/11/2026 19:32",
-      "fecha_iso": "2026-11-23T19:32:00-03:00",
-      "fecha_raw": "23/11/2026 19:32 hs",
-      "antiguedad_horas": 32.2,
-      "timestamp": 1795473120.0,
-      "peso": 1.25
     }
   ]
 }
