@@ -1,5 +1,5 @@
 {
-  "actualizado": "25/11/2026 17:15",
+  "actualizado": "25/11/2026 17:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,8 +92,20 @@
       "fecha": "25/11/2026 15:22",
       "fecha_iso": "2026-11-25T15:22:56-03:00",
       "fecha_raw": "25/11/2026 15:22 hs",
-      "antiguedad_horas": 1.9,
+      "antiguedad_horas": 2.4,
       "timestamp": 1795630976.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Garantía bajo los tres palos: la racha de Washington Aguerre que ilusiona a Peñarol de cara a las finales de la Liga AUF Uruguaya",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWmQtNDlrYm1YNnV4blgtbFFaTnpOMlVLNHJqNEFYQ3ZSYlkycjhNNzNvakpKRzc2bHhDbktIQVRxdUdSY1duTWxubVJDQXUta3AtU1RlVUotOVRWelpycTMxSktKeUNlUWdheWh0Y3luNVYwNF9qcUFZekNwZndXNzVSazVsNTNGT0R6U25SelB4MG5DTEhnMklmZjdudjQ3ZktCUGZRTGExclhLeU1tNnVWQnl0VGU5aXV3endVRTNBakU0bFNTVnFnQVZ2aFliLTNJOFZvT0tPOEZkSnAzRVV2blRWcDl0R3F2ZmFQQQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 25/11/2026 a las 15:08 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "25/11/2026 15:08",
+      "fecha_iso": "2026-11-25T15:08:00-03:00",
+      "fecha_raw": "25/11/2026 15:08 hs",
+      "antiguedad_horas": 2.6,
+      "timestamp": 1795630080.0,
       "peso": 1.25
     },
     {
@@ -104,7 +116,7 @@
       "fecha": "25/11/2026 11:43",
       "fecha_iso": "2026-11-25T11:43:42-03:00",
       "fecha_raw": "25/11/2026 11:43 hs",
-      "antiguedad_horas": 5.5,
+      "antiguedad_horas": 6.0,
       "timestamp": 1795617822.0,
       "peso": 1.25
     },
@@ -116,7 +128,7 @@
       "fecha": "25/11/2026 11:05",
       "fecha_iso": "2026-11-25T11:05:57-03:00",
       "fecha_raw": "25/11/2026 11:05 hs",
-      "antiguedad_horas": 6.2,
+      "antiguedad_horas": 6.7,
       "timestamp": 1795615557.0,
       "peso": 1.25
     },
@@ -128,7 +140,7 @@
       "fecha": "25/11/2026 03:31",
       "fecha_iso": "2026-11-25T03:31:33-03:00",
       "fecha_raw": "25/11/2026 03:31 hs",
-      "antiguedad_horas": 13.7,
+      "antiguedad_horas": 14.2,
       "timestamp": 1795588293.0,
       "peso": 1.25
     },
@@ -140,7 +152,7 @@
       "fecha": "24/11/2026 20:58",
       "fecha_iso": "2026-11-24T20:58:57-03:00",
       "fecha_raw": "24/11/2026 20:58 hs",
-      "antiguedad_horas": 20.3,
+      "antiguedad_horas": 20.8,
       "timestamp": 1795564737.0,
       "peso": 1.25
     },
@@ -152,7 +164,7 @@
       "fecha": "24/11/2026 19:59",
       "fecha_iso": "2026-11-24T19:59:00-03:00",
       "fecha_raw": "24/11/2026 19:59 hs",
-      "antiguedad_horas": 21.3,
+      "antiguedad_horas": 21.8,
       "timestamp": 1795561140.0,
       "peso": 1.2
     },
@@ -164,20 +176,8 @@
       "fecha": "24/11/2026 19:44",
       "fecha_iso": "2026-11-24T19:44:00-03:00",
       "fecha_raw": "24/11/2026 19:44 hs",
-      "antiguedad_horas": 21.5,
+      "antiguedad_horas": 22.0,
       "timestamp": 1795560240.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Las diferencias entre Leonel Jaime y Gonzalo Gelini, el otro argentino que Diego Aguirre no dirigió más en Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQ3RYdmNMODZqRW1ONkJrSHRRSHJ5Qi0tdmU4dTFWeldkcWU5Y0NlNE01WC1FVGtHbUpfN0ZuQVk5LTRGNTNlajR4Uzh4NXA0Mk4xcExyT3JWTlZ0ZkdlLXVhdU1QVzJYb0NWanV4elBybF80U19YUWdHdy1XbmdXVnNCaVpWTVBrVVV0d240bXo4U3ljREE5bktXUGJ2dG5MWVJhVW9tV1VKMmNaWTRtS1Z2N2U2VTRVdndHRVJnYUkyRW9XblNFdWtnNy1oNXhIbk1uM3pFREhXRnlmc1A4dWZka043czjSAewBQVVfeXFMT1lHUk82bFdNWTAzWGE5NG9NZVlNZFVEM2k5UGVmSTY4UktuRFpwLUdxd0VpNjVZR2JyTFg1emU1SzlFSThyWDdpa2xGcjlHMXV0S211TGtjMmlWdHpFZ1l5aHlxajRwMEwxSTBnT1p5bFNOenhGQ0pSVXpNak9mdUhMTFNYRmV4UmRENktLbHpxaVB0LUZtVUJJZlBEa1ZkU3BGaVBheWQ2dTJEempiN0F4c1pvbG1QRGpyR1I3djBWZEpiNFJ3TG15MFVuelpCQTItWjNQd0pyVDVPWTFVdjMybnFaWlE3bHBwc1E?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 24/11/2026 a las 15:12 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "24/11/2026 15:12",
-      "fecha_iso": "2026-11-24T15:12:00-03:00",
-      "fecha_raw": "24/11/2026 15:12 hs",
-      "antiguedad_horas": 26.1,
-      "timestamp": 1795543920.0,
       "peso": 1.25
     },
     {
@@ -188,7 +188,7 @@
       "fecha": "24/11/2026 12:31",
       "fecha_iso": "2026-11-24T12:31:45-03:00",
       "fecha_raw": "24/11/2026 12:31 hs",
-      "antiguedad_horas": 28.7,
+      "antiguedad_horas": 29.2,
       "timestamp": 1795534305.0,
       "peso": 1.25
     },
@@ -200,7 +200,7 @@
       "fecha": "24/11/2026 12:24",
       "fecha_iso": "2026-11-24T12:24:14-03:00",
       "fecha_raw": "24/11/2026 12:24 hs",
-      "antiguedad_horas": 28.9,
+      "antiguedad_horas": 29.4,
       "timestamp": 1795533854.0,
       "peso": 1.25
     }
