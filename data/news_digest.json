@@ -1,5 +1,5 @@
 {
-  "actualizado": "25/11/2026 21:15",
+  "actualizado": "25/11/2026 21:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "25/11/2026 15:08",
       "fecha_iso": "2026-11-25T15:08:00-03:00",
       "fecha_raw": "25/11/2026 15:08 hs",
-      "antiguedad_horas": 6.1,
+      "antiguedad_horas": 6.6,
       "timestamp": 1795630080.0,
       "peso": 1.25
     },
@@ -104,20 +104,8 @@
       "fecha": "25/11/2026 11:43",
       "fecha_iso": "2026-11-25T11:43:42-03:00",
       "fecha_raw": "25/11/2026 11:43 hs",
-      "antiguedad_horas": 9.5,
+      "antiguedad_horas": 10.0,
       "timestamp": 1795617822.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Ruglio: \"Retirarse con un caudal de aceptación relativamente alto hace que tengas la posibilidad de volver\"",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeGxaU1U2SGhQUlBvRDZ4Nlo5ek9rX1VWREN5NFBLMk5ZVWNMblExUTFiV01jbEo3OFgtdmRGTEo5bXhER2lWTDlTZzIyeU5xQndFbjg5T0pCVmMwNm1qd2dTNVExNzViaXc4SGdwMHo2eFh1QUd2Y21KdTRaN08xWEp0cFA5VVlTeW9kbU9KZ3M0S2VxelE3ZGFiQVBpMHEwcDU4ME9oUWx3UEQ5STRDZDR5bUU4NnppSzZNNVNzWmtuNzlIV1JLNHY1QWVHa0pjMDRVb2ZvMFdCNnFZQ3c?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 25/11/2026 a las 11:05 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "25/11/2026 11:05",
-      "fecha_iso": "2026-11-25T11:05:57-03:00",
-      "fecha_raw": "25/11/2026 11:05 hs",
-      "antiguedad_horas": 10.2,
-      "timestamp": 1795615557.0,
       "peso": 1.25
     },
     {
@@ -128,7 +116,7 @@
       "fecha": "25/11/2026 03:31",
       "fecha_iso": "2026-11-25T03:31:33-03:00",
       "fecha_raw": "25/11/2026 03:31 hs",
-      "antiguedad_horas": 17.7,
+      "antiguedad_horas": 18.2,
       "timestamp": 1795588293.0,
       "peso": 1.25
     },
@@ -140,19 +128,19 @@
       "fecha": "24/11/2026 20:58",
       "fecha_iso": "2026-11-24T20:58:57-03:00",
       "fecha_raw": "24/11/2026 20:58 hs",
-      "antiguedad_horas": 24.3,
+      "antiguedad_horas": 24.8,
       "timestamp": 1795564737.0,
       "peso": 1.25
     },
     {
       "titulo": "Femenino: Nacional no perdonó y goleó 3-0 a Peñarol en el clásico del Gran Parque Central",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV3UzaHlpOUNoZkFudEN6MnRHZWJXN0NjSnJXWVA2Q0RnMk1BRHNIaDdpTnlRRm9Nb3lFWmVGb25aNXZLeVdzTUJNbXVWYUtNMjk3Q1d0S0xxS2EwMXdZb2hDbDBia0xqaFkwZTNhMVlUdzFibW5zczJiQV9wQ28zZTdqRFBVTDZYX2cwa0VUWjZ3U1ZmNnk4VndxcjFNNnhoeVBPbFE3dDIwRlFhZnlmOUdaakJreHNWTkdudkRzZlpMTW9Ia3gtNU9SUG1QNEFxTFHSAfYBQVVfeXFMT1lFNkZpMmdpWnpycGJWTkJMc1lET1lGMzBOM0k2dGNEblVldlZVV1FLVlFoazlZcnMzQl80S1kzWnFiTzhSR1laV2RLMXd5elZfcmt1bzFRVmlQVlNPZi15SFR1cEstM1IxenhsbVdvVWkxUjhwRzJCLXR6SGU5NTU3eEFxRWx3Z29EMEpfWHVjNlo3YU1DYjhaN1BNYzB6UnVZMi03VUkzVGE0YjRYTy1KN2FmVHlXWTBheS13ZW1sajNxVWZJd3c4djhiSmZQUEJscnU0QlZZQmItVEFmQm9oQmc1ZW9QcmJDNGVOSmNYSDBiTlNB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV3UzaHlpOUNoZkFudEN6MnRHZWJXN0NjSnJXWVA2Q0RnMk1BRHNIaDdpTnlRRm9Nb3lFWmVGb25aNXZLeVdzTUJNbXVWYUtNMjk3Q1d0S0xxS2EwMXdZb2hDbDBia0xqaFkwZTNhMVlUdzFibW5zczJiQV9wQ28zZTdqRFBVTDZYX2cwa0VUWjZ3U1ZmNnk4VndxcjFNNnhoeVBPbFE3dDIwRlFhZnlmOUdaakJreHNWTkdudkRzZlpMTW9Ia3gtNU9SUG1QNEFxTFE?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 24/11/2026 a las 19:59 hs.",
       "fuente": "FútbolUy (Montevideo Portal)",
       "fecha": "24/11/2026 19:59",
       "fecha_iso": "2026-11-24T19:59:00-03:00",
       "fecha_raw": "24/11/2026 19:59 hs",
-      "antiguedad_horas": 25.3,
+      "antiguedad_horas": 25.8,
       "timestamp": 1795561140.0,
       "peso": 1.2
     },
@@ -164,7 +152,7 @@
       "fecha": "24/11/2026 19:44",
       "fecha_iso": "2026-11-24T19:44:00-03:00",
       "fecha_raw": "24/11/2026 19:44 hs",
-      "antiguedad_horas": 25.5,
+      "antiguedad_horas": 26.0,
       "timestamp": 1795560240.0,
       "peso": 1.25
     },
@@ -176,7 +164,7 @@
       "fecha": "24/11/2026 12:31",
       "fecha_iso": "2026-11-24T12:31:45-03:00",
       "fecha_raw": "24/11/2026 12:31 hs",
-      "antiguedad_horas": 32.7,
+      "antiguedad_horas": 33.2,
       "timestamp": 1795534305.0,
       "peso": 1.25
     },
@@ -188,7 +176,7 @@
       "fecha": "24/11/2026 12:24",
       "fecha_iso": "2026-11-24T12:24:14-03:00",
       "fecha_raw": "24/11/2026 12:24 hs",
-      "antiguedad_horas": 32.9,
+      "antiguedad_horas": 33.4,
       "timestamp": 1795533854.0,
       "peso": 1.25
     },
@@ -200,8 +188,20 @@
       "fecha": "24/11/2026 09:52",
       "fecha_iso": "2026-11-24T09:52:00-03:00",
       "fecha_raw": "24/11/2026 09:52 hs",
-      "antiguedad_horas": 35.4,
+      "antiguedad_horas": 35.9,
       "timestamp": 1795524720.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Cuenta regresiva para las elecciones en Peñarol: fechas límite para anunciar alianzas o nuevos candidatos",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPY2FySXNmNnBTVTN5UkxfQ0dtUkZVOE1QdmZWQ3lJc1Bqd09MQjJDTGZ1R0s0bnFNVENqb1JEMVVrLWNzaks0N2JjdjNPb1g3OEhialRGMlNWY1VhVFVKaE1uM3diaE1OcmszMUIxQ2Z4T25nQ3dSVUpTa3A2TlZ4Sm9HZkNsNGxITnJqRXlJOXJQU2RVaXA3TUpOamxYcGdCcnRndTl4N2o4RXJGbU9hX0d4UmsxWkozTUxUOFV1WFN1TDI5cjhlcW5Pdnc3RmluUWt6aDVTT0tMY09ScFE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 24/11/2026 a las 03:47 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "24/11/2026 03:47",
+      "fecha_iso": "2026-11-24T03:47:18-03:00",
+      "fecha_raw": "24/11/2026 03:47 hs",
+      "antiguedad_horas": 42.0,
+      "timestamp": 1795502838.0,
       "peso": 1.25
     }
   ]
