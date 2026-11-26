@@ -1,5 +1,5 @@
 {
-  "actualizado": "26/11/2026 18:15",
+  "actualizado": "26/11/2026 18:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "26/11/2026 17:04",
       "fecha_iso": "2026-11-26T17:04:56-03:00",
       "fecha_raw": "26/11/2026 17:04 hs",
-      "antiguedad_horas": 1.2,
+      "antiguedad_horas": 1.7,
       "timestamp": 1795723496.0,
       "peso": 1.25
     },
@@ -104,7 +104,7 @@
       "fecha": "26/11/2026 16:23",
       "fecha_iso": "2026-11-26T16:23:00-03:00",
       "fecha_raw": "26/11/2026 16:23 hs",
-      "antiguedad_horas": 1.9,
+      "antiguedad_horas": 2.4,
       "timestamp": 1795720980.0,
       "peso": 1.2
     },
@@ -116,7 +116,7 @@
       "fecha": "26/11/2026 14:14",
       "fecha_iso": "2026-11-26T14:14:41-03:00",
       "fecha_raw": "26/11/2026 14:14 hs",
-      "antiguedad_horas": 4.0,
+      "antiguedad_horas": 4.5,
       "timestamp": 1795713281.0,
       "peso": 1.25
     },
@@ -128,7 +128,7 @@
       "fecha": "25/11/2026 20:35",
       "fecha_iso": "2026-11-25T20:35:00-03:00",
       "fecha_raw": "25/11/2026 20:35 hs",
-      "antiguedad_horas": 21.7,
+      "antiguedad_horas": 22.2,
       "timestamp": 1795649700.0,
       "peso": 1.2
     },
@@ -140,8 +140,20 @@
       "fecha": "25/11/2026 15:08",
       "fecha_iso": "2026-11-25T15:08:00-03:00",
       "fecha_raw": "25/11/2026 15:08 hs",
-      "antiguedad_horas": 27.1,
+      "antiguedad_horas": 27.6,
       "timestamp": 1795630080.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "De Ruglio al futuro presidente de Peñarol: a qué DT traería si se va Aguirre y por qué jugadores iría para 2027",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUDZ0Y1V2d2VsWVFJN05hTG5pUHRVVV9OYjVkMktKbVBmejNTZ00tR190NTl5VW1nMHBjc1ZCNHhEM0tnOWczYjU1YlczQ2FGUFFTeUVNeWg4aFd5Y2c0amNOUnNVaFI1OVh5R29tNVJIQ0hJLUR4WEVkQlRVeU9ZYkpkajkxWFFrU196OTRKVlpWdzdqUzlpYlJLTE42eDhaNld1WF9udWFMR29xd2pyQ2w0Qlg5cGxqdUkzRTBIaEs1bVJpbmZxUlJFaTU0TldCM0M1VTlpSXUzcXJ2WnkxNjZDM2tPQQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 25/11/2026 a las 12:32 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "25/11/2026 12:32",
+      "fecha_iso": "2026-11-25T12:32:27-03:00",
+      "fecha_raw": "25/11/2026 12:32 hs",
+      "antiguedad_horas": 30.2,
+      "timestamp": 1795620747.0,
       "peso": 1.25
     },
     {
@@ -152,7 +164,7 @@
       "fecha": "25/11/2026 11:43",
       "fecha_iso": "2026-11-25T11:43:42-03:00",
       "fecha_raw": "25/11/2026 11:43 hs",
-      "antiguedad_horas": 30.5,
+      "antiguedad_horas": 31.0,
       "timestamp": 1795617822.0,
       "peso": 1.25
     },
@@ -164,7 +176,7 @@
       "fecha": "25/11/2026 03:31",
       "fecha_iso": "2026-11-25T03:31:33-03:00",
       "fecha_raw": "25/11/2026 03:31 hs",
-      "antiguedad_horas": 38.7,
+      "antiguedad_horas": 39.2,
       "timestamp": 1795588293.0,
       "peso": 1.25
     },
@@ -176,7 +188,7 @@
       "fecha": "24/11/2026 20:58",
       "fecha_iso": "2026-11-24T20:58:57-03:00",
       "fecha_raw": "24/11/2026 20:58 hs",
-      "antiguedad_horas": 45.3,
+      "antiguedad_horas": 45.8,
       "timestamp": 1795564737.0,
       "peso": 1.25
     },
@@ -188,21 +200,9 @@
       "fecha": "24/11/2026 19:59",
       "fecha_iso": "2026-11-24T19:59:00-03:00",
       "fecha_raw": "24/11/2026 19:59 hs",
-      "antiguedad_horas": 46.3,
+      "antiguedad_horas": 46.8,
       "timestamp": 1795561140.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Nacional goleó a Peñarol 3-0 en el clásico del fútbol femenino y se acerca a la final de la Fase 2",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbUVybFhRdV84dFVpWXpSWF9hczVja0FVZGlFS3U0cmdxN0p6TURqWkMwYU1jV0dQMXVtQ2NuU3VfTUpkNV9ETWgxY3diY3Z5c0JBT1R0M0hRaGtNV2VuUlo0bU5fZTNTRW5KV0pFNXBnZVVhVzh0WTRpdFk0eGctT0RlRW5YcHo4ZkE0Z3VJX2ZMLXBOaW03aHRsX1B1OXZfRThxYkNZTnRBdFVhTG5DbWlHd28wVG1TNVI3SzZUNENNU0ZUTTlqQjVsTVQxQ3F3aEHSAdcBQVVfeXFMTktib2tfNmM3enZJZ2VFTWtPN0VWRlhkSnNBUWVaSWFPaDlKVF9tcEVPWmg0UTFnUkhDZlpfMzlucHVIbGpZM0VXS2c2S3Zxa0hEWG9zTjJkZW1lbjBSd21CcnF0Z01FcklWbUFSUGpBRmhiMVp6Xzh1M2ktcGNOU3RISXA5bFc1Zm9MWWhGUGdLT1VORnFWUWhzMnQtUkFBalEyeG0tRzlsLVZyV1J1TWVvWjFyRUhjVzJzZ0tCUHRRci1ROWZKcHEzYnkxSmFWMmZSNjNzRGM?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 24/11/2026 a las 19:44 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "24/11/2026 19:44",
-      "fecha_iso": "2026-11-24T19:44:00-03:00",
-      "fecha_raw": "24/11/2026 19:44 hs",
-      "antiguedad_horas": 46.5,
-      "timestamp": 1795560240.0,
-      "peso": 1.25
     }
   ]
 }
