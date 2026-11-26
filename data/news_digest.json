@@ -1,5 +1,5 @@
 {
-  "actualizado": "26/11/2026 10:45",
+  "actualizado": "26/11/2026 11:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "25/11/2026 20:35",
       "fecha_iso": "2026-11-25T20:35:00-03:00",
       "fecha_raw": "25/11/2026 20:35 hs",
-      "antiguedad_horas": 14.2,
+      "antiguedad_horas": 14.7,
       "timestamp": 1795649700.0,
       "peso": 1.2
     },
@@ -104,8 +104,20 @@
       "fecha": "25/11/2026 15:08",
       "fecha_iso": "2026-11-25T15:08:00-03:00",
       "fecha_raw": "25/11/2026 15:08 hs",
-      "antiguedad_horas": 19.6,
+      "antiguedad_horas": 20.1,
       "timestamp": 1795630080.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "De Ruglio al futuro presidente de Peñarol: a qué DT traería si se va Aguirre y por qué jugadores iría para 2027",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUDZ0Y1V2d2VsWVFJN05hTG5pUHRVVV9OYjVkMktKbVBmejNTZ00tR190NTl5VW1nMHBjc1ZCNHhEM0tnOWczYjU1YlczQ2FGUFFTeUVNeWg4aFd5Y2c0amNOUnNVaFI1OVh5R29tNVJIQ0hJLUR4WEVkQlRVeU9ZYkpkajkxWFFrU196OTRKVlpWdzdqUzlpYlJLTE42eDhaNld1WF9udWFMR29xd2pyQ2w0Qlg5cGxqdUkzRTBIaEs1bVJpbmZxUlJFaTU0TldCM0M1VTlpSXUzcXJ2WnkxNjZDM2tPQQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 25/11/2026 a las 12:32 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "25/11/2026 12:32",
+      "fecha_iso": "2026-11-25T12:32:27-03:00",
+      "fecha_raw": "25/11/2026 12:32 hs",
+      "antiguedad_horas": 22.7,
+      "timestamp": 1795620747.0,
       "peso": 1.25
     },
     {
@@ -116,7 +128,7 @@
       "fecha": "25/11/2026 11:43",
       "fecha_iso": "2026-11-25T11:43:42-03:00",
       "fecha_raw": "25/11/2026 11:43 hs",
-      "antiguedad_horas": 23.0,
+      "antiguedad_horas": 23.5,
       "timestamp": 1795617822.0,
       "peso": 1.25
     },
@@ -128,7 +140,7 @@
       "fecha": "25/11/2026 03:31",
       "fecha_iso": "2026-11-25T03:31:33-03:00",
       "fecha_raw": "25/11/2026 03:31 hs",
-      "antiguedad_horas": 31.2,
+      "antiguedad_horas": 31.7,
       "timestamp": 1795588293.0,
       "peso": 1.25
     },
@@ -140,7 +152,7 @@
       "fecha": "24/11/2026 20:58",
       "fecha_iso": "2026-11-24T20:58:57-03:00",
       "fecha_raw": "24/11/2026 20:58 hs",
-      "antiguedad_horas": 37.8,
+      "antiguedad_horas": 38.3,
       "timestamp": 1795564737.0,
       "peso": 1.25
     },
@@ -152,7 +164,7 @@
       "fecha": "24/11/2026 19:59",
       "fecha_iso": "2026-11-24T19:59:00-03:00",
       "fecha_raw": "24/11/2026 19:59 hs",
-      "antiguedad_horas": 38.8,
+      "antiguedad_horas": 39.3,
       "timestamp": 1795561140.0,
       "peso": 1.2
     },
@@ -164,7 +176,7 @@
       "fecha": "24/11/2026 19:44",
       "fecha_iso": "2026-11-24T19:44:00-03:00",
       "fecha_raw": "24/11/2026 19:44 hs",
-      "antiguedad_horas": 39.0,
+      "antiguedad_horas": 39.5,
       "timestamp": 1795560240.0,
       "peso": 1.25
     },
@@ -176,7 +188,7 @@
       "fecha": "24/11/2026 12:31",
       "fecha_iso": "2026-11-24T12:31:45-03:00",
       "fecha_raw": "24/11/2026 12:31 hs",
-      "antiguedad_horas": 46.2,
+      "antiguedad_horas": 46.7,
       "timestamp": 1795534305.0,
       "peso": 1.25
     },
@@ -188,20 +200,8 @@
       "fecha": "24/11/2026 12:24",
       "fecha_iso": "2026-11-24T12:24:14-03:00",
       "fecha_raw": "24/11/2026 12:24 hs",
-      "antiguedad_horas": 46.4,
+      "antiguedad_horas": 46.9,
       "timestamp": 1795533854.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol volvió a ser multado por la AUF, esta vez por un hincha que agredió a dos policías en el Campeón del Siglo: deberá pagar casi $ 200.000",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQR3RnTnhGYVlBbEU2SmJDWGZkQzBIdDJTRmR6dU10NUh1SDhmanhzM1ItR1ZFd2JxSnRzR0dMZDZrVjlEdnAwNlNkcURiUGJRYkJiYWJzUnF6NmRNbUF3TXdldDE5TWhMOHFuR0VVZ3VGN1pHY1lJQTNiUTRvMWdaZVFZM2xhMnhJRi1ocVV5ZWs4dU1vMHhYQTVjaWZlT3pKdDJONWZRTndVeGNsTnRXQ1RUOC1xLXhxdkRVbG1iZHIyT1d4S2VyZHV3MWotOTAtMnJ0bWlHZVVseUM0bUd3cmRlN0hCLTJOdUx4SDNzWHBfSUhwQ0Jfd3VNS1RLRlNh0gGGAkFVX3lxTE8ycFlYUXNLZTNKSnRNd3k3R3BMLXViVW04dGJnek1XWmV2eWVqNFdKc1BGUUkyeFRTU1pfeUVRUC0tUEdCWks2Z3kyZ2wzeDZpTWk1SXVOZXpaUmxwM1VFRDlzYlJiZ2xIcW9pZUE5WnBQdW9tTE1oWm1MM242c1dENzMxdl9VclI2SW5KZzI4am5nUFZza2R3aHJ2UGFPNGF4MzdfQm81ejZfWE5ndlhtUGRPV1M0SUxLckN4c3ktQm1sV18yM093WTl4d0lSTTBhZjJVNjQ5YkNrUGl4WFpVOGYzcUdLazFzS05hOFgtdzRpQjMwdDdxTHpNblE3ajdJcC1FWVE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 24/11/2026 a las 10:27 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "24/11/2026 10:27",
-      "fecha_iso": "2026-11-24T10:27:00-03:00",
-      "fecha_raw": "24/11/2026 10:27 hs",
-      "antiguedad_horas": 48.3,
-      "timestamp": 1795526820.0,
       "peso": 1.25
     }
   ]
