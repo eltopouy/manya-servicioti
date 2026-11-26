@@ -1,5 +1,5 @@
 {
-  "actualizado": "26/11/2026 19:15",
+  "actualizado": "26/11/2026 19:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -85,6 +85,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Elecciones en Peñarol: se enfría la posibilidad de alianza entre Santiago Sánchez y Marcelo Solomita",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNUp0Z2hQUnJNVjVYMnY2MFV4Nkt5ejlNSjlvYWxZNGRCanJkV3o0S0xxRC1lSFZZdFRZdkVPTmdtMDVEcU9qNk15ZUJOajRadXlFU0xnNTdLRnhxSUV2azJRR2ZvUmF3cjA0U0JFbGkzWHB5cVZObUdNNTdTLVZYdHc5a2F5bk51ZmhJcnhyOV9qN21IOERYMlYtT3dNV08tYXJjNU1xVGExMXZpVURvTnhlM2lBMlNjcEw2ZEwycWRvWVQtamRUelZRODBfZjR4X2RmME5UQQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 26/11/2026 a las 18:37 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "26/11/2026 18:37",
+      "fecha_iso": "2026-11-26T18:37:04-03:00",
+      "fecha_raw": "26/11/2026 18:37 hs",
+      "antiguedad_horas": 1.1,
+      "timestamp": 1795729024.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Un entrenador uruguayo y otro extranjero: las opciones de Juan Pedro Damiani si gana las elecciones en Peñarol",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSzVmZTZrODhmME9sRzRpTjBZWW9tN04xcXN0TUxVQXRxbGVFRnNhSF9YQ3RleUFxZDNoVE05OXN0cV9za3Azb293N1FZTmozclZsMVdpOEFWS21Ob05IZUJRT2dhOFVqRU8wN282aXV2cGlHNUk2V3hJZ1kyVmV3a0EtWWY2RVVPLXRlNjBwcmN3U3pKZUZnM1ppXzhxZlFpZW9pa0xHOWNHYjZfbV9iRFFXb1Y4UEtpa1dRVG95R05jMDNra0QwQ1NoWjBkTHdGenByTjk2NUVBbXdZR2RrUlBoWlY?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 26/11/2026 a las 17:04 hs.",
@@ -92,7 +104,7 @@
       "fecha": "26/11/2026 17:04",
       "fecha_iso": "2026-11-26T17:04:56-03:00",
       "fecha_raw": "26/11/2026 17:04 hs",
-      "antiguedad_horas": 2.2,
+      "antiguedad_horas": 2.7,
       "timestamp": 1795723496.0,
       "peso": 1.25
     },
@@ -104,7 +116,7 @@
       "fecha": "26/11/2026 16:23",
       "fecha_iso": "2026-11-26T16:23:00-03:00",
       "fecha_raw": "26/11/2026 16:23 hs",
-      "antiguedad_horas": 2.9,
+      "antiguedad_horas": 3.4,
       "timestamp": 1795720980.0,
       "peso": 1.2
     },
@@ -116,7 +128,7 @@
       "fecha": "26/11/2026 14:14",
       "fecha_iso": "2026-11-26T14:14:41-03:00",
       "fecha_raw": "26/11/2026 14:14 hs",
-      "antiguedad_horas": 5.0,
+      "antiguedad_horas": 5.5,
       "timestamp": 1795713281.0,
       "peso": 1.25
     },
@@ -128,7 +140,7 @@
       "fecha": "25/11/2026 20:35",
       "fecha_iso": "2026-11-25T20:35:00-03:00",
       "fecha_raw": "25/11/2026 20:35 hs",
-      "antiguedad_horas": 22.7,
+      "antiguedad_horas": 23.2,
       "timestamp": 1795649700.0,
       "peso": 1.2
     },
@@ -140,7 +152,7 @@
       "fecha": "25/11/2026 15:08",
       "fecha_iso": "2026-11-25T15:08:00-03:00",
       "fecha_raw": "25/11/2026 15:08 hs",
-      "antiguedad_horas": 28.1,
+      "antiguedad_horas": 28.6,
       "timestamp": 1795630080.0,
       "peso": 1.25
     },
@@ -152,7 +164,7 @@
       "fecha": "25/11/2026 12:32",
       "fecha_iso": "2026-11-25T12:32:27-03:00",
       "fecha_raw": "25/11/2026 12:32 hs",
-      "antiguedad_horas": 30.7,
+      "antiguedad_horas": 31.2,
       "timestamp": 1795620747.0,
       "peso": 1.25
     },
@@ -164,7 +176,7 @@
       "fecha": "25/11/2026 11:43",
       "fecha_iso": "2026-11-25T11:43:42-03:00",
       "fecha_raw": "25/11/2026 11:43 hs",
-      "antiguedad_horas": 31.5,
+      "antiguedad_horas": 32.0,
       "timestamp": 1795617822.0,
       "peso": 1.25
     },
@@ -176,7 +188,7 @@
       "fecha": "25/11/2026 03:31",
       "fecha_iso": "2026-11-25T03:31:33-03:00",
       "fecha_raw": "25/11/2026 03:31 hs",
-      "antiguedad_horas": 39.7,
+      "antiguedad_horas": 40.2,
       "timestamp": 1795588293.0,
       "peso": 1.25
     },
@@ -188,21 +200,9 @@
       "fecha": "24/11/2026 20:58",
       "fecha_iso": "2026-11-24T20:58:57-03:00",
       "fecha_raw": "24/11/2026 20:58 hs",
-      "antiguedad_horas": 46.3,
+      "antiguedad_horas": 46.8,
       "timestamp": 1795564737.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Femenino: Nacional no perdonó y goleó 3-0 a Peñarol en el clásico del Gran Parque Central",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV3UzaHlpOUNoZkFudEN6MnRHZWJXN0NjSnJXWVA2Q0RnMk1BRHNIaDdpTnlRRm9Nb3lFWmVGb25aNXZLeVdzTUJNbXVWYUtNMjk3Q1d0S0xxS2EwMXdZb2hDbDBia0xqaFkwZTNhMVlUdzFibW5zczJiQV9wQ28zZTdqRFBVTDZYX2cwa0VUWjZ3U1ZmNnk4VndxcjFNNnhoeVBPbFE3dDIwRlFhZnlmOUdaakJreHNWTkdudkRzZlpMTW9Ia3gtNU9SUG1QNEFxTFHSAfYBQVVfeXFMT1lFNkZpMmdpWnpycGJWTkJMc1lET1lGMzBOM0k2dGNEblVldlZVV1FLVlFoazlZcnMzQl80S1kzWnFiTzhSR1laV2RLMXd5elZfcmt1bzFRVmlQVlNPZi15SFR1cEstM1IxenhsbVdvVWkxUjhwRzJCLXR6SGU5NTU3eEFxRWx3Z29EMEpfWHVjNlo3YU1DYjhaN1BNYzB6UnVZMi03VUkzVGE0YjRYTy1KN2FmVHlXWTBheS13ZW1sajNxVWZJd3c4djhiSmZQUEJscnU0QlZZQmItVEFmQm9oQmc1ZW9QcmJDNGVOSmNYSDBiTlNB?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 24/11/2026 a las 19:59 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "24/11/2026 19:59",
-      "fecha_iso": "2026-11-24T19:59:00-03:00",
-      "fecha_raw": "24/11/2026 19:59 hs",
-      "antiguedad_horas": 47.3,
-      "timestamp": 1795561140.0,
-      "peso": 1.2
     }
   ]
 }
