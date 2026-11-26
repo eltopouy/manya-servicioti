@@ -1,5 +1,5 @@
 {
-  "actualizado": "25/11/2026 20:45",
+  "actualizado": "25/11/2026 21:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,20 +92,8 @@
       "fecha": "25/11/2026 15:08",
       "fecha_iso": "2026-11-25T15:08:00-03:00",
       "fecha_raw": "25/11/2026 15:08 hs",
-      "antiguedad_horas": 5.6,
+      "antiguedad_horas": 6.1,
       "timestamp": 1795630080.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "De Ruglio al futuro presidente de Peñarol: a qué DT traería si se va Aguirre y por qué jugadores iría para 2027",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUDZ0Y1V2d2VsWVFJN05hTG5pUHRVVV9OYjVkMktKbVBmejNTZ00tR190NTl5VW1nMHBjc1ZCNHhEM0tnOWczYjU1YlczQ2FGUFFTeUVNeWg4aFd5Y2c0amNOUnNVaFI1OVh5R29tNVJIQ0hJLUR4WEVkQlRVeU9ZYkpkajkxWFFrU196OTRKVlpWdzdqUzlpYlJLTE42eDhaNld1WF9udWFMR29xd2pyQ2w0Qlg5cGxqdUkzRTBIaEs1bVJpbmZxUlJFaTU0TldCM0M1VTlpSXUzcXJ2WnkxNjZDM2tPQQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 25/11/2026 a las 12:32 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "25/11/2026 12:32",
-      "fecha_iso": "2026-11-25T12:32:27-03:00",
-      "fecha_raw": "25/11/2026 12:32 hs",
-      "antiguedad_horas": 8.2,
-      "timestamp": 1795620747.0,
       "peso": 1.25
     },
     {
@@ -116,7 +104,7 @@
       "fecha": "25/11/2026 11:43",
       "fecha_iso": "2026-11-25T11:43:42-03:00",
       "fecha_raw": "25/11/2026 11:43 hs",
-      "antiguedad_horas": 9.0,
+      "antiguedad_horas": 9.5,
       "timestamp": 1795617822.0,
       "peso": 1.25
     },
@@ -128,7 +116,7 @@
       "fecha": "25/11/2026 11:05",
       "fecha_iso": "2026-11-25T11:05:57-03:00",
       "fecha_raw": "25/11/2026 11:05 hs",
-      "antiguedad_horas": 9.7,
+      "antiguedad_horas": 10.2,
       "timestamp": 1795615557.0,
       "peso": 1.25
     },
@@ -140,7 +128,7 @@
       "fecha": "25/11/2026 03:31",
       "fecha_iso": "2026-11-25T03:31:33-03:00",
       "fecha_raw": "25/11/2026 03:31 hs",
-      "antiguedad_horas": 17.2,
+      "antiguedad_horas": 17.7,
       "timestamp": 1795588293.0,
       "peso": 1.25
     },
@@ -152,7 +140,7 @@
       "fecha": "24/11/2026 20:58",
       "fecha_iso": "2026-11-24T20:58:57-03:00",
       "fecha_raw": "24/11/2026 20:58 hs",
-      "antiguedad_horas": 23.8,
+      "antiguedad_horas": 24.3,
       "timestamp": 1795564737.0,
       "peso": 1.25
     },
@@ -164,7 +152,7 @@
       "fecha": "24/11/2026 19:59",
       "fecha_iso": "2026-11-24T19:59:00-03:00",
       "fecha_raw": "24/11/2026 19:59 hs",
-      "antiguedad_horas": 24.8,
+      "antiguedad_horas": 25.3,
       "timestamp": 1795561140.0,
       "peso": 1.2
     },
@@ -176,7 +164,7 @@
       "fecha": "24/11/2026 19:44",
       "fecha_iso": "2026-11-24T19:44:00-03:00",
       "fecha_raw": "24/11/2026 19:44 hs",
-      "antiguedad_horas": 25.0,
+      "antiguedad_horas": 25.5,
       "timestamp": 1795560240.0,
       "peso": 1.25
     },
@@ -188,7 +176,7 @@
       "fecha": "24/11/2026 12:31",
       "fecha_iso": "2026-11-24T12:31:45-03:00",
       "fecha_raw": "24/11/2026 12:31 hs",
-      "antiguedad_horas": 32.2,
+      "antiguedad_horas": 32.7,
       "timestamp": 1795534305.0,
       "peso": 1.25
     },
@@ -200,8 +188,20 @@
       "fecha": "24/11/2026 12:24",
       "fecha_iso": "2026-11-24T12:24:14-03:00",
       "fecha_raw": "24/11/2026 12:24 hs",
-      "antiguedad_horas": 32.4,
+      "antiguedad_horas": 32.9,
       "timestamp": 1795533854.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "El pedido que el ministro del Interior le recordó a Peñarol y Nacional en el marco de la final de Copa Libertadores por vínculos de sus hinchas con los de Estudiantes y Palmeiras",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPcEhiMDlHX295WGd6M1ZMVFEyRlhxUkZiUWZnMWRFOUpvTG5qWkJwQmpCLThXTnlvem9NTk9hYkNabE1XdUpKY3BULTVQVE9ORzJtRDJ1MGFTX0FfUlppcDg1LXdJc1l1d0ZQZlpwYXNtY3ZiMUI0UlJsTm5FLXFkcWdtOC02cndOdHdWeTBnR0FzRzRtYV9fTi1CNl8xSTVBUWd4VG8xX25jN2VpM2FXWTdxem52NnZTNEp0Q2VoaTloaWFFbFptS3BndFFicDBzV2V3VGFrT3RXeTIybDhHNnlPZERJeDVyNHlqTXgydXVFYjJJTUw1VW0tcnJseVRNVk5BSXkzRzl5Rmt4dW1FamVrX25fazVCS0VsbmNtQWhlQ1BXak9NV1NKU25VMmxGLTZLVGZ0QdIBvAJBVV95cUxNb1MzWndTY1RVMjZycFFNSVQ2MTFGbEc5YUlHenllcEQ4X2EwWVJjcEV0UjZlUE5qVHN6N1JPNDhWWEFrTTVYTUVsQXlFczkySVNqdXUwWFYyd01fM0N6X0JlLXBUNENsc3NuYVA3T0JqdTVhbl81M1lMX1hYb0tabXhuM0cwanFCVi1VTXpIZkg5NlZBNVEtbUpXR0hiSzVBcy1EeWVCbXo1eDNOWk5fcXBBVm4wNUk0NmFKNTFCZXI5Tk83YTFzMjJ5WGZWWTdGWjFTMzVkR2s5OHZkcVBMOXhYeURPemdKLTlIOVJTbkJkVS1tZF9pX1lQVGVFU3NiSDFyTndnSHh3clg0NGFVVUl1QTNBb3BtaHBaczJjZnhDZHBWMmpaRkphWDdzY1dhSmdfSWVuV2VSa3dp?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 24/11/2026 a las 09:52 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "24/11/2026 09:52",
+      "fecha_iso": "2026-11-24T09:52:00-03:00",
+      "fecha_raw": "24/11/2026 09:52 hs",
+      "antiguedad_horas": 35.4,
+      "timestamp": 1795524720.0,
       "peso": 1.25
     }
   ]
