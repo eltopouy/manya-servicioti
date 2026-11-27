@@ -1,5 +1,5 @@
 {
-  "actualizado": "27/11/2026 20:15",
+  "actualizado": "27/11/2026 20:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -96,7 +96,7 @@
       "fecha": "27/11/2026 18:38",
       "fecha_iso": "2026-11-27T18:38:00-03:00",
       "fecha_raw": "27/11/2026 18:38 hs",
-      "antiguedad_horas": 1.6,
+      "antiguedad_horas": 2.1,
       "timestamp": 1795815480.0,
       "peso": 1.2
     },
@@ -108,7 +108,7 @@
       "fecha": "27/11/2026 16:10",
       "fecha_iso": "2026-11-27T16:10:00-03:00",
       "fecha_raw": "27/11/2026 16:10 hs",
-      "antiguedad_horas": 4.1,
+      "antiguedad_horas": 4.6,
       "timestamp": 1795806600.0,
       "peso": 1.25
     },
@@ -120,7 +120,7 @@
       "fecha": "27/11/2026 15:27",
       "fecha_iso": "2026-11-27T15:27:10-03:00",
       "fecha_raw": "27/11/2026 15:27 hs",
-      "antiguedad_horas": 4.8,
+      "antiguedad_horas": 5.3,
       "timestamp": 1795804030.0,
       "peso": 1.05
     },
@@ -132,7 +132,7 @@
       "fecha": "27/11/2026 12:15",
       "fecha_iso": "2026-11-27T12:15:00-03:00",
       "fecha_raw": "27/11/2026 12:15 hs",
-      "antiguedad_horas": 8.0,
+      "antiguedad_horas": 8.5,
       "timestamp": 1795792500.0,
       "peso": 1.05
     },
@@ -144,7 +144,7 @@
       "fecha": "27/11/2026 11:16",
       "fecha_iso": "2026-11-27T11:16:00-03:00",
       "fecha_raw": "27/11/2026 11:16 hs",
-      "antiguedad_horas": 9.0,
+      "antiguedad_horas": 9.5,
       "timestamp": 1795788960.0,
       "peso": 1.2
     },
@@ -156,7 +156,7 @@
       "fecha": "27/11/2026 09:00",
       "fecha_iso": "2026-11-27T09:00:33-03:00",
       "fecha_raw": "27/11/2026 09:00 hs",
-      "antiguedad_horas": 11.2,
+      "antiguedad_horas": 11.7,
       "timestamp": 1795780833.0,
       "peso": 1.25
     },
@@ -168,7 +168,7 @@
       "fecha": "26/11/2026 19:55",
       "fecha_iso": "2026-11-26T19:55:00-03:00",
       "fecha_raw": "26/11/2026 19:55 hs",
-      "antiguedad_horas": 24.3,
+      "antiguedad_horas": 24.8,
       "timestamp": 1795733700.0,
       "peso": 1.2
     },
@@ -180,7 +180,7 @@
       "fecha": "26/11/2026 18:37",
       "fecha_iso": "2026-11-26T18:37:04-03:00",
       "fecha_raw": "26/11/2026 18:37 hs",
-      "antiguedad_horas": 25.6,
+      "antiguedad_horas": 26.1,
       "timestamp": 1795729024.0,
       "peso": 1.25
     },
@@ -192,7 +192,7 @@
       "fecha": "26/11/2026 17:04",
       "fecha_iso": "2026-11-26T17:04:56-03:00",
       "fecha_raw": "26/11/2026 17:04 hs",
-      "antiguedad_horas": 27.2,
+      "antiguedad_horas": 27.7,
       "timestamp": 1795723496.0,
       "peso": 1.25
     },
@@ -204,7 +204,7 @@
       "fecha": "26/11/2026 16:23",
       "fecha_iso": "2026-11-26T16:23:00-03:00",
       "fecha_raw": "26/11/2026 16:23 hs",
-      "antiguedad_horas": 27.9,
+      "antiguedad_horas": 28.4,
       "timestamp": 1795720980.0,
       "peso": 1.2
     }
