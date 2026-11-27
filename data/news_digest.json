@@ -1,5 +1,5 @@
 {
-  "actualizado": "27/11/2026 12:45",
+  "actualizado": "27/11/2026 13:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -96,32 +96,32 @@
       "fecha": "27/11/2026 12:15",
       "fecha_iso": "2026-11-27T12:15:00-03:00",
       "fecha_raw": "27/11/2026 12:15 hs",
-      "antiguedad_horas": 0.5,
+      "antiguedad_horas": 1.0,
       "timestamp": 1795792500.0,
       "peso": 1.05
     },
     {
-      "titulo": "Elecciones en Peñarol: Freddy García anunció a Federico Gedanke como su vice. ¿Quién es?",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWHZQMUc1X0ZUaHBxTDBNTV9VZjVFd0pfQk5IaWxjaFVpTzJKUC1WR2FTYnRHYkpvZHN1eDQ1R29uLTNtNVlVZ05DemhPYVZMV2dValpxcHN6aFFCOWJzVDBwdUUxanA5bnNsYkJ1UDhGXzdYSWJfTjBDMHQxOVRWNTZSN001czdpeXBSdEFsUUFkc1djT0dFT1prQXZBZm9uR2VScGY0Zmd6Rmh0cmhBZDA2S3lCdnF4Qm1pbkJuZzJrVUxPUmwtYVpJWXE2RkE?oc=5",
+      "titulo": "Elecciones en Peñarol: Freddy García anunció a Federico Gedanke como su vicepresidente",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZTlTNFlvQ2EwRVBDMkM1R2ZjSmVBV1hPWEEtb0s4cFRlYi12ZW1QcTgxZzVHTDdIT3FSLVk1ZHpiaU84ZE9wMXFBOVBDWjgtVG5GYmdCbm1EZXUzOW04djJMNlpRMHl6Q0pONm5oaVZIRFdHRHNKeFpsMU5BNFNSY1lGaXRicEtIYmF1N2hwXzlpNm9neThtOC1nOWo0Tl81azhRYy1pT0tZak94cmZyQzdJWllGbXhPY2dvMkozb2xuR21mSlo3Q1lEU2I4UQ?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 27/11/2026 a las 11:16 hs.",
       "fuente": "FútbolUy (Montevideo Portal)",
       "fecha": "27/11/2026 11:16",
       "fecha_iso": "2026-11-27T11:16:00-03:00",
       "fecha_raw": "27/11/2026 11:16 hs",
-      "antiguedad_horas": 1.5,
+      "antiguedad_horas": 2.0,
       "timestamp": 1795788960.0,
       "peso": 1.2
     },
     {
-      "titulo": "Quién es Federico Gedanke, el candidato a vicepresidente de Peñarol por la Lista 1414 que encabeza Freddy García",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNazQ1TENCX04zcHNBbmlFblV1NHlGX0NVRDctcTVCeURHNTF1dVluTFJfazRFYlNMYWFnSDVZWW5nb05PMG1TTXhGZkVVdUw4UnJCMEtNUmdGVmxzS1NxS1pLc3pydkVFV1dXVGpwd3lQclNMQXA1UmtYVC04RHFKeDIzSE5yWnlvbUcxNHNWcVZGYWpqOThXVVFnM1NaaklpWU8zTWstUFIyUDJDa2RjUXFfNkowaDlNc1d2SVlxNkR1cGxhX0lXUmhlZWV0Rk5JRmR5OTBtNFg0RGlMZHQyM0pJWFhQUWM?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 27/11/2026 a las 10:38 hs.",
+      "titulo": "Juan Pedro Damiani: \"Alguien me dijo que Pezzella se asombró de lo gordos que estaban los jugadores de Peñarol\"",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQXFDNTJzcld6XzUyZTc0bWZOaG50T1lyOENJMmxtXzVtSWdDaUdYZm9KVi1ZRGlELWF3M0VqN2pPMW9YZVh1WEFnZkFjSmp1MGtGTjl0b21iWENuS1NwNldYbzVnR0w3bXdkTXE3NlRvVUMycTdJVnlpS0hQU0FhUTBDV3FvRjVzclRpc3hJUjBOanYwcnBKZmlfeHBnQk9qaWpVT2xCSWRoRnVybEhRRWZFNC03eE5UdkYyLXRkQW81bjFMcmNwd1lOdUE4blZuQVF1NXRGR3pDQUwtcWpGNXFzWQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 27/11/2026 a las 09:00 hs.",
       "fuente": "Ovación Digital (El País)",
-      "fecha": "27/11/2026 10:38",
-      "fecha_iso": "2026-11-27T10:38:24-03:00",
-      "fecha_raw": "27/11/2026 10:38 hs",
-      "antiguedad_horas": 2.1,
-      "timestamp": 1795786704.0,
+      "fecha": "27/11/2026 09:00",
+      "fecha_iso": "2026-11-27T09:00:33-03:00",
+      "fecha_raw": "27/11/2026 09:00 hs",
+      "antiguedad_horas": 4.2,
+      "timestamp": 1795780833.0,
       "peso": 1.25
     },
     {
@@ -132,7 +132,7 @@
       "fecha": "26/11/2026 19:55",
       "fecha_iso": "2026-11-26T19:55:00-03:00",
       "fecha_raw": "26/11/2026 19:55 hs",
-      "antiguedad_horas": 16.8,
+      "antiguedad_horas": 17.3,
       "timestamp": 1795733700.0,
       "peso": 1.2
     },
@@ -144,7 +144,7 @@
       "fecha": "26/11/2026 18:37",
       "fecha_iso": "2026-11-26T18:37:04-03:00",
       "fecha_raw": "26/11/2026 18:37 hs",
-      "antiguedad_horas": 18.1,
+      "antiguedad_horas": 18.6,
       "timestamp": 1795729024.0,
       "peso": 1.25
     },
@@ -156,7 +156,7 @@
       "fecha": "26/11/2026 18:18",
       "fecha_iso": "2026-11-26T18:18:00-03:00",
       "fecha_raw": "26/11/2026 18:18 hs",
-      "antiguedad_horas": 18.5,
+      "antiguedad_horas": 19.0,
       "timestamp": 1795727880.0,
       "peso": 1.05
     },
@@ -168,7 +168,7 @@
       "fecha": "26/11/2026 17:04",
       "fecha_iso": "2026-11-26T17:04:56-03:00",
       "fecha_raw": "26/11/2026 17:04 hs",
-      "antiguedad_horas": 19.7,
+      "antiguedad_horas": 20.2,
       "timestamp": 1795723496.0,
       "peso": 1.25
     },
@@ -180,7 +180,7 @@
       "fecha": "26/11/2026 16:23",
       "fecha_iso": "2026-11-26T16:23:00-03:00",
       "fecha_raw": "26/11/2026 16:23 hs",
-      "antiguedad_horas": 20.4,
+      "antiguedad_horas": 20.9,
       "timestamp": 1795720980.0,
       "peso": 1.2
     },
@@ -192,7 +192,7 @@
       "fecha": "26/11/2026 14:14",
       "fecha_iso": "2026-11-26T14:14:41-03:00",
       "fecha_raw": "26/11/2026 14:14 hs",
-      "antiguedad_horas": 22.5,
+      "antiguedad_horas": 23.0,
       "timestamp": 1795713281.0,
       "peso": 1.25
     },
@@ -204,7 +204,7 @@
       "fecha": "26/11/2026 08:47",
       "fecha_iso": "2026-11-26T08:47:00-03:00",
       "fecha_raw": "26/11/2026 08:47 hs",
-      "antiguedad_horas": 28.0,
+      "antiguedad_horas": 28.5,
       "timestamp": 1795693620.0,
       "peso": 1.25
     }
