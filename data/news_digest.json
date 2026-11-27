@@ -1,5 +1,5 @@
 {
-  "actualizado": "27/11/2026 09:45",
+  "actualizado": "27/11/2026 10:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "26/11/2026 19:55",
       "fecha_iso": "2026-11-26T19:55:00-03:00",
       "fecha_raw": "26/11/2026 19:55 hs",
-      "antiguedad_horas": 13.8,
+      "antiguedad_horas": 14.3,
       "timestamp": 1795733700.0,
       "peso": 1.2
     },
@@ -104,9 +104,21 @@
       "fecha": "26/11/2026 18:37",
       "fecha_iso": "2026-11-26T18:37:04-03:00",
       "fecha_raw": "26/11/2026 18:37 hs",
-      "antiguedad_horas": 15.1,
+      "antiguedad_horas": 15.6,
       "timestamp": 1795729024.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Nahual Torres and Peñarol win third straight Uruguayan Tercera División title",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyZHhkeHBoM3NCa0t4bDhFTHFWenhEdWVLWXc3bXpjalR5MzV6bnYtUUdIUG9IWTlMdzB2aTNKUHdpdldYSHhjZ2RxSDZIRUU?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por 懂球帝 el 26/11/2026 a las 18:18 hs.",
+      "fuente": "懂球帝",
+      "fecha": "26/11/2026 18:18",
+      "fecha_iso": "2026-11-26T18:18:00-03:00",
+      "fecha_raw": "26/11/2026 18:18 hs",
+      "antiguedad_horas": 16.0,
+      "timestamp": 1795727880.0,
+      "peso": 1.05
     },
     {
       "titulo": "Un entrenador uruguayo y otro extranjero: las opciones de Juan Pedro Damiani si gana las elecciones en Peñarol",
@@ -116,7 +128,7 @@
       "fecha": "26/11/2026 17:04",
       "fecha_iso": "2026-11-26T17:04:56-03:00",
       "fecha_raw": "26/11/2026 17:04 hs",
-      "antiguedad_horas": 16.7,
+      "antiguedad_horas": 17.2,
       "timestamp": 1795723496.0,
       "peso": 1.25
     },
@@ -128,7 +140,7 @@
       "fecha": "26/11/2026 16:23",
       "fecha_iso": "2026-11-26T16:23:00-03:00",
       "fecha_raw": "26/11/2026 16:23 hs",
-      "antiguedad_horas": 17.4,
+      "antiguedad_horas": 17.9,
       "timestamp": 1795720980.0,
       "peso": 1.2
     },
@@ -140,7 +152,7 @@
       "fecha": "26/11/2026 02:01",
       "fecha_iso": "2026-11-26T02:01:13-03:00",
       "fecha_raw": "26/11/2026 02:01 hs",
-      "antiguedad_horas": 31.7,
+      "antiguedad_horas": 32.2,
       "timestamp": 1795669273.0,
       "peso": 1.05
     },
@@ -152,7 +164,7 @@
       "fecha": "25/11/2026 20:35",
       "fecha_iso": "2026-11-25T20:35:00-03:00",
       "fecha_raw": "25/11/2026 20:35 hs",
-      "antiguedad_horas": 37.2,
+      "antiguedad_horas": 37.7,
       "timestamp": 1795649700.0,
       "peso": 1.2
     },
@@ -164,7 +176,7 @@
       "fecha": "25/11/2026 15:08",
       "fecha_iso": "2026-11-25T15:08:00-03:00",
       "fecha_raw": "25/11/2026 15:08 hs",
-      "antiguedad_horas": 42.6,
+      "antiguedad_horas": 43.1,
       "timestamp": 1795630080.0,
       "peso": 1.25
     },
@@ -176,7 +188,7 @@
       "fecha": "25/11/2026 11:43",
       "fecha_iso": "2026-11-25T11:43:42-03:00",
       "fecha_raw": "25/11/2026 11:43 hs",
-      "antiguedad_horas": 46.0,
+      "antiguedad_horas": 46.5,
       "timestamp": 1795617822.0,
       "peso": 1.25
     },
@@ -188,20 +200,8 @@
       "fecha": "25/11/2026 03:31",
       "fecha_iso": "2026-11-25T03:31:33-03:00",
       "fecha_raw": "25/11/2026 03:31 hs",
-      "antiguedad_horas": 54.2,
+      "antiguedad_horas": 54.7,
       "timestamp": 1795588293.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Nacional goleó 3-0 a Peñarol en el GPC y quedó como único líder en de la Serie Campeonato del fútbol femenino",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUW1QR3F3UjBOQVZfSHc1UjJkaFg3WlNyRzNySUtqMldLYmhYeFZjUTBnSzNHa3o2c1BBYnc2SUc0enhabVZQcjg2UUstakNkelprdXBWVWRRb242cDN4OVRITjM3Zm5NcDNJWjFGWWFtbWpQRGkyUVdXbDZrX3RPd1RaRkxhbmZ5TVM0ank3MW4tYW00VkVMNjFqSlFiVzIzVUZNUFBibmJudlpLdmQ1RDZZcWxfc2NKLXg3QXM1c0dRUmE4QWdsUm1DcGJFbnhUUE1EZV9JdjZvRXRuZk8zQ0lwT2c?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 24/11/2026 a las 20:58 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "24/11/2026 20:58",
-      "fecha_iso": "2026-11-24T20:58:57-03:00",
-      "fecha_raw": "24/11/2026 20:58 hs",
-      "antiguedad_horas": 60.8,
-      "timestamp": 1795564737.0,
       "peso": 1.25
     }
   ]
