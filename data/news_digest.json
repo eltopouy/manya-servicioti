@@ -1,5 +1,5 @@
 {
-  "actualizado": "27/11/2026 16:45",
+  "actualizado": "27/11/2026 17:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -89,6 +89,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "La respuesta de Germán Pezzella a Damiani por sus dichos sobre \"lo gordo que están los jugadores de Peñarol\"",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSElYNFZjYm1aTkVoXzlCZ3E1UkVoRUdHYVdiSW9wYnB4VWhqYTZSRUV2QXUxMkdyenA1MFpmdllhNUpMNWNodUpvaWdaRU5HNVRxYmdLVmZjZWZ3ZnFGQm1nak9aVnpWWnFadFlhQkZuVUs4M0QxSW52VXFGaGV6Q1dNSXdfbm5vZlltMklIb21iZ29RTkItbVp0WEZHWGtWTGI1WXA0M1MzV3JFZHRIcUZsQ2p5WXlZZVBXejZhUDRaQVpiUzhacVg1OXBuQlEyZHRDMnRNTjFIWENYeEhFNA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 27/11/2026 a las 15:39 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "27/11/2026 15:39",
+      "fecha_iso": "2026-11-27T15:39:40-03:00",
+      "fecha_raw": "27/11/2026 15:39 hs",
+      "antiguedad_horas": 1.6,
+      "timestamp": 1795804780.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "¿Por qué Peñarol ya espera en la final del Campeonato Uruguayo 2026?",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtYm03ekY4U2VZeFJiTTJKWmdIR1pwM0NOMlN2SUdfQWNBMmJjdjJXVFJTdkdrU2h5WXlzOHJrYVAxNi1mSmY0TWYzQWxib3l1ZUdQVmFWSFJIWWZhSWNnLWpJc2E3c2RzX3NDTERSNGZPcDlzY3c4MlZlVEo?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por 365Scores el 27/11/2026 a las 12:15 hs.",
@@ -96,7 +108,7 @@
       "fecha": "27/11/2026 12:15",
       "fecha_iso": "2026-11-27T12:15:00-03:00",
       "fecha_raw": "27/11/2026 12:15 hs",
-      "antiguedad_horas": 4.5,
+      "antiguedad_horas": 5.0,
       "timestamp": 1795792500.0,
       "peso": 1.05
     },
@@ -108,21 +120,9 @@
       "fecha": "27/11/2026 11:16",
       "fecha_iso": "2026-11-27T11:16:00-03:00",
       "fecha_raw": "27/11/2026 11:16 hs",
-      "antiguedad_horas": 5.5,
+      "antiguedad_horas": 6.0,
       "timestamp": 1795788960.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Juan Pedro Damiani: \"Alguien me dijo que Pezzella se asombró de lo gordos que estaban los jugadores de Peñarol\"",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQXFDNTJzcld6XzUyZTc0bWZOaG50T1lyOENJMmxtXzVtSWdDaUdYZm9KVi1ZRGlELWF3M0VqN2pPMW9YZVh1WEFnZkFjSmp1MGtGTjl0b21iWENuS1NwNldYbzVnR0w3bXdkTXE3NlRvVUMycTdJVnlpS0hQU0FhUTBDV3FvRjVzclRpc3hJUjBOanYwcnBKZmlfeHBnQk9qaWpVT2xCSWRoRnVybEhRRWZFNC03eE5UdkYyLXRkQW81bjFMcmNwd1lOdUE4blZuQVF1NXRGR3pDQUwtcWpGNXFzWQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 27/11/2026 a las 09:00 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "27/11/2026 09:00",
-      "fecha_iso": "2026-11-27T09:00:33-03:00",
-      "fecha_raw": "27/11/2026 09:00 hs",
-      "antiguedad_horas": 7.7,
-      "timestamp": 1795780833.0,
-      "peso": 1.25
     },
     {
       "titulo": "Racing y Liverpool definen este viernes quién chocará con Peñarol en la final del Uruguayo",
@@ -132,7 +132,7 @@
       "fecha": "26/11/2026 19:55",
       "fecha_iso": "2026-11-26T19:55:00-03:00",
       "fecha_raw": "26/11/2026 19:55 hs",
-      "antiguedad_horas": 20.8,
+      "antiguedad_horas": 21.3,
       "timestamp": 1795733700.0,
       "peso": 1.2
     },
@@ -144,7 +144,7 @@
       "fecha": "26/11/2026 18:37",
       "fecha_iso": "2026-11-26T18:37:04-03:00",
       "fecha_raw": "26/11/2026 18:37 hs",
-      "antiguedad_horas": 22.1,
+      "antiguedad_horas": 22.6,
       "timestamp": 1795729024.0,
       "peso": 1.25
     },
@@ -156,7 +156,7 @@
       "fecha": "26/11/2026 18:18",
       "fecha_iso": "2026-11-26T18:18:00-03:00",
       "fecha_raw": "26/11/2026 18:18 hs",
-      "antiguedad_horas": 22.5,
+      "antiguedad_horas": 23.0,
       "timestamp": 1795727880.0,
       "peso": 1.05
     },
@@ -168,7 +168,7 @@
       "fecha": "26/11/2026 17:04",
       "fecha_iso": "2026-11-26T17:04:56-03:00",
       "fecha_raw": "26/11/2026 17:04 hs",
-      "antiguedad_horas": 23.7,
+      "antiguedad_horas": 24.2,
       "timestamp": 1795723496.0,
       "peso": 1.25
     },
@@ -180,7 +180,7 @@
       "fecha": "26/11/2026 16:23",
       "fecha_iso": "2026-11-26T16:23:00-03:00",
       "fecha_raw": "26/11/2026 16:23 hs",
-      "antiguedad_horas": 24.4,
+      "antiguedad_horas": 24.9,
       "timestamp": 1795720980.0,
       "peso": 1.2
     },
@@ -192,7 +192,7 @@
       "fecha": "26/11/2026 14:14",
       "fecha_iso": "2026-11-26T14:14:41-03:00",
       "fecha_raw": "26/11/2026 14:14 hs",
-      "antiguedad_horas": 26.5,
+      "antiguedad_horas": 27.0,
       "timestamp": 1795713281.0,
       "peso": 1.25
     },
@@ -204,7 +204,7 @@
       "fecha": "26/11/2026 08:47",
       "fecha_iso": "2026-11-26T08:47:00-03:00",
       "fecha_raw": "26/11/2026 08:47 hs",
-      "antiguedad_horas": 32.0,
+      "antiguedad_horas": 32.5,
       "timestamp": 1795693620.0,
       "peso": 1.25
     }
