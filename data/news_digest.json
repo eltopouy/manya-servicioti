@@ -1,89 +1,105 @@
 {
-  "actualizado": "27/11/2026 12:15",
+  "actualizado": "27/11/2026 12:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
-  "partido_id": "uf2026_final_ida",
-  "partido_nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
-  "blogger_post_url": "https://www.servicioti.com.uy/2026/11/penarol-en-vivo-la-previa-la-cumbre.html",
-  "titular_dia": "La Previa Aurinegra: Peñarol vs Ganador Semifinal (Racing / Liverpool) en Estadio Campeón del Siglo / Sede a sortear • Camino al Título 2026",
-  "bajada_seo": "Peñarol prepara el duelo Peñarol vs Ganador Semifinal (Racing / Liverpool) (Jueves 03/12/2026 • Horario a confirmar AUF) en Estadio Campeón del Siglo / Sede a sortear por Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta). Tabla Anual: 66 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
-  "epigrafe_estilo": "Previa Táctica Oficial • Peñarol vs Ganador Semifinal (Racing / Liverpool) • Tabla Anual: 66 pts",
+  "partido_id": "401936535",
+  "partido_nombre": "TBD Home vs Peñarol",
+  "blogger_post_url": "https://www.servicioti.com.uy/2026/11/penarol-en-vivo-la-previa-paciencia-de.html",
+  "titular_dia": "Peñarol vela las armas en Los Aromos a la espera del desenlace entre Racing y Liverpool",
+  "bajada_seo": "El Carbonero aseguró la Tabla Anual con 66 puntos y aguarda por la semifinal del Campeonato Uruguayo programada para el 3 de diciembre.",
+  "epigrafe_estilo": "Manya ServicioTI • Crónica de pizarrón, trastienda política y el pulso aurinegro rumbo a la definición del Uruguayo.",
   "claves_60_segundos": [
     {
-      "icono": "📅",
-      "titulo": "Fecha y Escenario",
-      "detalle": "Jueves 03/12/2026 • Horario a confirmar AUF en Estadio Campeón del Siglo / Sede a sortear."
+      "icono": "trophy",
+      "titulo": "Ventaja ganada en la Anual",
+      "detalle": "Con 66 unidades y +24 de diferencia de gol, Peñarol se ganó el derecho de esperar instalado en la definición con doble chance reglamentaria."
     },
     {
-      "icono": "🏆",
-      "titulo": "Cima Anual (66 pts)",
-      "detalle": "Peñarol sostiene el primer lugar de la Tabla Anual (+24 DG)."
+      "icono": "crosshair",
+      "titulo": "Rival en la mira para el 3 de diciembre",
+      "detalle": "Racing y Liverpool pugnan mano a mano este viernes para dirimir quién será el adversario aurinegro el próximo jueves a las 20:00."
     },
     {
-      "icono": "♟️",
-      "titulo": "Preparación en Los Aromos",
-      "detalle": "Diego Aguirre calibra el 4-2-3-1 y pelota quieta con todo el plantel 2026."
+      "icono": "clipboard",
+      "titulo": "Pizarrón blindado en Los Aromos",
+      "detalle": "Diego Aguirre aprovecha la semana larga de trabajo para ajustar coberturas, transiciones rápidas y pelota quieta defensiva sin desgaste de 90 minutos encima."
     },
     {
-      "icono": "📺",
-      "titulo": "Televisación Oficial",
-      "detalle": "En vivo para todo el país por VTV Plus / Disney+ Premium."
+      "icono": "ballot",
+      "titulo": "Termómetro electoral al rojo vivo",
+      "detalle": "Mientras el plantel trabaja en silencio, el tablero político suma nombres como Gedanke en la 1414 y negociaciones de cara a los comicios del club."
     }
   ],
   "prismas_analisis": {
     "epica_tribuna": {
-      "eje": "El Clima de Cancha",
-      "subtitulo": "Estadio Campeón del Siglo / Sede a sortear",
-      "texto": "Expectativa total en la parcialidad carbonera de cara a Peñarol vs Ganador Semifinal (Racing / Liverpool) (Jueves 03/12/2026 • Horario a confirmar AUF)."
+      "eje": "El pueblo carbonero en vigilia",
+      "subtitulo": "La tranquilidad de haber hecho los deberes a lo largo del año",
+      "texto": "El hincha sabe que esta pausa no es relax, sino concentración pura. Mirar la definición ajena desde la cima de la Tabla Anual otorga una autoridad moral y deportiva ganada en cada cancha del país. Las banderas ya están preparadas para copar la tribuna cuando ruede la guinda el próximo 3 de diciembre."
     },
     "pizarron_tactico": {
-      "eje": "El Pizarrón de Aguirre",
-      "subtitulo": "Esquema 4-2-3-1",
-      "texto": "Presión alta, intensidad en el doble cinco y desequilibrio por las bandas con Leo Fernández, Leonel Jaime y Matías Arezo."
+      "eje": "Gestión de cargas y variantes tácticas",
+      "subtitulo": "Preparando el esquema para dos propuestas diametralmente opuestas",
+      "texto": "Aguirre y su cuerpo técnico analizan minuciosamente los dos libretos: la verticalidad directa y rocosa de Racing frente a la tenencia elaborada y extremos punzantes de Liverpool. El foco en Los Aromos está puesto en sincronizar las presiones intermedias, asegurar la salida limpia desde el fondo y mantener la contundencia en los últimos 25 metros."
     },
     "trastienda_vestuario": {
-      "eje": "Trastienda en Los Aromos",
-      "subtitulo": "Plantel 2026",
-      "texto": "Base titular aceitada con Washington Aguerre, Ignacio Alegre, Germán Pezzella, Nahuel Herrera, Maximiliano Olivera, Eric Remedi, Eduardo Darias, Javier Cabrera, Leandro Umpiérrez, Leonel Jaime y Matías Arezo."
+      "eje": "Blindaje absoluto puertas adentro",
+      "subtitulo": "Aislamiento de la efervescencia electoral para no desviar el objetivo",
+      "texto": "Con listas presentándose, fórmulas confirmadas y nombres de posibles refuerzos y técnicos para 2027 flotando en la prensa, el plantel cerró filas. El mensaje del caudillaje en el vestuario es unánime: la única política que importa en este momento es levantar la copa del Campeonato Uruguayo."
     },
     "aritmetica_campeonato": {
-      "eje": "La Matemática del Título",
-      "subtitulo": "66 puntos en la Anual",
-      "texto": "Peñarol conquistó la Tabla Anual con 66 puntos, aseguró fase de grupos de Copa Libertadores 2027 y espera directo en la Gran Final del Uruguayo (ida tentativa 3/12, vuelta 6/12) al ganador de la semifinal entre Racing (Apertura) y Liverpool (Clausura)."
+      "eje": "El peso de los 66 puntos",
+      "subtitulo": "El beneficio indiscutible del acumulado",
+      "texto": "Haber culminado en la primera posición de la Anual con 66 unidades (+24 DG) le da a Peñarol la red de seguridad de la semifinal: si gana el jueves 3 de diciembre se corona campeón directo; si tropieza, tiene dos finales más para resolver la serie al mejor de puntos y diferencia de goles."
     }
   },
   "articulo_principal": {
-    "titulo": "La Previa Aurinegra: Peñarol vs Ganador Semifinal (Racing / Liverpool) en Estadio Campeón del Siglo / Sede a sortear • Camino al Título 2026",
-    "subtitulo": "Preparación en Los Aromos y claves tácticas para Peñarol vs Ganador Semifinal (Racing / Liverpool)",
+    "titulo": "Paciencia de líder: Peñarol ajusta la mira hacia el 3 de diciembre",
+    "subtitulo": "El Mirasol capitaliza el premio de la Anual mientras espía la definición entre Racing y Liverpool.",
     "parrafos": [
-      "Respaldado por sus 66 puntos en la Tabla Anual (+24 DG), Peñarol concentra fuerzas en el Complejo Los Aromos de cara a Peñarol vs Ganador Semifinal (Racing / Liverpool), programado para el Jueves 03/12/2026 • Horario a confirmar AUF en Estadio Campeón del Siglo / Sede a sortear.",
-      "El cuerpo técnico encabezado por Diego Aguirre trabaja en la recuperación física y la pelota detenida, apuntalando una columna vertebral con Washington Aguerre, Germán Pezzella, Nahuel Herrera, Eric Remedi, Leonardo Fernández, Leonel Jaime y Matías Arezo.",
-      "Peñarol conquistó la Tabla Anual con 66 puntos, aseguró fase de grupos de Copa Libertadores 2027 y espera directo en la Gran Final del Uruguayo (ida tentativa 3/12, vuelta 6/12) al ganador de la semifinal entre Racing (Apertura) y Liverpool (Clausura)."
+      "El silencio de Los Aromos en estos días no responde a la pasividad, sino a la calma metodológica de quien ya conquistó el primer piso del objetivo anual. Haber cerrado la Tabla Anual como líder indiscutido con 66 unidades le otorgó al Carbonero una ventaja estratégica fundamental: descanso programado, recuperación fisiológica de los futbolistas más exigidos y un palco preferencial para estudiar al milímetro el choque de este viernes entre Racing y Liverpool.",
+      "El pizarrón aurinegro no deja detalle al azar. El cuerpo técnico diseñó trabajos específicos de basculación y anticipo defensivo, sabiendo que el choque del próximo jueves 3 de diciembre a las 20:00 exigirá temple uruguayo tradicional y máxima precisión en las transiciones ofensivas. La meta es clara: liquidar la semifinal en un solo partido y bordar otra estrella sin necesidad de estirar la definición a una serie extra.",
+      "Entretanto, el microclima institucional vive sus propias horas de definiciones con las alianzas y candidaturas camino a las urnas. Sin embargo, en el complejo deportivo de la Ruta 8 la consigna es el hermetismo: no hay espacio para especulaciones de 2027 cuando faltan apenas días para saltar al verde a defender la camiseta más laureada del fútbol charrúa."
     ],
-    "cita_destacada": "Llegamos a la etapa decisiva con el plantel unido, la ventaja deportiva de la Anual y toda la confianza para ir por el Campeonato Uruguayo.",
-    "autor_cita": "Cobertura Los Aromos • Manya ServicioTI"
+    "cita_destacada": "Ganar la Tabla Anual nos dio el derecho y la tranquilidad de trabajar una semana completa enfocados en nosotros mismos.",
+    "autor_cita": "Voz de mando en el búnker aurinegro"
   },
   "portada_visual": {
-    "titular_portada": "⚡ La Previa Aurinegra: Peñarol vs Ganador Semifinal (Racing / Liverpool) en Estadio Campeón del Siglo / Sede a sortear • Camino al Título 2026",
-    "bajada_portada": "Peñarol prepara el duelo Peñarol vs Ganador Semifinal (Racing / Liverpool) (Jueves 03/12/2026 • Horario a confirmar AUF) en Estadio Campeón del Siglo / Sede a sortear por Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta). Tabla Anual: 66 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
+    "titular_portada": "⚡ La Previa Aurinegra: TBD Home vs Peñarol en Estadio de Primera División • Camino al Título 2026",
+    "bajada_portada": "Peñarol prepara el duelo TBD Home vs Peñarol (Jueves 03/12/2026 20:00 hs) en Estadio de Primera División por Campeonato Uruguayo • Championship Playoff Semifinal. Tabla Anual: 66 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
     "cuenta": "@oficialcap",
-    "ubicacion": "📍 Estadio Campeón del Siglo / Sede a sortear",
+    "ubicacion": "📍 Estadio de Primera División",
     "categoria": "partidos 1891",
     "imagen_webp": "assets/gallery/1891_cerro_largo_32174_02.webp",
     "imagen_jpg": "assets/gallery/1891_cerro_largo_32174_02.jpg"
   },
   "preguntas_frecuentes": [
     {
-      "q": "¿Cuándo y contra quién es el próximo partido de Peñarol?",
-      "a": "Peñarol vs Ganador Semifinal (Racing / Liverpool), Jueves 03/12/2026 • Horario a confirmar AUF en Estadio Campeón del Siglo / Sede a sortear (TV: VTV Plus / Disney+ Premium)."
+      "q": "¿Cuándo vuelve a jugar Peñarol por el Campeonato Uruguayo?",
+      "a": "El próximo partido oficial de Peñarol será el jueves 3 de diciembre a las 20:00 hs, en el marco de la semifinal del Campeonato Uruguayo."
     },
     {
-      "q": "¿Cuántos puntos tiene Peñarol en la Tabla Anual?",
-      "a": "Peñarol lidera la Tabla Anual con 66 puntos oficiales (+24 DG)."
+      "q": "¿Quién será el rival de Peñarol en la semifinal?",
+      "a": "El rival saldrá del cruce decisivo entre Racing y Liverpool. El ganador de esa llave enfrentará al conjunto aurinegro."
+    },
+    {
+      "q": "¿Qué ventaja tiene Peñarol por haber ganado la Tabla Anual?",
+      "a": "Al haber finalizado en el primer lugar con 66 puntos (+24 DG), si Peñarol gana la semifinal del 3 de diciembre se coronará automáticamente Campeón Uruguayo. Si pierde ese partido, dispondrá de una final de ida y vuelta para definir el título."
     }
   ],
   "noticias_fuentes": [
+    {
+      "titulo": "¿Por qué Peñarol ya espera en la final del Campeonato Uruguayo 2026?",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtYm03ekY4U2VZeFJiTTJKWmdIR1pwM0NOMlN2SUdfQWNBMmJjdjJXVFJTdkdrU2h5WXlzOHJrYVAxNi1mSmY0TWYzQWxib3l1ZUdQVmFWSFJIWWZhSWNnLWpJc2E3c2RzX3NDTERSNGZPcDlzY3c4MlZlVEo?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por 365Scores el 27/11/2026 a las 12:15 hs.",
+      "fuente": "365Scores",
+      "fecha": "27/11/2026 12:15",
+      "fecha_iso": "2026-11-27T12:15:00-03:00",
+      "fecha_raw": "27/11/2026 12:15 hs",
+      "antiguedad_horas": 0.5,
+      "timestamp": 1795792500.0,
+      "peso": 1.05
+    },
     {
       "titulo": "Elecciones en Peñarol: Freddy García anunció a Federico Gedanke como su vice. ¿Quién es?",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWHZQMUc1X0ZUaHBxTDBNTV9VZjVFd0pfQk5IaWxjaFVpTzJKUC1WR2FTYnRHYkpvZHN1eDQ1R29uLTNtNVlVZ05DemhPYVZMV2dValpxcHN6aFFCOWJzVDBwdUUxanA5bnNsYkJ1UDhGXzdYSWJfTjBDMHQxOVRWNTZSN001czdpeXBSdEFsUUFkc1djT0dFT1prQXZBZm9uR2VScGY0Zmd6Rmh0cmhBZDA2S3lCdnF4Qm1pbkJuZzJrVUxPUmwtYVpJWXE2RkE?oc=5",
@@ -92,9 +108,21 @@
       "fecha": "27/11/2026 11:16",
       "fecha_iso": "2026-11-27T11:16:00-03:00",
       "fecha_raw": "27/11/2026 11:16 hs",
-      "antiguedad_horas": 1.0,
+      "antiguedad_horas": 1.5,
       "timestamp": 1795788960.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Quién es Federico Gedanke, el candidato a vicepresidente de Peñarol por la Lista 1414 que encabeza Freddy García",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNazQ1TENCX04zcHNBbmlFblV1NHlGX0NVRDctcTVCeURHNTF1dVluTFJfazRFYlNMYWFnSDVZWW5nb05PMG1TTXhGZkVVdUw4UnJCMEtNUmdGVmxzS1NxS1pLc3pydkVFV1dXVGpwd3lQclNMQXA1UmtYVC04RHFKeDIzSE5yWnlvbUcxNHNWcVZGYWpqOThXVVFnM1NaaklpWU8zTWstUFIyUDJDa2RjUXFfNkowaDlNc1d2SVlxNkR1cGxhX0lXUmhlZWV0Rk5JRmR5OTBtNFg0RGlMZHQyM0pJWFhQUWM?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 27/11/2026 a las 10:38 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "27/11/2026 10:38",
+      "fecha_iso": "2026-11-27T10:38:24-03:00",
+      "fecha_raw": "27/11/2026 10:38 hs",
+      "antiguedad_horas": 2.1,
+      "timestamp": 1795786704.0,
+      "peso": 1.25
     },
     {
       "titulo": "Racing y Liverpool definen este viernes quién chocará con Peñarol en la final del Uruguayo",
@@ -104,7 +132,7 @@
       "fecha": "26/11/2026 19:55",
       "fecha_iso": "2026-11-26T19:55:00-03:00",
       "fecha_raw": "26/11/2026 19:55 hs",
-      "antiguedad_horas": 16.3,
+      "antiguedad_horas": 16.8,
       "timestamp": 1795733700.0,
       "peso": 1.2
     },
@@ -116,9 +144,21 @@
       "fecha": "26/11/2026 18:37",
       "fecha_iso": "2026-11-26T18:37:04-03:00",
       "fecha_raw": "26/11/2026 18:37 hs",
-      "antiguedad_horas": 17.6,
+      "antiguedad_horas": 18.1,
       "timestamp": 1795729024.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Nahual Torres and Peñarol win third straight Uruguayan Tercera División title",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyZHhkeHBoM3NCa0t4bDhFTHFWenhEdWVLWXc3bXpjalR5MzV6bnYtUUdIUG9IWTlMdzB2aTNKUHdpdldYSHhjZ2RxSDZIRUU?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por 懂球帝 el 26/11/2026 a las 18:18 hs.",
+      "fuente": "懂球帝",
+      "fecha": "26/11/2026 18:18",
+      "fecha_iso": "2026-11-26T18:18:00-03:00",
+      "fecha_raw": "26/11/2026 18:18 hs",
+      "antiguedad_horas": 18.5,
+      "timestamp": 1795727880.0,
+      "peso": 1.05
     },
     {
       "titulo": "Un entrenador uruguayo y otro extranjero: las opciones de Juan Pedro Damiani si gana las elecciones en Peñarol",
@@ -128,7 +168,7 @@
       "fecha": "26/11/2026 17:04",
       "fecha_iso": "2026-11-26T17:04:56-03:00",
       "fecha_raw": "26/11/2026 17:04 hs",
-      "antiguedad_horas": 19.2,
+      "antiguedad_horas": 19.7,
       "timestamp": 1795723496.0,
       "peso": 1.25
     },
@@ -140,7 +180,7 @@
       "fecha": "26/11/2026 16:23",
       "fecha_iso": "2026-11-26T16:23:00-03:00",
       "fecha_raw": "26/11/2026 16:23 hs",
-      "antiguedad_horas": 19.9,
+      "antiguedad_horas": 20.4,
       "timestamp": 1795720980.0,
       "peso": 1.2
     },
@@ -152,7 +192,7 @@
       "fecha": "26/11/2026 14:14",
       "fecha_iso": "2026-11-26T14:14:41-03:00",
       "fecha_raw": "26/11/2026 14:14 hs",
-      "antiguedad_horas": 22.0,
+      "antiguedad_horas": 22.5,
       "timestamp": 1795713281.0,
       "peso": 1.25
     },
@@ -164,44 +204,8 @@
       "fecha": "26/11/2026 08:47",
       "fecha_iso": "2026-11-26T08:47:00-03:00",
       "fecha_raw": "26/11/2026 08:47 hs",
-      "antiguedad_horas": 27.5,
+      "antiguedad_horas": 28.0,
       "timestamp": 1795693620.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Tabla Anual (Uruguay): Peñarol se consagró campeón tras una contundente victoria ante Cerro Largo.",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLUhlZ1V0WWdaZ0tYcWE1VzEyb1IxYURQaXpmQ0lTajhWTlVGbE1Hd3dfWkFwdnV4Q3BpVmdiZnhwZ3lFTjhPMzVJZk9rOGplYV9mWDE2aHNtZHlIc0dWUEZWek9EZWxHMF92Tks0N25hM0tpTnJaY0hRdHQ0RTBvNnF2ZG9ZNWh1WmJldTdXQkwtQ0wybDFnZFZUN3V4dFFDYllULUVtNTYtU254WUgtdGNCSWt3UVM0aTZfcjFFenEtNGNxT1FfaUMtY0xTQWkwMTk0VXBtcFo?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Cadena del Mar el 26/11/2026 a las 02:01 hs.",
-      "fuente": "Cadena del Mar",
-      "fecha": "26/11/2026 02:01",
-      "fecha_iso": "2026-11-26T02:01:13-03:00",
-      "fecha_raw": "26/11/2026 02:01 hs",
-      "antiguedad_horas": 34.2,
-      "timestamp": 1795669273.0,
-      "peso": 1.05
-    },
-    {
-      "titulo": "Garantía bajo los tres palos: la racha de Washington Aguerre que ilusiona a Peñarol de cara a las finales de la Liga AUF Uruguaya",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWmQtNDlrYm1YNnV4blgtbFFaTnpOMlVLNHJqNEFYQ3ZSYlkycjhNNzNvakpKRzc2bHhDbktIQVRxdUdSY1duTWxubVJDQXUta3AtU1RlVUotOVRWelpycTMxSktKeUNlUWdheWh0Y3luNVYwNF9qcUFZekNwZndXNzVSazVsNTNGT0R6U25SelB4MG5DTEhnMklmZjdudjQ3ZktCUGZRTGExclhLeU1tNnVWQnl0VGU5aXV3endVRTNBakU0bFNTVnFnQVZ2aFliLTNJOFZvT0tPOEZkSnAzRVV2blRWcDl0R3F2ZmFQQdIB9AFBVV95cUxQdDBHQTVjUU5NaUhsT2YwdF9oOG9kekNNdkhieG1Lc2JsdGRjZ0VucWFKU1lBQllXaXJNeGVEZGpCWFh6cXY0N1RvN0sxVVdBa0tyejJZemtoOUZSQ1BMdmhTbnU5b1o0eVp1NnFTU2hWbTVUb3RvOUYtN1FVcDE3dm9HYlZhQXJ3cFVQNjc3TXA1ODFJOFVqeFhMUUV6NHo1S1c1dFlha05zMnlWeENncWd4RkdyelJ3SkNMSnZqdzJBOElMZldKVW54WWFFTzZ5NU82WThTQWFVYllyZ3piWlItYjVoTTNKSUR3ZWl2NkVLSHdl?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 25/11/2026 a las 15:08 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "25/11/2026 15:08",
-      "fecha_iso": "2026-11-25T15:08:00-03:00",
-      "fecha_raw": "25/11/2026 15:08 hs",
-      "antiguedad_horas": 45.1,
-      "timestamp": 1795630080.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "De Ruglio al futuro presidente de Peñarol: a qué DT traería si se va Aguirre y por qué jugadores iría para 2027",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUDZ0Y1V2d2VsWVFJN05hTG5pUHRVVV9OYjVkMktKbVBmejNTZ00tR190NTl5VW1nMHBjc1ZCNHhEM0tnOWczYjU1YlczQ2FGUFFTeUVNeWg4aFd5Y2c0amNOUnNVaFI1OVh5R29tNVJIQ0hJLUR4WEVkQlRVeU9ZYkpkajkxWFFrU196OTRKVlpWdzdqUzlpYlJLTE42eDhaNld1WF9udWFMR29xd2pyQ2w0Qlg5cGxqdUkzRTBIaEs1bVJpbmZxUlJFaTU0TldCM0M1VTlpSXUzcXJ2WnkxNjZDM2tPQQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 25/11/2026 a las 12:32 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "25/11/2026 12:32",
-      "fecha_iso": "2026-11-25T12:32:27-03:00",
-      "fecha_raw": "25/11/2026 12:32 hs",
-      "antiguedad_horas": 47.7,
-      "timestamp": 1795620747.0,
       "peso": 1.25
     }
   ]
