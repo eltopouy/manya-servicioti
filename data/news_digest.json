@@ -1,5 +1,5 @@
 {
-  "actualizado": "27/11/2026 06:45",
+  "actualizado": "27/11/2026 07:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "26/11/2026 19:55",
       "fecha_iso": "2026-11-26T19:55:00-03:00",
       "fecha_raw": "26/11/2026 19:55 hs",
-      "antiguedad_horas": 10.8,
+      "antiguedad_horas": 11.3,
       "timestamp": 1795733700.0,
       "peso": 1.2
     },
@@ -104,8 +104,20 @@
       "fecha": "26/11/2026 18:37",
       "fecha_iso": "2026-11-26T18:37:04-03:00",
       "fecha_raw": "26/11/2026 18:37 hs",
-      "antiguedad_horas": 12.1,
+      "antiguedad_horas": 12.6,
       "timestamp": 1795729024.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Un entrenador uruguayo y otro extranjero: las opciones de Juan Pedro Damiani si gana las elecciones en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSzVmZTZrODhmME9sRzRpTjBZWW9tN04xcXN0TUxVQXRxbGVFRnNhSF9YQ3RleUFxZDNoVE05OXN0cV9za3Azb293N1FZTmozclZsMVdpOEFWS21Ob05IZUJRT2dhOFVqRU8wN282aXV2cGlHNUk2V3hJZ1kyVmV3a0EtWWY2RVVPLXRlNjBwcmN3U3pKZUZnM1ppXzhxZlFpZW9pa0xHOWNHYjZfbV9iRFFXb1Y4UEtpa1dRVG95R05jMDNra0QwQ1NoWjBkTHdGenByTjk2NUVBbXdZR2RrUlBoWlY?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 26/11/2026 a las 17:04 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "26/11/2026 17:04",
+      "fecha_iso": "2026-11-26T17:04:56-03:00",
+      "fecha_raw": "26/11/2026 17:04 hs",
+      "antiguedad_horas": 14.2,
+      "timestamp": 1795723496.0,
       "peso": 1.25
     },
     {
@@ -116,7 +128,7 @@
       "fecha": "26/11/2026 16:23",
       "fecha_iso": "2026-11-26T16:23:00-03:00",
       "fecha_raw": "26/11/2026 16:23 hs",
-      "antiguedad_horas": 14.4,
+      "antiguedad_horas": 14.9,
       "timestamp": 1795720980.0,
       "peso": 1.2
     },
@@ -128,7 +140,7 @@
       "fecha": "26/11/2026 02:01",
       "fecha_iso": "2026-11-26T02:01:13-03:00",
       "fecha_raw": "26/11/2026 02:01 hs",
-      "antiguedad_horas": 28.7,
+      "antiguedad_horas": 29.2,
       "timestamp": 1795669273.0,
       "peso": 1.05
     },
@@ -140,7 +152,7 @@
       "fecha": "25/11/2026 20:35",
       "fecha_iso": "2026-11-25T20:35:00-03:00",
       "fecha_raw": "25/11/2026 20:35 hs",
-      "antiguedad_horas": 34.2,
+      "antiguedad_horas": 34.7,
       "timestamp": 1795649700.0,
       "peso": 1.2
     },
@@ -152,7 +164,7 @@
       "fecha": "25/11/2026 15:08",
       "fecha_iso": "2026-11-25T15:08:00-03:00",
       "fecha_raw": "25/11/2026 15:08 hs",
-      "antiguedad_horas": 39.6,
+      "antiguedad_horas": 40.1,
       "timestamp": 1795630080.0,
       "peso": 1.25
     },
@@ -164,20 +176,8 @@
       "fecha": "25/11/2026 11:43",
       "fecha_iso": "2026-11-25T11:43:42-03:00",
       "fecha_raw": "25/11/2026 11:43 hs",
-      "antiguedad_horas": 43.0,
+      "antiguedad_horas": 43.5,
       "timestamp": 1795617822.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "“El estadio se llueve”: encargado de infraestructura de Peñarol denunció problemas en el Campeón del Siglo",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLUh3T0RaQVJtaGo3dlJiZ20xTnVFbnc1aC1SdGJpN1ptRmxIRkJHMWplY2s4MW9ZQ2hSRTZEcDk3LTdGZnY2NWVvSmd2dDVobzM0WElYWlJYQlpSTkplVXJpSU9JWUdVaGlzX3pQRWRxYlJITW8xVEE0U0tCUG9PN3QwWUNHNWRDTElHMjdiNF9LQU5FNDJWSERtUWRfc2tPM3puLW1vQ28ySl9xa3hwby05WW5zdWc2VXBUazN2RzVWQ0xSSDVpZjI2UUJ0VHNxeXRhY21YMjhsTHFR?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 25/11/2026 a las 08:45 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "25/11/2026 08:45",
-      "fecha_iso": "2026-11-25T08:45:25-03:00",
-      "fecha_raw": "25/11/2026 08:45 hs",
-      "antiguedad_horas": 46.0,
-      "timestamp": 1795607125.0,
       "peso": 1.25
     },
     {
@@ -188,7 +188,7 @@
       "fecha": "25/11/2026 03:31",
       "fecha_iso": "2026-11-25T03:31:33-03:00",
       "fecha_raw": "25/11/2026 03:31 hs",
-      "antiguedad_horas": 51.2,
+      "antiguedad_horas": 51.7,
       "timestamp": 1795588293.0,
       "peso": 1.25
     },
@@ -200,7 +200,7 @@
       "fecha": "24/11/2026 20:58",
       "fecha_iso": "2026-11-24T20:58:57-03:00",
       "fecha_raw": "24/11/2026 20:58 hs",
-      "antiguedad_horas": 57.8,
+      "antiguedad_horas": 58.3,
       "timestamp": 1795564737.0,
       "peso": 1.25
     }
