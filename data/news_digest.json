@@ -1,5 +1,5 @@
 {
-  "actualizado": "27/11/2026 18:15",
+  "actualizado": "27/11/2026 18:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -89,28 +89,16 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Con una buena noticia, Peñarol retoma los entrenamientos este sábado, tras el libre del viernes, pensando en las finales de la Liga AUF Uruguaya",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQmEwcHFKUWVlUjVob3l0bXJGdFE4X0IwZFRxbmwzQlNDNXA3RWlkeGljOGEyRmRfbHN5V09SUm5qV1VHS3Z4SEgzOWQ5eUJkWEFCU0l0M05GVHB4eEg1dWdudmkyS2pLQzBLQWQtNmJ3U1VFZ2RPVkFlY2xObnZNZVRLQzlvS3lyRWJkUGVsdEZuVzNYaHRNejJEOUs5VVRqZ21LTkh2X21WYk1QN0t5Qlc4RzZGdVRxQ3NxYXVUUzR0ZTdKbnVvcmJpMkF5Z3ZKdFg4R3MydWtkWFZZbGh4bTAxdEJNekhRek9WRldYOTNfUk9ZRm16Z1VTeXVsSDBx0gGGAkFVX3lxTE9RYU5GWXNrckNNbTdWMHp1Mk9mclU5eGZXWVd3TGZSTDd0Mm00aGVYbjR0cTNUT2ZUQ2pHbVBCelhaYS1Gekc2T1lXMGFTNXJyQmdGeFNkOGRIa2JEYXI4UkdJZmRaTHJmanRjdjBoSGRSMUxvVVpQNll2UWllYXF1QVpkLW5BZHctZnVSWHloTUhTWk85OUU4QXc2UjI4SWZBQWk4VC1SdFpqVGZkUW5hcUFhVE9XeS0wUVA5ak1vOFlqTW1Eb2lkWVdBLWtnRmRaR1FUTlNvZ0dxenJpUUNPWEQwZ19BVjZfUmJlcE9JZElwM1RTalhWWFVHYXBZR0xRQU85b1E?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 27/11/2026 a las 16:10 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "27/11/2026 16:10",
-      "fecha_iso": "2026-11-27T16:10:00-03:00",
-      "fecha_raw": "27/11/2026 16:10 hs",
-      "antiguedad_horas": 2.1,
-      "timestamp": 1795806600.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "La respuesta de Germán Pezzella a Damiani por sus dichos sobre \"lo gordo que están los jugadores de Peñarol\"",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSElYNFZjYm1aTkVoXzlCZ3E1UkVoRUdHYVdiSW9wYnB4VWhqYTZSRUV2QXUxMkdyenA1MFpmdllhNUpMNWNodUpvaWdaRU5HNVRxYmdLVmZjZWZ3ZnFGQm1nak9aVnpWWnFadFlhQkZuVUs4M0QxSW52VXFGaGV6Q1dNSXdfbm5vZlltMklIb21iZ29RTkItbVp0WEZHWGtWTGI1WXA0M1MzV3JFZHRIcUZsQ2p5WXlZZVBXejZhUDRaQVpiUzhacVg1OXBuQlEyZHRDMnRNTjFIWENYeEhFNA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 27/11/2026 a las 15:39 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "27/11/2026 15:39",
-      "fecha_iso": "2026-11-27T15:39:40-03:00",
-      "fecha_raw": "27/11/2026 15:39 hs",
-      "antiguedad_horas": 2.6,
-      "timestamp": 1795804780.0,
-      "peso": 1.25
+      "titulo": "Cacique Medina: “La unión” de Peñarol y Nacional con Estudiantes y charlas con Muslera",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblcxN3lqTVNoWGRZMERzeTlpcXJPcXYweGZlc2pyLVoxWG5FZ3lMaWlDdXRWUVV3R25DRkVaSThreC1DVlNkbmhMZ0NuQ0I0VkozUlkxVFdjSTg2ZGZfWDI3UnBxSThwY0YtT3U0TWJpcjNDSUMxUHRMbDBhRnBxcXpkbng3bnNYdDR0a2lnZ1FULXd1QXoyUWttdjZWcThEajRXX1p6VnBfYlZhaEp4MlF1dl9HNlpEMVdsdXkwQWdhVWNrRS1qcVZVdk7SAfABQVVfeXFMUEZUQXJaOVJHMnpySzVoTGp2RU5XWEZaTlNnQkJ4X3Y1d0lmTkRMZDVZNWNqYUV2cEJDVlFaLWwzdGcxRUttRkJqQnNJR3RHTmNJemVIdmtqbHNjV21GU3hiMHFodUw3LVNwXy1PbkxodkRMSXZYaUdDaDRwR0tsaG8wMndwckxJS0dzYWdSbHRCTGFqeE1UYy1wLXdQLUtNUmVBMzNqMm9qb1hfSFhQV21tWWtsU0ItMW85MGJxM0dFRDJnRnpmMEZDblk0TEs2TnZpZkhHdnh6MUdtNEFqbTRQV3Fud2NsR1RhdDI1dEJU?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 27/11/2026 a las 18:38 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "27/11/2026 18:38",
+      "fecha_iso": "2026-11-27T18:38:00-03:00",
+      "fecha_raw": "27/11/2026 18:38 hs",
+      "antiguedad_horas": 0.1,
+      "timestamp": 1795815480.0,
+      "peso": 1.2
     },
     {
       "titulo": "¿Por qué Peñarol ya espera en la final del Campeonato Uruguayo 2026?",
@@ -120,7 +108,7 @@
       "fecha": "27/11/2026 12:15",
       "fecha_iso": "2026-11-27T12:15:00-03:00",
       "fecha_raw": "27/11/2026 12:15 hs",
-      "antiguedad_horas": 6.0,
+      "antiguedad_horas": 6.5,
       "timestamp": 1795792500.0,
       "peso": 1.05
     },
@@ -132,7 +120,7 @@
       "fecha": "27/11/2026 11:16",
       "fecha_iso": "2026-11-27T11:16:00-03:00",
       "fecha_raw": "27/11/2026 11:16 hs",
-      "antiguedad_horas": 7.0,
+      "antiguedad_horas": 7.5,
       "timestamp": 1795788960.0,
       "peso": 1.2
     },
@@ -144,7 +132,7 @@
       "fecha": "27/11/2026 09:00",
       "fecha_iso": "2026-11-27T09:00:33-03:00",
       "fecha_raw": "27/11/2026 09:00 hs",
-      "antiguedad_horas": 9.2,
+      "antiguedad_horas": 9.7,
       "timestamp": 1795780833.0,
       "peso": 1.25
     },
@@ -156,7 +144,7 @@
       "fecha": "26/11/2026 19:55",
       "fecha_iso": "2026-11-26T19:55:00-03:00",
       "fecha_raw": "26/11/2026 19:55 hs",
-      "antiguedad_horas": 22.3,
+      "antiguedad_horas": 22.8,
       "timestamp": 1795733700.0,
       "peso": 1.2
     },
@@ -168,9 +156,21 @@
       "fecha": "26/11/2026 18:37",
       "fecha_iso": "2026-11-26T18:37:04-03:00",
       "fecha_raw": "26/11/2026 18:37 hs",
-      "antiguedad_horas": 23.6,
+      "antiguedad_horas": 24.1,
       "timestamp": 1795729024.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Nahual Torres and Peñarol win third straight Uruguayan Tercera División title",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyZHhkeHBoM3NCa0t4bDhFTHFWenhEdWVLWXc3bXpjalR5MzV6bnYtUUdIUG9IWTlMdzB2aTNKUHdpdldYSHhjZ2RxSDZIRUU?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por 懂球帝 el 26/11/2026 a las 18:18 hs.",
+      "fuente": "懂球帝",
+      "fecha": "26/11/2026 18:18",
+      "fecha_iso": "2026-11-26T18:18:00-03:00",
+      "fecha_raw": "26/11/2026 18:18 hs",
+      "antiguedad_horas": 24.5,
+      "timestamp": 1795727880.0,
+      "peso": 1.05
     },
     {
       "titulo": "Un entrenador uruguayo y otro extranjero: las opciones de Juan Pedro Damiani si gana las elecciones en Peñarol",
@@ -180,7 +180,7 @@
       "fecha": "26/11/2026 17:04",
       "fecha_iso": "2026-11-26T17:04:56-03:00",
       "fecha_raw": "26/11/2026 17:04 hs",
-      "antiguedad_horas": 25.2,
+      "antiguedad_horas": 25.7,
       "timestamp": 1795723496.0,
       "peso": 1.25
     },
@@ -192,20 +192,20 @@
       "fecha": "26/11/2026 16:23",
       "fecha_iso": "2026-11-26T16:23:00-03:00",
       "fecha_raw": "26/11/2026 16:23 hs",
-      "antiguedad_horas": 25.9,
+      "antiguedad_horas": 26.4,
       "timestamp": 1795720980.0,
       "peso": 1.2
     },
     {
-      "titulo": "Leonel Jaime recibió el premio Fair Play por la jugada que terminó llorando en el partido entre Peñarol y Juventud",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWFVGYnBDMVQzbkpRU256WktRTE5STzZVbTQxdnBtOXlHVWdoenFZVndFY1lWMmFtQzIwbkF1cERYcmhaU09MRnFvZ2xNdHpNX0ZLLXMxbU1pdUZob0ZEcUZuODB5S19YUVJVazhDNEZFLVJFS01RZ3BseFQ0eWVhM1BoVFY3WVRCZ3FDQXFRQXhOVm1adVdlS3JLWFF1MXpNT2NrcEprZ3NJU0lkTEVESGxxMno3WjNzd2FUSDdPbnd4THBCOHcyT2RaajNGXzZHYi1yWTFKMDc5VmVuZXpzYWR3SdIB6AFBVV95cUxOYi1BYThpU2JhR2podmVoZlhwVTVYM1lSWWo4SWJ4Nlk4Z1VXOXlTVWlZWEJnTlRSd0kzSm1LS0I0TUJXMTV6QXUwRHlsUkpsaEc2ZDYxOHNfdGFhRGkwQmUwemQ3RUJIX01ldGxBa1pfbHI3b0E0N1NCaHBnREQ5S2hVazVMamUwaVpoZGxUaXdHYWlRLXRzRVR6V2ZFT0ZDWnhlU0lnaHpJdC1RSDY0bnprY25OOTRmbDc5MGM4UHllOFlCRTBZZ0NBc0tNZXJTNzh0YURVYnFXX0tIR3Z3dFdORWdkYUhx?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 26/11/2026 a las 08:47 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "26/11/2026 08:47",
-      "fecha_iso": "2026-11-26T08:47:00-03:00",
-      "fecha_raw": "26/11/2026 08:47 hs",
-      "antiguedad_horas": 33.5,
-      "timestamp": 1795693620.0,
+      "titulo": "El exjugador de Peñarol que será \"asesor deportivo honorario\" si Damiani y Ruibal ganan las elecciones",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNanl5cFgzV19sUzY0a243R0wzTlNhWVVGOHRnZW9PVTVVLXBtV1RGdDN0Z29Va2RiY2R3bEFkS1c2MlJNZUZwdzJlODkzbGRPSDFUdnlQeFhEUjVDWlVVeVdfSVNpWFZfRXQxU3RDRnJUUkV6Q1hDNHpHem5aVWJnYUg2MEFQRFMtLXFUWFlFc2hRTmhLY18wbG5NV3poUmNZaUQ0X0ZlejBYVEVaSzJzdXhGN3FrQ1REN2xLYjk5eDh6dFpScmQ2d1llUUNFT3ctVVJ0bUdIZ3JYUQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 26/11/2026 a las 14:14 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "26/11/2026 14:14",
+      "fecha_iso": "2026-11-26T14:14:41-03:00",
+      "fecha_raw": "26/11/2026 14:14 hs",
+      "antiguedad_horas": 28.5,
+      "timestamp": 1795713281.0,
       "peso": 1.25
     }
   ]
