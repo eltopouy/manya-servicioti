@@ -1,5 +1,5 @@
 {
-  "actualizado": "27/11/2026 11:15",
+  "actualizado": "27/11/2026 11:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -85,6 +85,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Elecciones en Peñarol: Freddy García anunció a Federico Gedanke como su vice. ¿Quién es?",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWHZQMUc1X0ZUaHBxTDBNTV9VZjVFd0pfQk5IaWxjaFVpTzJKUC1WR2FTYnRHYkpvZHN1eDQ1R29uLTNtNVlVZ05DemhPYVZMV2dValpxcHN6aFFCOWJzVDBwdUUxanA5bnNsYkJ1UDhGXzdYSWJfTjBDMHQxOVRWNTZSN001czdpeXBSdEFsUUFkc1djT0dFT1prQXZBZm9uR2VScGY0Zmd6Rmh0cmhBZDA2S3lCdnF4Qm1pbkJuZzJrVUxPUmwtYVpJWXE2RkE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 27/11/2026 a las 11:16 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "27/11/2026 11:16",
+      "fecha_iso": "2026-11-27T11:16:00-03:00",
+      "fecha_raw": "27/11/2026 11:16 hs",
+      "antiguedad_horas": 0.5,
+      "timestamp": 1795788960.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "Racing y Liverpool definen este viernes quién chocará con Peñarol en la final del Uruguayo",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeWRUSU1GbWhmRFVWbkxOX2EzVnpaQmNmODRSUThCT0xjdm1qTDBzRTZaNGduTUF2X1VjMGI4REhOdi1ZenNNamxoMll2MnhQLVBqam4tMTlJTkVOV1UwSWliMnpEOXpmOFFCS3J4SXE4QV9MUVVJR3ZPb0cyc3VGcGtIV0Q0NzkxNjlvaExLajBJZGZIZjFhNk1QZkVQUlE1MTU4RTR6YVFzOGVPZzBhRVczTEFsWGNMMDlqaUVoRlg2ckVfNkxCRjZYdndEemtCVEJzZ9IB-AFBVV95cUxQeVpYRG8xM0lfM3k3M1pST2U4T0NDaXdIZWxrRWlkT3M5RGpEcVBGU21KNjk4ZGJoUEtXRmFsODc2VWUzYkpPSHNDanREclVDdTNHLWc1LWczUUo4VTd3c1M5WjFNemhzRDdQRGtjYTU0bFBaWWp4SDNpY2xmVWlFMktHUE5nWG5KZURQa2FqbkpHR0owUF81aWs1eURkVHhtZHBnVEl3emRYUEFfWEpNTFBqbjNzZHN1VFhlanNocHRDWnEyUlZwQ3otOHMzeHQybXlaa09rNkRWNkZCUkxtTkkyM2t2dTZJZk4xUnFwcDBYRkt1WG8xeg?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 26/11/2026 a las 19:55 hs.",
@@ -92,7 +104,7 @@
       "fecha": "26/11/2026 19:55",
       "fecha_iso": "2026-11-26T19:55:00-03:00",
       "fecha_raw": "26/11/2026 19:55 hs",
-      "antiguedad_horas": 15.3,
+      "antiguedad_horas": 15.8,
       "timestamp": 1795733700.0,
       "peso": 1.2
     },
@@ -104,21 +116,9 @@
       "fecha": "26/11/2026 18:37",
       "fecha_iso": "2026-11-26T18:37:04-03:00",
       "fecha_raw": "26/11/2026 18:37 hs",
-      "antiguedad_horas": 16.6,
+      "antiguedad_horas": 17.1,
       "timestamp": 1795729024.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Nahual Torres and Peñarol win third straight Uruguayan Tercera División title",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyZHhkeHBoM3NCa0t4bDhFTHFWenhEdWVLWXc3bXpjalR5MzV6bnYtUUdIUG9IWTlMdzB2aTNKUHdpdldYSHhjZ2RxSDZIRUU?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por 懂球帝 el 26/11/2026 a las 18:18 hs.",
-      "fuente": "懂球帝",
-      "fecha": "26/11/2026 18:18",
-      "fecha_iso": "2026-11-26T18:18:00-03:00",
-      "fecha_raw": "26/11/2026 18:18 hs",
-      "antiguedad_horas": 17.0,
-      "timestamp": 1795727880.0,
-      "peso": 1.05
     },
     {
       "titulo": "Un entrenador uruguayo y otro extranjero: las opciones de Juan Pedro Damiani si gana las elecciones en Peñarol",
@@ -128,7 +128,7 @@
       "fecha": "26/11/2026 17:04",
       "fecha_iso": "2026-11-26T17:04:56-03:00",
       "fecha_raw": "26/11/2026 17:04 hs",
-      "antiguedad_horas": 18.2,
+      "antiguedad_horas": 18.7,
       "timestamp": 1795723496.0,
       "peso": 1.25
     },
@@ -140,7 +140,7 @@
       "fecha": "26/11/2026 16:23",
       "fecha_iso": "2026-11-26T16:23:00-03:00",
       "fecha_raw": "26/11/2026 16:23 hs",
-      "antiguedad_horas": 18.9,
+      "antiguedad_horas": 19.4,
       "timestamp": 1795720980.0,
       "peso": 1.2
     },
@@ -152,7 +152,7 @@
       "fecha": "26/11/2026 08:47",
       "fecha_iso": "2026-11-26T08:47:00-03:00",
       "fecha_raw": "26/11/2026 08:47 hs",
-      "antiguedad_horas": 26.5,
+      "antiguedad_horas": 27.0,
       "timestamp": 1795693620.0,
       "peso": 1.25
     },
@@ -164,7 +164,7 @@
       "fecha": "26/11/2026 02:01",
       "fecha_iso": "2026-11-26T02:01:13-03:00",
       "fecha_raw": "26/11/2026 02:01 hs",
-      "antiguedad_horas": 33.2,
+      "antiguedad_horas": 33.7,
       "timestamp": 1795669273.0,
       "peso": 1.05
     },
@@ -176,7 +176,7 @@
       "fecha": "25/11/2026 15:08",
       "fecha_iso": "2026-11-25T15:08:00-03:00",
       "fecha_raw": "25/11/2026 15:08 hs",
-      "antiguedad_horas": 44.1,
+      "antiguedad_horas": 44.6,
       "timestamp": 1795630080.0,
       "peso": 1.25
     },
@@ -188,7 +188,7 @@
       "fecha": "25/11/2026 11:43",
       "fecha_iso": "2026-11-25T11:43:42-03:00",
       "fecha_raw": "25/11/2026 11:43 hs",
-      "antiguedad_horas": 47.5,
+      "antiguedad_horas": 48.0,
       "timestamp": 1795617822.0,
       "peso": 1.25
     },
@@ -200,7 +200,7 @@
       "fecha": "25/11/2026 03:31",
       "fecha_iso": "2026-11-25T03:31:33-03:00",
       "fecha_raw": "25/11/2026 03:31 hs",
-      "antiguedad_horas": 55.7,
+      "antiguedad_horas": 56.2,
       "timestamp": 1795588293.0,
       "peso": 1.25
     }
