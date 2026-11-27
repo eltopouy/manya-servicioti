@@ -1,5 +1,5 @@
 {
-  "actualizado": "27/11/2026 17:45",
+  "actualizado": "27/11/2026 18:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -89,6 +89,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Con una buena noticia, Peñarol retoma los entrenamientos este sábado, tras el libre del viernes, pensando en las finales de la Liga AUF Uruguaya",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQmEwcHFKUWVlUjVob3l0bXJGdFE4X0IwZFRxbmwzQlNDNXA3RWlkeGljOGEyRmRfbHN5V09SUm5qV1VHS3Z4SEgzOWQ5eUJkWEFCU0l0M05GVHB4eEg1dWdudmkyS2pLQzBLQWQtNmJ3U1VFZ2RPVkFlY2xObnZNZVRLQzlvS3lyRWJkUGVsdEZuVzNYaHRNejJEOUs5VVRqZ21LTkh2X21WYk1QN0t5Qlc4RzZGdVRxQ3NxYXVUUzR0ZTdKbnVvcmJpMkF5Z3ZKdFg4R3MydWtkWFZZbGh4bTAxdEJNekhRek9WRldYOTNfUk9ZRm16Z1VTeXVsSDBx0gGGAkFVX3lxTE9RYU5GWXNrckNNbTdWMHp1Mk9mclU5eGZXWVd3TGZSTDd0Mm00aGVYbjR0cTNUT2ZUQ2pHbVBCelhaYS1Gekc2T1lXMGFTNXJyQmdGeFNkOGRIa2JEYXI4UkdJZmRaTHJmanRjdjBoSGRSMUxvVVpQNll2UWllYXF1QVpkLW5BZHctZnVSWHloTUhTWk85OUU4QXc2UjI4SWZBQWk4VC1SdFpqVGZkUW5hcUFhVE9XeS0wUVA5ak1vOFlqTW1Eb2lkWVdBLWtnRmRaR1FUTlNvZ0dxenJpUUNPWEQwZ19BVjZfUmJlcE9JZElwM1RTalhWWFVHYXBZR0xRQU85b1E?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 27/11/2026 a las 16:10 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "27/11/2026 16:10",
+      "fecha_iso": "2026-11-27T16:10:00-03:00",
+      "fecha_raw": "27/11/2026 16:10 hs",
+      "antiguedad_horas": 2.1,
+      "timestamp": 1795806600.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "La respuesta de Germán Pezzella a Damiani por sus dichos sobre \"lo gordo que están los jugadores de Peñarol\"",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSElYNFZjYm1aTkVoXzlCZ3E1UkVoRUdHYVdiSW9wYnB4VWhqYTZSRUV2QXUxMkdyenA1MFpmdllhNUpMNWNodUpvaWdaRU5HNVRxYmdLVmZjZWZ3ZnFGQm1nak9aVnpWWnFadFlhQkZuVUs4M0QxSW52VXFGaGV6Q1dNSXdfbm5vZlltMklIb21iZ29RTkItbVp0WEZHWGtWTGI1WXA0M1MzV3JFZHRIcUZsQ2p5WXlZZVBXejZhUDRaQVpiUzhacVg1OXBuQlEyZHRDMnRNTjFIWENYeEhFNA?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 27/11/2026 a las 15:39 hs.",
@@ -96,21 +108,9 @@
       "fecha": "27/11/2026 15:39",
       "fecha_iso": "2026-11-27T15:39:40-03:00",
       "fecha_raw": "27/11/2026 15:39 hs",
-      "antiguedad_horas": 2.1,
+      "antiguedad_horas": 2.6,
       "timestamp": 1795804780.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "SE VIENEN LAS FINALES POR EL CAMPEONATO URUGUAYO: PEÑAROL ESPERA POR RACING O LIVERPOOL",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSDlkRmFIVmJRdDVDOEZ0cllwcXRKdUt3eDRmTjlRS1V5ZndVOVczREtfT1JyMnpuTGxjY2FranNlbzhCdTl5M1lrbDVLU0VvaTVEa0RpY25lSFE5Q0t6MnhkTXFTSmY4ampzR1BSVW9zZmVzTzh6Z2d0cU14V0hHR0dvanVZeDI4aml2UXJxN25YbUZYSmExdElYWmxmbkV0UlppMFM0a252OHBYeGtDd2JyeEhGZHBIS1FLRmxiQ0o5STl2QUNlNw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por La oral deportiva - el 27/11/2026 a las 15:27 hs.",
-      "fuente": "La oral deportiva -",
-      "fecha": "27/11/2026 15:27",
-      "fecha_iso": "2026-11-27T15:27:10-03:00",
-      "fecha_raw": "27/11/2026 15:27 hs",
-      "antiguedad_horas": 2.3,
-      "timestamp": 1795804030.0,
-      "peso": 1.05
     },
     {
       "titulo": "¿Por qué Peñarol ya espera en la final del Campeonato Uruguayo 2026?",
@@ -120,7 +120,7 @@
       "fecha": "27/11/2026 12:15",
       "fecha_iso": "2026-11-27T12:15:00-03:00",
       "fecha_raw": "27/11/2026 12:15 hs",
-      "antiguedad_horas": 5.5,
+      "antiguedad_horas": 6.0,
       "timestamp": 1795792500.0,
       "peso": 1.05
     },
@@ -132,9 +132,21 @@
       "fecha": "27/11/2026 11:16",
       "fecha_iso": "2026-11-27T11:16:00-03:00",
       "fecha_raw": "27/11/2026 11:16 hs",
-      "antiguedad_horas": 6.5,
+      "antiguedad_horas": 7.0,
       "timestamp": 1795788960.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Juan Pedro Damiani: \"Alguien me dijo que Pezzella se asombró de lo gordos que estaban los jugadores de Peñarol\"",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQXFDNTJzcld6XzUyZTc0bWZOaG50T1lyOENJMmxtXzVtSWdDaUdYZm9KVi1ZRGlELWF3M0VqN2pPMW9YZVh1WEFnZkFjSmp1MGtGTjl0b21iWENuS1NwNldYbzVnR0w3bXdkTXE3NlRvVUMycTdJVnlpS0hQU0FhUTBDV3FvRjVzclRpc3hJUjBOanYwcnBKZmlfeHBnQk9qaWpVT2xCSWRoRnVybEhRRWZFNC03eE5UdkYyLXRkQW81bjFMcmNwd1lOdUE4blZuQVF1NXRGR3pDQUwtcWpGNXFzWQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 27/11/2026 a las 09:00 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "27/11/2026 09:00",
+      "fecha_iso": "2026-11-27T09:00:33-03:00",
+      "fecha_raw": "27/11/2026 09:00 hs",
+      "antiguedad_horas": 9.2,
+      "timestamp": 1795780833.0,
+      "peso": 1.25
     },
     {
       "titulo": "Racing y Liverpool definen este viernes quién chocará con Peñarol en la final del Uruguayo",
@@ -144,7 +156,7 @@
       "fecha": "26/11/2026 19:55",
       "fecha_iso": "2026-11-26T19:55:00-03:00",
       "fecha_raw": "26/11/2026 19:55 hs",
-      "antiguedad_horas": 21.8,
+      "antiguedad_horas": 22.3,
       "timestamp": 1795733700.0,
       "peso": 1.2
     },
@@ -156,7 +168,7 @@
       "fecha": "26/11/2026 18:37",
       "fecha_iso": "2026-11-26T18:37:04-03:00",
       "fecha_raw": "26/11/2026 18:37 hs",
-      "antiguedad_horas": 23.1,
+      "antiguedad_horas": 23.6,
       "timestamp": 1795729024.0,
       "peso": 1.25
     },
@@ -168,7 +180,7 @@
       "fecha": "26/11/2026 17:04",
       "fecha_iso": "2026-11-26T17:04:56-03:00",
       "fecha_raw": "26/11/2026 17:04 hs",
-      "antiguedad_horas": 24.7,
+      "antiguedad_horas": 25.2,
       "timestamp": 1795723496.0,
       "peso": 1.25
     },
@@ -180,21 +192,9 @@
       "fecha": "26/11/2026 16:23",
       "fecha_iso": "2026-11-26T16:23:00-03:00",
       "fecha_raw": "26/11/2026 16:23 hs",
-      "antiguedad_horas": 25.4,
+      "antiguedad_horas": 25.9,
       "timestamp": 1795720980.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "El exjugador de Peñarol que será \"asesor deportivo honorario\" si Damiani y Ruibal ganan las elecciones",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNanl5cFgzV19sUzY0a243R0wzTlNhWVVGOHRnZW9PVTVVLXBtV1RGdDN0Z29Va2RiY2R3bEFkS1c2MlJNZUZwdzJlODkzbGRPSDFUdnlQeFhEUjVDWlVVeVdfSVNpWFZfRXQxU3RDRnJUUkV6Q1hDNHpHem5aVWJnYUg2MEFQRFMtLXFUWFlFc2hRTmhLY18wbG5NV3poUmNZaUQ0X0ZlejBYVEVaSzJzdXhGN3FrQ1REN2xLYjk5eDh6dFpScmQ2d1llUUNFT3ctVVJ0bUdIZ3JYUQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 26/11/2026 a las 14:14 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "26/11/2026 14:14",
-      "fecha_iso": "2026-11-26T14:14:41-03:00",
-      "fecha_raw": "26/11/2026 14:14 hs",
-      "antiguedad_horas": 27.5,
-      "timestamp": 1795713281.0,
-      "peso": 1.25
     },
     {
       "titulo": "Leonel Jaime recibió el premio Fair Play por la jugada que terminó llorando en el partido entre Peñarol y Juventud",
@@ -204,7 +204,7 @@
       "fecha": "26/11/2026 08:47",
       "fecha_iso": "2026-11-26T08:47:00-03:00",
       "fecha_raw": "26/11/2026 08:47 hs",
-      "antiguedad_horas": 33.0,
+      "antiguedad_horas": 33.5,
       "timestamp": 1795693620.0,
       "peso": 1.25
     }
