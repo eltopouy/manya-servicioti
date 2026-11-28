@@ -1,5 +1,5 @@
 {
-  "actualizado": "27/11/2026 21:45",
+  "actualizado": "27/11/2026 22:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -96,7 +96,7 @@
       "fecha": "27/11/2026 18:38",
       "fecha_iso": "2026-11-27T18:38:00-03:00",
       "fecha_raw": "27/11/2026 18:38 hs",
-      "antiguedad_horas": 3.1,
+      "antiguedad_horas": 3.6,
       "timestamp": 1795815480.0,
       "peso": 1.2
     },
@@ -108,9 +108,21 @@
       "fecha": "27/11/2026 16:10",
       "fecha_iso": "2026-11-27T16:10:00-03:00",
       "fecha_raw": "27/11/2026 16:10 hs",
-      "antiguedad_horas": 5.6,
+      "antiguedad_horas": 6.1,
       "timestamp": 1795806600.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "SE VIENEN LAS FINALES POR EL CAMPEONATO URUGUAYO: PEÑAROL ESPERA POR RACING O LIVERPOOL",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSDlkRmFIVmJRdDVDOEZ0cllwcXRKdUt3eDRmTjlRS1V5ZndVOVczREtfT1JyMnpuTGxjY2FranNlbzhCdTl5M1lrbDVLU0VvaTVEa0RpY25lSFE5Q0t6MnhkTXFTSmY4ampzR1BSVW9zZmVzTzh6Z2d0cU14V0hHR0dvanVZeDI4aml2UXJxN25YbUZYSmExdElYWmxmbkV0UlppMFM0a252OHBYeGtDd2JyeEhGZHBIS1FLRmxiQ0o5STl2QUNlNw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por La oral deportiva - el 27/11/2026 a las 15:27 hs.",
+      "fuente": "La oral deportiva -",
+      "fecha": "27/11/2026 15:27",
+      "fecha_iso": "2026-11-27T15:27:10-03:00",
+      "fecha_raw": "27/11/2026 15:27 hs",
+      "antiguedad_horas": 6.8,
+      "timestamp": 1795804030.0,
+      "peso": 1.05
     },
     {
       "titulo": "¿Por qué Peñarol ya espera en la final del Campeonato Uruguayo 2026?",
@@ -120,7 +132,7 @@
       "fecha": "27/11/2026 12:15",
       "fecha_iso": "2026-11-27T12:15:00-03:00",
       "fecha_raw": "27/11/2026 12:15 hs",
-      "antiguedad_horas": 9.5,
+      "antiguedad_horas": 10.0,
       "timestamp": 1795792500.0,
       "peso": 1.05
     },
@@ -132,7 +144,7 @@
       "fecha": "27/11/2026 11:16",
       "fecha_iso": "2026-11-27T11:16:00-03:00",
       "fecha_raw": "27/11/2026 11:16 hs",
-      "antiguedad_horas": 10.5,
+      "antiguedad_horas": 11.0,
       "timestamp": 1795788960.0,
       "peso": 1.2
     },
@@ -144,7 +156,7 @@
       "fecha": "27/11/2026 09:00",
       "fecha_iso": "2026-11-27T09:00:33-03:00",
       "fecha_raw": "27/11/2026 09:00 hs",
-      "antiguedad_horas": 12.7,
+      "antiguedad_horas": 13.2,
       "timestamp": 1795780833.0,
       "peso": 1.25
     },
@@ -156,7 +168,7 @@
       "fecha": "26/11/2026 19:55",
       "fecha_iso": "2026-11-26T19:55:00-03:00",
       "fecha_raw": "26/11/2026 19:55 hs",
-      "antiguedad_horas": 25.8,
+      "antiguedad_horas": 26.3,
       "timestamp": 1795733700.0,
       "peso": 1.2
     },
@@ -168,21 +180,9 @@
       "fecha": "26/11/2026 18:37",
       "fecha_iso": "2026-11-26T18:37:04-03:00",
       "fecha_raw": "26/11/2026 18:37 hs",
-      "antiguedad_horas": 27.1,
+      "antiguedad_horas": 27.6,
       "timestamp": 1795729024.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Nahual Torres and Peñarol win third straight Uruguayan Tercera División title",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyZHhkeHBoM3NCa0t4bDhFTHFWenhEdWVLWXc3bXpjalR5MzV6bnYtUUdIUG9IWTlMdzB2aTNKUHdpdldYSHhjZ2RxSDZIRUU?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por 懂球帝 el 26/11/2026 a las 18:18 hs.",
-      "fuente": "懂球帝",
-      "fecha": "26/11/2026 18:18",
-      "fecha_iso": "2026-11-26T18:18:00-03:00",
-      "fecha_raw": "26/11/2026 18:18 hs",
-      "antiguedad_horas": 27.5,
-      "timestamp": 1795727880.0,
-      "peso": 1.05
     },
     {
       "titulo": "Un entrenador uruguayo y otro extranjero: las opciones de Juan Pedro Damiani si gana las elecciones en Peñarol",
@@ -192,7 +192,7 @@
       "fecha": "26/11/2026 17:04",
       "fecha_iso": "2026-11-26T17:04:56-03:00",
       "fecha_raw": "26/11/2026 17:04 hs",
-      "antiguedad_horas": 28.7,
+      "antiguedad_horas": 29.2,
       "timestamp": 1795723496.0,
       "peso": 1.25
     },
@@ -204,7 +204,7 @@
       "fecha": "26/11/2026 16:23",
       "fecha_iso": "2026-11-26T16:23:00-03:00",
       "fecha_raw": "26/11/2026 16:23 hs",
-      "antiguedad_horas": 29.4,
+      "antiguedad_horas": 29.9,
       "timestamp": 1795720980.0,
       "peso": 1.2
     }
