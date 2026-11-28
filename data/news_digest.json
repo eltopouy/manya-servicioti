@@ -1,5 +1,5 @@
 {
-  "actualizado": "28/11/2026 11:15",
+  "actualizado": "28/11/2026 11:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -85,6 +85,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Liverpool ganó por penales la semifinal ante Racing y jugará la final del Uruguayo ante Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR1NlaHhDd3c4R1Z6SGdkMFg1RnRUbm1sWFlSN25uLWFUVUNaaUpjbmpKRXZzMTI3dFFsNTUxM0tTY3VvSklEOHp3Nmx1NXJpM01XYXBURUg0VDgtSnhGY284bFNWbENsVEJzMTNyRVdVVlY0bG1uNW1XMm5nVEJOQ3pDMzRuQXlVQ0R0YzRSeXRkQTNYRUFSUHlUVFFHT2VoaTdhN2I2eE5yUndWYmVld3Q2OUNZcVV0RllF0gHAAUFVX3lxTE5uWHozckNnQm5pVVh3UU1ZSmIybEFDd1lwYmU2WGx3SU1oMTRmWFRoM3F0X0dCWlJBSDZPdjFFdGhDYXRtRFc4Q2RmM184WUYzeWFSdnV1LVo4STQyU29SUkMxd05hNGJUeGFoX2FQcV9IU0R1Rmhuck0wV09MSTlxYnBtS1VxU09lUmJiQ3RQZGdOT2VTTm5JbXNrTUJkVTJUVzVjZ0R6Wkw0bGpydFgzVlVXUjlBTDQyUnFNYkNoLQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 28/11/2026 a las 11:03 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "28/11/2026 11:03",
+      "fecha_iso": "2026-11-28T11:03:00-03:00",
+      "fecha_raw": "28/11/2026 11:03 hs",
+      "antiguedad_horas": 0.7,
+      "timestamp": 1795874580.0,
+      "peso": 1.1
+    },
+    {
       "titulo": "Peñarol: rival en la final y fecha confirmada del Campeonato Uruguayo 2026",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lWkRYYzNtUzBIcmFXajhUejlTb0pCdUpmR2JkaFF2QUdSazdrb3NjbUwxM2JNTjkyMmVHeEdRZUg1X1lpeVEySHhEVnI5MDRITFgzcnpPN1NoQjdud2RFLThfTHdqTldsRGRGRVFhaFQzck15b09YTzB4VQ?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por 365Scores el 28/11/2026 a las 04:50 hs.",
@@ -92,7 +104,7 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 6.4,
+      "antiguedad_horas": 6.9,
       "timestamp": 1795852236.0,
       "peso": 1.05
     },
@@ -104,7 +116,7 @@
       "fecha": "28/11/2026 03:06",
       "fecha_iso": "2026-11-28T03:06:12-03:00",
       "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 8.2,
+      "antiguedad_horas": 8.7,
       "timestamp": 1795845972.0,
       "peso": 1.25
     },
@@ -116,7 +128,7 @@
       "fecha": "28/11/2026 00:06",
       "fecha_iso": "2026-11-28T00:06:00-03:00",
       "fecha_raw": "28/11/2026 00:06 hs",
-      "antiguedad_horas": 11.2,
+      "antiguedad_horas": 11.7,
       "timestamp": 1795835160.0,
       "peso": 1.2
     },
@@ -128,7 +140,7 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 11.2,
+      "antiguedad_horas": 11.7,
       "timestamp": 1795834860.0,
       "peso": 1.2
     },
@@ -140,21 +152,9 @@
       "fecha": "27/11/2026 23:25",
       "fecha_iso": "2026-11-27T23:25:00-03:00",
       "fecha_raw": "27/11/2026 23:25 hs",
-      "antiguedad_horas": 11.8,
+      "antiguedad_horas": 12.3,
       "timestamp": 1795832700.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Liverpool 2 (4)-(2) 2 Racing: el negriazul se impuso por penales y jugará la final ante Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPY3NZcU1YdmxiY01xcnNLYkUwVW5XeEs5RGlWazdVaUZKd1J6V29SX1JLWWViQ3ZmRUNSbXU5dmRrYjEzRDFPTXp3dDczNlpHX1B0UC1IV295T1RBWjZDR2ZvTEY5QWhtMWxDUkhoTDF5TVBxd25KeHVBOWxZQi1NRVp3WG1NVVpzUHR0UnV2YzJRRm5aUjk0cWwzMS01QVlHWURnSFlIX0Z1VU1raHVrbjJ2TUsxeGtCSGRBZmtqYW9qNFkwZVRzQ1g0Zi1sLWlDR0V2N1JnMFlFRzVLenc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 27/11/2026 a las 23:07 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "27/11/2026 23:07",
-      "fecha_iso": "2026-11-27T23:07:27-03:00",
-      "fecha_raw": "27/11/2026 23:07 hs",
-      "antiguedad_horas": 12.1,
-      "timestamp": 1795831647.0,
-      "peso": 1.25
     },
     {
       "titulo": "Cacique Medina: “La unión” de Peñarol y Nacional con Estudiantes y charlas con Muslera",
@@ -164,21 +164,9 @@
       "fecha": "27/11/2026 18:38",
       "fecha_iso": "2026-11-27T18:38:00-03:00",
       "fecha_raw": "27/11/2026 18:38 hs",
-      "antiguedad_horas": 16.6,
+      "antiguedad_horas": 17.1,
       "timestamp": 1795815480.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Elecciones en Peñarol: Freddy García anunció que Federico Gedanke será su candidato a vicepresidente por la lista 1414",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcmRjcm80MXYxMkJVZm1qZVdudnNVS1QzVkdNWmstX0VkQXVUSmYzZHhkVGJ2ekplNTloUnAzaTZxQVR2eFhpY2h4dGlMQ1dHM0JsTEpleXRpM1lpNUMxYzlScW5ESG9qY0wwTWt6TUFFWEdROWQwTnBlckhmU21EWUZsUEc2cDRnRHRHRHdQR08wWFlIQ2trNzBuQWRWazlWWmNmN2Q0d2Vsa2FmV0VlSmpjOE52Z0JPeGJRUWgxVm9TT2R5YjNad0lKMVRPY2p0c2ZCeWhyMG9MbTY2WVhSNjZUcVMxdjRGWUQtWNIB8gFBVV95cUxNd19oU1A5bldvVVZHSGl5N0N5WnFGbFBBWGlET21Xak9TZF9Weno4eHNYdUh6X2VPR1NHOHJySUd6U19EX2lBaFZWQlJDZlFLTXNSMm1SYXpMM3lXSXdDWU9aek9NMTg3cFdlLXNndVBQLVNua1hDQXg3X2loTm1YZVBENjBxRy0zTk5JQk1ELTZfeGYwMVkxNWs2aGctbDNRdWFRZk9yX2lhdTF0NC0zalQwenA5bHAxTGxJQlM0aEJYZ2lVLVlkaE9pWExlMFpyMVJMVHptUXNvaTQ3T2pITDB5cndZRHA1VXJjR2thc09YUQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 27/11/2026 a las 18:09 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "27/11/2026 18:09",
-      "fecha_iso": "2026-11-27T18:09:00-03:00",
-      "fecha_raw": "27/11/2026 18:09 hs",
-      "antiguedad_horas": 17.1,
-      "timestamp": 1795813740.0,
-      "peso": 1.25
     },
     {
       "titulo": "Con una buena noticia, Peñarol retoma los entrenamientos este sábado, tras el libre del viernes, pensando en las finales de la Liga AUF Uruguaya",
@@ -188,7 +176,7 @@
       "fecha": "27/11/2026 16:10",
       "fecha_iso": "2026-11-27T16:10:00-03:00",
       "fecha_raw": "27/11/2026 16:10 hs",
-      "antiguedad_horas": 19.1,
+      "antiguedad_horas": 19.6,
       "timestamp": 1795806600.0,
       "peso": 1.25
     },
@@ -200,9 +188,21 @@
       "fecha": "27/11/2026 15:39",
       "fecha_iso": "2026-11-27T15:39:40-03:00",
       "fecha_raw": "27/11/2026 15:39 hs",
-      "antiguedad_horas": 19.6,
+      "antiguedad_horas": 20.1,
       "timestamp": 1795804780.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "SE VIENEN LAS FINALES POR EL CAMPEONATO URUGUAYO: PEÑAROL ESPERA POR RACING O LIVERPOOL",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSDlkRmFIVmJRdDVDOEZ0cllwcXRKdUt3eDRmTjlRS1V5ZndVOVczREtfT1JyMnpuTGxjY2FranNlbzhCdTl5M1lrbDVLU0VvaTVEa0RpY25lSFE5Q0t6MnhkTXFTSmY4ampzR1BSVW9zZmVzTzh6Z2d0cU14V0hHR0dvanVZeDI4aml2UXJxN25YbUZYSmExdElYWmxmbkV0UlppMFM0a252OHBYeGtDd2JyeEhGZHBIS1FLRmxiQ0o5STl2QUNlNw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por La oral deportiva - el 27/11/2026 a las 15:27 hs.",
+      "fuente": "La oral deportiva -",
+      "fecha": "27/11/2026 15:27",
+      "fecha_iso": "2026-11-27T15:27:10-03:00",
+      "fecha_raw": "27/11/2026 15:27 hs",
+      "antiguedad_horas": 20.3,
+      "timestamp": 1795804030.0,
+      "peso": 1.05
     }
   ]
 }
