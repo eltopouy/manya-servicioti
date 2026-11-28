@@ -1,5 +1,5 @@
 {
-  "actualizado": "27/11/2026 22:15",
+  "actualizado": "27/11/2026 22:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -89,6 +89,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Elecciones en Peñarol: el \"Chino\" Edgardo Lasalvia confirmó que acompañará la candidatura de Marcelo Solomita",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdjlCVnZfSHdrSUttMU1wY0hvSlFBWTAybDlTLXJfU0t0Uk9KT21xT1BnTUdJR2VkUVNkVFViWk45amNMS1BoSkZTVEdXdVBndGxnOXhfdHZpUVVraU9FcHJrV0Rma0thYW9mT0ZrZVlDN2tETXJLUE1oN2xMTHVKNGtlN29takJjb0Fydzd4XzliMkVkOGRnejhUT1hFdk5pVndZeXVoNkkyNnNnNzlJWEkwUEhXdWR4S0J0M0RiSElkTC1jNzMzV0k2RlFVc3cxZGZaVk1RR2hZYWd0c1BaaQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 27/11/2026 a las 20:47 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "27/11/2026 20:47",
+      "fecha_iso": "2026-11-27T20:47:20-03:00",
+      "fecha_raw": "27/11/2026 20:47 hs",
+      "antiguedad_horas": 2.0,
+      "timestamp": 1795823240.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Cacique Medina: “La unión” de Peñarol y Nacional con Estudiantes y charlas con Muslera",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblcxN3lqTVNoWGRZMERzeTlpcXJPcXYweGZlc2pyLVoxWG5FZ3lMaWlDdXRWUVV3R25DRkVaSThreC1DVlNkbmhMZ0NuQ0I0VkozUlkxVFdjSTg2ZGZfWDI3UnBxSThwY0YtT3U0TWJpcjNDSUMxUHRMbDBhRnBxcXpkbng3bnNYdDR0a2lnZ1FULXd1QXoyUWttdjZWcThEajRXX1p6VnBfYlZhaEp4MlF1dl9HNlpEMVdsdXkwQWdhVWNrRS1qcVZVdk7SAfABQVVfeXFMUEZUQXJaOVJHMnpySzVoTGp2RU5XWEZaTlNnQkJ4X3Y1d0lmTkRMZDVZNWNqYUV2cEJDVlFaLWwzdGcxRUttRkJqQnNJR3RHTmNJemVIdmtqbHNjV21GU3hiMHFodUw3LVNwXy1PbkxodkRMSXZYaUdDaDRwR0tsaG8wMndwckxJS0dzYWdSbHRCTGFqeE1UYy1wLXdQLUtNUmVBMzNqMm9qb1hfSFhQV21tWWtsU0ItMW85MGJxM0dFRDJnRnpmMEZDblk0TEs2TnZpZkhHdnh6MUdtNEFqbTRQV3Fud2NsR1RhdDI1dEJU?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 27/11/2026 a las 18:38 hs.",
@@ -96,7 +108,7 @@
       "fecha": "27/11/2026 18:38",
       "fecha_iso": "2026-11-27T18:38:00-03:00",
       "fecha_raw": "27/11/2026 18:38 hs",
-      "antiguedad_horas": 3.6,
+      "antiguedad_horas": 4.1,
       "timestamp": 1795815480.0,
       "peso": 1.2
     },
@@ -108,7 +120,7 @@
       "fecha": "27/11/2026 16:10",
       "fecha_iso": "2026-11-27T16:10:00-03:00",
       "fecha_raw": "27/11/2026 16:10 hs",
-      "antiguedad_horas": 6.1,
+      "antiguedad_horas": 6.6,
       "timestamp": 1795806600.0,
       "peso": 1.25
     },
@@ -120,7 +132,7 @@
       "fecha": "27/11/2026 15:27",
       "fecha_iso": "2026-11-27T15:27:10-03:00",
       "fecha_raw": "27/11/2026 15:27 hs",
-      "antiguedad_horas": 6.8,
+      "antiguedad_horas": 7.3,
       "timestamp": 1795804030.0,
       "peso": 1.05
     },
@@ -132,7 +144,7 @@
       "fecha": "27/11/2026 12:15",
       "fecha_iso": "2026-11-27T12:15:00-03:00",
       "fecha_raw": "27/11/2026 12:15 hs",
-      "antiguedad_horas": 10.0,
+      "antiguedad_horas": 10.5,
       "timestamp": 1795792500.0,
       "peso": 1.05
     },
@@ -144,7 +156,7 @@
       "fecha": "27/11/2026 11:16",
       "fecha_iso": "2026-11-27T11:16:00-03:00",
       "fecha_raw": "27/11/2026 11:16 hs",
-      "antiguedad_horas": 11.0,
+      "antiguedad_horas": 11.5,
       "timestamp": 1795788960.0,
       "peso": 1.2
     },
@@ -156,7 +168,7 @@
       "fecha": "27/11/2026 09:00",
       "fecha_iso": "2026-11-27T09:00:33-03:00",
       "fecha_raw": "27/11/2026 09:00 hs",
-      "antiguedad_horas": 13.2,
+      "antiguedad_horas": 13.7,
       "timestamp": 1795780833.0,
       "peso": 1.25
     },
@@ -168,7 +180,7 @@
       "fecha": "26/11/2026 19:55",
       "fecha_iso": "2026-11-26T19:55:00-03:00",
       "fecha_raw": "26/11/2026 19:55 hs",
-      "antiguedad_horas": 26.3,
+      "antiguedad_horas": 26.8,
       "timestamp": 1795733700.0,
       "peso": 1.2
     },
@@ -180,33 +192,21 @@
       "fecha": "26/11/2026 18:37",
       "fecha_iso": "2026-11-26T18:37:04-03:00",
       "fecha_raw": "26/11/2026 18:37 hs",
-      "antiguedad_horas": 27.6,
+      "antiguedad_horas": 28.1,
       "timestamp": 1795729024.0,
       "peso": 1.25
     },
     {
-      "titulo": "Un entrenador uruguayo y otro extranjero: las opciones de Juan Pedro Damiani si gana las elecciones en Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSzVmZTZrODhmME9sRzRpTjBZWW9tN04xcXN0TUxVQXRxbGVFRnNhSF9YQ3RleUFxZDNoVE05OXN0cV9za3Azb293N1FZTmozclZsMVdpOEFWS21Ob05IZUJRT2dhOFVqRU8wN282aXV2cGlHNUk2V3hJZ1kyVmV3a0EtWWY2RVVPLXRlNjBwcmN3U3pKZUZnM1ppXzhxZlFpZW9pa0xHOWNHYjZfbV9iRFFXb1Y4UEtpa1dRVG95R05jMDNra0QwQ1NoWjBkTHdGenByTjk2NUVBbXdZR2RrUlBoWlY?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 26/11/2026 a las 17:04 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "26/11/2026 17:04",
-      "fecha_iso": "2026-11-26T17:04:56-03:00",
-      "fecha_raw": "26/11/2026 17:04 hs",
-      "antiguedad_horas": 29.2,
-      "timestamp": 1795723496.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "“Estoy esperando que venga”: el jugador que Aguirre quiere en Peñarol y qué hará en 2027",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObHhlRVZXQTNtaXFBQ2VQZHAxSFh5Uk03NUNpMjNYQXVYbFVBcXVJX3A4R2sxeEs0S1c3WjlUVGpRWU43QnQ0TExJMFVqWFdMdHJsTkFSWjJRM0FDVnc1ekxKQzZuWHlUOHFJTDlXek1LNGM0TklUbTdZYnpaZ2oxLXBTWnFLU05CT1h4ZWlRcXhEOVM0elBoa0VIOTlqQXNYS3pwYUQ3enRhSUNlMjhtTmExUEhqSnlfbEdGOTlNUC12NmZTaUJMS1RBbVd3UGRr0gH0AUFVX3lxTE5Fa1pNMmpNRkVUTlc1QjY0ei1hZ25nY1Y2bHJwa05Kc2FrT0ZyMGxCbDg2WW1tOFBMSnVYNm94cmNTbGpYYVFhcXVIMGRQTUVyTW5udnJSbW9zUHNDUFRZbXIwcWQ2Z1pXQ21HVlRnTGlEaXpyZW5oSmZraG1mSFAxX1ZXNEk3QlptT1VIWE1oRGlzNXBaalJ6aVhqMVBwcmdrVFRSdVdWSWtrakRLa3BYTURTMkxUR2xQa2U1blZZaW9MLXVjZk9DSzN5aWRKVjlaSjcyS2ExREJCdjA0Wkl1NXEycTVncjhQRDY2TWkwdkwydkY?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 26/11/2026 a las 16:23 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "26/11/2026 16:23",
-      "fecha_iso": "2026-11-26T16:23:00-03:00",
-      "fecha_raw": "26/11/2026 16:23 hs",
-      "antiguedad_horas": 29.9,
-      "timestamp": 1795720980.0,
-      "peso": 1.2
+      "titulo": "Nahual Torres and Peñarol win third straight Uruguayan Tercera División title",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyZHhkeHBoM3NCa0t4bDhFTHFWenhEdWVLWXc3bXpjalR5MzV6bnYtUUdIUG9IWTlMdzB2aTNKUHdpdldYSHhjZ2RxSDZIRUU?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por 懂球帝 el 26/11/2026 a las 18:18 hs.",
+      "fuente": "懂球帝",
+      "fecha": "26/11/2026 18:18",
+      "fecha_iso": "2026-11-26T18:18:00-03:00",
+      "fecha_raw": "26/11/2026 18:18 hs",
+      "antiguedad_horas": 28.5,
+      "timestamp": 1795727880.0,
+      "peso": 1.05
     }
   ]
 }
