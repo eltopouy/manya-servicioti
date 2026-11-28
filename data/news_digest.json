@@ -1,5 +1,5 @@
 {
-  "actualizado": "28/11/2026 06:15",
+  "actualizado": "28/11/2026 06:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 1.4,
+      "antiguedad_horas": 1.9,
       "timestamp": 1795852236.0,
       "peso": 1.05
     },
@@ -104,7 +104,7 @@
       "fecha": "28/11/2026 00:06",
       "fecha_iso": "2026-11-28T00:06:00-03:00",
       "fecha_raw": "28/11/2026 00:06 hs",
-      "antiguedad_horas": 6.2,
+      "antiguedad_horas": 6.7,
       "timestamp": 1795835160.0,
       "peso": 1.2
     },
@@ -116,8 +116,20 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 6.2,
+      "antiguedad_horas": 6.7,
       "timestamp": 1795834860.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Liga AUF Uruguaya: Liverpool venció en los penales a Racing y es finalista ante Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNb1ZqQmpMNkdwTkF2RVVCM2IzYUZMdHNzNGl0SUxBdHAzbkdIVUQ0VmtTVGN6MHZjRFptZGJOWnpRWlhfd0RNczNrQXJPaWVNZmpXNlVsNi11eGUtOFR6dmdVeWRTM05WNU9nZkhaV2YxM1FpVG5SNVlyVHN2UjBtdzJkMFlaZVUwckpaM1NXdEV1SnVoQW1DVmdHc3lQdmdQblFfZUpfajZrMW1PRkp5V29OcFpUY05Fczd0Q0JEbTZ2YXJJMW4tZ19qOU1Ndzg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 27/11/2026 a las 23:25 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "27/11/2026 23:25",
+      "fecha_iso": "2026-11-27T23:25:00-03:00",
+      "fecha_raw": "27/11/2026 23:25 hs",
+      "antiguedad_horas": 7.3,
+      "timestamp": 1795832700.0,
       "peso": 1.2
     },
     {
@@ -128,7 +140,7 @@
       "fecha": "27/11/2026 23:07",
       "fecha_iso": "2026-11-27T23:07:27-03:00",
       "fecha_raw": "27/11/2026 23:07 hs",
-      "antiguedad_horas": 7.1,
+      "antiguedad_horas": 7.6,
       "timestamp": 1795831647.0,
       "peso": 1.25
     },
@@ -140,7 +152,7 @@
       "fecha": "27/11/2026 18:38",
       "fecha_iso": "2026-11-27T18:38:00-03:00",
       "fecha_raw": "27/11/2026 18:38 hs",
-      "antiguedad_horas": 11.6,
+      "antiguedad_horas": 12.1,
       "timestamp": 1795815480.0,
       "peso": 1.2
     },
@@ -152,7 +164,7 @@
       "fecha": "27/11/2026 16:10",
       "fecha_iso": "2026-11-27T16:10:00-03:00",
       "fecha_raw": "27/11/2026 16:10 hs",
-      "antiguedad_horas": 14.1,
+      "antiguedad_horas": 14.6,
       "timestamp": 1795806600.0,
       "peso": 1.25
     },
@@ -164,7 +176,7 @@
       "fecha": "27/11/2026 15:39",
       "fecha_iso": "2026-11-27T15:39:40-03:00",
       "fecha_raw": "27/11/2026 15:39 hs",
-      "antiguedad_horas": 14.6,
+      "antiguedad_horas": 15.1,
       "timestamp": 1795804780.0,
       "peso": 1.25
     },
@@ -176,7 +188,7 @@
       "fecha": "27/11/2026 15:27",
       "fecha_iso": "2026-11-27T15:27:10-03:00",
       "fecha_raw": "27/11/2026 15:27 hs",
-      "antiguedad_horas": 14.8,
+      "antiguedad_horas": 15.3,
       "timestamp": 1795804030.0,
       "peso": 1.05
     },
@@ -188,21 +200,9 @@
       "fecha": "27/11/2026 12:15",
       "fecha_iso": "2026-11-27T12:15:00-03:00",
       "fecha_raw": "27/11/2026 12:15 hs",
-      "antiguedad_horas": 18.0,
+      "antiguedad_horas": 18.5,
       "timestamp": 1795792500.0,
       "peso": 1.05
-    },
-    {
-      "titulo": "Elecciones en Peñarol: Freddy García anunció a Federico Gedanke como su vicepresidente",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZTlTNFlvQ2EwRVBDMkM1R2ZjSmVBV1hPWEEtb0s4cFRlYi12ZW1QcTgxZzVHTDdIT3FSLVk1ZHpiaU84ZE9wMXFBOVBDWjgtVG5GYmdCbm1EZXUzOW04djJMNlpRMHl6Q0pONm5oaVZIRFdHRHNKeFpsMU5BNFNSY1lGaXRicEtIYmF1N2hwXzlpNm9neThtOC1nOWo0Tl81azhRYy1pT0tZak94cmZyQzdJWllGbXhPY2dvMkozb2xuR21mSlo3Q1lEU2I4UQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 27/11/2026 a las 11:16 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "27/11/2026 11:16",
-      "fecha_iso": "2026-11-27T11:16:00-03:00",
-      "fecha_raw": "27/11/2026 11:16 hs",
-      "antiguedad_horas": 19.0,
-      "timestamp": 1795788960.0,
-      "peso": 1.2
     }
   ]
 }
