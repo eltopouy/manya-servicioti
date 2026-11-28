@@ -1,5 +1,5 @@
 {
-  "actualizado": "28/11/2026 13:45",
+  "actualizado": "28/11/2026 14:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,9 +92,21 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 2.7,
+      "antiguedad_horas": 3.2,
       "timestamp": 1795874580.0,
       "peso": 1.1
+    },
+    {
+      "titulo": "SE VIENEN LAS FINALES POR EL CAMPEONATO URUGUAYO: PEÑAROL JUGARÁ ANTE LIVERPOOL",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQlJYRk5Xdnp1YnBuMGc0V0JxNmV1VFg0cVNJTWJFUklEd25UZm91QjBQSEhxNXFIdjhfRVZJV1ZycV8zeEdnd1lpU0Ztb0VuT1lhYl9TU3ZsY2xGN1c5MHhwTXBlQnQwek1VcFFDdHF2aDIyWHVCRkR3dV82dkVTeXM2cnV0ZHd4YjBRRkxvVHJHY3hCWlZGaHRnQjVlOVY4VlVoNDF2eW9TMVNYbGQtS0piUWFZcE9TcVhJTGllR1hvRGxxNkxPSA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por La oral deportiva - el 28/11/2026 a las 07:47 hs.",
+      "fuente": "La oral deportiva -",
+      "fecha": "28/11/2026 07:47",
+      "fecha_iso": "2026-11-28T07:47:13-03:00",
+      "fecha_raw": "28/11/2026 07:47 hs",
+      "antiguedad_horas": 6.5,
+      "timestamp": 1795862833.0,
+      "peso": 1.05
     },
     {
       "titulo": "Peñarol: rival en la final y fecha confirmada del Campeonato Uruguayo 2026",
@@ -104,21 +116,9 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 8.9,
+      "antiguedad_horas": 9.4,
       "timestamp": 1795852236.0,
       "peso": 1.05
-    },
-    {
-      "titulo": "Alejandro Ruibal: de la dura crítica a Evaristo a las tres fuertes medidas internas a implementar en Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaTZZSzM0WXE4LWhsVXN4RnRlZTdyZkJSRXdoLWFVOVBYUEdlRjAxZm1WUE5aTlYwTGNFanduYVhZajctaHlvLXhvMExnVUZYc21qMHdCdmg2d1VOekZZRV8xMjY0N1ZuWjZzLXc4cGJjajBITmczaEdGY0hyYUpIc1pCdFBzUFdsaVZ5bkhHQmZYQkUtN01tUXNTbjVfUVdaSXJ4Nnh3UFFEUjhtUlVDSHVvSkJhaldUZF9aUlBZczVUZi1ObmZRamxQMlRmSzFkNXI1WjdxSXRxX0FvY1NxSzd3?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 28/11/2026 a las 03:06 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "28/11/2026 03:06",
-      "fecha_iso": "2026-11-28T03:06:12-03:00",
-      "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 10.7,
-      "timestamp": 1795845972.0,
-      "peso": 1.25
     },
     {
       "titulo": "Jorge Fossati analizó el triunfo y proyectó las finales con Peñarol: “Estamos fuertes”",
@@ -128,7 +128,7 @@
       "fecha": "28/11/2026 00:06",
       "fecha_iso": "2026-11-28T00:06:00-03:00",
       "fecha_raw": "28/11/2026 00:06 hs",
-      "antiguedad_horas": 13.7,
+      "antiguedad_horas": 14.2,
       "timestamp": 1795835160.0,
       "peso": 1.2
     },
@@ -140,7 +140,7 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 13.7,
+      "antiguedad_horas": 14.2,
       "timestamp": 1795834860.0,
       "peso": 1.2
     },
@@ -152,7 +152,7 @@
       "fecha": "27/11/2026 23:25",
       "fecha_iso": "2026-11-27T23:25:00-03:00",
       "fecha_raw": "27/11/2026 23:25 hs",
-      "antiguedad_horas": 14.3,
+      "antiguedad_horas": 14.8,
       "timestamp": 1795832700.0,
       "peso": 1.2
     },
@@ -164,7 +164,7 @@
       "fecha": "27/11/2026 18:38",
       "fecha_iso": "2026-11-27T18:38:00-03:00",
       "fecha_raw": "27/11/2026 18:38 hs",
-      "antiguedad_horas": 19.1,
+      "antiguedad_horas": 19.6,
       "timestamp": 1795815480.0,
       "peso": 1.2
     },
@@ -176,7 +176,7 @@
       "fecha": "27/11/2026 16:10",
       "fecha_iso": "2026-11-27T16:10:00-03:00",
       "fecha_raw": "27/11/2026 16:10 hs",
-      "antiguedad_horas": 21.6,
+      "antiguedad_horas": 22.1,
       "timestamp": 1795806600.0,
       "peso": 1.25
     },
@@ -188,20 +188,20 @@
       "fecha": "27/11/2026 15:39",
       "fecha_iso": "2026-11-27T15:39:40-03:00",
       "fecha_raw": "27/11/2026 15:39 hs",
-      "antiguedad_horas": 22.1,
+      "antiguedad_horas": 22.6,
       "timestamp": 1795804780.0,
       "peso": 1.25
     },
     {
-      "titulo": "SE VIENEN LAS FINALES POR EL CAMPEONATO URUGUAYO: PEÑAROL ESPERA POR RACING O LIVERPOOL",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSDlkRmFIVmJRdDVDOEZ0cllwcXRKdUt3eDRmTjlRS1V5ZndVOVczREtfT1JyMnpuTGxjY2FranNlbzhCdTl5M1lrbDVLU0VvaTVEa0RpY25lSFE5Q0t6MnhkTXFTSmY4ampzR1BSVW9zZmVzTzh6Z2d0cU14V0hHR0dvanVZeDI4aml2UXJxN25YbUZYSmExdElYWmxmbkV0UlppMFM0a252OHBYeGtDd2JyeEhGZHBIS1FLRmxiQ0o5STl2QUNlNw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por La oral deportiva - el 27/11/2026 a las 15:27 hs.",
-      "fuente": "La oral deportiva -",
-      "fecha": "27/11/2026 15:27",
-      "fecha_iso": "2026-11-27T15:27:10-03:00",
-      "fecha_raw": "27/11/2026 15:27 hs",
-      "antiguedad_horas": 22.3,
-      "timestamp": 1795804030.0,
+      "titulo": "¿Por qué Peñarol ya espera en la final del Campeonato Uruguayo 2026?",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtYm03ekY4U2VZeFJiTTJKWmdIR1pwM0NOMlN2SUdfQWNBMmJjdjJXVFJTdkdrU2h5WXlzOHJrYVAxNi1mSmY0TWYzQWxib3l1ZUdQVmFWSFJIWWZhSWNnLWpJc2E3c2RzX3NDTERSNGZPcDlzY3c4MlZlVEo?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por 365Scores el 27/11/2026 a las 12:15 hs.",
+      "fuente": "365Scores",
+      "fecha": "27/11/2026 12:15",
+      "fecha_iso": "2026-11-27T12:15:00-03:00",
+      "fecha_raw": "27/11/2026 12:15 hs",
+      "antiguedad_horas": 26.0,
+      "timestamp": 1795792500.0,
       "peso": 1.05
     }
   ]
