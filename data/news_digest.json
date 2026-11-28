@@ -1,72 +1,72 @@
 {
-  "actualizado": "27/11/2026 23:45",
+  "actualizado": "28/11/2026 00:05",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
   "partido_id": "401936535",
-  "partido_nombre": "TBD Home vs Peñarol",
+  "partido_nombre": "Liverpool vs Peñarol",
   "blogger_post_url": "https://www.servicioti.com.uy/2026/11/penarol-en-vivo-la-previa-paciencia-de.html",
-  "titular_dia": "Peñarol vela las armas en Los Aromos a la espera del desenlace entre Racing y Liverpool",
-  "bajada_seo": "El Carbonero aseguró la Tabla Anual con 66 puntos y aguarda por la semifinal del Campeonato Uruguayo programada para el 3 de diciembre.",
-  "epigrafe_estilo": "Manya ServicioTI • Crónica de pizarrón, trastienda política y el pulso aurinegro rumbo a la definición del Uruguayo.",
+  "titular_dia": "La Previa Aurinegra: Liverpool vs Peñarol en Estadio de Primera División • Camino al Título 2026",
+  "bajada_seo": "Peñarol prepara el duelo Liverpool vs Peñarol (Jueves 03/12/2026 20:00 hs) en Estadio de Primera División por Campeonato Uruguayo • Championship Playoff Semifinal. Tabla Anual: 66 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
+  "epigrafe_estilo": "Previa Táctica Oficial • Liverpool vs Peñarol • Tabla Anual: 66 pts",
   "claves_60_segundos": [
     {
-      "icono": "trophy",
-      "titulo": "Ventaja ganada en la Anual",
-      "detalle": "Con 66 unidades y +24 de diferencia de gol, Peñarol se ganó el derecho de esperar instalado en la definición con doble chance reglamentaria."
+      "icono": "📅",
+      "titulo": "Fecha y Escenario",
+      "detalle": "Jueves 03/12/2026 20:00 hs en Estadio de Primera División."
     },
     {
-      "icono": "crosshair",
-      "titulo": "Rival en la mira para el 3 de diciembre",
-      "detalle": "Racing y Liverpool pugnan mano a mano este viernes para dirimir quién será el adversario aurinegro el próximo jueves a las 20:00."
+      "icono": "🏆",
+      "titulo": "Cima Anual (66 pts)",
+      "detalle": "Peñarol sostiene el primer lugar de la Tabla Anual (+24 DG)."
     },
     {
-      "icono": "clipboard",
-      "titulo": "Pizarrón blindado en Los Aromos",
-      "detalle": "Diego Aguirre aprovecha la semana larga de trabajo para ajustar coberturas, transiciones rápidas y pelota quieta defensiva sin desgaste de 90 minutos encima."
+      "icono": "♟️",
+      "titulo": "Preparación en Los Aromos",
+      "detalle": "Diego Aguirre calibra el 4-2-3-1 y pelota quieta con todo el plantel 2026."
     },
     {
-      "icono": "ballot",
-      "titulo": "Termómetro electoral al rojo vivo",
-      "detalle": "Mientras el plantel trabaja en silencio, el tablero político suma nombres como Gedanke en la 1414 y negociaciones de cara a los comicios del club."
+      "icono": "📺",
+      "titulo": "Televisación Oficial",
+      "detalle": "En vivo para todo el país por VTV Plus / Disney+ Premium."
     }
   ],
   "prismas_analisis": {
     "epica_tribuna": {
-      "eje": "El pueblo carbonero en vigilia",
-      "subtitulo": "La tranquilidad de haber hecho los deberes a lo largo del año",
-      "texto": "El hincha sabe que esta pausa no es relax, sino concentración pura. Mirar la definición ajena desde la cima de la Tabla Anual otorga una autoridad moral y deportiva ganada en cada cancha del país. Las banderas ya están preparadas para copar la tribuna cuando ruede la guinda el próximo 3 de diciembre."
+      "eje": "El Clima de Cancha",
+      "subtitulo": "Estadio de Primera División",
+      "texto": "Expectativa total en la parcialidad carbonera de cara a Liverpool vs Peñarol (Jueves 03/12/2026 20:00 hs)."
     },
     "pizarron_tactico": {
-      "eje": "Gestión de cargas y variantes tácticas",
-      "subtitulo": "Preparando el esquema para dos propuestas diametralmente opuestas",
-      "texto": "Aguirre y su cuerpo técnico analizan minuciosamente los dos libretos: la verticalidad directa y rocosa de Racing frente a la tenencia elaborada y extremos punzantes de Liverpool. El foco en Los Aromos está puesto en sincronizar las presiones intermedias, asegurar la salida limpia desde el fondo y mantener la contundencia en los últimos 25 metros."
+      "eje": "El Pizarrón de Aguirre",
+      "subtitulo": "Esquema 4-2-3-1",
+      "texto": "Presión alta, intensidad en el doble cinco y desequilibrio por las bandas con Leo Fernández, Leonel Jaime y Matías Arezo."
     },
     "trastienda_vestuario": {
-      "eje": "Blindaje absoluto puertas adentro",
-      "subtitulo": "Aislamiento de la efervescencia electoral para no desviar el objetivo",
-      "texto": "Con listas presentándose, fórmulas confirmadas y nombres de posibles refuerzos y técnicos para 2027 flotando en la prensa, el plantel cerró filas. El mensaje del caudillaje en el vestuario es unánime: la única política que importa en este momento es levantar la copa del Campeonato Uruguayo."
+      "eje": "Trastienda en Los Aromos",
+      "subtitulo": "Plantel 2026",
+      "texto": "Base titular aceitada con Washington Aguerre, Ignacio Alegre, Germán Pezzella, Nahuel Herrera, Maximiliano Olivera, Eric Remedi, Eduardo Darias, Javier Cabrera, Leandro Umpiérrez, Leonel Jaime y Matías Arezo."
     },
     "aritmetica_campeonato": {
-      "eje": "El peso de los 66 puntos",
-      "subtitulo": "El beneficio indiscutible del acumulado",
-      "texto": "Haber culminado en la primera posición de la Anual con 66 unidades (+24 DG) le da a Peñarol la red de seguridad de la semifinal: si gana el jueves 3 de diciembre se corona campeón directo; si tropieza, tiene dos finales más para resolver la serie al mejor de puntos y diferencia de goles."
+      "eje": "La Matemática del Título",
+      "subtitulo": "66 puntos en la Anual",
+      "texto": "Peñarol suma 66 puntos (+24 DG) y depende de sí mismo para coronar el año."
     }
   },
   "articulo_principal": {
-    "titulo": "Paciencia de líder: Peñarol ajusta la mira hacia el 3 de diciembre",
-    "subtitulo": "El Mirasol capitaliza el premio de la Anual mientras espía la definición entre Racing y Liverpool.",
+    "titulo": "La Previa Aurinegra: Liverpool vs Peñarol en Estadio de Primera División • Camino al Título 2026",
+    "subtitulo": "Preparación en Los Aromos y claves tácticas para Liverpool vs Peñarol",
     "parrafos": [
-      "El silencio de Los Aromos en estos días no responde a la pasividad, sino a la calma metodológica de quien ya conquistó el primer piso del objetivo anual. Haber cerrado la Tabla Anual como líder indiscutido con 66 unidades le otorgó al Carbonero una ventaja estratégica fundamental: descanso programado, recuperación fisiológica de los futbolistas más exigidos y un palco preferencial para estudiar al milímetro el choque de este viernes entre Racing y Liverpool.",
-      "El pizarrón aurinegro no deja detalle al azar. El cuerpo técnico diseñó trabajos específicos de basculación y anticipo defensivo, sabiendo que el choque del próximo jueves 3 de diciembre a las 20:00 exigirá temple uruguayo tradicional y máxima precisión en las transiciones ofensivas. La meta es clara: liquidar la semifinal en un solo partido y bordar otra estrella sin necesidad de estirar la definición a una serie extra.",
-      "Entretanto, el microclima institucional vive sus propias horas de definiciones con las alianzas y candidaturas camino a las urnas. Sin embargo, en el complejo deportivo de la Ruta 8 la consigna es el hermetismo: no hay espacio para especulaciones de 2027 cuando faltan apenas días para saltar al verde a defender la camiseta más laureada del fútbol charrúa."
+      "Respaldado por sus 66 puntos en la Tabla Anual (+24 DG), Peñarol concentra fuerzas en el Complejo Los Aromos de cara a Liverpool vs Peñarol, programado para el Jueves 03/12/2026 20:00 hs en Estadio de Primera División.",
+      "El cuerpo técnico encabezado por Diego Aguirre trabaja en la recuperación física y la pelota detenida, apuntalando una columna vertebral con Washington Aguerre, Germán Pezzella, Nahuel Herrera, Eric Remedi, Leonardo Fernández, Leonel Jaime y Matías Arezo.",
+      "El compromiso se podrá seguir en vivo por VTV Plus / Disney+ Premium y con cobertura minuto a minuto en Manya ServicioTI."
     ],
-    "cita_destacada": "Ganar la Tabla Anual nos dio el derecho y la tranquilidad de trabajar una semana completa enfocados en nosotros mismos.",
-    "autor_cita": "Voz de mando en el búnker aurinegro"
+    "cita_destacada": "Llegamos a la etapa decisiva con el plantel unido, la ventaja deportiva de la Anual y toda la confianza para ir por el Campeonato Uruguayo.",
+    "autor_cita": "Cobertura Los Aromos • Manya ServicioTI"
   },
   "portada_visual": {
-    "titular_portada": "⚡ La Previa Aurinegra: TBD Home vs Peñarol en Estadio de Primera División • Camino al Título 2026",
-    "bajada_portada": "Peñarol prepara el duelo TBD Home vs Peñarol (Jueves 03/12/2026 20:00 hs) en Estadio de Primera División por Campeonato Uruguayo • Championship Playoff Semifinal. Tabla Anual: 66 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
+    "titular_portada": "⚡ La Previa Aurinegra: Liverpool vs Peñarol en Estadio de Primera División • Camino al Título 2026",
+    "bajada_portada": "Peñarol prepara el duelo Liverpool vs Peñarol (Jueves 03/12/2026 20:00 hs) en Estadio de Primera División por Campeonato Uruguayo • Championship Playoff Semifinal. Tabla Anual: 66 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
     "cuenta": "@oficialcap",
     "ubicacion": "📍 Estadio de Primera División",
     "categoria": "partidos 1891",
@@ -75,19 +75,27 @@
   },
   "preguntas_frecuentes": [
     {
-      "q": "¿Cuándo vuelve a jugar Peñarol por el Campeonato Uruguayo?",
-      "a": "El próximo partido oficial de Peñarol será el jueves 3 de diciembre a las 20:00 hs, en el marco de la semifinal del Campeonato Uruguayo."
+      "q": "¿Cuándo y contra quién es el próximo partido de Peñarol?",
+      "a": "Liverpool vs Peñarol, Jueves 03/12/2026 20:00 hs en Estadio de Primera División (TV: VTV Plus / Disney+ Premium)."
     },
     {
-      "q": "¿Quién será el rival de Peñarol en la semifinal?",
-      "a": "El rival saldrá del cruce decisivo entre Racing y Liverpool. El ganador de esa llave enfrentará al conjunto aurinegro."
-    },
-    {
-      "q": "¿Qué ventaja tiene Peñarol por haber ganado la Tabla Anual?",
-      "a": "Al haber finalizado en el primer lugar con 66 puntos (+24 DG), si Peñarol gana la semifinal del 3 de diciembre se coronará automáticamente Campeón Uruguayo. Si pierde ese partido, dispondrá de una final de ida y vuelta para definir el título."
+      "q": "¿Cuántos puntos tiene Peñarol en la Tabla Anual?",
+      "a": "Peñarol lidera la Tabla Anual con 66 puntos oficiales (+24 DG)."
     }
   ],
   "noticias_fuentes": [
+    {
+      "titulo": "Liga AUF Uruguaya: Liverpool venció en los penales a Racing y es finalista ante Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNb1ZqQmpMNkdwTkF2RVVCM2IzYUZMdHNzNGl0SUxBdHAzbkdIVUQ0VmtTVGN6MHZjRFptZGJOWnpRWlhfd0RNczNrQXJPaWVNZmpXNlVsNi11eGUtOFR6dmdVeWRTM05WNU9nZkhaV2YxM1FpVG5SNVlyVHN2UjBtdzJkMFlaZVUwckpaM1NXdEV1SnVoQW1DVmdHc3lQdmdQblFfZUpfajZrMW1PRkp5V29OcFpUY05Fczd0Q0JEbTZ2YXJJMW4tZ19qOU1Ndzg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 27/11/2026 a las 23:25 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "27/11/2026 23:25",
+      "fecha_iso": "2026-11-27T23:25:00-03:00",
+      "fecha_raw": "27/11/2026 23:25 hs",
+      "antiguedad_horas": 0.7,
+      "timestamp": 1795832700.0,
+      "peso": 1.2
+    },
     {
       "titulo": "Peñarol: rival y fecha de la final del Campeonato Uruguayo",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lWkRYYzNtUzBIcmFXajhUejlTb0pCdUpmR2JkaFF2QUdSazdrb3NjbUwxM2JNTjkyMmVHeEdRZUg1X1lpeVEySHhEVnI5MDRITFgzcnpPN1NoQjdud2RFLThfTHdqTldsRGRGRVFhaFQzck15b09YTzB4VQ?oc=5",
@@ -96,7 +104,7 @@
       "fecha": "27/11/2026 22:45",
       "fecha_iso": "2026-11-27T22:45:00-03:00",
       "fecha_raw": "27/11/2026 22:45 hs",
-      "antiguedad_horas": 1.0,
+      "antiguedad_horas": 1.3,
       "timestamp": 1795830300.0,
       "peso": 1.05
     },
@@ -108,9 +116,21 @@
       "fecha": "27/11/2026 21:31",
       "fecha_iso": "2026-11-27T21:31:00-03:00",
       "fecha_raw": "27/11/2026 21:31 hs",
-      "antiguedad_horas": 2.2,
+      "antiguedad_horas": 2.6,
       "timestamp": 1795825860.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Elecciones en Peñarol: el \"Chino\" Edgardo Lasalvia confirmó que acompañará la candidatura de Marcelo Solomita",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdjlCVnZfSHdrSUttMU1wY0hvSlFBWTAybDlTLXJfU0t0Uk9KT21xT1BnTUdJR2VkUVNkVFViWk45amNMS1BoSkZTVEdXdVBndGxnOXhfdHZpUVVraU9FcHJrV0Rma0thYW9mT0ZrZVlDN2tETXJLUE1oN2xMTHVKNGtlN29takJjb0Fydzd4XzliMkVkOGRnejhUT1hFdk5pVndZeXVoNkkyNnNnNzlJWEkwUEhXdWR4S0J0M0RiSElkTC1jNzMzV0k2RlFVc3cxZGZaVk1RR2hZYWd0c1BaaQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 27/11/2026 a las 20:47 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "27/11/2026 20:47",
+      "fecha_iso": "2026-11-27T20:47:20-03:00",
+      "fecha_raw": "27/11/2026 20:47 hs",
+      "antiguedad_horas": 3.3,
+      "timestamp": 1795823240.0,
+      "peso": 1.25
     },
     {
       "titulo": "Cacique Medina: “La unión” de Peñarol y Nacional con Estudiantes y charlas con Muslera",
@@ -120,7 +140,7 @@
       "fecha": "27/11/2026 18:38",
       "fecha_iso": "2026-11-27T18:38:00-03:00",
       "fecha_raw": "27/11/2026 18:38 hs",
-      "antiguedad_horas": 5.1,
+      "antiguedad_horas": 5.5,
       "timestamp": 1795815480.0,
       "peso": 1.2
     },
@@ -132,7 +152,7 @@
       "fecha": "27/11/2026 16:10",
       "fecha_iso": "2026-11-27T16:10:00-03:00",
       "fecha_raw": "27/11/2026 16:10 hs",
-      "antiguedad_horas": 7.6,
+      "antiguedad_horas": 7.9,
       "timestamp": 1795806600.0,
       "peso": 1.25
     },
@@ -144,7 +164,7 @@
       "fecha": "27/11/2026 15:39",
       "fecha_iso": "2026-11-27T15:39:40-03:00",
       "fecha_raw": "27/11/2026 15:39 hs",
-      "antiguedad_horas": 8.1,
+      "antiguedad_horas": 8.4,
       "timestamp": 1795804780.0,
       "peso": 1.25
     },
@@ -156,7 +176,7 @@
       "fecha": "27/11/2026 15:27",
       "fecha_iso": "2026-11-27T15:27:10-03:00",
       "fecha_raw": "27/11/2026 15:27 hs",
-      "antiguedad_horas": 8.3,
+      "antiguedad_horas": 8.6,
       "timestamp": 1795804030.0,
       "peso": 1.05
     },
@@ -168,7 +188,7 @@
       "fecha": "27/11/2026 11:16",
       "fecha_iso": "2026-11-27T11:16:00-03:00",
       "fecha_raw": "27/11/2026 11:16 hs",
-      "antiguedad_horas": 12.5,
+      "antiguedad_horas": 12.8,
       "timestamp": 1795788960.0,
       "peso": 1.2
     },
@@ -180,33 +200,9 @@
       "fecha": "27/11/2026 09:00",
       "fecha_iso": "2026-11-27T09:00:33-03:00",
       "fecha_raw": "27/11/2026 09:00 hs",
-      "antiguedad_horas": 14.7,
+      "antiguedad_horas": 15.1,
       "timestamp": 1795780833.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Elecciones en Peñarol: se enfría la posibilidad de alianza entre Santiago Sánchez y Marcelo Solomita",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNUp0Z2hQUnJNVjVYMnY2MFV4Nkt5ejlNSjlvYWxZNGRCanJkV3o0S0xxRC1lSFZZdFRZdkVPTmdtMDVEcU9qNk15ZUJOajRadXlFU0xnNTdLRnhxSUV2azJRR2ZvUmF3cjA0U0JFbGkzWHB5cVZObUdNNTdTLVZYdHc5a2F5bk51ZmhJcnhyOV9qN21IOERYMlYtT3dNV08tYXJjNU1xVGExMXZpVURvTnhlM2lBMlNjcEw2ZEwycWRvWVQtamRUelZRODBfZjR4X2RmME5UQQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 26/11/2026 a las 18:37 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "26/11/2026 18:37",
-      "fecha_iso": "2026-11-26T18:37:04-03:00",
-      "fecha_raw": "26/11/2026 18:37 hs",
-      "antiguedad_horas": 29.1,
-      "timestamp": 1795729024.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Nahual Torres and Peñarol win third straight Uruguayan Tercera División title",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyZHhkeHBoM3NCa0t4bDhFTHFWenhEdWVLWXc3bXpjalR5MzV6bnYtUUdIUG9IWTlMdzB2aTNKUHdpdldYSHhjZ2RxSDZIRUU?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por 懂球帝 el 26/11/2026 a las 18:18 hs.",
-      "fuente": "懂球帝",
-      "fecha": "26/11/2026 18:18",
-      "fecha_iso": "2026-11-26T18:18:00-03:00",
-      "fecha_raw": "26/11/2026 18:18 hs",
-      "antiguedad_horas": 29.5,
-      "timestamp": 1795727880.0,
-      "peso": 1.05
     }
   ]
 }
