@@ -1,5 +1,5 @@
 {
-  "actualizado": "28/11/2026 18:45",
+  "actualizado": "28/11/2026 19:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -85,6 +85,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Bentancourt: El triunfo ante Racing y la “muy reñida” final que se viene con Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc3NlSFhYV2NJcXNBeDRWMlBzTWE3SmdSNEJyUzZsY3Rfc0g1TF9GNTl5UkcwSGVLV0x0WlgyajVUMzgyLUdrbzU1VEZSM1pCZHkwYUxxV0h2TFkwM29zM3k1ODR4LWdKeUdaZjhwNzdsZTkzdjdvdHN3MzNsc1NXN1BzUEdtcmROVTRrWnhVemo0QW1teGxnNG96dXM4TkVvaUlUc1ZoWm1hSElvdkNDYkZ2Z1VIUzFCT2kyVlNpOFZLRWVIMEpZONIB7AFBVV95cUxNcEtmdVl4OEdqZEZ6Y1VqVU9kQ0lvaTZaeFZ0RWZYUUJKeDJhQ0dGUDg3d3NJaFI3TUxoeG9fMzBYU1o4R20tay1VUzRUT3pzcVRqaUdoUVFVSnVFeDRXUlBjb254Y01Xb2pzWUJjTGczVGJNc0hlRGw0bFBhcHRhWWdvZHVra1J2WVZFcnBUMlc4dzZFX2RiRnkyUDJMWjZ1d0I2RlpQZGJ5alVXeGxOTkRhRThhT1VJeHNQb0doYW96b1FRRGJoeXdnQjB2b0NVanJFTjR0Nk9VYkg3cWVuUEcyM204V2QxdnUzRQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 28/11/2026 a las 15:48 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "28/11/2026 15:48",
+      "fecha_iso": "2026-11-28T15:48:00-03:00",
+      "fecha_raw": "28/11/2026 15:48 hs",
+      "antiguedad_horas": 3.5,
+      "timestamp": 1795891680.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "Liverpool ganó por penales la semifinal ante Racing y jugará la final del Uruguayo ante Peñarol",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR1NlaHhDd3c4R1Z6SGdkMFg1RnRUbm1sWFlSN25uLWFUVUNaaUpjbmpKRXZzMTI3dFFsNTUxM0tTY3VvSklEOHp3Nmx1NXJpM01XYXBURUg0VDgtSnhGY284bFNWbENsVEJzMTNyRVdVVlY0bG1uNW1XMm5nVEJOQ3pDMzRuQXlVQ0R0YzRSeXRkQTNYRUFSUHlUVFFHT2VoaTdhN2I2eE5yUndWYmVld3Q2OUNZcVV0RllF0gHAAUFVX3lxTE5uWHozckNnQm5pVVh3UU1ZSmIybEFDd1lwYmU2WGx3SU1oMTRmWFRoM3F0X0dCWlJBSDZPdjFFdGhDYXRtRFc4Q2RmM184WUYzeWFSdnV1LVo4STQyU29SUkMxd05hNGJUeGFoX2FQcV9IU0R1Rmhuck0wV09MSTlxYnBtS1VxU09lUmJiQ3RQZGdOT2VTTm5JbXNrTUJkVTJUVzVjZ0R6Wkw0bGpydFgzVlVXUjlBTDQyUnFNYkNoLQ?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 28/11/2026 a las 11:03 hs.",
@@ -92,9 +104,21 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 7.7,
+      "antiguedad_horas": 8.2,
       "timestamp": 1795874580.0,
       "peso": 1.1
+    },
+    {
+      "titulo": "SE VIENEN LAS FINALES POR EL CAMPEONATO URUGUAYO: PEÑAROL JUGARÁ ANTE LIVERPOOL",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQlJYRk5Xdnp1YnBuMGc0V0JxNmV1VFg0cVNJTWJFUklEd25UZm91QjBQSEhxNXFIdjhfRVZJV1ZycV8zeEdnd1lpU0Ztb0VuT1lhYl9TU3ZsY2xGN1c5MHhwTXBlQnQwek1VcFFDdHF2aDIyWHVCRkR3dV82dkVTeXM2cnV0ZHd4YjBRRkxvVHJHY3hCWlZGaHRnQjVlOVY4VlVoNDF2eW9TMVNYbGQtS0piUWFZcE9TcVhJTGllR1hvRGxxNkxPSA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por La oral deportiva - el 28/11/2026 a las 07:47 hs.",
+      "fuente": "La oral deportiva -",
+      "fecha": "28/11/2026 07:47",
+      "fecha_iso": "2026-11-28T07:47:13-03:00",
+      "fecha_raw": "28/11/2026 07:47 hs",
+      "antiguedad_horas": 11.5,
+      "timestamp": 1795862833.0,
+      "peso": 1.05
     },
     {
       "titulo": "Peñarol: rival en la final y fecha confirmada del Campeonato Uruguayo 2026",
@@ -104,7 +128,7 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 13.9,
+      "antiguedad_horas": 14.4,
       "timestamp": 1795852236.0,
       "peso": 1.05
     },
@@ -116,7 +140,7 @@
       "fecha": "28/11/2026 03:06",
       "fecha_iso": "2026-11-28T03:06:12-03:00",
       "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 15.7,
+      "antiguedad_horas": 16.2,
       "timestamp": 1795845972.0,
       "peso": 1.25
     },
@@ -128,7 +152,7 @@
       "fecha": "28/11/2026 00:06",
       "fecha_iso": "2026-11-28T00:06:00-03:00",
       "fecha_raw": "28/11/2026 00:06 hs",
-      "antiguedad_horas": 18.7,
+      "antiguedad_horas": 19.2,
       "timestamp": 1795835160.0,
       "peso": 1.2
     },
@@ -140,7 +164,7 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 18.7,
+      "antiguedad_horas": 19.2,
       "timestamp": 1795834860.0,
       "peso": 1.2
     },
@@ -152,7 +176,7 @@
       "fecha": "27/11/2026 23:25",
       "fecha_iso": "2026-11-27T23:25:00-03:00",
       "fecha_raw": "27/11/2026 23:25 hs",
-      "antiguedad_horas": 19.3,
+      "antiguedad_horas": 19.8,
       "timestamp": 1795832700.0,
       "peso": 1.2
     },
@@ -164,7 +188,7 @@
       "fecha": "27/11/2026 18:38",
       "fecha_iso": "2026-11-27T18:38:00-03:00",
       "fecha_raw": "27/11/2026 18:38 hs",
-      "antiguedad_horas": 24.1,
+      "antiguedad_horas": 24.6,
       "timestamp": 1795815480.0,
       "peso": 1.2
     },
@@ -176,33 +200,9 @@
       "fecha": "27/11/2026 16:10",
       "fecha_iso": "2026-11-27T16:10:00-03:00",
       "fecha_raw": "27/11/2026 16:10 hs",
-      "antiguedad_horas": 26.6,
+      "antiguedad_horas": 27.1,
       "timestamp": 1795806600.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "La respuesta de Germán Pezzella a Damiani por sus dichos sobre \"lo gordo que están los jugadores de Peñarol\"",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSElYNFZjYm1aTkVoXzlCZ3E1UkVoRUdHYVdiSW9wYnB4VWhqYTZSRUV2QXUxMkdyenA1MFpmdllhNUpMNWNodUpvaWdaRU5HNVRxYmdLVmZjZWZ3ZnFGQm1nak9aVnpWWnFadFlhQkZuVUs4M0QxSW52VXFGaGV6Q1dNSXdfbm5vZlltMklIb21iZ29RTkItbVp0WEZHWGtWTGI1WXA0M1MzV3JFZHRIcUZsQ2p5WXlZZVBXejZhUDRaQVpiUzhacVg1OXBuQlEyZHRDMnRNTjFIWENYeEhFNA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 27/11/2026 a las 15:39 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "27/11/2026 15:39",
-      "fecha_iso": "2026-11-27T15:39:40-03:00",
-      "fecha_raw": "27/11/2026 15:39 hs",
-      "antiguedad_horas": 27.1,
-      "timestamp": 1795804780.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "SE VIENEN LAS FINALES POR EL CAMPEONATO URUGUAYO: PEÑAROL ESPERA POR RACING O LIVERPOOL",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSDlkRmFIVmJRdDVDOEZ0cllwcXRKdUt3eDRmTjlRS1V5ZndVOVczREtfT1JyMnpuTGxjY2FranNlbzhCdTl5M1lrbDVLU0VvaTVEa0RpY25lSFE5Q0t6MnhkTXFTSmY4ampzR1BSVW9zZmVzTzh6Z2d0cU14V0hHR0dvanVZeDI4aml2UXJxN25YbUZYSmExdElYWmxmbkV0UlppMFM0a252OHBYeGtDd2JyeEhGZHBIS1FLRmxiQ0o5STl2QUNlNw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por La oral deportiva - el 27/11/2026 a las 15:27 hs.",
-      "fuente": "La oral deportiva -",
-      "fecha": "27/11/2026 15:27",
-      "fecha_iso": "2026-11-27T15:27:10-03:00",
-      "fecha_raw": "27/11/2026 15:27 hs",
-      "antiguedad_horas": 27.3,
-      "timestamp": 1795804030.0,
-      "peso": 1.05
     }
   ]
 }
