@@ -1,5 +1,5 @@
 {
-  "actualizado": "28/11/2026 04:15",
+  "actualizado": "28/11/2026 04:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -85,18 +85,6 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Alejandro Ruibal: de la dura crítica a Evaristo a las tres fuertes medidas internas a implementar en Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaTZZSzM0WXE4LWhsVXN4RnRlZTdyZkJSRXdoLWFVOVBYUEdlRjAxZm1WUE5aTlYwTGNFanduYVhZajctaHlvLXhvMExnVUZYc21qMHdCdmg2d1VOekZZRV8xMjY0N1ZuWjZzLXc4cGJjajBITmczaEdGY0hyYUpIc1pCdFBzUFdsaVZ5bkhHQmZYQkUtN01tUXNTbjVfUVdaSXJ4Nnh3UFFEUjhtUlVDSHVvSkJhaldUZF9aUlBZczVUZi1ObmZRamxQMlRmSzFkNXI1WjdxSXRxX0FvY1NxSzd3?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 28/11/2026 a las 03:06 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "28/11/2026 03:06",
-      "fecha_iso": "2026-11-28T03:06:12-03:00",
-      "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 1.2,
-      "timestamp": 1795845972.0,
-      "peso": 1.25
-    },
-    {
       "titulo": "Jorge Fossati analizó el triunfo y proyectó las finales con Peñarol: “Estamos fuertes”",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWXJIX2M1ZTEwRVFTR3BQRGxabkN3SHRDSF9pVjlqUzFzNVdkTkxwX1FwSVNCalh2UGwyWndEQ1VhNndDVU4tQ0FBdXFZTEFHTFdpZXdhYVlXdE9ERUNlLUR1TC1JR3M4c1hmUVJ0VS05VEQ5V1E2eXc5Q2dhTnREbXYwcTh4di1KMU9TajVBc093cll1VXQ5aUhQc2xJNTV1YjZDYWR1ZlNlVTJpX01SU3E0LUxVRHNvQ29LQlJtS2NwOHQ3UlV3bnB0aTdEUdIB8gFBVV95cUxQNWRZN2R2RDZONUVhS1VHT2wycWJZZE56NlhNcVBzZjJzTDNxMFpMX1NDZVloZnRBbDk3Vl84aDZtZ3M2dFlIUThsSnFabHZjRXpnbl9ka3YzVUhTTklqMEdIUFVSWUFMaUVGYUxwMlFBVTVXTXhvV3J2Sk9XQW05a1dLOWpPamI5NUkwbEZJSFN6MHRPb3hyMURKZUlSd3Y0bmU5Y2lUeW85bnBIbDZRektoVnpBSFJCbjBkTlQ0cEZBQlEtVEQ1d3hBTFVTYzJDNWhsTkVRVmdwd1VMNTlWUHdrQXpfQkFSbmJQQzZJX3N5UQ?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 28/11/2026 a las 00:06 hs.",
@@ -104,7 +92,7 @@
       "fecha": "28/11/2026 00:06",
       "fecha_iso": "2026-11-28T00:06:00-03:00",
       "fecha_raw": "28/11/2026 00:06 hs",
-      "antiguedad_horas": 4.2,
+      "antiguedad_horas": 4.7,
       "timestamp": 1795835160.0,
       "peso": 1.2
     },
@@ -116,7 +104,7 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 4.2,
+      "antiguedad_horas": 4.7,
       "timestamp": 1795834860.0,
       "peso": 1.2
     },
@@ -128,7 +116,7 @@
       "fecha": "27/11/2026 23:07",
       "fecha_iso": "2026-11-27T23:07:27-03:00",
       "fecha_raw": "27/11/2026 23:07 hs",
-      "antiguedad_horas": 5.1,
+      "antiguedad_horas": 5.6,
       "timestamp": 1795831647.0,
       "peso": 1.25
     },
@@ -140,7 +128,7 @@
       "fecha": "27/11/2026 22:45",
       "fecha_iso": "2026-11-27T22:45:00-03:00",
       "fecha_raw": "27/11/2026 22:45 hs",
-      "antiguedad_horas": 5.5,
+      "antiguedad_horas": 6.0,
       "timestamp": 1795830300.0,
       "peso": 1.05
     },
@@ -152,7 +140,7 @@
       "fecha": "27/11/2026 18:38",
       "fecha_iso": "2026-11-27T18:38:00-03:00",
       "fecha_raw": "27/11/2026 18:38 hs",
-      "antiguedad_horas": 9.6,
+      "antiguedad_horas": 10.1,
       "timestamp": 1795815480.0,
       "peso": 1.2
     },
@@ -164,7 +152,7 @@
       "fecha": "27/11/2026 16:10",
       "fecha_iso": "2026-11-27T16:10:00-03:00",
       "fecha_raw": "27/11/2026 16:10 hs",
-      "antiguedad_horas": 12.1,
+      "antiguedad_horas": 12.6,
       "timestamp": 1795806600.0,
       "peso": 1.25
     },
@@ -176,7 +164,7 @@
       "fecha": "27/11/2026 15:39",
       "fecha_iso": "2026-11-27T15:39:40-03:00",
       "fecha_raw": "27/11/2026 15:39 hs",
-      "antiguedad_horas": 12.6,
+      "antiguedad_horas": 13.1,
       "timestamp": 1795804780.0,
       "peso": 1.25
     },
@@ -188,7 +176,7 @@
       "fecha": "27/11/2026 15:27",
       "fecha_iso": "2026-11-27T15:27:10-03:00",
       "fecha_raw": "27/11/2026 15:27 hs",
-      "antiguedad_horas": 12.8,
+      "antiguedad_horas": 13.3,
       "timestamp": 1795804030.0,
       "peso": 1.05
     },
@@ -200,9 +188,21 @@
       "fecha": "27/11/2026 11:16",
       "fecha_iso": "2026-11-27T11:16:00-03:00",
       "fecha_raw": "27/11/2026 11:16 hs",
-      "antiguedad_horas": 17.0,
+      "antiguedad_horas": 17.5,
       "timestamp": 1795788960.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Juan Pedro Damiani: \"Alguien me dijo que Pezzella se asombró de lo gordos que estaban los jugadores de Peñarol\"",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQXFDNTJzcld6XzUyZTc0bWZOaG50T1lyOENJMmxtXzVtSWdDaUdYZm9KVi1ZRGlELWF3M0VqN2pPMW9YZVh1WEFnZkFjSmp1MGtGTjl0b21iWENuS1NwNldYbzVnR0w3bXdkTXE3NlRvVUMycTdJVnlpS0hQU0FhUTBDV3FvRjVzclRpc3hJUjBOanYwcnBKZmlfeHBnQk9qaWpVT2xCSWRoRnVybEhRRWZFNC03eE5UdkYyLXRkQW81bjFMcmNwd1lOdUE4blZuQVF1NXRGR3pDQUwtcWpGNXFzWQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 27/11/2026 a las 09:00 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "27/11/2026 09:00",
+      "fecha_iso": "2026-11-27T09:00:33-03:00",
+      "fecha_raw": "27/11/2026 09:00 hs",
+      "antiguedad_horas": 19.7,
+      "timestamp": 1795780833.0,
+      "peso": 1.25
     }
   ]
 }
