@@ -1,5 +1,5 @@
 {
-  "actualizado": "28/11/2026 00:05",
+  "actualizado": "28/11/2026 00:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "27/11/2026 23:25",
       "fecha_iso": "2026-11-27T23:25:00-03:00",
       "fecha_raw": "27/11/2026 23:25 hs",
-      "antiguedad_horas": 0.7,
+      "antiguedad_horas": 0.8,
       "timestamp": 1795832700.0,
       "peso": 1.2
     },
@@ -104,7 +104,7 @@
       "fecha": "27/11/2026 22:45",
       "fecha_iso": "2026-11-27T22:45:00-03:00",
       "fecha_raw": "27/11/2026 22:45 hs",
-      "antiguedad_horas": 1.3,
+      "antiguedad_horas": 1.5,
       "timestamp": 1795830300.0,
       "peso": 1.05
     },
@@ -116,21 +116,9 @@
       "fecha": "27/11/2026 21:31",
       "fecha_iso": "2026-11-27T21:31:00-03:00",
       "fecha_raw": "27/11/2026 21:31 hs",
-      "antiguedad_horas": 2.6,
+      "antiguedad_horas": 2.7,
       "timestamp": 1795825860.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Elecciones en Peñarol: el \"Chino\" Edgardo Lasalvia confirmó que acompañará la candidatura de Marcelo Solomita",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdjlCVnZfSHdrSUttMU1wY0hvSlFBWTAybDlTLXJfU0t0Uk9KT21xT1BnTUdJR2VkUVNkVFViWk45amNMS1BoSkZTVEdXdVBndGxnOXhfdHZpUVVraU9FcHJrV0Rma0thYW9mT0ZrZVlDN2tETXJLUE1oN2xMTHVKNGtlN29takJjb0Fydzd4XzliMkVkOGRnejhUT1hFdk5pVndZeXVoNkkyNnNnNzlJWEkwUEhXdWR4S0J0M0RiSElkTC1jNzMzV0k2RlFVc3cxZGZaVk1RR2hZYWd0c1BaaQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 27/11/2026 a las 20:47 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "27/11/2026 20:47",
-      "fecha_iso": "2026-11-27T20:47:20-03:00",
-      "fecha_raw": "27/11/2026 20:47 hs",
-      "antiguedad_horas": 3.3,
-      "timestamp": 1795823240.0,
-      "peso": 1.25
     },
     {
       "titulo": "Cacique Medina: “La unión” de Peñarol y Nacional con Estudiantes y charlas con Muslera",
@@ -140,7 +128,7 @@
       "fecha": "27/11/2026 18:38",
       "fecha_iso": "2026-11-27T18:38:00-03:00",
       "fecha_raw": "27/11/2026 18:38 hs",
-      "antiguedad_horas": 5.5,
+      "antiguedad_horas": 5.6,
       "timestamp": 1795815480.0,
       "peso": 1.2
     },
@@ -152,7 +140,7 @@
       "fecha": "27/11/2026 16:10",
       "fecha_iso": "2026-11-27T16:10:00-03:00",
       "fecha_raw": "27/11/2026 16:10 hs",
-      "antiguedad_horas": 7.9,
+      "antiguedad_horas": 8.1,
       "timestamp": 1795806600.0,
       "peso": 1.25
     },
@@ -164,7 +152,7 @@
       "fecha": "27/11/2026 15:39",
       "fecha_iso": "2026-11-27T15:39:40-03:00",
       "fecha_raw": "27/11/2026 15:39 hs",
-      "antiguedad_horas": 8.4,
+      "antiguedad_horas": 8.6,
       "timestamp": 1795804780.0,
       "peso": 1.25
     },
@@ -176,7 +164,7 @@
       "fecha": "27/11/2026 15:27",
       "fecha_iso": "2026-11-27T15:27:10-03:00",
       "fecha_raw": "27/11/2026 15:27 hs",
-      "antiguedad_horas": 8.6,
+      "antiguedad_horas": 8.8,
       "timestamp": 1795804030.0,
       "peso": 1.05
     },
@@ -188,7 +176,7 @@
       "fecha": "27/11/2026 11:16",
       "fecha_iso": "2026-11-27T11:16:00-03:00",
       "fecha_raw": "27/11/2026 11:16 hs",
-      "antiguedad_horas": 12.8,
+      "antiguedad_horas": 13.0,
       "timestamp": 1795788960.0,
       "peso": 1.2
     },
@@ -200,8 +188,20 @@
       "fecha": "27/11/2026 09:00",
       "fecha_iso": "2026-11-27T09:00:33-03:00",
       "fecha_raw": "27/11/2026 09:00 hs",
-      "antiguedad_horas": 15.1,
+      "antiguedad_horas": 15.2,
       "timestamp": 1795780833.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Elecciones en Peñarol: se enfría la posibilidad de alianza entre Santiago Sánchez y Marcelo Solomita",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNUp0Z2hQUnJNVjVYMnY2MFV4Nkt5ejlNSjlvYWxZNGRCanJkV3o0S0xxRC1lSFZZdFRZdkVPTmdtMDVEcU9qNk15ZUJOajRadXlFU0xnNTdLRnhxSUV2azJRR2ZvUmF3cjA0U0JFbGkzWHB5cVZObUdNNTdTLVZYdHc5a2F5bk51ZmhJcnhyOV9qN21IOERYMlYtT3dNV08tYXJjNU1xVGExMXZpVURvTnhlM2lBMlNjcEw2ZEwycWRvWVQtamRUelZRODBfZjR4X2RmME5UQQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 26/11/2026 a las 18:37 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "26/11/2026 18:37",
+      "fecha_iso": "2026-11-26T18:37:04-03:00",
+      "fecha_raw": "26/11/2026 18:37 hs",
+      "antiguedad_horas": 29.6,
+      "timestamp": 1795729024.0,
       "peso": 1.25
     }
   ]
