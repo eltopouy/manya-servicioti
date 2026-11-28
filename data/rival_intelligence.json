@@ -1,46 +1,47 @@
 {
-  "generado_el": "27/11/2026 23:15",
+  "generado_el": "27/11/2026 23:40",
   "fase_contexto": "PREVIA",
-  "rival_nombre": "Tbd_Home",
-  "rival_corto": "Tbd_Home",
-  "rival_slug": "tbd_home",
-  "escudo_oficial": "assets/img/escudos/escudo_auf.svg",
+  "rival_nombre": "Liverpool Fútbol Club",
+  "rival_corto": "Liverpool",
+  "rival_slug": "liverpool",
+  "escudo_oficial": "assets/img/escudos/escudo_liverpool.webp",
   "datos_institucionales_auf": {
-    "fundacion": "Uruguay",
-    "sede": "Montevideo, Uruguay",
-    "estadio_propio": "Estadio de Primera División",
+    "fundacion": "15 de febrero de 1915",
+    "sede": "Belvedere, Montevideo, Uruguay",
+    "estadio_propio": "Estadio Belvedere (Montevideo)",
     "capacidad": 10000,
-    "web_oficial": "https://auf.org.uy/"
+    "web_oficial": "https://liverpoolfc.com.uy/"
   },
   "scouting_tactico": {
-    "entrenador": "Cuerpo Técnico Rival",
-    "esquema_base": "4-4-2 de Primera División",
-    "propuesta_juego": "Tbd_Home, conducido por Cuerpo Técnico Rival, propone un esquema 4-4-2 de Primera División buscando incomodar la salida aurinegra y aprovechar transiciones.",
+    "entrenador": "Joaquín Papa",
+    "esquema_base": "4-3-3 dinámico, presión alta y verticalidad (Campeón del Clausura 2026)",
+    "propuesta_juego": "Liverpool, consagrado campeón del Torneo Clausura 2026 bajo la conducción de Joaquín Papa, es uno de los potenciales rivales de Peñarol en la Gran Final del Campeonato Uruguayo (juega la semifinal ante Racing). Destaca por su solidez defensiva, ritmo intenso en tres cuartos y eficacia en transiciones rápidas.",
     "figuras_a_seguir": [
       {
-        "nombre": "Eje del Mediocampo de Tbd_Home",
-        "rol": "Volante",
-        "analisis": "Organización y recuperación en zona central."
+        "nombre": "Frente Ofensivo Negriazul",
+        "rol": "Ataque",
+        "analisis": "Eficacia en el área, diagonales cortas y movilidad constante entre centrales."
       },
       {
-        "nombre": "Referente de Área de Tbd_Home",
-        "rol": "Delantero",
-        "analisis": "Referencia física y juego aéreo en pelota quieta."
+        "nombre": "Eje de Mediocampo de Belvedere",
+        "rol": "Volantes",
+        "analisis": "Dinámica, presión tras pérdida y cambio de ritmo vertical."
       }
     ],
     "puntos_fuertes": [
-      "Orden táctico en bloque compacto",
-      "Intensidad en duelos divididos"
+      "Regularidad como ganador del Torneo Clausura 2026.",
+      "Alta intensidad física y presión sobre la salida rival.",
+      "Transiciones veloces explotando espacios a espaldas de laterales."
     ],
     "vulnerabilidades_a_explotar": [
-      "Espacios a espaldas de laterales",
-      "Desventaja en pelota quieta frente a Peñarol"
+      "Pelota quieta aérea ante Pezzella, Nahuel Herrera y la pegada de Leo Fernández.",
+      "Desgaste acumulado tras disputar la semifinal ante Racing antes de la Final."
     ]
   },
   "duelos_tacticos_1x1": [
     {
       "id": "duelo_creacion_2026",
-      "titulo": "Usina Creativa: Leo Fernández / Umpiérrez vs. Doble 5 de Tbd_Home",
+      "titulo": "Usina Creativa: Leo Fernández / Umpiérrez vs. Doble 5 de Liverpool",
       "zona_campo": "Zona 14 / Tres Cuartos",
       "penarol": {
         "jugador": "Leonardo Fernández / Leandro Umpiérrez",
@@ -49,17 +50,17 @@
         "atributos_clave": "Visión entre líneas, pegada de media distancia y desequilibrio en balón detenido."
       },
       "rival": {
-        "jugador": "Eje Central de Tbd_Home",
+        "jugador": "Eje Central de Liverpool",
         "dorsal": "5 / 8",
         "rol": "Volantes de Contención",
-        "atributos_clave": "Orden táctico, cierre de líneas de pase y presión escalonada planteada por Cuerpo Técnico Rival."
+        "atributos_clave": "Orden táctico, cierre de líneas de pase y presión escalonada planteada por Joaquín Papa."
       },
-      "clave_del_duelo": "Si Peñarol logra girar a espaldas del doble cinco de Tbd_Home, desarticula el bloque rival y genera situaciones claras de gol."
+      "clave_del_duelo": "Si Peñarol logra girar a espaldas del doble cinco de Liverpool, desarticula el bloque rival y genera situaciones claras de gol."
     },
     {
       "id": "duelo_area_arezo",
-      "titulo": "Letalidad en el Área: Matías Arezo vs. Zaga Central de Tbd_Home",
-      "zona_campo": "Área de Tbd_Home",
+      "titulo": "Letalidad en el Área: Matías Arezo vs. Zaga Central de Liverpool",
+      "zona_campo": "Área de Liverpool",
       "penarol": {
         "jugador": "Matías Arezo",
         "dorsal": "19",
@@ -67,7 +68,7 @@
         "atributos_clave": "Potencia física, diagonales cortas, presión sobre la salida y definición letal de primera."
       },
       "rival": {
-        "jugador": "Zaga Central de Tbd_Home",
+        "jugador": "Zaga Central de Liverpool",
         "dorsal": "2 / 4",
         "rol": "Defensores Centrales",
         "atributos_clave": "Duelo aéreo, cobertura del área chica y marca personal en centros."
@@ -76,8 +77,8 @@
     },
     {
       "id": "duelo_bandas_2026",
-      "titulo": "Desborde Eléctrico: Leonel Jaime & Javier Cabrera vs. Laterales de Tbd_Home",
-      "zona_campo": "Bandas • Estadio de Primera División",
+      "titulo": "Desborde Eléctrico: Leonel Jaime & Javier Cabrera vs. Laterales de Liverpool",
+      "zona_campo": "Bandas • Estadio Belvedere (Montevideo)",
       "penarol": {
         "jugador": "Leonel Jaime & Javier Cabrera",
         "dorsal": "11 / 7",
@@ -85,7 +86,7 @@
         "atributos_clave": "Aceleración explosiva, gambeta en el 1x1 y llegada al gol desde segunda línea."
       },
       "rival": {
-        "jugador": "Laterales de Tbd_Home",
+        "jugador": "Laterales de Liverpool",
         "dorsal": "3 / 6",
         "rol": "Marcadores de Punta",
         "atributos_clave": "Cobertura de bandas y apoyo en las salidas rápidas por los carriles."
@@ -94,7 +95,7 @@
     },
     {
       "id": "duelo_zaga_carbonera",
-      "titulo": "La Muralla Carbonera: Pezzella, Nahuel Herrera & Aguerre vs. Ataque de Tbd_Home",
+      "titulo": "La Muralla Carbonera: Pezzella, Nahuel Herrera & Aguerre vs. Ataque de Liverpool",
       "zona_campo": "Área Aurinegra",
       "penarol": {
         "jugador": "Germán Pezzella, Nahuel Herrera & Washington Aguerre",
@@ -103,7 +104,7 @@
         "atributos_clave": "Jerarquía internacional, juego aéreo en ambas áreas y personalidad bajo los tres palos."
       },
       "rival": {
-        "jugador": "Frente Ofensivo de Tbd_Home",
+        "jugador": "Frente Ofensivo de Liverpool",
         "dorsal": "9 / 10",
         "rol": "Delanteros Rivales",
         "atributos_clave": "Búsqueda de transiciones rápidas y pelotas detenidas al corazón del área."
@@ -112,15 +113,15 @@
     }
   ],
   "historial_certificacion_1891": {
-    "partidos_jugados": 0,
-    "ganados_penarol": 0,
-    "empatados": 0,
-    "perdidos_penarol": 0,
-    "goles_penarol": 0,
-    "goles_rival": 0,
-    "ventaja_victorias": "Ventaja a favor del Decano",
-    "diferencia_goles": "+0",
-    "efectividad_pct": "0%"
+    "partidos_jugados": 241,
+    "ganados_penarol": 161,
+    "empatados": 44,
+    "perdidos_penarol": 36,
+    "goles_penarol": 546,
+    "goles_rival": 226,
+    "ventaja_victorias": "+125 partidos a favor del Decano",
+    "diferencia_goles": "+320",
+    "efectividad_pct": "72.9%"
   },
   "fuentes_consultadas": [
     "AUF - Asociación Uruguaya de Fútbol (auf.org.uy)",
