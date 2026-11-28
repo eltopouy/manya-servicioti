@@ -1,10 +1,10 @@
 {
-  "actualizado": "27/11/2026 23:40",
+  "actualizado": "27/11/2026 23:45",
   "schema_version": "11.0",
   "fase_partido": "PREVIA",
   "estado_ciclo_vida": "PREVIA",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 197.2,
+  "horas_desde_ultimo_partido": 197.3,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
@@ -1754,7 +1754,7 @@
     "coordenadas": "-34.7969, -56.0672",
     "temperatura_c": 18.3,
     "sensacion_c": 18.3,
-    "viento_kmh": 8.2,
+    "viento_kmh": 9.1,
     "humedad_pct": 76,
     "weather_code": 1,
     "condicion": "Mayormente despejado en el Campeón del Siglo",
@@ -1773,7 +1773,7 @@
       "condicion": "Cielo despejado sobre Bañados de Carrasco",
       "recomendacion_hincha": "Jornada fresca en el Campeón del Siglo: ir bien abrigado con campera y bufanda aurinegra."
     },
-    "actualizado": "27/11/2026 23:40"
+    "actualizado": "27/11/2026 23:45"
   },
   "minuto_a_minuto": [
     {
