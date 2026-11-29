@@ -1,19 +1,19 @@
 {
-  "actualizado": "28/11/2026 23:45",
+  "actualizado": "29/11/2026 00:05",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
   "partido_id": "401936535",
   "partido_nombre": "Liverpool vs Peñarol",
   "blogger_post_url": "https://www.servicioti.com.uy/2026/11/penarol-en-vivo-la-previa-paciencia-de.html",
-  "titular_dia": "La Previa Aurinegra: Liverpool vs Peñarol en Estadio de Primera División • Camino al Título 2026",
-  "bajada_seo": "Peñarol prepara el duelo Liverpool vs Peñarol (Jueves 03/12/2026 20:00 hs) en Estadio de Primera División por Campeonato Uruguayo • Championship Playoff Semifinal. Tabla Anual: 66 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
+  "titular_dia": "La Previa Aurinegra: Liverpool vs Peñarol en Parque Alfredo Víctor Viera • Camino al Título 2026",
+  "bajada_seo": "Peñarol prepara el duelo Liverpool vs Peñarol (Jueves 03/12/2026 20:00 hs) en Parque Alfredo Víctor Viera por Campeonato Uruguayo • Championship Playoff Semifinal. Tabla Anual: 66 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
   "epigrafe_estilo": "Previa Táctica Oficial • Liverpool vs Peñarol • Tabla Anual: 66 pts",
   "claves_60_segundos": [
     {
       "icono": "📅",
       "titulo": "Fecha y Escenario",
-      "detalle": "Jueves 03/12/2026 20:00 hs en Estadio de Primera División."
+      "detalle": "Jueves 03/12/2026 20:00 hs en Parque Alfredo Víctor Viera."
     },
     {
       "icono": "🏆",
@@ -34,7 +34,7 @@
   "prismas_analisis": {
     "epica_tribuna": {
       "eje": "El Clima de Cancha",
-      "subtitulo": "Estadio de Primera División",
+      "subtitulo": "Parque Alfredo Víctor Viera",
       "texto": "Expectativa total en la parcialidad carbonera de cara a Liverpool vs Peñarol (Jueves 03/12/2026 20:00 hs)."
     },
     "pizarron_tactico": {
@@ -54,10 +54,10 @@
     }
   },
   "articulo_principal": {
-    "titulo": "La Previa Aurinegra: Liverpool vs Peñarol en Estadio de Primera División • Camino al Título 2026",
+    "titulo": "La Previa Aurinegra: Liverpool vs Peñarol en Parque Alfredo Víctor Viera • Camino al Título 2026",
     "subtitulo": "Preparación en Los Aromos y claves tácticas para Liverpool vs Peñarol",
     "parrafos": [
-      "Respaldado por sus 66 puntos en la Tabla Anual (+24 DG), Peñarol concentra fuerzas en el Complejo Los Aromos de cara a Liverpool vs Peñarol, programado para el Jueves 03/12/2026 20:00 hs en Estadio de Primera División.",
+      "Respaldado por sus 66 puntos en la Tabla Anual (+24 DG), Peñarol concentra fuerzas en el Complejo Los Aromos de cara a Liverpool vs Peñarol, programado para el Jueves 03/12/2026 20:00 hs en Parque Alfredo Víctor Viera.",
       "El cuerpo técnico encabezado por Diego Aguirre trabaja en la recuperación física y la pelota detenida, apuntalando una columna vertebral con Washington Aguerre, Germán Pezzella, Nahuel Herrera, Eric Remedi, Leonardo Fernández, Leonel Jaime y Matías Arezo.",
       "El compromiso se podrá seguir en vivo por VTV Plus / Disney+ Premium y con cobertura minuto a minuto en Manya ServicioTI."
     ],
@@ -65,10 +65,10 @@
     "autor_cita": "Cobertura Los Aromos • Manya ServicioTI"
   },
   "portada_visual": {
-    "titular_portada": "⚡ La Previa Aurinegra: Liverpool vs Peñarol en Estadio de Primera División • Camino al Título 2026",
-    "bajada_portada": "Peñarol prepara el duelo Liverpool vs Peñarol (Jueves 03/12/2026 20:00 hs) en Estadio de Primera División por Campeonato Uruguayo • Championship Playoff Semifinal. Tabla Anual: 66 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
+    "titular_portada": "⚡ La Previa Aurinegra: Liverpool vs Peñarol en Parque Alfredo Víctor Viera • Camino al Título 2026",
+    "bajada_portada": "Peñarol prepara el duelo Liverpool vs Peñarol (Jueves 03/12/2026 20:00 hs) en Parque Alfredo Víctor Viera por Campeonato Uruguayo • Championship Playoff Semifinal. Tabla Anual: 66 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
     "cuenta": "@oficialcap",
-    "ubicacion": "📍 Estadio de Primera División",
+    "ubicacion": "📍 Parque Alfredo Víctor Viera",
     "categoria": "partidos 1891",
     "imagen_webp": "assets/gallery/1891_cerro_largo_32174_02.webp",
     "imagen_jpg": "assets/gallery/1891_cerro_largo_32174_02.jpg"
@@ -76,7 +76,7 @@
   "preguntas_frecuentes": [
     {
       "q": "¿Cuándo y contra quién es el próximo partido de Peñarol?",
-      "a": "Liverpool vs Peñarol, Jueves 03/12/2026 20:00 hs en Estadio de Primera División (TV: VTV Plus / Disney+ Premium)."
+      "a": "Liverpool vs Peñarol, Jueves 03/12/2026 20:00 hs en Parque Alfredo Víctor Viera (TV: VTV Plus / Disney+ Premium)."
     },
     {
       "q": "¿Cuántos puntos tiene Peñarol en la Tabla Anual?",
@@ -92,7 +92,7 @@
       "fecha": "28/11/2026 15:48",
       "fecha_iso": "2026-11-28T15:48:00-03:00",
       "fecha_raw": "28/11/2026 15:48 hs",
-      "antiguedad_horas": 8.0,
+      "antiguedad_horas": 8.3,
       "timestamp": 1795891680.0,
       "peso": 1.2
     },
@@ -104,7 +104,7 @@
       "fecha": "28/11/2026 14:45",
       "fecha_iso": "2026-11-28T14:45:00-03:00",
       "fecha_raw": "28/11/2026 14:45 hs",
-      "antiguedad_horas": 9.0,
+      "antiguedad_horas": 9.3,
       "timestamp": 1795887900.0,
       "peso": 1.05
     },
@@ -116,7 +116,7 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 12.7,
+      "antiguedad_horas": 13.0,
       "timestamp": 1795874580.0,
       "peso": 1.1
     },
@@ -128,7 +128,7 @@
       "fecha": "28/11/2026 07:47",
       "fecha_iso": "2026-11-28T07:47:13-03:00",
       "fecha_raw": "28/11/2026 07:47 hs",
-      "antiguedad_horas": 16.0,
+      "antiguedad_horas": 16.3,
       "timestamp": 1795862833.0,
       "peso": 1.05
     },
@@ -140,7 +140,7 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 18.9,
+      "antiguedad_horas": 19.2,
       "timestamp": 1795852236.0,
       "peso": 1.05
     },
@@ -152,7 +152,7 @@
       "fecha": "28/11/2026 03:06",
       "fecha_iso": "2026-11-28T03:06:12-03:00",
       "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 20.7,
+      "antiguedad_horas": 21.0,
       "timestamp": 1795845972.0,
       "peso": 1.25
     },
@@ -164,7 +164,7 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 23.7,
+      "antiguedad_horas": 24.1,
       "timestamp": 1795834860.0,
       "peso": 1.05
     },
@@ -176,7 +176,7 @@
       "fecha": "27/11/2026 23:25",
       "fecha_iso": "2026-11-27T23:25:00-03:00",
       "fecha_raw": "27/11/2026 23:25 hs",
-      "antiguedad_horas": 24.3,
+      "antiguedad_horas": 24.7,
       "timestamp": 1795832700.0,
       "peso": 1.2
     },
@@ -188,7 +188,7 @@
       "fecha": "27/11/2026 21:31",
       "fecha_iso": "2026-11-27T21:31:00-03:00",
       "fecha_raw": "27/11/2026 21:31 hs",
-      "antiguedad_horas": 26.2,
+      "antiguedad_horas": 26.6,
       "timestamp": 1795825860.0,
       "peso": 1.2
     },
@@ -200,7 +200,7 @@
       "fecha": "27/11/2026 16:10",
       "fecha_iso": "2026-11-27T16:10:00-03:00",
       "fecha_raw": "27/11/2026 16:10 hs",
-      "antiguedad_horas": 31.6,
+      "antiguedad_horas": 31.9,
       "timestamp": 1795806600.0,
       "peso": 1.25
     }
