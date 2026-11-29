@@ -1,5 +1,5 @@
 {
-  "actualizado": "29/11/2026 10:15",
+  "actualizado": "29/11/2026 10:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "29/11/2026 07:32",
       "fecha_iso": "2026-11-29T07:32:25-03:00",
       "fecha_raw": "29/11/2026 07:32 hs",
-      "antiguedad_horas": 2.7,
+      "antiguedad_horas": 3.2,
       "timestamp": 1795948345.0,
       "peso": 1.05
     },
@@ -104,7 +104,7 @@
       "fecha": "29/11/2026 06:35",
       "fecha_iso": "2026-11-29T06:35:00-03:00",
       "fecha_raw": "29/11/2026 06:35 hs",
-      "antiguedad_horas": 3.7,
+      "antiguedad_horas": 4.2,
       "timestamp": 1795944900.0,
       "peso": 1.2
     },
@@ -116,7 +116,7 @@
       "fecha": "28/11/2026 15:48",
       "fecha_iso": "2026-11-28T15:48:00-03:00",
       "fecha_raw": "28/11/2026 15:48 hs",
-      "antiguedad_horas": 18.5,
+      "antiguedad_horas": 19.0,
       "timestamp": 1795891680.0,
       "peso": 1.2
     },
@@ -128,7 +128,7 @@
       "fecha": "28/11/2026 11:26",
       "fecha_iso": "2026-11-28T11:26:00-03:00",
       "fecha_raw": "28/11/2026 11:26 hs",
-      "antiguedad_horas": 22.8,
+      "antiguedad_horas": 23.3,
       "timestamp": 1795875960.0,
       "peso": 1.2
     },
@@ -140,7 +140,7 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 23.2,
+      "antiguedad_horas": 23.7,
       "timestamp": 1795874580.0,
       "peso": 1.1
     },
@@ -152,7 +152,7 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 29.4,
+      "antiguedad_horas": 29.9,
       "timestamp": 1795852236.0,
       "peso": 1.05
     },
@@ -164,7 +164,7 @@
       "fecha": "28/11/2026 03:06",
       "fecha_iso": "2026-11-28T03:06:12-03:00",
       "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 31.2,
+      "antiguedad_horas": 31.7,
       "timestamp": 1795845972.0,
       "peso": 1.25
     },
@@ -176,9 +176,9 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 34.2,
+      "antiguedad_horas": 34.7,
       "timestamp": 1795834860.0,
-      "peso": 1.2
+      "peso": 1.05
     },
     {
       "titulo": "Liga AUF Uruguaya: Liverpool venció en los penales a Racing y es finalista ante Peñarol",
@@ -188,21 +188,21 @@
       "fecha": "27/11/2026 23:25",
       "fecha_iso": "2026-11-27T23:25:00-03:00",
       "fecha_raw": "27/11/2026 23:25 hs",
-      "antiguedad_horas": 34.8,
+      "antiguedad_horas": 35.3,
       "timestamp": 1795832700.0,
       "peso": 1.2
     },
     {
-      "titulo": "Peñarol: Chino Lasalvia anunció su apoyó a la candidatura del oficialista Marcelo Solomita",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcmNKMVZmdHQxbHhNWUwtZHBNOFB0dGI2bXdIS28wMnJSb0dCMndNajJDVGlSMFRLZ2dMczcwWUhlc1gzYmJtOS1LUzdNbHA5MDVfQkkwdGtsaGdSUlFnS3lzUTIxZl93WkI3R2VNOEhSMzlqUFBmVTRtSGhkTWc4ZkpQN0J1a1BRY2dvUEZSYUN3ODFHQUFwaWhydnJ5QTRIQjc4U29aMXk0d0dPZDdjRzdheThGRXdvUk95cG5jbU1Xd082eFcyRmk2RUw2bHcwZ2xB0gH3AUFVX3lxTE5ST0JrWE1WQXN1Nk0xZE9CRWJhRnBYNG8zZUFjN2p1SkkzTVVoeVBYVlRYWHlTeVowQTRwbG1aQk83OFM2S3RQS2lPVUFjUzBtMXFoLVhnRktqT29oXzdOdDZoMFAxckFLQ2NNN1lvV3J6b1NHSUVNbnpsOWxJenVPX1p5dWJQWGlDN1dRYjJWaVhUcnYwZXBlbUFDeGw4cEFaN2pHazFTU2doQUQwRDI3REViZmttVXFnOW1TUHRuSnlxWEgyQXc5TnBZUTVJQ0RyRlAwV3M5RDVQUFNpT00yU2lGMTBleFY5RG9wTHFNdWlxZVNYT00?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 27/11/2026 a las 21:31 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "27/11/2026 21:31",
-      "fecha_iso": "2026-11-27T21:31:00-03:00",
-      "fecha_raw": "27/11/2026 21:31 hs",
-      "antiguedad_horas": 36.7,
-      "timestamp": 1795825860.0,
-      "peso": 1.2
+      "titulo": "Con una buena noticia, Peñarol retoma los entrenamientos este sábado, tras el libre del viernes, pensando en las finales de la Liga AUF Uruguaya",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQmEwcHFKUWVlUjVob3l0bXJGdFE4X0IwZFRxbmwzQlNDNXA3RWlkeGljOGEyRmRfbHN5V09SUm5qV1VHS3Z4SEgzOWQ5eUJkWEFCU0l0M05GVHB4eEg1dWdudmkyS2pLQzBLQWQtNmJ3U1VFZ2RPVkFlY2xObnZNZVRLQzlvS3lyRWJkUGVsdEZuVzNYaHRNejJEOUs5VVRqZ21LTkh2X21WYk1QN0t5Qlc4RzZGdVRxQ3NxYXVUUzR0ZTdKbnVvcmJpMkF5Z3ZKdFg4R3MydWtkWFZZbGh4bTAxdEJNekhRek9WRldYOTNfUk9ZRm16Z1VTeXVsSDBx0gGGAkFVX3lxTE9RYU5GWXNrckNNbTdWMHp1Mk9mclU5eGZXWVd3TGZSTDd0Mm00aGVYbjR0cTNUT2ZUQ2pHbVBCelhaYS1Gekc2T1lXMGFTNXJyQmdGeFNkOGRIa2JEYXI4UkdJZmRaTHJmanRjdjBoSGRSMUxvVVpQNll2UWllYXF1QVpkLW5BZHctZnVSWHloTUhTWk85OUU4QXc2UjI4SWZBQWk4VC1SdFpqVGZkUW5hcUFhVE9XeS0wUVA5ak1vOFlqTW1Eb2lkWVdBLWtnRmRaR1FUTlNvZ0dxenJpUUNPWEQwZ19BVjZfUmJlcE9JZElwM1RTalhWWFVHYXBZR0xRQU85b1E?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 27/11/2026 a las 16:10 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "27/11/2026 16:10",
+      "fecha_iso": "2026-11-27T16:10:00-03:00",
+      "fecha_raw": "27/11/2026 16:10 hs",
+      "antiguedad_horas": 42.6,
+      "timestamp": 1795806600.0,
+      "peso": 1.25
     }
   ]
 }
