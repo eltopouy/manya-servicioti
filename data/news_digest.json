@@ -1,5 +1,5 @@
 {
-  "actualizado": "29/11/2026 12:45",
+  "actualizado": "29/11/2026 13:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "29/11/2026 07:32",
       "fecha_iso": "2026-11-29T07:32:25-03:00",
       "fecha_raw": "29/11/2026 07:32 hs",
-      "antiguedad_horas": 5.2,
+      "antiguedad_horas": 5.7,
       "timestamp": 1795948345.0,
       "peso": 1.05
     },
@@ -104,21 +104,9 @@
       "fecha": "29/11/2026 06:35",
       "fecha_iso": "2026-11-29T06:35:00-03:00",
       "fecha_raw": "29/11/2026 06:35 hs",
-      "antiguedad_horas": 6.2,
+      "antiguedad_horas": 6.7,
       "timestamp": 1795944900.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Las particularidades de las alianzas para las elecciones en Peñarol y el candidato que aún no definió su futuro",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUHVLNTlNX0xmOGRTaFUwUEtFcy1fWHpZcjFPaGZDZ1NZenk4QS14SkFSNllsOVN2YmlzYVBWSTJsRmJLeXYzOWVIU2NzSmxsM21HaWlDemhmcE15TWNwZEJCR3pJMWdrVG52ejZheWVzNWRBWXVRMGlKdjlZSVo0RkNCb3UyODdOTFRyWFJGZUpwcTVrQkc5czhYNmdudnNIR19zekFhcVRFekkxQVBBM1BHeWRIblpGNHkzNEkzeUVmQTZhYnRyWTJiLUwxQ3lERE5ad0NMX05SRWxsQWF5Zk0zWlZIeUk?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 29/11/2026 a las 03:05 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "29/11/2026 03:05",
-      "fecha_iso": "2026-11-29T03:05:33-03:00",
-      "fecha_raw": "29/11/2026 03:05 hs",
-      "antiguedad_horas": 9.7,
-      "timestamp": 1795932333.0,
-      "peso": 1.25
     },
     {
       "titulo": "Bentancourt: El triunfo ante Racing y la “muy reñida” final que se viene con Peñarol",
@@ -128,7 +116,7 @@
       "fecha": "28/11/2026 15:48",
       "fecha_iso": "2026-11-28T15:48:00-03:00",
       "fecha_raw": "28/11/2026 15:48 hs",
-      "antiguedad_horas": 21.0,
+      "antiguedad_horas": 21.5,
       "timestamp": 1795891680.0,
       "peso": 1.2
     },
@@ -140,7 +128,7 @@
       "fecha": "28/11/2026 11:26",
       "fecha_iso": "2026-11-28T11:26:00-03:00",
       "fecha_raw": "28/11/2026 11:26 hs",
-      "antiguedad_horas": 25.3,
+      "antiguedad_horas": 25.8,
       "timestamp": 1795875960.0,
       "peso": 1.2
     },
@@ -152,7 +140,7 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 25.7,
+      "antiguedad_horas": 26.2,
       "timestamp": 1795874580.0,
       "peso": 1.1
     },
@@ -164,7 +152,7 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 31.9,
+      "antiguedad_horas": 32.4,
       "timestamp": 1795852236.0,
       "peso": 1.05
     },
@@ -176,7 +164,7 @@
       "fecha": "28/11/2026 03:06",
       "fecha_iso": "2026-11-28T03:06:12-03:00",
       "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 33.7,
+      "antiguedad_horas": 34.2,
       "timestamp": 1795845972.0,
       "peso": 1.25
     },
@@ -188,20 +176,32 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 36.7,
+      "antiguedad_horas": 37.2,
       "timestamp": 1795834860.0,
-      "peso": 1.05
+      "peso": 1.2
     },
     {
-      "titulo": "Liga AUF Uruguaya: Liverpool venció en los penales a Racing y es finalista ante Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNb1ZqQmpMNkdwTkF2RVVCM2IzYUZMdHNzNGl0SUxBdHAzbkdIVUQ0VmtTVGN6MHZjRFptZGJOWnpRWlhfd0RNczNrQXJPaWVNZmpXNlVsNi11eGUtOFR6dmdVeWRTM05WNU9nZkhaV2YxM1FpVG5SNVlyVHN2UjBtdzJkMFlaZVUwckpaM1NXdEV1SnVoQW1DVmdHc3lQdmdQblFfZUpfajZrMW1PRkp5V29OcFpUY05Fczd0Q0JEbTZ2YXJJMW4tZ19qOU1Ndzg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 27/11/2026 a las 23:25 hs.",
+      "titulo": "Peñarol: Chino Lasalvia anunció su apoyó a la candidatura del oficialista Marcelo Solomita",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcmNKMVZmdHQxbHhNWUwtZHBNOFB0dGI2bXdIS28wMnJSb0dCMndNajJDVGlSMFRLZ2dMczcwWUhlc1gzYmJtOS1LUzdNbHA5MDVfQkkwdGtsaGdSUlFnS3lzUTIxZl93WkI3R2VNOEhSMzlqUFBmVTRtSGhkTWc4ZkpQN0J1a1BRY2dvUEZSYUN3ODFHQUFwaWhydnJ5QTRIQjc4U29aMXk0d0dPZDdjRzdheThGRXdvUk95cG5jbU1Xd082eFcyRmk2RUw2bHcwZ2xB0gH3AUFVX3lxTE5ST0JrWE1WQXN1Nk0xZE9CRWJhRnBYNG8zZUFjN2p1SkkzTVVoeVBYVlRYWHlTeVowQTRwbG1aQk83OFM2S3RQS2lPVUFjUzBtMXFoLVhnRktqT29oXzdOdDZoMFAxckFLQ2NNN1lvV3J6b1NHSUVNbnpsOWxJenVPX1p5dWJQWGlDN1dRYjJWaVhUcnYwZXBlbUFDeGw4cEFaN2pHazFTU2doQUQwRDI3REViZmttVXFnOW1TUHRuSnlxWEgyQXc5TnBZUTVJQ0RyRlAwV3M5RDVQUFNpT00yU2lGMTBleFY5RG9wTHFNdWlxZVNYT00?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 27/11/2026 a las 21:31 hs.",
       "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "27/11/2026 23:25",
-      "fecha_iso": "2026-11-27T23:25:00-03:00",
-      "fecha_raw": "27/11/2026 23:25 hs",
-      "antiguedad_horas": 37.3,
-      "timestamp": 1795832700.0,
+      "fecha": "27/11/2026 21:31",
+      "fecha_iso": "2026-11-27T21:31:00-03:00",
+      "fecha_raw": "27/11/2026 21:31 hs",
+      "antiguedad_horas": 39.7,
+      "timestamp": 1795825860.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Cacique Medina: “La unión” de Peñarol y Nacional con Estudiantes y charlas con Muslera",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblcxN3lqTVNoWGRZMERzeTlpcXJPcXYweGZlc2pyLVoxWG5FZ3lMaWlDdXRWUVV3R25DRkVaSThreC1DVlNkbmhMZ0NuQ0I0VkozUlkxVFdjSTg2ZGZfWDI3UnBxSThwY0YtT3U0TWJpcjNDSUMxUHRMbDBhRnBxcXpkbng3bnNYdDR0a2lnZ1FULXd1QXoyUWttdjZWcThEajRXX1p6VnBfYlZhaEp4MlF1dl9HNlpEMVdsdXkwQWdhVWNrRS1qcVZVdk7SAfABQVVfeXFMUEZUQXJaOVJHMnpySzVoTGp2RU5XWEZaTlNnQkJ4X3Y1d0lmTkRMZDVZNWNqYUV2cEJDVlFaLWwzdGcxRUttRkJqQnNJR3RHTmNJemVIdmtqbHNjV21GU3hiMHFodUw3LVNwXy1PbkxodkRMSXZYaUdDaDRwR0tsaG8wMndwckxJS0dzYWdSbHRCTGFqeE1UYy1wLXdQLUtNUmVBMzNqMm9qb1hfSFhQV21tWWtsU0ItMW85MGJxM0dFRDJnRnpmMEZDblk0TEs2TnZpZkhHdnh6MUdtNEFqbTRQV3Fud2NsR1RhdDI1dEJU?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 27/11/2026 a las 18:38 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "27/11/2026 18:38",
+      "fecha_iso": "2026-11-27T18:38:00-03:00",
+      "fecha_raw": "27/11/2026 18:38 hs",
+      "antiguedad_horas": 42.6,
+      "timestamp": 1795815480.0,
       "peso": 1.2
     }
   ]
