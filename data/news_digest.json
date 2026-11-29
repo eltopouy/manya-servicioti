@@ -1,5 +1,5 @@
 {
-  "actualizado": "29/11/2026 13:45",
+  "actualizado": "29/11/2026 14:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -85,6 +85,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "La revancha esperada: el historial implacable que marca las finales entre Peñarol y Liverpool con una paridad que asombra",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONmVrYVFyb2puY2lzakprVWI4RXBkdmlvS25LcFRDLVlyQXdfaGZzSEdramVCYzFhTVpMcHlYM0lvQzg0MnYwbmNKRjl5T0cyT3lnNW5vMmZ3cEkxNE5qYmtyVmEtOTI4bzBGUGxzc09MX2otWXpSeWNyTFZjbmhYTGI3THpnczBNRGw0ZEJId0c3M2E4TzVGa08wSWdlaFFOa28yanRGdGs4a0FIbGF5MWxnZ1FoTGY3THlnZENKYlZ4bWY0WWFQblhvZ0owTlB2TXJFZTQ2UVcweXVVeEZyckMxQVMya2tVTVRGVmUxMNIB9AFBVV95cUxOeHdaR0lnQXRnOGZfeDVORHk1aFpaXzcxc3I5eml0c2VhaXRQNjJ2a0gyV3lTUWtGYzRaR2dLODktYmtKZkRwbmFleTUyZGlJUXdpVWhYYnNTd1p1OGk0OUZWeE5YRWoteHhveEhKSE1zQWpOM2dmM3l4NGNSazhCR1MxUGtOSkl3amJRR0E2NGRxVi10Qjdnd3EwalpOUDlaZTE2bUUyQkQtUk00ZjVfUjJOR0IyMm5zbUt2LTduWTJCME9XaXk5THhweWk2S2RJVElNU2h1Q2xibEd6M2l2SHRIRDlnaG1ya1ROTDlQUWVjZV9l?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 29/11/2026 a las 10:57 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "29/11/2026 10:57",
+      "fecha_iso": "2026-11-29T10:57:00-03:00",
+      "fecha_raw": "29/11/2026 10:57 hs",
+      "antiguedad_horas": 3.3,
+      "timestamp": 1795960620.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "SE VIENEN LAS FINALES POR EL CAMPEONATO URUGUAYO: PEÑAROL JUGARÁ ANTE LIVERPOOL",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPelc4dVUwN0djakZ4bkFwRXN0NUpyLTlDVVNYYkhvT2UyeWx1YXBQd2JCMmUyOWFXXzRiT3ljS3R3ZkNTbWNKYjhoR2xPSkpraFo0aE5HaEJ2dEtlYzhocU1jdVBLNHhCeDhPM0xiQXBGaXlqSVNRTWtVbEpHQ1p5ckFYLTdpQnJUNHRaOC1nSVp3TmoxV1RYcDJKN2JEWGJCR1V0Uml5dHJzVjl6T3dvV19hM3R6MlZ0M2VKeVktcUtkcUw1TzV6MQ?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por La oral deportiva - el 29/11/2026 a las 07:32 hs.",
@@ -92,7 +104,7 @@
       "fecha": "29/11/2026 07:32",
       "fecha_iso": "2026-11-29T07:32:25-03:00",
       "fecha_raw": "29/11/2026 07:32 hs",
-      "antiguedad_horas": 6.2,
+      "antiguedad_horas": 6.7,
       "timestamp": 1795948345.0,
       "peso": 1.05
     },
@@ -104,21 +116,9 @@
       "fecha": "29/11/2026 06:35",
       "fecha_iso": "2026-11-29T06:35:00-03:00",
       "fecha_raw": "29/11/2026 06:35 hs",
-      "antiguedad_horas": 7.2,
+      "antiguedad_horas": 7.7,
       "timestamp": 1795944900.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Las particularidades de las alianzas para las elecciones en Peñarol y el candidato que aún no definió su futuro",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUHVLNTlNX0xmOGRTaFUwUEtFcy1fWHpZcjFPaGZDZ1NZenk4QS14SkFSNllsOVN2YmlzYVBWSTJsRmJLeXYzOWVIU2NzSmxsM21HaWlDemhmcE15TWNwZEJCR3pJMWdrVG52ejZheWVzNWRBWXVRMGlKdjlZSVo0RkNCb3UyODdOTFRyWFJGZUpwcTVrQkc5czhYNmdudnNIR19zekFhcVRFekkxQVBBM1BHeWRIblpGNHkzNEkzeUVmQTZhYnRyWTJiLUwxQ3lERE5ad0NMX05SRWxsQWF5Zk0zWlZIeUk?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 29/11/2026 a las 03:05 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "29/11/2026 03:05",
-      "fecha_iso": "2026-11-29T03:05:33-03:00",
-      "fecha_raw": "29/11/2026 03:05 hs",
-      "antiguedad_horas": 10.7,
-      "timestamp": 1795932333.0,
-      "peso": 1.25
     },
     {
       "titulo": "Bentancourt: El triunfo ante Racing y la “muy reñida” final que se viene con Peñarol",
@@ -128,7 +128,7 @@
       "fecha": "28/11/2026 15:48",
       "fecha_iso": "2026-11-28T15:48:00-03:00",
       "fecha_raw": "28/11/2026 15:48 hs",
-      "antiguedad_horas": 22.0,
+      "antiguedad_horas": 22.5,
       "timestamp": 1795891680.0,
       "peso": 1.2
     },
@@ -140,7 +140,7 @@
       "fecha": "28/11/2026 11:26",
       "fecha_iso": "2026-11-28T11:26:00-03:00",
       "fecha_raw": "28/11/2026 11:26 hs",
-      "antiguedad_horas": 26.3,
+      "antiguedad_horas": 26.8,
       "timestamp": 1795875960.0,
       "peso": 1.2
     },
@@ -152,7 +152,7 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 26.7,
+      "antiguedad_horas": 27.2,
       "timestamp": 1795874580.0,
       "peso": 1.1
     },
@@ -164,9 +164,21 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 32.9,
+      "antiguedad_horas": 33.4,
       "timestamp": 1795852236.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Alejandro Ruibal: de la dura crítica a Evaristo a las tres fuertes medidas internas a implementar en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaTZZSzM0WXE4LWhsVXN4RnRlZTdyZkJSRXdoLWFVOVBYUEdlRjAxZm1WUE5aTlYwTGNFanduYVhZajctaHlvLXhvMExnVUZYc21qMHdCdmg2d1VOekZZRV8xMjY0N1ZuWjZzLXc4cGJjajBITmczaEdGY0hyYUpIc1pCdFBzUFdsaVZ5bkhHQmZYQkUtN01tUXNTbjVfUVdaSXJ4Nnh3UFFEUjhtUlVDSHVvSkJhaldUZF9aUlBZczVUZi1ObmZRamxQMlRmSzFkNXI1WjdxSXRxX0FvY1NxSzd3?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 28/11/2026 a las 03:06 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "28/11/2026 03:06",
+      "fecha_iso": "2026-11-28T03:06:12-03:00",
+      "fecha_raw": "28/11/2026 03:06 hs",
+      "antiguedad_horas": 35.2,
+      "timestamp": 1795845972.0,
+      "peso": 1.25
     },
     {
       "titulo": "Peñarol y Liverpool jugarán las finales de la Liga AUF Uruguaya: ¿cuándo y dónde?",
@@ -176,7 +188,7 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 37.7,
+      "antiguedad_horas": 38.2,
       "timestamp": 1795834860.0,
       "peso": 1.2
     },
@@ -188,20 +200,8 @@
       "fecha": "27/11/2026 23:25",
       "fecha_iso": "2026-11-27T23:25:00-03:00",
       "fecha_raw": "27/11/2026 23:25 hs",
-      "antiguedad_horas": 38.3,
+      "antiguedad_horas": 38.8,
       "timestamp": 1795832700.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Cacique Medina: “La unión” de Peñarol y Nacional con Estudiantes y charlas con Muslera",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblcxN3lqTVNoWGRZMERzeTlpcXJPcXYweGZlc2pyLVoxWG5FZ3lMaWlDdXRWUVV3R25DRkVaSThreC1DVlNkbmhMZ0NuQ0I0VkozUlkxVFdjSTg2ZGZfWDI3UnBxSThwY0YtT3U0TWJpcjNDSUMxUHRMbDBhRnBxcXpkbng3bnNYdDR0a2lnZ1FULXd1QXoyUWttdjZWcThEajRXX1p6VnBfYlZhaEp4MlF1dl9HNlpEMVdsdXkwQWdhVWNrRS1qcVZVdk7SAfABQVVfeXFMUEZUQXJaOVJHMnpySzVoTGp2RU5XWEZaTlNnQkJ4X3Y1d0lmTkRMZDVZNWNqYUV2cEJDVlFaLWwzdGcxRUttRkJqQnNJR3RHTmNJemVIdmtqbHNjV21GU3hiMHFodUw3LVNwXy1PbkxodkRMSXZYaUdDaDRwR0tsaG8wMndwckxJS0dzYWdSbHRCTGFqeE1UYy1wLXdQLUtNUmVBMzNqMm9qb1hfSFhQV21tWWtsU0ItMW85MGJxM0dFRDJnRnpmMEZDblk0TEs2TnZpZkhHdnh6MUdtNEFqbTRQV3Fud2NsR1RhdDI1dEJU?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 27/11/2026 a las 18:38 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "27/11/2026 18:38",
-      "fecha_iso": "2026-11-27T18:38:00-03:00",
-      "fecha_raw": "27/11/2026 18:38 hs",
-      "antiguedad_horas": 43.1,
-      "timestamp": 1795815480.0,
       "peso": 1.2
     }
   ]
