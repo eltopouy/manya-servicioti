@@ -1,5 +1,5 @@
 {
-  "actualizado": "29/11/2026 07:45",
+  "actualizado": "29/11/2026 08:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -90,10 +90,10 @@
       "resumen": "Cobertura deportiva verificada publicada por La oral deportiva - el 29/11/2026 a las 07:32 hs.",
       "fuente": "La oral deportiva -",
       "fecha": "29/11/2026 07:32",
-      "fecha_iso": "2026-11-29T07:32:31-03:00",
+      "fecha_iso": "2026-11-29T07:32:25-03:00",
       "fecha_raw": "29/11/2026 07:32 hs",
-      "antiguedad_horas": 0.2,
-      "timestamp": 1795948351.0,
+      "antiguedad_horas": 0.7,
+      "timestamp": 1795948345.0,
       "peso": 1.05
     },
     {
@@ -104,7 +104,7 @@
       "fecha": "29/11/2026 03:05",
       "fecha_iso": "2026-11-29T03:05:33-03:00",
       "fecha_raw": "29/11/2026 03:05 hs",
-      "antiguedad_horas": 4.7,
+      "antiguedad_horas": 5.2,
       "timestamp": 1795932333.0,
       "peso": 1.25
     },
@@ -116,7 +116,7 @@
       "fecha": "28/11/2026 15:48",
       "fecha_iso": "2026-11-28T15:48:00-03:00",
       "fecha_raw": "28/11/2026 15:48 hs",
-      "antiguedad_horas": 16.0,
+      "antiguedad_horas": 16.5,
       "timestamp": 1795891680.0,
       "peso": 1.2
     },
@@ -128,7 +128,7 @@
       "fecha": "28/11/2026 11:26",
       "fecha_iso": "2026-11-28T11:26:00-03:00",
       "fecha_raw": "28/11/2026 11:26 hs",
-      "antiguedad_horas": 20.3,
+      "antiguedad_horas": 20.8,
       "timestamp": 1795875960.0,
       "peso": 1.2
     },
@@ -140,7 +140,7 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 20.7,
+      "antiguedad_horas": 21.2,
       "timestamp": 1795874580.0,
       "peso": 1.1
     },
@@ -152,7 +152,7 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 26.9,
+      "antiguedad_horas": 27.4,
       "timestamp": 1795852236.0,
       "peso": 1.05
     },
@@ -164,7 +164,7 @@
       "fecha": "28/11/2026 03:06",
       "fecha_iso": "2026-11-28T03:06:12-03:00",
       "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 28.7,
+      "antiguedad_horas": 29.2,
       "timestamp": 1795845972.0,
       "peso": 1.25
     },
@@ -176,7 +176,7 @@
       "fecha": "28/11/2026 00:06",
       "fecha_iso": "2026-11-28T00:06:00-03:00",
       "fecha_raw": "28/11/2026 00:06 hs",
-      "antiguedad_horas": 31.7,
+      "antiguedad_horas": 32.2,
       "timestamp": 1795835160.0,
       "peso": 1.2
     },
@@ -188,7 +188,7 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 31.7,
+      "antiguedad_horas": 32.2,
       "timestamp": 1795834860.0,
       "peso": 1.05
     },
@@ -200,7 +200,7 @@
       "fecha": "27/11/2026 23:25",
       "fecha_iso": "2026-11-27T23:25:00-03:00",
       "fecha_raw": "27/11/2026 23:25 hs",
-      "antiguedad_horas": 32.3,
+      "antiguedad_horas": 32.8,
       "timestamp": 1795832700.0,
       "peso": 1.2
     }
