@@ -1,5 +1,5 @@
 {
-  "actualizado": "29/11/2026 00:05",
+  "actualizado": "29/11/2026 00:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,21 +92,9 @@
       "fecha": "28/11/2026 15:48",
       "fecha_iso": "2026-11-28T15:48:00-03:00",
       "fecha_raw": "28/11/2026 15:48 hs",
-      "antiguedad_horas": 8.3,
+      "antiguedad_horas": 8.5,
       "timestamp": 1795891680.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "El mítico Centenario, el ocaso de Peñarol y Nacional y una final de Libertadores que duele: “Estamos muy lejos”",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMi1tU3poWnFxMldTS190MWVlRmNEQVhQUjRvQkdkSWNRVHBNZndVZHJLMnV4Q0EyZ3dCZ3pvOEIxdzJJX1lzSmdIdlpTMEU2VEJUU0tzNzBsZHVqcXZWaDNnR0NlREREQ3FaQVNGWjV3RXc1VzhtbVVWUTJ3VXE5NThwVzJDS3RFYUozeFBTX1UzMi1nZTdJS0o2MkdrRmJFU3EtSE9rVldnSWU2NUpaeDY1cmo2QTE0LWp4NndkSUU2YW5fWWRMQzNid01JTUZoYXFFdnQxSkVNLTFFTmpfUXFwTGpXai1fcXc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por La Nación el 28/11/2026 a las 14:45 hs.",
-      "fuente": "La Nación",
-      "fecha": "28/11/2026 14:45",
-      "fecha_iso": "2026-11-28T14:45:00-03:00",
-      "fecha_raw": "28/11/2026 14:45 hs",
-      "antiguedad_horas": 9.3,
-      "timestamp": 1795887900.0,
-      "peso": 1.05
     },
     {
       "titulo": "Liverpool ganó por penales la semifinal ante Racing y jugará la final del Uruguayo ante Peñarol",
@@ -116,7 +104,7 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 13.0,
+      "antiguedad_horas": 13.2,
       "timestamp": 1795874580.0,
       "peso": 1.1
     },
@@ -128,7 +116,7 @@
       "fecha": "28/11/2026 07:47",
       "fecha_iso": "2026-11-28T07:47:13-03:00",
       "fecha_raw": "28/11/2026 07:47 hs",
-      "antiguedad_horas": 16.3,
+      "antiguedad_horas": 16.5,
       "timestamp": 1795862833.0,
       "peso": 1.05
     },
@@ -140,7 +128,7 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 19.2,
+      "antiguedad_horas": 19.4,
       "timestamp": 1795852236.0,
       "peso": 1.05
     },
@@ -152,7 +140,7 @@
       "fecha": "28/11/2026 03:06",
       "fecha_iso": "2026-11-28T03:06:12-03:00",
       "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 21.0,
+      "antiguedad_horas": 21.2,
       "timestamp": 1795845972.0,
       "peso": 1.25
     },
@@ -164,7 +152,7 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 24.1,
+      "antiguedad_horas": 24.2,
       "timestamp": 1795834860.0,
       "peso": 1.05
     },
@@ -176,7 +164,7 @@
       "fecha": "27/11/2026 23:25",
       "fecha_iso": "2026-11-27T23:25:00-03:00",
       "fecha_raw": "27/11/2026 23:25 hs",
-      "antiguedad_horas": 24.7,
+      "antiguedad_horas": 24.8,
       "timestamp": 1795832700.0,
       "peso": 1.2
     },
@@ -188,7 +176,7 @@
       "fecha": "27/11/2026 21:31",
       "fecha_iso": "2026-11-27T21:31:00-03:00",
       "fecha_raw": "27/11/2026 21:31 hs",
-      "antiguedad_horas": 26.6,
+      "antiguedad_horas": 26.7,
       "timestamp": 1795825860.0,
       "peso": 1.2
     },
@@ -200,8 +188,20 @@
       "fecha": "27/11/2026 16:10",
       "fecha_iso": "2026-11-27T16:10:00-03:00",
       "fecha_raw": "27/11/2026 16:10 hs",
-      "antiguedad_horas": 31.9,
+      "antiguedad_horas": 32.1,
       "timestamp": 1795806600.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "La respuesta de Germán Pezzella a Damiani por sus dichos sobre \"lo gordo que están los jugadores de Peñarol\"",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSElYNFZjYm1aTkVoXzlCZ3E1UkVoRUdHYVdiSW9wYnB4VWhqYTZSRUV2QXUxMkdyenA1MFpmdllhNUpMNWNodUpvaWdaRU5HNVRxYmdLVmZjZWZ3ZnFGQm1nak9aVnpWWnFadFlhQkZuVUs4M0QxSW52VXFGaGV6Q1dNSXdfbm5vZlltMklIb21iZ29RTkItbVp0WEZHWGtWTGI1WXA0M1MzV3JFZHRIcUZsQ2p5WXlZZVBXejZhUDRaQVpiUzhacVg1OXBuQlEyZHRDMnRNTjFIWENYeEhFNA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 27/11/2026 a las 15:39 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "27/11/2026 15:39",
+      "fecha_iso": "2026-11-27T15:39:40-03:00",
+      "fecha_raw": "27/11/2026 15:39 hs",
+      "antiguedad_horas": 32.6,
+      "timestamp": 1795804780.0,
       "peso": 1.25
     }
   ]
