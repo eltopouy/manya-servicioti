@@ -1,5 +1,5 @@
 {
-  "actualizado": "29/11/2026 05:45",
+  "actualizado": "29/11/2026 06:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -85,6 +85,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Las particularidades de las alianzas para las elecciones en Peñarol y el candidato que aún no definió su futuro",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUHVLNTlNX0xmOGRTaFUwUEtFcy1fWHpZcjFPaGZDZ1NZenk4QS14SkFSNllsOVN2YmlzYVBWSTJsRmJLeXYzOWVIU2NzSmxsM21HaWlDemhmcE15TWNwZEJCR3pJMWdrVG52ejZheWVzNWRBWXVRMGlKdjlZSVo0RkNCb3UyODdOTFRyWFJGZUpwcTVrQkc5czhYNmdudnNIR19zekFhcVRFekkxQVBBM1BHeWRIblpGNHkzNEkzeUVmQTZhYnRyWTJiLUwxQ3lERE5ad0NMX05SRWxsQWF5Zk0zWlZIeUk?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 29/11/2026 a las 03:05 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "29/11/2026 03:05",
+      "fecha_iso": "2026-11-29T03:05:33-03:00",
+      "fecha_raw": "29/11/2026 03:05 hs",
+      "antiguedad_horas": 3.2,
+      "timestamp": 1795932333.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Estudiantes copó Montevideo: demoras en aduanas y el apoyo carbonero en el fan fest",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNXY4R3NSenRGSWFNaEtfSUQ3WWRYQzcweW5vOEVKSzd4QkhGVDhSb3pwdThPY1laZTNSbGp3c3E4Wmx6NV9IQjNCZFFjalFfRjFZTnFEalhaWU1fV0l6TWVKdFYwcXg3Zy1wN3pPRUN6V20zR09PS1lEVUwzMG1oZTI2TktJRl9pd1pSeWxrLVM3OFZ0cGc5ejR6WnFoYlpMdE1kLUJvOXRjWmhFa3hHTlVOaGNzX0tTY3A5RUVaZ0hPUk9WTVFRTUxB?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 28/11/2026 a las 11:26 hs.",
@@ -92,7 +104,7 @@
       "fecha": "28/11/2026 11:26",
       "fecha_iso": "2026-11-28T11:26:00-03:00",
       "fecha_raw": "28/11/2026 11:26 hs",
-      "antiguedad_horas": 18.3,
+      "antiguedad_horas": 18.8,
       "timestamp": 1795875960.0,
       "peso": 1.2
     },
@@ -104,7 +116,7 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 18.7,
+      "antiguedad_horas": 19.2,
       "timestamp": 1795874580.0,
       "peso": 1.1
     },
@@ -116,7 +128,7 @@
       "fecha": "28/11/2026 07:47",
       "fecha_iso": "2026-11-28T07:47:13-03:00",
       "fecha_raw": "28/11/2026 07:47 hs",
-      "antiguedad_horas": 22.0,
+      "antiguedad_horas": 22.5,
       "timestamp": 1795862833.0,
       "peso": 1.05
     },
@@ -128,7 +140,7 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 24.9,
+      "antiguedad_horas": 25.4,
       "timestamp": 1795852236.0,
       "peso": 1.05
     },
@@ -140,7 +152,7 @@
       "fecha": "28/11/2026 03:06",
       "fecha_iso": "2026-11-28T03:06:12-03:00",
       "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 26.7,
+      "antiguedad_horas": 27.2,
       "timestamp": 1795845972.0,
       "peso": 1.25
     },
@@ -152,7 +164,7 @@
       "fecha": "28/11/2026 00:06",
       "fecha_iso": "2026-11-28T00:06:00-03:00",
       "fecha_raw": "28/11/2026 00:06 hs",
-      "antiguedad_horas": 29.7,
+      "antiguedad_horas": 30.2,
       "timestamp": 1795835160.0,
       "peso": 1.2
     },
@@ -164,9 +176,9 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 29.7,
+      "antiguedad_horas": 30.2,
       "timestamp": 1795834860.0,
-      "peso": 1.2
+      "peso": 1.05
     },
     {
       "titulo": "Liga AUF Uruguaya: Liverpool venció en los penales a Racing y es finalista ante Peñarol",
@@ -176,7 +188,7 @@
       "fecha": "27/11/2026 23:25",
       "fecha_iso": "2026-11-27T23:25:00-03:00",
       "fecha_raw": "27/11/2026 23:25 hs",
-      "antiguedad_horas": 30.3,
+      "antiguedad_horas": 30.8,
       "timestamp": 1795832700.0,
       "peso": 1.2
     },
@@ -188,21 +200,9 @@
       "fecha": "27/11/2026 21:31",
       "fecha_iso": "2026-11-27T21:31:00-03:00",
       "fecha_raw": "27/11/2026 21:31 hs",
-      "antiguedad_horas": 32.2,
+      "antiguedad_horas": 32.7,
       "timestamp": 1795825860.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Con una buena noticia, Peñarol retoma los entrenamientos este sábado, tras el libre del viernes, pensando en las finales de la Liga AUF Uruguaya",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQmEwcHFKUWVlUjVob3l0bXJGdFE4X0IwZFRxbmwzQlNDNXA3RWlkeGljOGEyRmRfbHN5V09SUm5qV1VHS3Z4SEgzOWQ5eUJkWEFCU0l0M05GVHB4eEg1dWdudmkyS2pLQzBLQWQtNmJ3U1VFZ2RPVkFlY2xObnZNZVRLQzlvS3lyRWJkUGVsdEZuVzNYaHRNejJEOUs5VVRqZ21LTkh2X21WYk1QN0t5Qlc4RzZGdVRxQ3NxYXVUUzR0ZTdKbnVvcmJpMkF5Z3ZKdFg4R3MydWtkWFZZbGh4bTAxdEJNekhRek9WRldYOTNfUk9ZRm16Z1VTeXVsSDBx0gGGAkFVX3lxTE9RYU5GWXNrckNNbTdWMHp1Mk9mclU5eGZXWVd3TGZSTDd0Mm00aGVYbjR0cTNUT2ZUQ2pHbVBCelhaYS1Gekc2T1lXMGFTNXJyQmdGeFNkOGRIa2JEYXI4UkdJZmRaTHJmanRjdjBoSGRSMUxvVVpQNll2UWllYXF1QVpkLW5BZHctZnVSWHloTUhTWk85OUU4QXc2UjI4SWZBQWk4VC1SdFpqVGZkUW5hcUFhVE9XeS0wUVA5ak1vOFlqTW1Eb2lkWVdBLWtnRmRaR1FUTlNvZ0dxenJpUUNPWEQwZ19BVjZfUmJlcE9JZElwM1RTalhWWFVHYXBZR0xRQU85b1E?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 27/11/2026 a las 16:10 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "27/11/2026 16:10",
-      "fecha_iso": "2026-11-27T16:10:00-03:00",
-      "fecha_raw": "27/11/2026 16:10 hs",
-      "antiguedad_horas": 37.6,
-      "timestamp": 1795806600.0,
-      "peso": 1.25
     }
   ]
 }
