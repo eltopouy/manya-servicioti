@@ -1,5 +1,5 @@
 {
-  "actualizado": "28/11/2026 21:15",
+  "actualizado": "28/11/2026 21:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "28/11/2026 15:48",
       "fecha_iso": "2026-11-28T15:48:00-03:00",
       "fecha_raw": "28/11/2026 15:48 hs",
-      "antiguedad_horas": 5.5,
+      "antiguedad_horas": 6.0,
       "timestamp": 1795891680.0,
       "peso": 1.2
     },
@@ -104,7 +104,7 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 10.2,
+      "antiguedad_horas": 10.7,
       "timestamp": 1795874580.0,
       "peso": 1.1
     },
@@ -116,7 +116,7 @@
       "fecha": "28/11/2026 07:47",
       "fecha_iso": "2026-11-28T07:47:13-03:00",
       "fecha_raw": "28/11/2026 07:47 hs",
-      "antiguedad_horas": 13.5,
+      "antiguedad_horas": 14.0,
       "timestamp": 1795862833.0,
       "peso": 1.05
     },
@@ -128,7 +128,7 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 16.4,
+      "antiguedad_horas": 16.9,
       "timestamp": 1795852236.0,
       "peso": 1.05
     },
@@ -140,7 +140,7 @@
       "fecha": "28/11/2026 03:06",
       "fecha_iso": "2026-11-28T03:06:12-03:00",
       "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 18.2,
+      "antiguedad_horas": 18.7,
       "timestamp": 1795845972.0,
       "peso": 1.25
     },
@@ -152,7 +152,7 @@
       "fecha": "28/11/2026 00:06",
       "fecha_iso": "2026-11-28T00:06:00-03:00",
       "fecha_raw": "28/11/2026 00:06 hs",
-      "antiguedad_horas": 21.2,
+      "antiguedad_horas": 21.7,
       "timestamp": 1795835160.0,
       "peso": 1.2
     },
@@ -164,9 +164,9 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 21.2,
+      "antiguedad_horas": 21.7,
       "timestamp": 1795834860.0,
-      "peso": 1.2
+      "peso": 1.05
     },
     {
       "titulo": "Liga AUF Uruguaya: Liverpool venció en los penales a Racing y es finalista ante Peñarol",
@@ -176,7 +176,7 @@
       "fecha": "27/11/2026 23:25",
       "fecha_iso": "2026-11-27T23:25:00-03:00",
       "fecha_raw": "27/11/2026 23:25 hs",
-      "antiguedad_horas": 21.8,
+      "antiguedad_horas": 22.3,
       "timestamp": 1795832700.0,
       "peso": 1.2
     },
@@ -188,7 +188,7 @@
       "fecha": "27/11/2026 18:38",
       "fecha_iso": "2026-11-27T18:38:00-03:00",
       "fecha_raw": "27/11/2026 18:38 hs",
-      "antiguedad_horas": 26.6,
+      "antiguedad_horas": 27.1,
       "timestamp": 1795815480.0,
       "peso": 1.2
     },
@@ -200,7 +200,7 @@
       "fecha": "27/11/2026 16:10",
       "fecha_iso": "2026-11-27T16:10:00-03:00",
       "fecha_raw": "27/11/2026 16:10 hs",
-      "antiguedad_horas": 29.1,
+      "antiguedad_horas": 29.6,
       "timestamp": 1795806600.0,
       "peso": 1.25
     }
