@@ -1,24 +1,24 @@
 {
-  "actualizado": "26/11/2026 18:46",
+  "actualizado": "29/11/2026 04:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
-  "partido_id": "uf2026_final_ida",
-  "partido_nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
+  "partido_id": "401936535",
+  "partido_nombre": "Liverpool vs Peñarol",
   "blogger_post_url": "https://www.servicioti.com.uy/2026/11/penarol-en-vivo-la-previa-la-cumbre.html",
-  "titular_dia": "La Previa Aurinegra: Peñarol vs Ganador Semifinal (Racing / Liverpool) en Estadio Campeón del Siglo / Sede a sortear • Camino al Título 2026",
-  "bajada_seo": "Peñarol prepara el duelo Peñarol vs Ganador Semifinal (Racing / Liverpool) (Jueves 03/12/2026 • Horario a confirmar AUF) en Estadio Campeón del Siglo / Sede a sortear por Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta). Tabla Anual: 69 pts (+27 DG). TV: VTV Plus / Disney+ Premium.",
-  "epigrafe_estilo": "Previa Táctica Oficial • Peñarol vs Ganador Semifinal (Racing / Liverpool) • Tabla Anual: 69 pts",
+  "titular_dia": "La Previa Aurinegra: Liverpool vs Peñarol en Parque Alfredo Víctor Viera • Camino al Título 2026",
+  "bajada_seo": "Peñarol prepara el duelo Liverpool vs Peñarol (Jueves 03/12/2026 20:00 hs) en Parque Alfredo Víctor Viera por Campeonato Uruguayo • Championship Playoff Semifinal. Tabla Anual: 66 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
+  "epigrafe_estilo": "Previa Táctica Oficial • Liverpool vs Peñarol • Tabla Anual: 66 pts",
   "claves_60_segundos": [
     {
       "icono": "📅",
       "titulo": "Fecha y Escenario",
-      "detalle": "Jueves 03/12/2026 • Horario a confirmar AUF en Estadio Campeón del Siglo / Sede a sortear."
+      "detalle": "Jueves 03/12/2026 20:00 hs en Parque Alfredo Víctor Viera."
     },
     {
       "icono": "🏆",
-      "titulo": "Cima Anual (69 pts)",
-      "detalle": "Peñarol sostiene el primer lugar de la Tabla Anual (+27 DG)."
+      "titulo": "Cima Anual (66 pts)",
+      "detalle": "Peñarol sostiene el primer lugar de la Tabla Anual (+24 DG)."
     },
     {
       "icono": "♟️",
@@ -34,8 +34,8 @@
   "prismas_analisis": {
     "epica_tribuna": {
       "eje": "El Clima de Cancha",
-      "subtitulo": "Estadio Campeón del Siglo / Sede a sortear",
-      "texto": "Expectativa total en la parcialidad carbonera de cara a Peñarol vs Ganador Semifinal (Racing / Liverpool) (Jueves 03/12/2026 • Horario a confirmar AUF)."
+      "subtitulo": "Parque Alfredo Víctor Viera",
+      "texto": "Expectativa total en la parcialidad carbonera de cara a Liverpool vs Peñarol (Jueves 03/12/2026 20:00 hs)."
     },
     "pizarron_tactico": {
       "eje": "El Pizarrón de Aguirre",
@@ -49,26 +49,26 @@
     },
     "aritmetica_campeonato": {
       "eje": "La Matemática del Título",
-      "subtitulo": "69 puntos en la Anual",
-      "texto": "Peñarol conquistó la Tabla Anual con 69 puntos, aseguró fase de grupos de Copa Libertadores 2027 y espera directo en la Gran Final del Uruguayo (ida tentativa 3/12, vuelta 6/12) al ganador de la semifinal entre Racing (Apertura) y Liverpool (Clausura)."
+      "subtitulo": "66 puntos en la Anual",
+      "texto": "Peñarol suma 66 puntos (+24 DG) y depende de sí mismo para coronar el año."
     }
   },
   "articulo_principal": {
-    "titulo": "La Previa Aurinegra: Peñarol vs Ganador Semifinal (Racing / Liverpool) en Estadio Campeón del Siglo / Sede a sortear • Camino al Título 2026",
-    "subtitulo": "Preparación en Los Aromos y claves tácticas para Peñarol vs Ganador Semifinal (Racing / Liverpool)",
+    "titulo": "La Previa Aurinegra: Liverpool vs Peñarol en Parque Alfredo Víctor Viera • Camino al Título 2026",
+    "subtitulo": "Preparación en Los Aromos y claves tácticas para Liverpool vs Peñarol",
     "parrafos": [
-      "Respaldado por sus 69 puntos en la Tabla Anual (+27 DG), Peñarol concentra fuerzas en el Complejo Los Aromos de cara a Peñarol vs Ganador Semifinal (Racing / Liverpool), programado para el Jueves 03/12/2026 • Horario a confirmar AUF en Estadio Campeón del Siglo / Sede a sortear.",
+      "Respaldado por sus 66 puntos en la Tabla Anual (+24 DG), Peñarol concentra fuerzas en el Complejo Los Aromos de cara a Liverpool vs Peñarol, programado para el Jueves 03/12/2026 20:00 hs en Parque Alfredo Víctor Viera.",
       "El cuerpo técnico encabezado por Diego Aguirre trabaja en la recuperación física y la pelota detenida, apuntalando una columna vertebral con Washington Aguerre, Germán Pezzella, Nahuel Herrera, Eric Remedi, Leonardo Fernández, Leonel Jaime y Matías Arezo.",
-      "Peñarol conquistó la Tabla Anual con 69 puntos, aseguró fase de grupos de Copa Libertadores 2027 y espera directo en la Gran Final del Uruguayo (ida tentativa 3/12, vuelta 6/12) al ganador de la semifinal entre Racing (Apertura) y Liverpool (Clausura)."
+      "El compromiso se podrá seguir en vivo por VTV Plus / Disney+ Premium y con cobertura minuto a minuto en Manya ServicioTI."
     ],
     "cita_destacada": "Llegamos a la etapa decisiva con el plantel unido, la ventaja deportiva de la Anual y toda la confianza para ir por el Campeonato Uruguayo.",
     "autor_cita": "Cobertura Los Aromos • Manya ServicioTI"
   },
   "portada_visual": {
-    "titular_portada": "⚡ La Previa Aurinegra: Peñarol vs Ganador Semifinal (Racing / Liverpool) en Estadio Campeón del Siglo / Sede a sortear • Camino al Título 2026",
-    "bajada_portada": "Peñarol prepara el duelo Peñarol vs Ganador Semifinal (Racing / Liverpool) (Jueves 03/12/2026 • Horario a confirmar AUF) en Estadio Campeón del Siglo / Sede a sortear por Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta). Tabla Anual: 69 pts (+27 DG). TV: VTV Plus / Disney+ Premium.",
+    "titular_portada": "⚡ La Previa Aurinegra: Liverpool vs Peñarol en Parque Alfredo Víctor Viera • Camino al Título 2026",
+    "bajada_portada": "Peñarol prepara el duelo Liverpool vs Peñarol (Jueves 03/12/2026 20:00 hs) en Parque Alfredo Víctor Viera por Campeonato Uruguayo • Championship Playoff Semifinal. Tabla Anual: 66 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
     "cuenta": "@oficialcap",
-    "ubicacion": "📍 Estadio Campeón del Siglo / Sede a sortear",
+    "ubicacion": "📍 Parque Alfredo Víctor Viera",
     "categoria": "partidos 1891",
     "imagen_webp": "assets/gallery/1891_cerro_largo_32174_02.webp",
     "imagen_jpg": "assets/gallery/1891_cerro_largo_32174_02.jpg"
@@ -76,132 +76,132 @@
   "preguntas_frecuentes": [
     {
       "q": "¿Cuándo y contra quién es el próximo partido de Peñarol?",
-      "a": "Peñarol vs Ganador Semifinal (Racing / Liverpool), Jueves 03/12/2026 • Horario a confirmar AUF en Estadio Campeón del Siglo / Sede a sortear (TV: VTV Plus / Disney+ Premium)."
+      "a": "Liverpool vs Peñarol, Jueves 03/12/2026 20:00 hs en Parque Alfredo Víctor Viera (TV: VTV Plus / Disney+ Premium)."
     },
     {
       "q": "¿Cuántos puntos tiene Peñarol en la Tabla Anual?",
-      "a": "Peñarol lidera la Tabla Anual con 69 puntos oficiales (+27 DG)."
+      "a": "Peñarol lidera la Tabla Anual con 66 puntos oficiales (+24 DG)."
     }
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Un entrenador uruguayo y otro extranjero: las opciones de Juan Pedro Damiani si gana las elecciones en Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSzVmZTZrODhmME9sRzRpTjBZWW9tN04xcXN0TUxVQXRxbGVFRnNhSF9YQ3RleUFxZDNoVE05OXN0cV9za3Azb293N1FZTmozclZsMVdpOEFWS21Ob05IZUJRT2dhOFVqRU8wN282aXV2cGlHNUk2V3hJZ1kyVmV3a0EtWWY2RVVPLXRlNjBwcmN3U3pKZUZnM1ppXzhxZlFpZW9pa0xHOWNHYjZfbV9iRFFXb1Y4UEtpa1dRVG95R05jMDNra0QwQ1NoWjBkTHdGenByTjk2NUVBbXdZR2RrUlBoWlY?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 26/11/2026 a las 17:04 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "26/11/2026 17:04",
-      "fecha_iso": "2026-11-26T17:04:56-03:00",
-      "fecha_raw": "26/11/2026 17:04 hs",
-      "antiguedad_horas": 1.7,
-      "timestamp": 1795723496.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "El exjugador de Peñarol que será \"asesor deportivo honorario\" si Damiani y Ruibal ganan las elecciones",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNanl5cFgzV19sUzY0a243R0wzTlNhWVVGOHRnZW9PVTVVLXBtV1RGdDN0Z29Va2RiY2R3bEFkS1c2MlJNZUZwdzJlODkzbGRPSDFUdnlQeFhEUjVDWlVVeVdfSVNpWFZfRXQxU3RDRnJUUkV6Q1hDNHpHem5aVWJnYUg2MEFQRFMtLXFUWFlFc2hRTmhLY18wbG5NV3poUmNZaUQ0X0ZlejBYVEVaSzJzdXhGN3FrQ1REN2xLYjk5eDh6dFpScmQ2d1llUUNFT3ctVVJ0bUdIZ3JYUQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 26/11/2026 a las 14:14 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "26/11/2026 14:14",
-      "fecha_iso": "2026-11-26T14:14:41-03:00",
-      "fecha_raw": "26/11/2026 14:14 hs",
-      "antiguedad_horas": 4.5,
-      "timestamp": 1795713281.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Leonel Jaime, de Peñarol, recibió premio Fair Play por la jugada en que terminó llorando",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRnpTeDBLQnRKYThLMXgyLXprdXhYV0w1ZmEzbDRmY2xVVURmcEdzZF9HbUh3QXFpdFhiYVFsWUJwbkVyUmdvWldtQlNIZHJHRHY2dXFsdEhxSk4xTlRCcGY4WEt4QzAxZEJ5R21QSGFYeXJjWGpXR1BfNzlPc2tkWHcxRDR0TERxU2FpbHc1dlNvajl5emQ2amQ4OFZlRHNodFM2bzVvb1JDNlI4RGhDMG1EemxvdklsbUZYekxld3duQ0wtUWxCOU5kTGhkMDQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 25/11/2026 a las 20:35 hs.",
+      "titulo": "Estudiantes copó Montevideo: demoras en aduanas y el apoyo carbonero en el fan fest",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNXY4R3NSenRGSWFNaEtfSUQ3WWRYQzcweW5vOEVKSzd4QkhGVDhSb3pwdThPY1laZTNSbGp3c3E4Wmx6NV9IQjNCZFFjalFfRjFZTnFEalhaWU1fV0l6TWVKdFYwcXg3Zy1wN3pPRUN6V20zR09PS1lEVUwzMG1oZTI2TktJRl9pd1pSeWxrLVM3OFZ0cGc5ejR6WnFoYlpMdE1kLUJvOXRjWmhFa3hHTlVOaGNzX0tTY3A5RUVaZ0hPUk9WTVFRTUxB?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 28/11/2026 a las 11:26 hs.",
       "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "25/11/2026 20:35",
-      "fecha_iso": "2026-11-25T20:35:00-03:00",
-      "fecha_raw": "25/11/2026 20:35 hs",
-      "antiguedad_horas": 22.2,
-      "timestamp": 1795649700.0,
+      "fecha": "28/11/2026 11:26",
+      "fecha_iso": "2026-11-28T11:26:00-03:00",
+      "fecha_raw": "28/11/2026 11:26 hs",
+      "antiguedad_horas": 17.3,
+      "timestamp": 1795875960.0,
       "peso": 1.2
     },
     {
-      "titulo": "Garantía bajo los tres palos: la racha de Washington Aguerre que ilusiona a Peñarol de cara a las finales de la Liga AUF Uruguaya",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWmQtNDlrYm1YNnV4blgtbFFaTnpOMlVLNHJqNEFYQ3ZSYlkycjhNNzNvakpKRzc2bHhDbktIQVRxdUdSY1duTWxubVJDQXUta3AtU1RlVUotOVRWelpycTMxSktKeUNlUWdheWh0Y3luNVYwNF9qcUFZekNwZndXNzVSazVsNTNGT0R6U25SelB4MG5DTEhnMklmZjdudjQ3ZktCUGZRTGExclhLeU1tNnVWQnl0VGU5aXV3endVRTNBakU0bFNTVnFnQVZ2aFliLTNJOFZvT0tPOEZkSnAzRVV2blRWcDl0R3F2ZmFQQQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 25/11/2026 a las 15:08 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "25/11/2026 15:08",
-      "fecha_iso": "2026-11-25T15:08:00-03:00",
-      "fecha_raw": "25/11/2026 15:08 hs",
-      "antiguedad_horas": 27.6,
-      "timestamp": 1795630080.0,
-      "peso": 1.25
+      "titulo": "Liverpool ganó por penales la semifinal ante Racing y jugará la final del Uruguayo ante Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR1NlaHhDd3c4R1Z6SGdkMFg1RnRUbm1sWFlSN25uLWFUVUNaaUpjbmpKRXZzMTI3dFFsNTUxM0tTY3VvSklEOHp3Nmx1NXJpM01XYXBURUg0VDgtSnhGY284bFNWbENsVEJzMTNyRVdVVlY0bG1uNW1XMm5nVEJOQ3pDMzRuQXlVQ0R0YzRSeXRkQTNYRUFSUHlUVFFHT2VoaTdhN2I2eE5yUndWYmVld3Q2OUNZcVV0RllF0gHAAUFVX3lxTE5uWHozckNnQm5pVVh3UU1ZSmIybEFDd1lwYmU2WGx3SU1oMTRmWFRoM3F0X0dCWlJBSDZPdjFFdGhDYXRtRFc4Q2RmM184WUYzeWFSdnV1LVo4STQyU29SUkMxd05hNGJUeGFoX2FQcV9IU0R1Rmhuck0wV09MSTlxYnBtS1VxU09lUmJiQ3RQZGdOT2VTTm5JbXNrTUJkVTJUVzVjZ0R6Wkw0bGpydFgzVlVXUjlBTDQyUnFNYkNoLQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 28/11/2026 a las 11:03 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "28/11/2026 11:03",
+      "fecha_iso": "2026-11-28T11:03:00-03:00",
+      "fecha_raw": "28/11/2026 11:03 hs",
+      "antiguedad_horas": 17.7,
+      "timestamp": 1795874580.0,
+      "peso": 1.1
     },
     {
-      "titulo": "De Ruglio al futuro presidente de Peñarol: a qué DT traería si se va Aguirre y por qué jugadores iría para 2027",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUDZ0Y1V2d2VsWVFJN05hTG5pUHRVVV9OYjVkMktKbVBmejNTZ00tR190NTl5VW1nMHBjc1ZCNHhEM0tnOWczYjU1YlczQ2FGUFFTeUVNeWg4aFd5Y2c0amNOUnNVaFI1OVh5R29tNVJIQ0hJLUR4WEVkQlRVeU9ZYkpkajkxWFFrU196OTRKVlpWdzdqUzlpYlJLTE42eDhaNld1WF9udWFMR29xd2pyQ2w0Qlg5cGxqdUkzRTBIaEs1bVJpbmZxUlJFaTU0TldCM0M1VTlpSXUzcXJ2WnkxNjZDM2tPQQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 25/11/2026 a las 12:32 hs.",
+      "titulo": "SE VIENEN LAS FINALES POR EL CAMPEONATO URUGUAYO: PEÑAROL JUGARÁ ANTE LIVERPOOL",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQlJYRk5Xdnp1YnBuMGc0V0JxNmV1VFg0cVNJTWJFUklEd25UZm91QjBQSEhxNXFIdjhfRVZJV1ZycV8zeEdnd1lpU0Ztb0VuT1lhYl9TU3ZsY2xGN1c5MHhwTXBlQnQwek1VcFFDdHF2aDIyWHVCRkR3dV82dkVTeXM2cnV0ZHd4YjBRRkxvVHJHY3hCWlZGaHRnQjVlOVY4VlVoNDF2eW9TMVNYbGQtS0piUWFZcE9TcVhJTGllR1hvRGxxNkxPSA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por La oral deportiva - el 28/11/2026 a las 07:47 hs.",
+      "fuente": "La oral deportiva -",
+      "fecha": "28/11/2026 07:47",
+      "fecha_iso": "2026-11-28T07:47:13-03:00",
+      "fecha_raw": "28/11/2026 07:47 hs",
+      "antiguedad_horas": 21.0,
+      "timestamp": 1795862833.0,
+      "peso": 1.05
+    },
+    {
+      "titulo": "Peñarol: rival en la final y fecha confirmada del Campeonato Uruguayo 2026",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lWkRYYzNtUzBIcmFXajhUejlTb0pCdUpmR2JkaFF2QUdSazdrb3NjbUwxM2JNTjkyMmVHeEdRZUg1X1lpeVEySHhEVnI5MDRITFgzcnpPN1NoQjdud2RFLThfTHdqTldsRGRGRVFhaFQzck15b09YTzB4VQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por 365Scores el 28/11/2026 a las 04:50 hs.",
+      "fuente": "365Scores",
+      "fecha": "28/11/2026 04:50",
+      "fecha_iso": "2026-11-28T04:50:36-03:00",
+      "fecha_raw": "28/11/2026 04:50 hs",
+      "antiguedad_horas": 23.9,
+      "timestamp": 1795852236.0,
+      "peso": 1.05
+    },
+    {
+      "titulo": "Alejandro Ruibal: de la dura crítica a Evaristo a las tres fuertes medidas internas a implementar en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaTZZSzM0WXE4LWhsVXN4RnRlZTdyZkJSRXdoLWFVOVBYUEdlRjAxZm1WUE5aTlYwTGNFanduYVhZajctaHlvLXhvMExnVUZYc21qMHdCdmg2d1VOekZZRV8xMjY0N1ZuWjZzLXc4cGJjajBITmczaEdGY0hyYUpIc1pCdFBzUFdsaVZ5bkhHQmZYQkUtN01tUXNTbjVfUVdaSXJ4Nnh3UFFEUjhtUlVDSHVvSkJhaldUZF9aUlBZczVUZi1ObmZRamxQMlRmSzFkNXI1WjdxSXRxX0FvY1NxSzd3?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 28/11/2026 a las 03:06 hs.",
       "fuente": "Ovación Digital (El País)",
-      "fecha": "25/11/2026 12:32",
-      "fecha_iso": "2026-11-25T12:32:27-03:00",
-      "fecha_raw": "25/11/2026 12:32 hs",
-      "antiguedad_horas": 30.2,
-      "timestamp": 1795620747.0,
+      "fecha": "28/11/2026 03:06",
+      "fecha_iso": "2026-11-28T03:06:12-03:00",
+      "fecha_raw": "28/11/2026 03:06 hs",
+      "antiguedad_horas": 25.7,
+      "timestamp": 1795845972.0,
       "peso": 1.25
     },
     {
-      "titulo": "Cuánto aumentó el padrón electoral de Peñarol entre las elecciones de 2023 y 2026: es el más alto registrado",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbXl0V05xbFhPaUlVbGpraEh4MzdSMXR4WG9OUGNzRlJ4ZmNOM0Rha0ZvUTZuaEhsYUJEVlljYWdYN3dzQWtrTUVBVENYdDNzaERlUWQ5WUwwem5MREs4WFVEckhtZjU0QmNQX2t4b1FIZ3hMQkViSm9JbUF0LTBhdUFSdW1uR2k3bmpQY20wYkhYNVJwRU9ad0pCcTlPWWp3STA4NW1qU0Y2a2cxbzR1bTRfc2xXTzF5YmJvSlJHU2dweVh1ZWx2Rk50SmRrQWVzLWptd2FIZ3pNaE1HdFJYdEVzOVA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 25/11/2026 a las 11:43 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "25/11/2026 11:43",
-      "fecha_iso": "2026-11-25T11:43:42-03:00",
-      "fecha_raw": "25/11/2026 11:43 hs",
-      "antiguedad_horas": 31.0,
-      "timestamp": 1795617822.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol recibió 13 multas de parte de la AUF y Conmebol por más de 120.000 dólares totales en 2026",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNmR3UXlsT0VGaG85QVd1WXBvd29GSUtWSDhrcmNkRzcybzJnb2Y2ZUI4aG9MNFNLdzlRUUpjLTRWTnpLQ1YwRzNWeV9Hb0pNR1pvQVlEcFJJU0hLUTlsNVA1cFktSkt5YlVJNjlVSW1oNndfcDR2NmNON0ZrLXNCQzd5RlB1ZlRyNkxIa2EtUlVZNzJNRXlPTHZZa2VtZXZWejU0RVVLT19SZUJEYmtZbHpWc0Q4bHpWVm9kRzJhSDJWLThhNGpPWXZKUC0xeDhmVDVwN1Zn?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 25/11/2026 a las 03:31 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "25/11/2026 03:31",
-      "fecha_iso": "2026-11-25T03:31:33-03:00",
-      "fecha_raw": "25/11/2026 03:31 hs",
-      "antiguedad_horas": 39.2,
-      "timestamp": 1795588293.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Nacional goleó 3-0 a Peñarol en el GPC y quedó como único líder en de la Serie Campeonato del fútbol femenino",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUW1QR3F3UjBOQVZfSHc1UjJkaFg3WlNyRzNySUtqMldLYmhYeFZjUTBnSzNHa3o2c1BBYnc2SUc0enhabVZQcjg2UUstakNkelprdXBWVWRRb242cDN4OVRITjM3Zm5NcDNJWjFGWWFtbWpQRGkyUVdXbDZrX3RPd1RaRkxhbmZ5TVM0ank3MW4tYW00VkVMNjFqSlFiVzIzVUZNUFBibmJudlpLdmQ1RDZZcWxfc2NKLXg3QXM1c0dRUmE4QWdsUm1DcGJFbnhUUE1EZV9JdjZvRXRuZk8zQ0lwT2c?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 24/11/2026 a las 20:58 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "24/11/2026 20:58",
-      "fecha_iso": "2026-11-24T20:58:57-03:00",
-      "fecha_raw": "24/11/2026 20:58 hs",
-      "antiguedad_horas": 45.8,
-      "timestamp": 1795564737.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Femenino: Nacional no perdonó y goleó 3-0 a Peñarol en el clásico del Gran Parque Central",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV3UzaHlpOUNoZkFudEN6MnRHZWJXN0NjSnJXWVA2Q0RnMk1BRHNIaDdpTnlRRm9Nb3lFWmVGb25aNXZLeVdzTUJNbXVWYUtNMjk3Q1d0S0xxS2EwMXdZb2hDbDBia0xqaFkwZTNhMVlUdzFibW5zczJiQV9wQ28zZTdqRFBVTDZYX2cwa0VUWjZ3U1ZmNnk4VndxcjFNNnhoeVBPbFE3dDIwRlFhZnlmOUdaakJreHNWTkdudkRzZlpMTW9Ia3gtNU9SUG1QNEFxTFHSAfYBQVVfeXFMT1lFNkZpMmdpWnpycGJWTkJMc1lET1lGMzBOM0k2dGNEblVldlZVV1FLVlFoazlZcnMzQl80S1kzWnFiTzhSR1laV2RLMXd5elZfcmt1bzFRVmlQVlNPZi15SFR1cEstM1IxenhsbVdvVWkxUjhwRzJCLXR6SGU5NTU3eEFxRWx3Z29EMEpfWHVjNlo3YU1DYjhaN1BNYzB6UnVZMi03VUkzVGE0YjRYTy1KN2FmVHlXWTBheS13ZW1sajNxVWZJd3c4djhiSmZQUEJscnU0QlZZQmItVEFmQm9oQmc1ZW9QcmJDNGVOSmNYSDBiTlNB?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 24/11/2026 a las 19:59 hs.",
+      "titulo": "Jorge Fossati analizó el triunfo y proyectó las finales con Peñarol: “Estamos fuertes”",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWXJIX2M1ZTEwRVFTR3BQRGxabkN3SHRDSF9pVjlqUzFzNVdkTkxwX1FwSVNCalh2UGwyWndEQ1VhNndDVU4tQ0FBdXFZTEFHTFdpZXdhYVlXdE9ERUNlLUR1TC1JR3M4c1hmUVJ0VS05VEQ5V1E2eXc5Q2dhTnREbXYwcTh4di1KMU9TajVBc093cll1VXQ5aUhQc2xJNTV1YjZDYWR1ZlNlVTJpX01SU3E0LUxVRHNvQ29LQlJtS2NwOHQ3UlV3bnB0aTdEUdIB8gFBVV95cUxQNWRZN2R2RDZONUVhS1VHT2wycWJZZE56NlhNcVBzZjJzTDNxMFpMX1NDZVloZnRBbDk3Vl84aDZtZ3M2dFlIUThsSnFabHZjRXpnbl9ka3YzVUhTTklqMEdIUFVSWUFMaUVGYUxwMlFBVTVXTXhvV3J2Sk9XQW05a1dLOWpPamI5NUkwbEZJSFN6MHRPb3hyMURKZUlSd3Y0bmU5Y2lUeW85bnBIbDZRektoVnpBSFJCbjBkTlQ0cEZBQlEtVEQ1d3hBTFVTYzJDNWhsTkVRVmdwd1VMNTlWUHdrQXpfQkFSbmJQQzZJX3N5UQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 28/11/2026 a las 00:06 hs.",
       "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "24/11/2026 19:59",
-      "fecha_iso": "2026-11-24T19:59:00-03:00",
-      "fecha_raw": "24/11/2026 19:59 hs",
-      "antiguedad_horas": 46.8,
-      "timestamp": 1795561140.0,
+      "fecha": "28/11/2026 00:06",
+      "fecha_iso": "2026-11-28T00:06:00-03:00",
+      "fecha_raw": "28/11/2026 00:06 hs",
+      "antiguedad_horas": 28.7,
+      "timestamp": 1795835160.0,
       "peso": 1.2
     },
     {
-      "titulo": "Nacional goleó a Peñarol 3-0 en el clásico del fútbol femenino y se acerca a la final de la Fase 2",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbUVybFhRdV84dFVpWXpSWF9hczVja0FVZGlFS3U0cmdxN0p6TURqWkMwYU1jV0dQMXVtQ2NuU3VfTUpkNV9ETWgxY3diY3Z5c0JBT1R0M0hRaGtNV2VuUlo0bU5fZTNTRW5KV0pFNXBnZVVhVzh0WTRpdFk0eGctT0RlRW5YcHo4ZkE0Z3VJX2ZMLXBOaW03aHRsX1B1OXZfRThxYkNZTnRBdFVhTG5DbWlHd28wVG1TNVI3SzZUNENNU0ZUTTlqQjVsTVQxQ3F3aEHSAdcBQVVfeXFMTktib2tfNmM3enZJZ2VFTWtPN0VWRlhkSnNBUWVaSWFPaDlKVF9tcEVPWmg0UTFnUkhDZlpfMzlucHVIbGpZM0VXS2c2S3Zxa0hEWG9zTjJkZW1lbjBSd21CcnF0Z01FcklWbUFSUGpBRmhiMVp6Xzh1M2ktcGNOU3RISXA5bFc1Zm9MWWhGUGdLT1VORnFWUWhzMnQtUkFBalEyeG0tRzlsLVZyV1J1TWVvWjFyRUhjVzJzZ0tCUHRRci1ROWZKcHEzYnkxSmFWMmZSNjNzRGM?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 24/11/2026 a las 19:44 hs.",
+      "titulo": "Peñarol y Liverpool jugarán las finales de la Liga AUF Uruguaya: ¿cuándo y dónde?",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFRvdHEwRURWTFBmNjkyVWFoai1Kai11VHkwUUtGOU5yOVhUZlVjbzJTVmp6N0lxaUkyR1ZSa290Tm5NNWVLS0laOEpUT20tUmRxREIyWDRMMWZVSVJ4am5yMjZNZmExb1JvQTdscjgzNFpyQVNPelZ1bEZ3UmxyU0IxU0U3Tkg3V3RXX294NUF6UXdscm1sRXZ2V2JJVHNuWl9mMTFxU1FLT1A1QXlvaERIMEpBTHp2dXBlMEdWXzdHSnlTTDJB0gHrAUFVX3lxTE5BYjlQQWFIMnNaT0pBYXR6VzJNUHA1c1R1aHBRV2xGQTVnQnJ4REdmR1NMX3FlamFDdGRoUEtNWVBlWmg2cmpxOVBWc2lKZE8zbjBtd24zdExCNm5wSGs5UWQzLWNkUWczaE1fbWM1M3lqUVhYRzdCQjdlN3R3bVEzeW9JZmc4ZUhabTVQeVg2empfejdCamxHSTh5UXZpVE9FaGxoMldDUGtyQTVCQnNHVGF0UkhhWW5HM085eGNNc2UzNHRhRDJZb1dNRnVfN3BFWFlZSEE4NWFwTVFoWmNZRlZPcFRsc0E3QWc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 28/11/2026 a las 00:01 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "28/11/2026 00:01",
+      "fecha_iso": "2026-11-28T00:01:00-03:00",
+      "fecha_raw": "28/11/2026 00:01 hs",
+      "antiguedad_horas": 28.7,
+      "timestamp": 1795834860.0,
+      "peso": 1.05
+    },
+    {
+      "titulo": "Liga AUF Uruguaya: Liverpool venció en los penales a Racing y es finalista ante Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNb1ZqQmpMNkdwTkF2RVVCM2IzYUZMdHNzNGl0SUxBdHAzbkdIVUQ0VmtTVGN6MHZjRFptZGJOWnpRWlhfd0RNczNrQXJPaWVNZmpXNlVsNi11eGUtOFR6dmdVeWRTM05WNU9nZkhaV2YxM1FpVG5SNVlyVHN2UjBtdzJkMFlaZVUwckpaM1NXdEV1SnVoQW1DVmdHc3lQdmdQblFfZUpfajZrMW1PRkp5V29OcFpUY05Fczd0Q0JEbTZ2YXJJMW4tZ19qOU1Ndzg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 27/11/2026 a las 23:25 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "27/11/2026 23:25",
+      "fecha_iso": "2026-11-27T23:25:00-03:00",
+      "fecha_raw": "27/11/2026 23:25 hs",
+      "antiguedad_horas": 29.3,
+      "timestamp": 1795832700.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Cacique Medina: “La unión” de Peñarol y Nacional con Estudiantes y charlas con Muslera",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblcxN3lqTVNoWGRZMERzeTlpcXJPcXYweGZlc2pyLVoxWG5FZ3lMaWlDdXRWUVV3R25DRkVaSThreC1DVlNkbmhMZ0NuQ0I0VkozUlkxVFdjSTg2ZGZfWDI3UnBxSThwY0YtT3U0TWJpcjNDSUMxUHRMbDBhRnBxcXpkbng3bnNYdDR0a2lnZ1FULXd1QXoyUWttdjZWcThEajRXX1p6VnBfYlZhaEp4MlF1dl9HNlpEMVdsdXkwQWdhVWNrRS1qcVZVdk7SAfABQVVfeXFMUEZUQXJaOVJHMnpySzVoTGp2RU5XWEZaTlNnQkJ4X3Y1d0lmTkRMZDVZNWNqYUV2cEJDVlFaLWwzdGcxRUttRkJqQnNJR3RHTmNJemVIdmtqbHNjV21GU3hiMHFodUw3LVNwXy1PbkxodkRMSXZYaUdDaDRwR0tsaG8wMndwckxJS0dzYWdSbHRCTGFqeE1UYy1wLXdQLUtNUmVBMzNqMm9qb1hfSFhQV21tWWtsU0ItMW85MGJxM0dFRDJnRnpmMEZDblk0TEs2TnZpZkhHdnh6MUdtNEFqbTRQV3Fud2NsR1RhdDI1dEJU?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 27/11/2026 a las 18:38 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "27/11/2026 18:38",
+      "fecha_iso": "2026-11-27T18:38:00-03:00",
+      "fecha_raw": "27/11/2026 18:38 hs",
+      "antiguedad_horas": 34.1,
+      "timestamp": 1795815480.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Elecciones en Peñarol: Freddy García anunció que Federico Gedanke será su candidato a vicepresidente por la lista 1414",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcmRjcm80MXYxMkJVZm1qZVdudnNVS1QzVkdNWmstX0VkQXVUSmYzZHhkVGJ2ekplNTloUnAzaTZxQVR2eFhpY2h4dGlMQ1dHM0JsTEpleXRpM1lpNUMxYzlScW5ESG9qY0wwTWt6TUFFWEdROWQwTnBlckhmU21EWUZsUEc2cDRnRHRHRHdQR08wWFlIQ2trNzBuQWRWazlWWmNmN2Q0d2Vsa2FmV0VlSmpjOE52Z0JPeGJRUWgxVm9TT2R5YjNad0lKMVRPY2p0c2ZCeWhyMG9MbTY2WVhSNjZUcVMxdjRGWUQtWNIB8gFBVV95cUxNd19oU1A5bldvVVZHSGl5N0N5WnFGbFBBWGlET21Xak9TZF9Weno4eHNYdUh6X2VPR1NHOHJySUd6U19EX2lBaFZWQlJDZlFLTXNSMm1SYXpMM3lXSXdDWU9aek9NMTg3cFdlLXNndVBQLVNua1hDQXg3X2loTm1YZVBENjBxRy0zTk5JQk1ELTZfeGYwMVkxNWs2aGctbDNRdWFRZk9yX2lhdTF0NC0zalQwenA5bHAxTGxJQlM0aEJYZ2lVLVlkaE9pWExlMFpyMVJMVHptUXNvaTQ3T2pITDB5cndZRHA1VXJjR2thc09YUQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 27/11/2026 a las 18:09 hs.",
       "fuente": "Referí (El Observador)",
-      "fecha": "24/11/2026 19:44",
-      "fecha_iso": "2026-11-24T19:44:00-03:00",
-      "fecha_raw": "24/11/2026 19:44 hs",
-      "antiguedad_horas": 47.0,
-      "timestamp": 1795560240.0,
+      "fecha": "27/11/2026 18:09",
+      "fecha_iso": "2026-11-27T18:09:00-03:00",
+      "fecha_raw": "27/11/2026 18:09 hs",
+      "antiguedad_horas": 34.6,
+      "timestamp": 1795813740.0,
       "peso": 1.25
     }
   ]
