@@ -1,5 +1,5 @@
 {
-  "actualizado": "29/11/2026 07:15",
+  "actualizado": "29/11/2026 07:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -85,6 +85,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "SE VIENEN LAS FINALES POR EL CAMPEONATO URUGUAYO: PEÑAROL JUGARÁ ANTE LIVERPOOL",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPelc4dVUwN0djakZ4bkFwRXN0NUpyLTlDVVNYYkhvT2UyeWx1YXBQd2JCMmUyOWFXXzRiT3ljS3R3ZkNTbWNKYjhoR2xPSkpraFo0aE5HaEJ2dEtlYzhocU1jdVBLNHhCeDhPM0xiQXBGaXlqSVNRTWtVbEpHQ1p5ckFYLTdpQnJUNHRaOC1nSVp3TmoxV1RYcDJKN2JEWGJCR1V0Uml5dHJzVjl6T3dvV19hM3R6MlZ0M2VKeVktcUtkcUw1TzV6MQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por La oral deportiva - el 29/11/2026 a las 07:32 hs.",
+      "fuente": "La oral deportiva -",
+      "fecha": "29/11/2026 07:32",
+      "fecha_iso": "2026-11-29T07:32:31-03:00",
+      "fecha_raw": "29/11/2026 07:32 hs",
+      "antiguedad_horas": 0.2,
+      "timestamp": 1795948351.0,
+      "peso": 1.05
+    },
+    {
       "titulo": "Las particularidades de las alianzas para las elecciones en Peñarol y el candidato que aún no definió su futuro",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUHVLNTlNX0xmOGRTaFUwUEtFcy1fWHpZcjFPaGZDZ1NZenk4QS14SkFSNllsOVN2YmlzYVBWSTJsRmJLeXYzOWVIU2NzSmxsM21HaWlDemhmcE15TWNwZEJCR3pJMWdrVG52ejZheWVzNWRBWXVRMGlKdjlZSVo0RkNCb3UyODdOTFRyWFJGZUpwcTVrQkc5czhYNmdudnNIR19zekFhcVRFekkxQVBBM1BHeWRIblpGNHkzNEkzeUVmQTZhYnRyWTJiLUwxQ3lERE5ad0NMX05SRWxsQWF5Zk0zWlZIeUk?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 29/11/2026 a las 03:05 hs.",
@@ -92,9 +104,21 @@
       "fecha": "29/11/2026 03:05",
       "fecha_iso": "2026-11-29T03:05:33-03:00",
       "fecha_raw": "29/11/2026 03:05 hs",
-      "antiguedad_horas": 4.2,
+      "antiguedad_horas": 4.7,
       "timestamp": 1795932333.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Bentancourt: El triunfo ante Racing y la “muy reñida” final que se viene con Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc3NlSFhYV2NJcXNBeDRWMlBzTWE3SmdSNEJyUzZsY3Rfc0g1TF9GNTl5UkcwSGVLV0x0WlgyajVUMzgyLUdrbzU1VEZSM1pCZHkwYUxxV0h2TFkwM29zM3k1ODR4LWdKeUdaZjhwNzdsZTkzdjdvdHN3MzNsc1NXN1BzUEdtcmROVTRrWnhVemo0QW1teGxnNG96dXM4TkVvaUlUc1ZoWm1hSElvdkNDYkZ2Z1VIUzFCT2kyVlNpOFZLRWVIMEpZONIB7AFBVV95cUxNcEtmdVl4OEdqZEZ6Y1VqVU9kQ0lvaTZaeFZ0RWZYUUJKeDJhQ0dGUDg3d3NJaFI3TUxoeG9fMzBYU1o4R20tay1VUzRUT3pzcVRqaUdoUVFVSnVFeDRXUlBjb254Y01Xb2pzWUJjTGczVGJNc0hlRGw0bFBhcHRhWWdvZHVra1J2WVZFcnBUMlc4dzZFX2RiRnkyUDJMWjZ1d0I2RlpQZGJ5alVXeGxOTkRhRThhT1VJeHNQb0doYW96b1FRRGJoeXdnQjB2b0NVanJFTjR0Nk9VYkg3cWVuUEcyM204V2QxdnUzRQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 28/11/2026 a las 15:48 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "28/11/2026 15:48",
+      "fecha_iso": "2026-11-28T15:48:00-03:00",
+      "fecha_raw": "28/11/2026 15:48 hs",
+      "antiguedad_horas": 16.0,
+      "timestamp": 1795891680.0,
+      "peso": 1.2
     },
     {
       "titulo": "Estudiantes copó Montevideo: demoras en aduanas y el apoyo carbonero en el fan fest",
@@ -104,7 +128,7 @@
       "fecha": "28/11/2026 11:26",
       "fecha_iso": "2026-11-28T11:26:00-03:00",
       "fecha_raw": "28/11/2026 11:26 hs",
-      "antiguedad_horas": 19.8,
+      "antiguedad_horas": 20.3,
       "timestamp": 1795875960.0,
       "peso": 1.2
     },
@@ -116,21 +140,9 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 20.2,
+      "antiguedad_horas": 20.7,
       "timestamp": 1795874580.0,
       "peso": 1.1
-    },
-    {
-      "titulo": "SE VIENEN LAS FINALES POR EL CAMPEONATO URUGUAYO: PEÑAROL JUGARÁ ANTE LIVERPOOL",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQlJYRk5Xdnp1YnBuMGc0V0JxNmV1VFg0cVNJTWJFUklEd25UZm91QjBQSEhxNXFIdjhfRVZJV1ZycV8zeEdnd1lpU0Ztb0VuT1lhYl9TU3ZsY2xGN1c5MHhwTXBlQnQwek1VcFFDdHF2aDIyWHVCRkR3dV82dkVTeXM2cnV0ZHd4YjBRRkxvVHJHY3hCWlZGaHRnQjVlOVY4VlVoNDF2eW9TMVNYbGQtS0piUWFZcE9TcVhJTGllR1hvRGxxNkxPSA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por La oral deportiva - el 28/11/2026 a las 07:47 hs.",
-      "fuente": "La oral deportiva -",
-      "fecha": "28/11/2026 07:47",
-      "fecha_iso": "2026-11-28T07:47:13-03:00",
-      "fecha_raw": "28/11/2026 07:47 hs",
-      "antiguedad_horas": 23.5,
-      "timestamp": 1795862833.0,
-      "peso": 1.05
     },
     {
       "titulo": "Peñarol: rival en la final y fecha confirmada del Campeonato Uruguayo 2026",
@@ -140,7 +152,7 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 26.4,
+      "antiguedad_horas": 26.9,
       "timestamp": 1795852236.0,
       "peso": 1.05
     },
@@ -152,7 +164,7 @@
       "fecha": "28/11/2026 03:06",
       "fecha_iso": "2026-11-28T03:06:12-03:00",
       "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 28.2,
+      "antiguedad_horas": 28.7,
       "timestamp": 1795845972.0,
       "peso": 1.25
     },
@@ -164,7 +176,7 @@
       "fecha": "28/11/2026 00:06",
       "fecha_iso": "2026-11-28T00:06:00-03:00",
       "fecha_raw": "28/11/2026 00:06 hs",
-      "antiguedad_horas": 31.2,
+      "antiguedad_horas": 31.7,
       "timestamp": 1795835160.0,
       "peso": 1.2
     },
@@ -176,7 +188,7 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 31.2,
+      "antiguedad_horas": 31.7,
       "timestamp": 1795834860.0,
       "peso": 1.05
     },
@@ -188,21 +200,9 @@
       "fecha": "27/11/2026 23:25",
       "fecha_iso": "2026-11-27T23:25:00-03:00",
       "fecha_raw": "27/11/2026 23:25 hs",
-      "antiguedad_horas": 31.8,
+      "antiguedad_horas": 32.3,
       "timestamp": 1795832700.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Con una buena noticia, Peñarol retoma los entrenamientos este sábado, tras el libre del viernes, pensando en las finales de la Liga AUF Uruguaya",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQmEwcHFKUWVlUjVob3l0bXJGdFE4X0IwZFRxbmwzQlNDNXA3RWlkeGljOGEyRmRfbHN5V09SUm5qV1VHS3Z4SEgzOWQ5eUJkWEFCU0l0M05GVHB4eEg1dWdudmkyS2pLQzBLQWQtNmJ3U1VFZ2RPVkFlY2xObnZNZVRLQzlvS3lyRWJkUGVsdEZuVzNYaHRNejJEOUs5VVRqZ21LTkh2X21WYk1QN0t5Qlc4RzZGdVRxQ3NxYXVUUzR0ZTdKbnVvcmJpMkF5Z3ZKdFg4R3MydWtkWFZZbGh4bTAxdEJNekhRek9WRldYOTNfUk9ZRm16Z1VTeXVsSDBx0gGGAkFVX3lxTE9RYU5GWXNrckNNbTdWMHp1Mk9mclU5eGZXWVd3TGZSTDd0Mm00aGVYbjR0cTNUT2ZUQ2pHbVBCelhaYS1Gekc2T1lXMGFTNXJyQmdGeFNkOGRIa2JEYXI4UkdJZmRaTHJmanRjdjBoSGRSMUxvVVpQNll2UWllYXF1QVpkLW5BZHctZnVSWHloTUhTWk85OUU4QXc2UjI4SWZBQWk4VC1SdFpqVGZkUW5hcUFhVE9XeS0wUVA5ak1vOFlqTW1Eb2lkWVdBLWtnRmRaR1FUTlNvZ0dxenJpUUNPWEQwZ19BVjZfUmJlcE9JZElwM1RTalhWWFVHYXBZR0xRQU85b1E?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 27/11/2026 a las 16:10 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "27/11/2026 16:10",
-      "fecha_iso": "2026-11-27T16:10:00-03:00",
-      "fecha_raw": "27/11/2026 16:10 hs",
-      "antiguedad_horas": 39.1,
-      "timestamp": 1795806600.0,
-      "peso": 1.25
     }
   ]
 }
