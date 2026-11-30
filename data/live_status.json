@@ -1,19 +1,19 @@
 {
-  "actualizado": "30/11/2026 12:15",
+  "actualizado": "30/11/2026 12:45",
   "schema_version": "11.0",
   "fase_partido": "PREVIA",
   "estado_ciclo_vida": "PREVIA",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 257.8,
+  "horas_desde_ultimo_partido": 258.3,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
   "alerta_banner": "⚡ PRÓXIMO PARTIDO: Liverpool vs Peñarol el Jueves 03/12/2026 a las 20:00 hs (Parque Alfredo Víctor Viera) • VTV Plus / Disney+ Premium.",
   "resumen_temporada": {
-    "penarol_anual_pts": 66,
+    "penarol_anual_pts": 69,
     "penarol_anual_pos": 1,
-    "penarol_anual_pj": 36,
-    "penarol_anual_dg": "+24",
+    "penarol_anual_pj": 37,
+    "penarol_anual_dg": "+27",
     "penarol_clausura_pts": 26,
     "penarol_clausura_pos": 4,
     "penarol_clausura_pj": 15,
@@ -23,7 +23,7 @@
       "semifinal": "Liverpool 2 - 2 Racing (Finalizado)",
       "fecha_semifinal": "Viernes 27/11/2026 20:30 hs",
       "semifinal_espn_event_id": "401936333",
-      "ganador_semifinal": "",
+      "ganador_semifinal": "Liverpool",
       "finales": "Liverpool vs Peñarol • Jueves 03/12/2026 20:00 hs"
     }
   },
@@ -42,7 +42,9 @@
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
       "escudo": "assets/img/escudos/escudo_liverpool.webp",
       "goles": "-",
-      "es_penarol": false
+      "es_penarol": false,
+      "winner": false,
+      "shootout_score": null
     },
     "visitante": {
       "id": "2683",
@@ -51,7 +53,9 @@
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
       "goles": "-",
-      "es_penarol": true
+      "es_penarol": true,
+      "winner": false,
+      "shootout_score": null
     },
     "minuto_reloj": "0'",
     "tiempo_periodo": 0,
@@ -85,7 +89,9 @@
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
       "escudo": "assets/img/escudos/escudo_liverpool.webp",
       "goles": "-",
-      "es_penarol": false
+      "es_penarol": false,
+      "winner": false,
+      "shootout_score": null
     },
     "visitante": {
       "id": "2683",
@@ -94,7 +100,9 @@
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
       "goles": "-",
-      "es_penarol": true
+      "es_penarol": true,
+      "winner": false,
+      "shootout_score": null
     },
     "minuto_reloj": "0'",
     "tiempo_periodo": 0,
@@ -119,7 +127,9 @@
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
       "goles": "3",
-      "es_penarol": true
+      "es_penarol": true,
+      "winner": true,
+      "shootout_score": null
     },
     "visitante": {
       "id": "9902",
@@ -128,7 +138,9 @@
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9902.png",
       "escudo": "assets/img/escudos/escudo_cerro_largo.webp",
       "goles": "0",
-      "es_penarol": false
+      "es_penarol": false,
+      "winner": false,
+      "shootout_score": null
     },
     "minuto_reloj": "90'+3'",
     "tiempo_periodo": 2,
@@ -201,7 +213,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
         "escudo": "assets/img/escudos/escudo_penarol.webp",
         "goles": "3",
-        "es_penarol": true
+        "es_penarol": true,
+        "winner": true,
+        "shootout_score": null
       },
       "visitante": {
         "id": "9902",
@@ -210,7 +224,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9902.png",
         "escudo": "assets/img/escudos/escudo_cerro_largo.webp",
         "goles": "0",
-        "es_penarol": false
+        "es_penarol": false,
+        "winner": false,
+        "shootout_score": null
       },
       "minuto_reloj": "90'+3'",
       "tiempo_periodo": 2,
@@ -282,7 +298,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1007.png",
         "escudo": "assets/img/escudos/escudo_defensor_sporting.webp",
         "goles": "1",
-        "es_penarol": false
+        "es_penarol": false,
+        "winner": false,
+        "shootout_score": null
       },
       "visitante": {
         "id": "2683",
@@ -291,7 +309,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
         "escudo": "assets/img/escudos/escudo_penarol.webp",
         "goles": "1",
-        "es_penarol": true
+        "es_penarol": true,
+        "winner": false,
+        "shootout_score": null
       },
       "minuto_reloj": "90'+6'",
       "tiempo_periodo": 2,
@@ -315,7 +335,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
         "escudo": "assets/img/escudos/escudo_penarol.webp",
         "goles": "1",
-        "es_penarol": true
+        "es_penarol": true,
+        "winner": false,
+        "shootout_score": null
       },
       "visitante": {
         "id": "5501",
@@ -324,7 +346,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5501.png",
         "escudo": "assets/img/escudos/escudo_montevideo_wanderers.webp",
         "goles": "1",
-        "es_penarol": false
+        "es_penarol": false,
+        "winner": false,
+        "shootout_score": null
       },
       "minuto_reloj": "90'+8'",
       "tiempo_periodo": 2,
@@ -348,7 +372,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8416.png",
         "escudo": "assets/img/escudos/escudo_juventud.webp",
         "goles": "0",
-        "es_penarol": false
+        "es_penarol": false,
+        "winner": false,
+        "shootout_score": null
       },
       "visitante": {
         "id": "2683",
@@ -357,7 +383,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
         "escudo": "assets/img/escudos/escudo_penarol.webp",
         "goles": "0",
-        "es_penarol": true
+        "es_penarol": true,
+        "winner": false,
+        "shootout_score": null
       },
       "minuto_reloj": "90'+6'",
       "tiempo_periodo": 2,
@@ -381,7 +409,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
         "escudo": "assets/img/escudos/escudo_liverpool.webp",
         "goles": "1",
-        "es_penarol": false
+        "es_penarol": false,
+        "winner": true,
+        "shootout_score": null
       },
       "visitante": {
         "id": "2683",
@@ -390,7 +420,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
         "escudo": "assets/img/escudos/escudo_penarol.webp",
         "goles": "0",
-        "es_penarol": true
+        "es_penarol": true,
+        "winner": false,
+        "shootout_score": null
       },
       "minuto_reloj": "90'+3'",
       "tiempo_periodo": 2,
@@ -416,7 +448,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
         "escudo": "assets/img/escudos/escudo_liverpool.webp",
         "goles": "-",
-        "es_penarol": false
+        "es_penarol": false,
+        "winner": false,
+        "shootout_score": null
       },
       "visitante": {
         "id": "2683",
@@ -425,7 +459,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
         "escudo": "assets/img/escudos/escudo_penarol.webp",
         "goles": "-",
-        "es_penarol": true
+        "es_penarol": true,
+        "winner": false,
+        "shootout_score": null
       },
       "minuto_reloj": "0'",
       "tiempo_periodo": 0,
@@ -443,224 +479,224 @@
       "equipo": "Peñarol",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
       "es_penarol": true,
-      "pj": 36,
-      "pg": 19,
+      "pts": 69,
+      "pj": 37,
+      "pg": 20,
       "pe": 10,
       "pp": 7,
-      "gf": 53,
+      "gf": 56,
       "gc": 29,
-      "dg": "+24",
-      "pts": 66
+      "dg": "+27"
     },
     {
       "pos": 2,
       "equipo": "Montevideo City Torque",
       "escudo": "assets/img/escudos/escudo_montevideo_city_torque.webp",
       "es_penarol": false,
-      "pj": 36,
+      "pts": 65,
+      "pj": 37,
       "pg": 19,
-      "pe": 7,
+      "pe": 8,
       "pp": 10,
-      "gf": 61,
-      "gc": 43,
-      "dg": "+18",
-      "pts": 64
+      "gf": 62,
+      "gc": 44,
+      "dg": "+18"
     },
     {
       "pos": 3,
       "equipo": "Deportivo Maldonado",
       "escudo": "assets/img/escudos/escudo_deportivo_maldonado.webp",
       "es_penarol": false,
-      "pj": 36,
+      "pts": 63,
+      "pj": 37,
       "pg": 18,
       "pe": 9,
-      "pp": 9,
+      "pp": 10,
       "gf": 54,
-      "gc": 33,
-      "dg": "+21",
-      "pts": 63
+      "gc": 34,
+      "dg": "+20"
     },
     {
       "pos": 4,
       "equipo": "Liverpool",
       "escudo": "assets/img/escudos/escudo_liverpool.webp",
       "es_penarol": false,
+      "pts": 63,
       "pj": 37,
       "pg": 17,
       "pe": 12,
       "pp": 8,
       "gf": 51,
       "gc": 34,
-      "dg": "+17",
-      "pts": 63
+      "dg": "+17"
     },
     {
       "pos": 5,
       "equipo": "Racing",
       "escudo": "assets/img/escudos/escudo_racing.webp",
       "es_penarol": false,
+      "pts": 62,
       "pj": 37,
       "pg": 16,
       "pe": 14,
       "pp": 7,
       "gf": 49,
       "gc": 35,
-      "dg": "+14",
-      "pts": 62
+      "dg": "+14"
     },
     {
       "pos": 6,
       "equipo": "Nacional",
       "escudo": "assets/img/escudos/escudo_nacional.webp",
       "es_penarol": false,
-      "pj": 36,
+      "pts": 62,
+      "pj": 37,
       "pg": 19,
       "pe": 5,
-      "pp": 12,
+      "pp": 13,
       "gf": 54,
-      "gc": 43,
-      "dg": "+11",
-      "pts": 62
+      "gc": 45,
+      "dg": "+9"
     },
     {
       "pos": 7,
       "equipo": "Montevideo Wanderers",
       "escudo": "assets/img/escudos/escudo_montevideo_wanderers.webp",
       "es_penarol": false,
-      "pj": 36,
-      "pg": 15,
+      "pts": 57,
+      "pj": 37,
+      "pg": 16,
       "pe": 9,
       "pp": 12,
-      "gf": 44,
+      "gf": 46,
       "gc": 45,
-      "dg": "-1",
-      "pts": 54
+      "dg": "+1"
     },
     {
       "pos": 8,
       "equipo": "Albion",
       "escudo": "assets/img/escudos/escudo_albion.webp",
       "es_penarol": false,
-      "pj": 36,
+      "pts": 49,
+      "pj": 37,
       "pg": 13,
-      "pe": 9,
+      "pe": 10,
       "pp": 14,
-      "gf": 48,
-      "gc": 45,
-      "dg": "+3",
-      "pts": 48
+      "gf": 49,
+      "gc": 46,
+      "dg": "+3"
     },
     {
       "pos": 9,
       "equipo": "Central Español",
       "escudo": "assets/img/escudos/escudo_central_espanol.webp",
       "es_penarol": false,
-      "pj": 36,
+      "pts": 44,
+      "pj": 37,
       "pg": 12,
       "pe": 8,
-      "pp": 16,
+      "pp": 17,
       "gf": 36,
-      "gc": 48,
-      "dg": "-12",
-      "pts": 44
+      "gc": 49,
+      "dg": "-13"
     },
     {
       "pos": 10,
-      "equipo": "Juventud",
-      "escudo": "assets/img/escudos/escudo_juventud.webp",
-      "es_penarol": false,
-      "pj": 36,
-      "pg": 10,
-      "pe": 11,
-      "pp": 15,
-      "gf": 38,
-      "gc": 45,
-      "dg": "-7",
-      "pts": 41
-    },
-    {
-      "pos": 11,
       "equipo": "Defensor Sporting",
       "escudo": "assets/img/escudos/escudo_defensor_sporting.webp",
       "es_penarol": false,
-      "pj": 36,
-      "pg": 9,
+      "pts": 43,
+      "pj": 37,
+      "pg": 10,
       "pe": 13,
       "pp": 14,
-      "gf": 36,
+      "gf": 37,
       "gc": 44,
-      "dg": "-8",
-      "pts": 40
+      "dg": "-7"
     },
     {
-      "pos": 12,
+      "pos": 11,
       "equipo": "Cerro",
       "escudo": "assets/img/escudos/escudo_cerro.webp",
       "es_penarol": false,
-      "pj": 36,
-      "pg": 11,
+      "pts": 42,
+      "pj": 37,
+      "pg": 12,
       "pe": 7,
       "pp": 18,
-      "gf": 30,
+      "gf": 32,
       "gc": 53,
-      "dg": "-23",
-      "pts": 39
+      "dg": "-21"
+    },
+    {
+      "pos": 12,
+      "equipo": "Juventud",
+      "escudo": "assets/img/escudos/escudo_juventud.webp",
+      "es_penarol": false,
+      "pts": 41,
+      "pj": 37,
+      "pg": 10,
+      "pe": 11,
+      "pp": 16,
+      "gf": 38,
+      "gc": 46,
+      "dg": "-8"
     },
     {
       "pos": 13,
-      "equipo": "Cerro Largo",
-      "escudo": "assets/img/escudos/escudo_cerro_largo.webp",
-      "es_penarol": false,
-      "pj": 36,
-      "pg": 9,
-      "pe": 11,
-      "pp": 16,
-      "gf": 35,
-      "gc": 43,
-      "dg": "-8",
-      "pts": 38
-    },
-    {
-      "pos": 14,
       "equipo": "Boston River",
       "escudo": "assets/img/escudos/escudo_boston_river.webp",
       "es_penarol": false,
-      "pj": 36,
-      "pg": 10,
+      "pts": 40,
+      "pj": 37,
+      "pg": 11,
       "pe": 7,
       "pp": 19,
-      "gf": 34,
+      "gf": 35,
       "gc": 48,
-      "dg": "-14",
-      "pts": 37
+      "dg": "-13"
+    },
+    {
+      "pos": 14,
+      "equipo": "Cerro Largo",
+      "escudo": "assets/img/escudos/escudo_cerro_largo.webp",
+      "es_penarol": false,
+      "pts": 38,
+      "pj": 37,
+      "pg": 9,
+      "pe": 11,
+      "pp": 17,
+      "gf": 35,
+      "gc": 46,
+      "dg": "-11"
     },
     {
       "pos": 15,
       "equipo": "Progreso",
       "escudo": "assets/img/escudos/escudo_progreso.webp",
       "es_penarol": false,
-      "pj": 36,
+      "pts": 37,
+      "pj": 37,
       "pg": 10,
-      "pe": 6,
+      "pe": 7,
       "pp": 20,
-      "gf": 33,
-      "gc": 51,
-      "dg": "-18",
-      "pts": 36
+      "gf": 34,
+      "gc": 52,
+      "dg": "-18"
     },
     {
       "pos": 16,
       "equipo": "Danubio",
       "escudo": "assets/img/escudos/escudo_danubio.webp",
       "es_penarol": false,
-      "pj": 36,
+      "pts": 33,
+      "pj": 37,
       "pg": 6,
-      "pe": 14,
+      "pe": 15,
       "pp": 16,
-      "gf": 30,
-      "gc": 47,
-      "dg": "-17",
-      "pts": 32
+      "gf": 31,
+      "gc": 48,
+      "dg": "-17"
     }
   ],
   "tabla_anual": [
@@ -669,230 +705,229 @@
       "equipo": "Peñarol",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
       "es_penarol": true,
-      "pj": 36,
-      "pg": 19,
+      "pts": 69,
+      "pj": 37,
+      "pg": 20,
       "pe": 10,
       "pp": 7,
-      "gf": 53,
+      "gf": 56,
       "gc": 29,
-      "dg": "+24",
-      "pts": 66
+      "dg": "+27"
     },
     {
       "pos": 2,
       "equipo": "Montevideo City Torque",
       "escudo": "assets/img/escudos/escudo_montevideo_city_torque.webp",
       "es_penarol": false,
-      "pj": 36,
+      "pts": 65,
+      "pj": 37,
       "pg": 19,
-      "pe": 7,
+      "pe": 8,
       "pp": 10,
-      "gf": 61,
-      "gc": 43,
-      "dg": "+18",
-      "pts": 64
+      "gf": 62,
+      "gc": 44,
+      "dg": "+18"
     },
     {
       "pos": 3,
       "equipo": "Deportivo Maldonado",
       "escudo": "assets/img/escudos/escudo_deportivo_maldonado.webp",
       "es_penarol": false,
-      "pj": 36,
+      "pts": 63,
+      "pj": 37,
       "pg": 18,
       "pe": 9,
-      "pp": 9,
+      "pp": 10,
       "gf": 54,
-      "gc": 33,
-      "dg": "+21",
-      "pts": 63
+      "gc": 34,
+      "dg": "+20"
     },
     {
       "pos": 4,
       "equipo": "Liverpool",
       "escudo": "assets/img/escudos/escudo_liverpool.webp",
       "es_penarol": false,
+      "pts": 63,
       "pj": 37,
       "pg": 17,
       "pe": 12,
       "pp": 8,
       "gf": 51,
       "gc": 34,
-      "dg": "+17",
-      "pts": 63
+      "dg": "+17"
     },
     {
       "pos": 5,
       "equipo": "Racing",
       "escudo": "assets/img/escudos/escudo_racing.webp",
       "es_penarol": false,
+      "pts": 62,
       "pj": 37,
       "pg": 16,
       "pe": 14,
       "pp": 7,
       "gf": 49,
       "gc": 35,
-      "dg": "+14",
-      "pts": 62
+      "dg": "+14"
     },
     {
       "pos": 6,
       "equipo": "Nacional",
       "escudo": "assets/img/escudos/escudo_nacional.webp",
       "es_penarol": false,
-      "pj": 36,
+      "pts": 62,
+      "pj": 37,
       "pg": 19,
       "pe": 5,
-      "pp": 12,
+      "pp": 13,
       "gf": 54,
-      "gc": 43,
-      "dg": "+11",
-      "pts": 62
+      "gc": 45,
+      "dg": "+9"
     },
     {
       "pos": 7,
       "equipo": "Montevideo Wanderers",
       "escudo": "assets/img/escudos/escudo_montevideo_wanderers.webp",
       "es_penarol": false,
-      "pj": 36,
-      "pg": 15,
+      "pts": 57,
+      "pj": 37,
+      "pg": 16,
       "pe": 9,
       "pp": 12,
-      "gf": 44,
+      "gf": 46,
       "gc": 45,
-      "dg": "-1",
-      "pts": 54
+      "dg": "+1"
     },
     {
       "pos": 8,
       "equipo": "Albion",
       "escudo": "assets/img/escudos/escudo_albion.webp",
       "es_penarol": false,
-      "pj": 36,
+      "pts": 49,
+      "pj": 37,
       "pg": 13,
-      "pe": 9,
+      "pe": 10,
       "pp": 14,
-      "gf": 48,
-      "gc": 45,
-      "dg": "+3",
-      "pts": 48
+      "gf": 49,
+      "gc": 46,
+      "dg": "+3"
     },
     {
       "pos": 9,
       "equipo": "Central Español",
       "escudo": "assets/img/escudos/escudo_central_espanol.webp",
       "es_penarol": false,
-      "pj": 36,
+      "pts": 44,
+      "pj": 37,
       "pg": 12,
       "pe": 8,
-      "pp": 16,
+      "pp": 17,
       "gf": 36,
-      "gc": 48,
-      "dg": "-12",
-      "pts": 44
+      "gc": 49,
+      "dg": "-13"
     },
     {
       "pos": 10,
-      "equipo": "Juventud",
-      "escudo": "assets/img/escudos/escudo_juventud.webp",
-      "es_penarol": false,
-      "pj": 36,
-      "pg": 10,
-      "pe": 11,
-      "pp": 15,
-      "gf": 38,
-      "gc": 45,
-      "dg": "-7",
-      "pts": 41
-    },
-    {
-      "pos": 11,
       "equipo": "Defensor Sporting",
       "escudo": "assets/img/escudos/escudo_defensor_sporting.webp",
       "es_penarol": false,
-      "pj": 36,
-      "pg": 9,
+      "pts": 43,
+      "pj": 37,
+      "pg": 10,
       "pe": 13,
       "pp": 14,
-      "gf": 36,
+      "gf": 37,
       "gc": 44,
-      "dg": "-8",
-      "pts": 40
+      "dg": "-7"
     },
     {
-      "pos": 12,
+      "pos": 11,
       "equipo": "Cerro",
       "escudo": "assets/img/escudos/escudo_cerro.webp",
       "es_penarol": false,
-      "pj": 36,
-      "pg": 11,
+      "pts": 42,
+      "pj": 37,
+      "pg": 12,
       "pe": 7,
       "pp": 18,
-      "gf": 30,
+      "gf": 32,
       "gc": 53,
-      "dg": "-23",
-      "pts": 39
+      "dg": "-21"
+    },
+    {
+      "pos": 12,
+      "equipo": "Juventud",
+      "escudo": "assets/img/escudos/escudo_juventud.webp",
+      "es_penarol": false,
+      "pts": 41,
+      "pj": 37,
+      "pg": 10,
+      "pe": 11,
+      "pp": 16,
+      "gf": 38,
+      "gc": 46,
+      "dg": "-8"
     },
     {
       "pos": 13,
-      "equipo": "Cerro Largo",
-      "escudo": "assets/img/escudos/escudo_cerro_largo.webp",
-      "es_penarol": false,
-      "pj": 36,
-      "pg": 9,
-      "pe": 11,
-      "pp": 16,
-      "gf": 35,
-      "gc": 43,
-      "dg": "-8",
-      "pts": 38
-    },
-    {
-      "pos": 14,
       "equipo": "Boston River",
       "escudo": "assets/img/escudos/escudo_boston_river.webp",
       "es_penarol": false,
-      "pj": 36,
-      "pg": 10,
+      "pts": 40,
+      "pj": 37,
+      "pg": 11,
       "pe": 7,
       "pp": 19,
-      "gf": 34,
+      "gf": 35,
       "gc": 48,
-      "dg": "-14",
-      "pts": 37
+      "dg": "-13"
+    },
+    {
+      "pos": 14,
+      "equipo": "Cerro Largo",
+      "escudo": "assets/img/escudos/escudo_cerro_largo.webp",
+      "es_penarol": false,
+      "pts": 38,
+      "pj": 37,
+      "pg": 9,
+      "pe": 11,
+      "pp": 17,
+      "gf": 35,
+      "gc": 46,
+      "dg": "-11"
     },
     {
       "pos": 15,
       "equipo": "Progreso",
       "escudo": "assets/img/escudos/escudo_progreso.webp",
       "es_penarol": false,
-      "pj": 36,
+      "pts": 37,
+      "pj": 37,
       "pg": 10,
-      "pe": 6,
+      "pe": 7,
       "pp": 20,
-      "gf": 33,
-      "gc": 51,
-      "dg": "-18",
-      "pts": 36
+      "gf": 34,
+      "gc": 52,
+      "dg": "-18"
     },
     {
       "pos": 16,
       "equipo": "Danubio",
       "escudo": "assets/img/escudos/escudo_danubio.webp",
       "es_penarol": false,
-      "pj": 36,
+      "pts": 33,
+      "pj": 37,
       "pg": 6,
-      "pe": 14,
+      "pe": 15,
       "pp": 16,
-      "gf": 30,
-      "gc": 47,
-      "dg": "-17",
-      "pts": 32
+      "gf": 31,
+      "gc": 48,
+      "dg": "-17"
     }
   ],
   "tabla_clausura": [
     {
       "pos": 1,
-      "team_id": "5492",
       "equipo": "Liverpool",
       "escudo": "assets/img/escudos/escudo_liverpool.webp",
       "es_penarol": false,
@@ -903,11 +938,11 @@
       "gf": 24,
       "gc": 11,
       "dg": "+13",
-      "pts": 33
+      "pts": 33,
+      "team_id": "5492"
     },
     {
       "pos": 2,
-      "team_id": "19002",
       "equipo": "Montevideo City Torque",
       "escudo": "assets/img/escudos/escudo_montevideo_city_torque.webp",
       "es_penarol": false,
@@ -918,11 +953,11 @@
       "gf": 29,
       "gc": 17,
       "dg": "+12",
-      "pts": 30
+      "pts": 30,
+      "team_id": "19002"
     },
     {
       "pos": 3,
-      "team_id": "2684",
       "equipo": "Nacional",
       "escudo": "assets/img/escudos/escudo_nacional.webp",
       "es_penarol": false,
@@ -933,11 +968,11 @@
       "gf": 20,
       "gc": 16,
       "dg": "+4",
-      "pts": 27
+      "pts": 27,
+      "team_id": "2684"
     },
     {
       "pos": 4,
-      "team_id": "2683",
       "equipo": "Peñarol",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
       "es_penarol": true,
@@ -948,11 +983,11 @@
       "gf": 21,
       "gc": 10,
       "dg": "+11",
-      "pts": 26
+      "pts": 26,
+      "team_id": "2683"
     },
     {
       "pos": 5,
-      "team_id": "5490",
       "equipo": "Cerro",
       "escudo": "assets/img/escudos/escudo_cerro.webp",
       "es_penarol": false,
@@ -963,11 +998,11 @@
       "gf": 18,
       "gc": 19,
       "dg": "-1",
-      "pts": 24
+      "pts": 24,
+      "team_id": "5490"
     },
     {
       "pos": 6,
-      "team_id": "9903",
       "equipo": "Racing",
       "escudo": "assets/img/escudos/escudo_racing.webp",
       "es_penarol": false,
@@ -978,11 +1013,11 @@
       "gf": 21,
       "gc": 16,
       "dg": "+5",
-      "pts": 23
+      "pts": 23,
+      "team_id": "9903"
     },
     {
       "pos": 7,
-      "team_id": "10000",
       "equipo": "Deportivo Maldonado",
       "escudo": "assets/img/escudos/escudo_deportivo_maldonado.webp",
       "es_penarol": false,
@@ -993,11 +1028,11 @@
       "gf": 18,
       "gc": 12,
       "dg": "+6",
-      "pts": 22
+      "pts": 22,
+      "team_id": "10000"
     },
     {
       "pos": 8,
-      "team_id": "5501",
       "equipo": "Montevideo Wanderers",
       "escudo": "assets/img/escudos/escudo_montevideo_wanderers.webp",
       "es_penarol": false,
@@ -1008,11 +1043,11 @@
       "gf": 18,
       "gc": 20,
       "dg": "-2",
-      "pts": 22
+      "pts": 22,
+      "team_id": "5501"
     },
     {
       "pos": 9,
-      "team_id": "6866",
       "equipo": "Progreso",
       "escudo": "assets/img/escudos/escudo_progreso.webp",
       "es_penarol": false,
@@ -1023,11 +1058,11 @@
       "gf": 16,
       "gc": 18,
       "dg": "-2",
-      "pts": 21
+      "pts": 21,
+      "team_id": "6866"
     },
     {
       "pos": 10,
-      "team_id": "8416",
       "equipo": "Juventud",
       "escudo": "assets/img/escudos/escudo_juventud.webp",
       "es_penarol": false,
@@ -1038,11 +1073,11 @@
       "gf": 13,
       "gc": 13,
       "dg": "0",
-      "pts": 18
+      "pts": 18,
+      "team_id": "8416"
     },
     {
       "pos": 11,
-      "team_id": "9999",
       "equipo": "Boston River",
       "escudo": "assets/img/escudos/escudo_boston_river.webp",
       "es_penarol": false,
@@ -1053,11 +1088,11 @@
       "gf": 16,
       "gc": 18,
       "dg": "-2",
-      "pts": 18
+      "pts": 18,
+      "team_id": "9999"
     },
     {
       "pos": 12,
-      "team_id": "1007",
       "equipo": "Defensor Sporting",
       "escudo": "assets/img/escudos/escudo_defensor_sporting.webp",
       "es_penarol": false,
@@ -1068,11 +1103,11 @@
       "gf": 18,
       "gc": 24,
       "dg": "-6",
-      "pts": 16
+      "pts": 16,
+      "team_id": "1007"
     },
     {
       "pos": 13,
-      "team_id": "21403",
       "equipo": "Albion",
       "escudo": "assets/img/escudos/escudo_albion.webp",
       "es_penarol": false,
@@ -1083,11 +1118,11 @@
       "gf": 17,
       "gc": 22,
       "dg": "-5",
-      "pts": 15
+      "pts": 15,
+      "team_id": "21403"
     },
     {
       "pos": 14,
-      "team_id": "4817",
       "equipo": "Danubio",
       "escudo": "assets/img/escudos/escudo_danubio.webp",
       "es_penarol": false,
@@ -1098,11 +1133,11 @@
       "gf": 9,
       "gc": 18,
       "dg": "-9",
-      "pts": 11
+      "pts": 11,
+      "team_id": "4817"
     },
     {
       "pos": 15,
-      "team_id": "131688",
       "equipo": "Central Español",
       "escudo": "assets/img/escudos/escudo_central_espanol.webp",
       "es_penarol": false,
@@ -1113,11 +1148,11 @@
       "gf": 9,
       "gc": 23,
       "dg": "-14",
-      "pts": 11
+      "pts": 11,
+      "team_id": "131688"
     },
     {
       "pos": 16,
-      "team_id": "9902",
       "equipo": "Cerro Largo",
       "escudo": "assets/img/escudos/escudo_cerro_largo.webp",
       "es_penarol": false,
@@ -1128,14 +1163,14 @@
       "gf": 12,
       "gc": 22,
       "dg": "-10",
-      "pts": 10
+      "pts": 10,
+      "team_id": "9902"
     }
   ],
   "tabla_libertadores": [
     {
       "pos": 1,
       "equipo": "Corinthians",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/874.png",
       "escudo": "assets/img/escudos/escudo_corinthians.webp",
       "es_penarol": false,
       "pj": 6,
@@ -1145,12 +1180,12 @@
       "gf": 8,
       "gc": 4,
       "dg": "+4",
-      "pts": 11
+      "pts": 11,
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/874.png"
     },
     {
       "pos": 2,
       "equipo": "Platense",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7764.png",
       "escudo": "assets/img/escudos/escudo_platense.webp",
       "es_penarol": false,
       "pj": 6,
@@ -1160,12 +1195,12 @@
       "gf": 8,
       "gc": 7,
       "dg": "+1",
-      "pts": 10
+      "pts": 10,
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7764.png"
     },
     {
       "pos": 3,
       "equipo": "Independiente Santa Fe",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
       "escudo": "assets/img/escudos/escudo_independiente_santa_fe.webp",
       "es_penarol": false,
       "pj": 6,
@@ -1175,12 +1210,12 @@
       "gf": 6,
       "gc": 7,
       "dg": "-1",
-      "pts": 8
+      "pts": 8,
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png"
     },
     {
       "pos": 4,
       "equipo": "Peñarol",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
       "es_penarol": true,
       "pj": 6,
@@ -1190,7 +1225,8 @@
       "gf": 4,
       "gc": 8,
       "dg": "-4",
-      "pts": 3
+      "pts": 3,
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png"
     }
   ],
   "tablas_campeonatos": [
@@ -1199,7 +1235,7 @@
       "nombre": "Tabla Anual Acumulada Oficial (AUF)",
       "nombre_corto": "Tabla Anual",
       "icono": "🏆",
-      "badge": "Campeón Anual • 66 pts",
+      "badge": "Campeón Anual • 69 pts",
       "es_proximo": true,
       "datos": [
         {
@@ -1207,224 +1243,224 @@
           "equipo": "Peñarol",
           "escudo": "assets/img/escudos/escudo_penarol.webp",
           "es_penarol": true,
-          "pj": 36,
-          "pg": 19,
+          "pts": 69,
+          "pj": 37,
+          "pg": 20,
           "pe": 10,
           "pp": 7,
-          "gf": 53,
+          "gf": 56,
           "gc": 29,
-          "dg": "+24",
-          "pts": 66
+          "dg": "+27"
         },
         {
           "pos": 2,
           "equipo": "Montevideo City Torque",
           "escudo": "assets/img/escudos/escudo_montevideo_city_torque.webp",
           "es_penarol": false,
-          "pj": 36,
+          "pts": 65,
+          "pj": 37,
           "pg": 19,
-          "pe": 7,
+          "pe": 8,
           "pp": 10,
-          "gf": 61,
-          "gc": 43,
-          "dg": "+18",
-          "pts": 64
+          "gf": 62,
+          "gc": 44,
+          "dg": "+18"
         },
         {
           "pos": 3,
           "equipo": "Deportivo Maldonado",
           "escudo": "assets/img/escudos/escudo_deportivo_maldonado.webp",
           "es_penarol": false,
-          "pj": 36,
+          "pts": 63,
+          "pj": 37,
           "pg": 18,
           "pe": 9,
-          "pp": 9,
+          "pp": 10,
           "gf": 54,
-          "gc": 33,
-          "dg": "+21",
-          "pts": 63
+          "gc": 34,
+          "dg": "+20"
         },
         {
           "pos": 4,
           "equipo": "Liverpool",
           "escudo": "assets/img/escudos/escudo_liverpool.webp",
           "es_penarol": false,
+          "pts": 63,
           "pj": 37,
           "pg": 17,
           "pe": 12,
           "pp": 8,
           "gf": 51,
           "gc": 34,
-          "dg": "+17",
-          "pts": 63
+          "dg": "+17"
         },
         {
           "pos": 5,
           "equipo": "Racing",
           "escudo": "assets/img/escudos/escudo_racing.webp",
           "es_penarol": false,
+          "pts": 62,
           "pj": 37,
           "pg": 16,
           "pe": 14,
           "pp": 7,
           "gf": 49,
           "gc": 35,
-          "dg": "+14",
-          "pts": 62
+          "dg": "+14"
         },
         {
           "pos": 6,
           "equipo": "Nacional",
           "escudo": "assets/img/escudos/escudo_nacional.webp",
           "es_penarol": false,
-          "pj": 36,
+          "pts": 62,
+          "pj": 37,
           "pg": 19,
           "pe": 5,
-          "pp": 12,
+          "pp": 13,
           "gf": 54,
-          "gc": 43,
-          "dg": "+11",
-          "pts": 62
+          "gc": 45,
+          "dg": "+9"
         },
         {
           "pos": 7,
           "equipo": "Montevideo Wanderers",
           "escudo": "assets/img/escudos/escudo_montevideo_wanderers.webp",
           "es_penarol": false,
-          "pj": 36,
-          "pg": 15,
+          "pts": 57,
+          "pj": 37,
+          "pg": 16,
           "pe": 9,
           "pp": 12,
-          "gf": 44,
+          "gf": 46,
           "gc": 45,
-          "dg": "-1",
-          "pts": 54
+          "dg": "+1"
         },
         {
           "pos": 8,
           "equipo": "Albion",
           "escudo": "assets/img/escudos/escudo_albion.webp",
           "es_penarol": false,
-          "pj": 36,
+          "pts": 49,
+          "pj": 37,
           "pg": 13,
-          "pe": 9,
+          "pe": 10,
           "pp": 14,
-          "gf": 48,
-          "gc": 45,
-          "dg": "+3",
-          "pts": 48
+          "gf": 49,
+          "gc": 46,
+          "dg": "+3"
         },
         {
           "pos": 9,
           "equipo": "Central Español",
           "escudo": "assets/img/escudos/escudo_central_espanol.webp",
           "es_penarol": false,
-          "pj": 36,
+          "pts": 44,
+          "pj": 37,
           "pg": 12,
           "pe": 8,
-          "pp": 16,
+          "pp": 17,
           "gf": 36,
-          "gc": 48,
-          "dg": "-12",
-          "pts": 44
+          "gc": 49,
+          "dg": "-13"
         },
         {
           "pos": 10,
-          "equipo": "Juventud",
-          "escudo": "assets/img/escudos/escudo_juventud.webp",
-          "es_penarol": false,
-          "pj": 36,
-          "pg": 10,
-          "pe": 11,
-          "pp": 15,
-          "gf": 38,
-          "gc": 45,
-          "dg": "-7",
-          "pts": 41
-        },
-        {
-          "pos": 11,
           "equipo": "Defensor Sporting",
           "escudo": "assets/img/escudos/escudo_defensor_sporting.webp",
           "es_penarol": false,
-          "pj": 36,
-          "pg": 9,
+          "pts": 43,
+          "pj": 37,
+          "pg": 10,
           "pe": 13,
           "pp": 14,
-          "gf": 36,
+          "gf": 37,
           "gc": 44,
-          "dg": "-8",
-          "pts": 40
+          "dg": "-7"
         },
         {
-          "pos": 12,
+          "pos": 11,
           "equipo": "Cerro",
           "escudo": "assets/img/escudos/escudo_cerro.webp",
           "es_penarol": false,
-          "pj": 36,
-          "pg": 11,
+          "pts": 42,
+          "pj": 37,
+          "pg": 12,
           "pe": 7,
           "pp": 18,
-          "gf": 30,
+          "gf": 32,
           "gc": 53,
-          "dg": "-23",
-          "pts": 39
+          "dg": "-21"
+        },
+        {
+          "pos": 12,
+          "equipo": "Juventud",
+          "escudo": "assets/img/escudos/escudo_juventud.webp",
+          "es_penarol": false,
+          "pts": 41,
+          "pj": 37,
+          "pg": 10,
+          "pe": 11,
+          "pp": 16,
+          "gf": 38,
+          "gc": 46,
+          "dg": "-8"
         },
         {
           "pos": 13,
-          "equipo": "Cerro Largo",
-          "escudo": "assets/img/escudos/escudo_cerro_largo.webp",
-          "es_penarol": false,
-          "pj": 36,
-          "pg": 9,
-          "pe": 11,
-          "pp": 16,
-          "gf": 35,
-          "gc": 43,
-          "dg": "-8",
-          "pts": 38
-        },
-        {
-          "pos": 14,
           "equipo": "Boston River",
           "escudo": "assets/img/escudos/escudo_boston_river.webp",
           "es_penarol": false,
-          "pj": 36,
-          "pg": 10,
+          "pts": 40,
+          "pj": 37,
+          "pg": 11,
           "pe": 7,
           "pp": 19,
-          "gf": 34,
+          "gf": 35,
           "gc": 48,
-          "dg": "-14",
-          "pts": 37
+          "dg": "-13"
+        },
+        {
+          "pos": 14,
+          "equipo": "Cerro Largo",
+          "escudo": "assets/img/escudos/escudo_cerro_largo.webp",
+          "es_penarol": false,
+          "pts": 38,
+          "pj": 37,
+          "pg": 9,
+          "pe": 11,
+          "pp": 17,
+          "gf": 35,
+          "gc": 46,
+          "dg": "-11"
         },
         {
           "pos": 15,
           "equipo": "Progreso",
           "escudo": "assets/img/escudos/escudo_progreso.webp",
           "es_penarol": false,
-          "pj": 36,
+          "pts": 37,
+          "pj": 37,
           "pg": 10,
-          "pe": 6,
+          "pe": 7,
           "pp": 20,
-          "gf": 33,
-          "gc": 51,
-          "dg": "-18",
-          "pts": 36
+          "gf": 34,
+          "gc": 52,
+          "dg": "-18"
         },
         {
           "pos": 16,
           "equipo": "Danubio",
           "escudo": "assets/img/escudos/escudo_danubio.webp",
           "es_penarol": false,
-          "pj": 36,
+          "pts": 33,
+          "pj": 37,
           "pg": 6,
-          "pe": 14,
+          "pe": 15,
           "pp": 16,
-          "gf": 30,
-          "gc": 47,
-          "dg": "-17",
-          "pts": 32
+          "gf": 31,
+          "gc": 48,
+          "dg": "-17"
         }
       ]
     },
@@ -1438,7 +1474,6 @@
       "datos": [
         {
           "pos": 1,
-          "team_id": "5492",
           "equipo": "Liverpool",
           "escudo": "assets/img/escudos/escudo_liverpool.webp",
           "es_penarol": false,
@@ -1449,11 +1484,11 @@
           "gf": 24,
           "gc": 11,
           "dg": "+13",
-          "pts": 33
+          "pts": 33,
+          "team_id": "5492"
         },
         {
           "pos": 2,
-          "team_id": "19002",
           "equipo": "Montevideo City Torque",
           "escudo": "assets/img/escudos/escudo_montevideo_city_torque.webp",
           "es_penarol": false,
@@ -1464,11 +1499,11 @@
           "gf": 29,
           "gc": 17,
           "dg": "+12",
-          "pts": 30
+          "pts": 30,
+          "team_id": "19002"
         },
         {
           "pos": 3,
-          "team_id": "2684",
           "equipo": "Nacional",
           "escudo": "assets/img/escudos/escudo_nacional.webp",
           "es_penarol": false,
@@ -1479,11 +1514,11 @@
           "gf": 20,
           "gc": 16,
           "dg": "+4",
-          "pts": 27
+          "pts": 27,
+          "team_id": "2684"
         },
         {
           "pos": 4,
-          "team_id": "2683",
           "equipo": "Peñarol",
           "escudo": "assets/img/escudos/escudo_penarol.webp",
           "es_penarol": true,
@@ -1494,11 +1529,11 @@
           "gf": 21,
           "gc": 10,
           "dg": "+11",
-          "pts": 26
+          "pts": 26,
+          "team_id": "2683"
         },
         {
           "pos": 5,
-          "team_id": "5490",
           "equipo": "Cerro",
           "escudo": "assets/img/escudos/escudo_cerro.webp",
           "es_penarol": false,
@@ -1509,11 +1544,11 @@
           "gf": 18,
           "gc": 19,
           "dg": "-1",
-          "pts": 24
+          "pts": 24,
+          "team_id": "5490"
         },
         {
           "pos": 6,
-          "team_id": "9903",
           "equipo": "Racing",
           "escudo": "assets/img/escudos/escudo_racing.webp",
           "es_penarol": false,
@@ -1524,11 +1559,11 @@
           "gf": 21,
           "gc": 16,
           "dg": "+5",
-          "pts": 23
+          "pts": 23,
+          "team_id": "9903"
         },
         {
           "pos": 7,
-          "team_id": "10000",
           "equipo": "Deportivo Maldonado",
           "escudo": "assets/img/escudos/escudo_deportivo_maldonado.webp",
           "es_penarol": false,
@@ -1539,11 +1574,11 @@
           "gf": 18,
           "gc": 12,
           "dg": "+6",
-          "pts": 22
+          "pts": 22,
+          "team_id": "10000"
         },
         {
           "pos": 8,
-          "team_id": "5501",
           "equipo": "Montevideo Wanderers",
           "escudo": "assets/img/escudos/escudo_montevideo_wanderers.webp",
           "es_penarol": false,
@@ -1554,11 +1589,11 @@
           "gf": 18,
           "gc": 20,
           "dg": "-2",
-          "pts": 22
+          "pts": 22,
+          "team_id": "5501"
         },
         {
           "pos": 9,
-          "team_id": "6866",
           "equipo": "Progreso",
           "escudo": "assets/img/escudos/escudo_progreso.webp",
           "es_penarol": false,
@@ -1569,11 +1604,11 @@
           "gf": 16,
           "gc": 18,
           "dg": "-2",
-          "pts": 21
+          "pts": 21,
+          "team_id": "6866"
         },
         {
           "pos": 10,
-          "team_id": "8416",
           "equipo": "Juventud",
           "escudo": "assets/img/escudos/escudo_juventud.webp",
           "es_penarol": false,
@@ -1584,11 +1619,11 @@
           "gf": 13,
           "gc": 13,
           "dg": "0",
-          "pts": 18
+          "pts": 18,
+          "team_id": "8416"
         },
         {
           "pos": 11,
-          "team_id": "9999",
           "equipo": "Boston River",
           "escudo": "assets/img/escudos/escudo_boston_river.webp",
           "es_penarol": false,
@@ -1599,11 +1634,11 @@
           "gf": 16,
           "gc": 18,
           "dg": "-2",
-          "pts": 18
+          "pts": 18,
+          "team_id": "9999"
         },
         {
           "pos": 12,
-          "team_id": "1007",
           "equipo": "Defensor Sporting",
           "escudo": "assets/img/escudos/escudo_defensor_sporting.webp",
           "es_penarol": false,
@@ -1614,11 +1649,11 @@
           "gf": 18,
           "gc": 24,
           "dg": "-6",
-          "pts": 16
+          "pts": 16,
+          "team_id": "1007"
         },
         {
           "pos": 13,
-          "team_id": "21403",
           "equipo": "Albion",
           "escudo": "assets/img/escudos/escudo_albion.webp",
           "es_penarol": false,
@@ -1629,11 +1664,11 @@
           "gf": 17,
           "gc": 22,
           "dg": "-5",
-          "pts": 15
+          "pts": 15,
+          "team_id": "21403"
         },
         {
           "pos": 14,
-          "team_id": "4817",
           "equipo": "Danubio",
           "escudo": "assets/img/escudos/escudo_danubio.webp",
           "es_penarol": false,
@@ -1644,11 +1679,11 @@
           "gf": 9,
           "gc": 18,
           "dg": "-9",
-          "pts": 11
+          "pts": 11,
+          "team_id": "4817"
         },
         {
           "pos": 15,
-          "team_id": "131688",
           "equipo": "Central Español",
           "escudo": "assets/img/escudos/escudo_central_espanol.webp",
           "es_penarol": false,
@@ -1659,11 +1694,11 @@
           "gf": 9,
           "gc": 23,
           "dg": "-14",
-          "pts": 11
+          "pts": 11,
+          "team_id": "131688"
         },
         {
           "pos": 16,
-          "team_id": "9902",
           "equipo": "Cerro Largo",
           "escudo": "assets/img/escudos/escudo_cerro_largo.webp",
           "es_penarol": false,
@@ -1674,7 +1709,8 @@
           "gf": 12,
           "gc": 22,
           "dg": "-10",
-          "pts": 10
+          "pts": 10,
+          "team_id": "9902"
         }
       ]
     },
@@ -1689,7 +1725,6 @@
         {
           "pos": 1,
           "equipo": "Corinthians",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/874.png",
           "escudo": "assets/img/escudos/escudo_corinthians.webp",
           "es_penarol": false,
           "pj": 6,
@@ -1699,12 +1734,12 @@
           "gf": 8,
           "gc": 4,
           "dg": "+4",
-          "pts": 11
+          "pts": 11,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/874.png"
         },
         {
           "pos": 2,
           "equipo": "Platense",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7764.png",
           "escudo": "assets/img/escudos/escudo_platense.webp",
           "es_penarol": false,
           "pj": 6,
@@ -1714,12 +1749,12 @@
           "gf": 8,
           "gc": 7,
           "dg": "+1",
-          "pts": 10
+          "pts": 10,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7764.png"
         },
         {
           "pos": 3,
           "equipo": "Independiente Santa Fe",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
           "escudo": "assets/img/escudos/escudo_independiente_santa_fe.webp",
           "es_penarol": false,
           "pj": 6,
@@ -1729,12 +1764,12 @@
           "gf": 6,
           "gc": 7,
           "dg": "-1",
-          "pts": 8
+          "pts": 8,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png"
         },
         {
           "pos": 4,
           "equipo": "Peñarol",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
           "escudo": "assets/img/escudos/escudo_penarol.webp",
           "es_penarol": true,
           "pj": 6,
@@ -1744,7 +1779,8 @@
           "gf": 4,
           "gc": 8,
           "dg": "-4",
-          "pts": 3
+          "pts": 3,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png"
         }
       ]
     }
@@ -1752,10 +1788,10 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 31.3,
-    "sensacion_c": 34.3,
-    "viento_kmh": 9.2,
-    "humedad_pct": 39,
+    "temperatura_c": 31.6,
+    "sensacion_c": 34.5,
+    "viento_kmh": 7.9,
+    "humedad_pct": 37,
     "weather_code": 1,
     "condicion": "Mayormente despejado en el Campeón del Siglo",
     "recomendacion_hincha": "Clima caluroso: ir liviano con la camiseta aurinegra e hidratarse bien antes de ingresar.",
@@ -1773,7 +1809,7 @@
       "condicion": "Cielo despejado sobre Bañados de Carrasco",
       "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana."
     },
-    "actualizado": "30/11/2026 12:15"
+    "actualizado": "30/11/2026 12:45"
   },
   "minuto_a_minuto": [
     {

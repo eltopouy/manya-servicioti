@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/11/2026 12:15",
+  "actualizado": "30/11/2026 12:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,20 +92,8 @@
       "fecha": "30/11/2026 03:31",
       "fecha_iso": "2026-11-30T03:31:23-03:00",
       "fecha_raw": "30/11/2026 03:31 hs",
-      "antiguedad_horas": 8.7,
+      "antiguedad_horas": 9.2,
       "timestamp": 1796020283.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Camino al Mundial de Clubes 2029: así quedó el ranking sudamericano tras la consagración de Palmeiras y cómo están Nacional y Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVWJtbWxvcGItck5xaW9ZcTN1UXZEVi16eFVmeXRxdTlybTRmMUk5WjRDb3pLZXkwT2g4ZUFFLXd5M0o0V0xRNnkxRkRHcm5tcTNZVzUwQmF2cTRpV255TC1hOWxqZ19kbnFLRVotM21OR2ZXdk5xR1JrbUJ1U0xrWGxWVE5ReTJYVnFsQVY0VTB2RTlabXhaRlhFY1JKN2lRN1g0aGd3cDJtX3Jubm9SOXlyU1hRVWxxeVhSeFE1cXZ4OXZOZFFqWm5rRGUxMk1WTDNXSjBGSzVFSkJ5cHB5VnFPWnU2UVZhRFpqUzBlWVJpS2hfc0pYZ280RzNsWjEtXzBfczVWck5na2lrakNCbdIBlgJBVV95cUxQOUdkMTc0WGFmc21TVmpQaWZMWE9KbU15NFpuTnRHRG5PNEtUZlNNQ2p2RmJYa1puUXhMTkplSnRVTHN2UWtvWHRRUWpCOWpGb3drR2w5a1JiUk1qVkZwaVBkcmlmMW5sSG5wdXJ5ZWpLWWZnUElSb2VSaHAxbTFTaEpmQzE2OUI0eFdVLTZfbFF3d2tzNlo4bndCazkxX3QzeUNQQVI5ZWZORVpFUWtzZDY4LXp0YWRtblJXRFVZakc0enhKSGJIZ1p5bDZUeVFSNGp3RURBSzFxVTBaYXJUZFpmUHBKc0NHdXlSX2JHSnlXTkJMdHJWOTlzZ3F1LXhsbzVNVV9Qaml3NmthRXBHaXNYcHUyZw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 29/11/2026 a las 17:15 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "29/11/2026 17:15",
-      "fecha_iso": "2026-11-29T17:15:00-03:00",
-      "fecha_raw": "29/11/2026 17:15 hs",
-      "antiguedad_horas": 19.0,
-      "timestamp": 1795983300.0,
       "peso": 1.25
     },
     {
@@ -116,9 +104,21 @@
       "fecha": "29/11/2026 16:28",
       "fecha_iso": "2026-11-29T16:28:21-03:00",
       "fecha_raw": "29/11/2026 16:28 hs",
-      "antiguedad_horas": 19.8,
+      "antiguedad_horas": 20.3,
       "timestamp": 1795980501.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "SE VIENEN LAS FINALES POR EL CAMPEONATO URUGUAYO: PEÑAROL JUGARÁ ANTE LIVERPOOL - La oral deportiva",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPelc4dVUwN0djakZ4bkFwRXN0NUpyLTlDVVNYYkhvT2UyeWx1YXBQd2JCMmUyOWFXXzRiT3ljS3R3ZkNTbWNKYjhoR2xPSkpraFo0aE5HaEJ2dEtlYzhocU1jdVBLNHhCeDhPM0xiQXBGaXlqSVNRTWtVbEpHQ1p5ckFYLTdpQnJUNHRaOC1nSVp3TmoxV1RYcDJKN2JEWGJCR1V0Uml5dHJzVjl6T3dvV19hM3R6MlZ0M2VKeVktcUtkcUw1TzV6MQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 29/11/2026 a las 15:07 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "29/11/2026 15:07",
+      "fecha_iso": "2026-11-29T15:07:25-03:00",
+      "fecha_raw": "29/11/2026 15:07 hs",
+      "antiguedad_horas": 21.6,
+      "timestamp": 1795975645.0,
+      "peso": 1.05
     },
     {
       "titulo": "La revancha esperada: el historial implacable que marca las finales entre Peñarol y Liverpool con una paridad que asombra",
@@ -128,7 +128,7 @@
       "fecha": "29/11/2026 10:57",
       "fecha_iso": "2026-11-29T10:57:00-03:00",
       "fecha_raw": "29/11/2026 10:57 hs",
-      "antiguedad_horas": 25.3,
+      "antiguedad_horas": 25.8,
       "timestamp": 1795960620.0,
       "peso": 1.25
     },
@@ -140,7 +140,7 @@
       "fecha": "28/11/2026 15:48",
       "fecha_iso": "2026-11-28T15:48:00-03:00",
       "fecha_raw": "28/11/2026 15:48 hs",
-      "antiguedad_horas": 44.5,
+      "antiguedad_horas": 45.0,
       "timestamp": 1795891680.0,
       "peso": 1.2
     },
@@ -152,19 +152,19 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 49.2,
+      "antiguedad_horas": 49.7,
       "timestamp": 1795874580.0,
       "peso": 1.1
     },
     {
-      "titulo": "Peñarol: rival en la final y fecha confirmada del Campeonato Uruguayo 2026",
+      "titulo": "Peñarol: rival en la final y fecha confirmada del Campeonato Uruguayo 2026 - 365Scores",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lWkRYYzNtUzBIcmFXajhUejlTb0pCdUpmR2JkaFF2QUdSazdrb3NjbUwxM2JNTjkyMmVHeEdRZUg1X1lpeVEySHhEVnI5MDRITFgzcnpPN1NoQjdud2RFLThfTHdqTldsRGRGRVFhaFQzck15b09YTzB4VQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por 365Scores el 28/11/2026 a las 04:50 hs.",
-      "fuente": "365Scores",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 28/11/2026 a las 04:50 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 55.4,
+      "antiguedad_horas": 55.9,
       "timestamp": 1795852236.0,
       "peso": 1.05
     },
@@ -176,7 +176,7 @@
       "fecha": "28/11/2026 03:06",
       "fecha_iso": "2026-11-28T03:06:12-03:00",
       "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 57.2,
+      "antiguedad_horas": 57.6,
       "timestamp": 1795845972.0,
       "peso": 1.25
     },
@@ -188,7 +188,7 @@
       "fecha": "28/11/2026 00:06",
       "fecha_iso": "2026-11-28T00:06:00-03:00",
       "fecha_raw": "28/11/2026 00:06 hs",
-      "antiguedad_horas": 60.2,
+      "antiguedad_horas": 60.7,
       "timestamp": 1795835160.0,
       "peso": 1.2
     },
@@ -200,7 +200,7 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 60.2,
+      "antiguedad_horas": 60.7,
       "timestamp": 1795834860.0,
       "peso": 1.2
     }

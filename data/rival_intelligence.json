@@ -1,5 +1,5 @@
 {
-  "generado_el": "30/11/2026 12:15",
+  "generado_el": "30/11/2026 12:45",
   "fase_contexto": "PREVIA",
   "rival_nombre": "Liverpool Fútbol Club",
   "rival_corto": "Liverpool",
@@ -14,28 +14,27 @@
   },
   "scouting_tactico": {
     "entrenador": "Joaquín Papa",
-    "esquema_base": "4-3-3 dinámico, presión alta y verticalidad (Campeón del Clausura 2026)",
-    "propuesta_juego": "Liverpool, consagrado campeón del Torneo Clausura 2026 bajo la conducción de Joaquín Papa, es uno de los potenciales rivales de Peñarol en la Gran Final del Campeonato Uruguayo (juega la semifinal ante Racing). Destaca por su solidez defensiva, ritmo intenso en tres cuartos y eficacia en transiciones rápidas.",
+    "esquema_base": "4-3-3 dinámico con presión alta y amplitud ofensiva",
+    "propuesta_juego": "Liverpool Fútbol Club, conducido por Joaquín Papa, despliega un esquema 4-3-3 dinámico con presión alta y amplitud ofensiva con foco en orden defensivo, intensidad en mediocampo y transiciones rápidas. Peñarol buscará imponerse con la pegada de Leo Fernández, el desequilibrio de Leonel Jaime y la contundencia de Matías Arezo.",
     "figuras_a_seguir": [
       {
-        "nombre": "Frente Ofensivo Negriazul",
-        "rol": "Ataque",
-        "analisis": "Eficacia en el área, diagonales cortas y movilidad constante entre centrales."
+        "nombre": "Eje del Mediocampo de Liverpool",
+        "rol": "Volantes",
+        "analisis": "Organización, recuperación y ritmo táctico según el plan de Joaquín Papa."
       },
       {
-        "nombre": "Eje de Mediocampo de Belvedere",
-        "rol": "Volantes",
-        "analisis": "Dinámica, presión tras pérdida y cambio de ritmo vertical."
+        "nombre": "Frente Ofensivo de Liverpool",
+        "rol": "Ataque",
+        "analisis": "Movilidad en transiciones rápidas y juego aéreo en pelota quieta."
       }
     ],
     "puntos_fuertes": [
-      "Regularidad como ganador del Torneo Clausura 2026.",
-      "Alta intensidad física y presión sobre la salida rival.",
-      "Transiciones veloces explotando espacios a espaldas de laterales."
+      "Orden táctico en bloque compacto y disciplina sin pelota.",
+      "Transiciones veloces y pelota detenida competitiva."
     ],
     "vulnerabilidades_a_explotar": [
-      "Pelota quieta aérea ante Pezzella, Nahuel Herrera y la pegada de Leo Fernández.",
-      "Desgaste acumulado tras disputar la semifinal ante Racing antes de la Final."
+      "Espacios a espaldas de laterales ante Leonel Jaime y Javier Cabrera.",
+      "Juego aéreo ofensivo con Pezzella, Nahuel Herrera y pelota quieta de Leo Fernández."
     ]
   },
   "duelos_tacticos_1x1": [
@@ -91,7 +90,7 @@
         "rol": "Marcadores de Punta",
         "atributos_clave": "Cobertura de bandas y apoyo en las salidas rápidas por los carriles."
       },
-      "clave_del_duelo": "El mano a mano de Leonel Jaime —figura descollante en el cierre del Clausura— obliga a doblar marcas y abre espacios por el centro."
+      "clave_del_duelo": "El mano a mano de Leonel Jaime obliga a doblar marcas y abre espacios decisivos por el carril central."
     },
     {
       "id": "duelo_zaga_carbonera",
@@ -109,7 +108,7 @@
         "rol": "Delanteros Rivales",
         "atributos_clave": "Búsqueda de transiciones rápidas y pelotas detenidas al corazón del área."
       },
-      "clave_del_duelo": "La solidez aérea de Nahuel Herrera y la experiencia de Pezzella son decisivas para sostener el arco en cero y proyectar ataques desde el fondo."
+      "clave_del_duelo": "La solidez aérea de Nahuel Herrera y la experiencia de Pezzella son decisivas para sostener el arco en cero."
     }
   ],
   "historial_certificacion_1891": {

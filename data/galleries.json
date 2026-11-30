@@ -110,7 +110,7 @@
   {
     "id": "galeria_actualidad_aguirre",
     "titulo": "Diego Aguirre: Liderazgo, mística y conquista de la Tabla Anual 2026",
-    "descripcion": "La Fiera guió a Peñarol al primer puesto acumulado de la temporada (66 pts) y a la clasificación directa a la Gran Final del Uruguayo y Libertadores 2027.",
+    "descripcion": "La Fiera guió a Peñarol al primer puesto acumulado de la temporada (69 pts) y a la Gran Final del Uruguayo.",
     "cuenta": "@oficialcap",
     "categoria": "los-aromos",
     "fecha": "30/11/2026",
@@ -121,7 +121,7 @@
   {
     "id": "galeria_partidos_leo_fernandez",
     "titulo": "Leonardo Fernández: El 10 y eje creativo rumbo a las Finales del Uruguayo",
-    "descripcion": "Pelota quieta determinante, liderazgo futbolístico y el desequilibrio clave de Peñarol para definir el título nacional.",
+    "descripcion": "Pelota quieta determinante, liderazgo futbolístico y el desequilibrio clave de Peñarol.",
     "cuenta": "@oficialcap",
     "categoria": "partidos",
     "fecha": "30/11/2026",
@@ -132,7 +132,7 @@
   {
     "id": "galeria_los_aromos_entrenamiento",
     "titulo": "Intensidad táctica en Los Aromos: Peñarol ya palpita la Gran Final",
-    "descripcion": "Trabajos de presión alta, definición y pelota parada en el Complejo Washington Cataldi preparando los duelos decisivos de diciembre.",
+    "descripcion": "Trabajos de presión alta, definición y pelota parada en el Complejo Washington Cataldi.",
     "cuenta": "@oficialcap",
     "categoria": "los-aromos",
     "fecha": "30/11/2026",
@@ -143,7 +143,7 @@
   {
     "id": "galeria_hinchada_fiesta",
     "titulo": "La Fiesta Aurinegra en el Campeón del Siglo: Aliento que empuja al título",
-    "descripcion": "Humo amarillo y negro, tribunas colmadas y recibimiento histórico en la Catedral Carbonera de la Ruta 102.",
+    "descripcion": "Humo amarillo y negro, tribunas colmadas y recibimiento histórico en Ruta 102.",
     "cuenta": "@padreydecanocom",
     "categoria": "hinchada",
     "fecha": "30/11/2026",
@@ -154,7 +154,7 @@
   {
     "id": "galeria_los_aromos_britos",
     "titulo": "Seguridad en el arco carbonero: Preparación de arqueros en Los Aromos",
-    "descripcion": "Washington Aguerre y Sebastián Britos intensifican los trabajos específicos bajo los tres palos para las finales del campeonato.",
+    "descripcion": "Washington Aguerre y Sebastián Britos intensifican trabajos específicos para las finales.",
     "cuenta": "@padreydecanocom",
     "categoria": "los-aromos",
     "fecha": "30/11/2026",
@@ -165,7 +165,7 @@
   {
     "id": "galeria_institucional_manto",
     "titulo": "El Manto Sagrado de 1891: La camiseta aurinegra lista en el vestuario",
-    "descripcion": "Tradición, historia y orgullo ferroviario en los bastones oro y carbón que defienden el decanato del fútbol uruguayo.",
+    "descripcion": "Tradición, historia y orgullo ferroviario en los bastones oro y carbón.",
     "cuenta": "@oficialcap",
     "categoria": "noticias",
     "fecha": "30/11/2026",
@@ -176,7 +176,7 @@
   {
     "id": "1891_clasicos_ganadores",
     "titulo": "Archivo Histórico 1891 BD: Los máximos ganadores clásicos del Decano",
-    "descripcion": "Infografía certificada por la Comisión de Historia y Patrimonio con los referentes que más victorias clásicas cosecharon con Peñarol.",
+    "descripcion": "Infografía certificada por la Comisión de Historia y Patrimonio CAP.",
     "cuenta": "1891.uy",
     "categoria": "partidos 1891",
     "fecha": "Archivo 1891",
@@ -187,7 +187,7 @@
   {
     "id": "1891_goleadores_historicos",
     "titulo": "Archivo Histórico 1891 BD: Los máximos artilleros de la historia carbonera",
-    "descripcion": "Fernando Morena (350 goles), Alberto Spencer y las leyendas que forjaron el palmarés del Campeón del Siglo XX.",
+    "descripcion": "Fernando Morena (350 goles), Alberto Spencer y las leyendas del Campeón del Siglo XX.",
     "cuenta": "1891.uy",
     "categoria": "partidos 1891",
     "fecha": "Archivo 1891",
