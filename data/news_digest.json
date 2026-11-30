@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/11/2026 20:15",
+  "actualizado": "30/11/2026 20:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -86,6 +86,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Bomberos trabajan en incendio en un depósito de Peñarol; al momento el fuego está controlado",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNk1PNEwtM0VxLVktZkFfeHZLbmZhX3g0T1p4N1NkNGVQX05JMzhBZ0dKR2JaUW1sYWU1b2ZzdTh1WWh1SEx3S3oxd3lmNy1oRzVHSG1pcXUxSUhXR1ZjUkJoMkl6eHJxRm5tUVVQNkZKeUpmdndvYm5rT3Y4S09OZzd5aThqQ3JZOUItZ2VGSW5tZ3l3Z3g4TXFhNlJvbjRXcWhrX2VFQkhNWUhyVkl6RVBnQk9ZSHBzUDVFcdIBwgFBVV95cUxNV3ZyY2QtbmNNaFkzbUUtSnE4UmRZaXY0dE9JM09BSUxFenY4MDQ0Mk94MW9tcDdXZi1ocFMyT0dNc2JobDVTdm9EaUlDaGRUM2hHTG9qS3I0VHkzV0lBcjlhMjhreW1OQlNBa2x4UWFVdFd1cEJCQTFDcmh6a2JoYV9iRzROSjBHOWdhMTZUMzl0LXo0cDBJXzI4aFFWNGRnU2pHblEyV01tSmRyTnNQSmRXYWtJckc1cENELWk3UjZ4Zw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 30/11/2026 a las 20:36 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "30/11/2026 20:36",
+      "fecha_iso": "2026-11-30T20:36:19-03:00",
+      "fecha_raw": "30/11/2026 20:36 hs",
+      "antiguedad_horas": 0.1,
+      "timestamp": 1796081779.0,
+      "peso": 1.1
+    },
+    {
       "titulo": "Peñarol: Diego Aguirre habló de las finales con Liverpool, Leo Fernández y su futuro",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU1hwcG1KbDBZUnRQbHY1VURNSHAwUHZUT2oyTE1QQlpOczZmOFJIcHEwNzNOSVlxNG9BM1lzN2pReW1qUG5ldHQ3bHVTRVBNd3JiazJUWVZqWU1ZcV9ybzdRYVRKOTZTc3kwLWxiMlBhUHpsOHBKWW5oOGxrZXZyZExKTDNqWEpicWtBMmp6WnNaWEQ3ZU5Ubi00aEVEODFSSFFfdVg2M3VpaEVJUVA0YzB1YW1zaTBZSlNDOXNvbEtCSTU1NktEN2ZB0gHuAUFVX3lxTFBRYmIwaW5xcVEzYkVnOG1TMXdieXdGby1PbURCdmF4OU94cnJXRS1Sc3lBVU1HSXduaDE4MWROWmVwNll6VjctbzJZbVU3cDN1M0NBQWY4Qk9lUGNtaDdpcFZ6Z2V5VGpUUW1hMF9Pa3dYNkFNWnlyX1JsSlNNcGRWY0JQc3RNOVFRSDV0dlVINkVremtZQ0p0YjRTdm5fQWtQbXhmWi0yS2oydUV1UGJxc2FSTEhRSjc4RXRnbWV5bVlKc3M0ejIyX085Rl95OE0xdjAwNlZlY3J1aVZNa2thRDZMRlRWTzJBVERkWGc?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 30/11/2026 a las 17:22 hs.",
@@ -93,7 +105,7 @@
       "fecha": "30/11/2026 17:22",
       "fecha_iso": "2026-11-30T17:22:00-03:00",
       "fecha_raw": "30/11/2026 17:22 hs",
-      "antiguedad_horas": 2.9,
+      "antiguedad_horas": 3.4,
       "timestamp": 1796070120.0,
       "peso": 1.2
     },
@@ -105,7 +117,7 @@
       "fecha": "30/11/2026 17:15",
       "fecha_iso": "2026-11-30T17:15:43-03:00",
       "fecha_raw": "30/11/2026 17:15 hs",
-      "antiguedad_horas": 3.0,
+      "antiguedad_horas": 3.5,
       "timestamp": 1796069743.0,
       "peso": 1.25
     },
@@ -117,9 +129,21 @@
       "fecha": "30/11/2026 16:39",
       "fecha_iso": "2026-11-30T16:39:00-03:00",
       "fecha_raw": "30/11/2026 16:39 hs",
-      "antiguedad_horas": 3.6,
+      "antiguedad_horas": 4.1,
       "timestamp": 1796067540.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Elecciones en Peñarol: el equipo económico de Freddy García pidió conocer cuánto dinero tiene el club y cuáles son sus deudas",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOU2ZLdTVuQTV6N0Zjb1Bha1pXQ1B3cERsc3hjUnZnMXYtVFpPV3gwRWFtN1g2a25aQ3JMN0REWXBuRnhob3JhNF9kcVFzeG9CWXM0Nm9VX0dQSXROa2dHRERkdzhaYVFpV2ZqeGFLQkVfUHotV1JObG1abFFaUFI5UHRldGhsTGhrWmtvcjdRaUdSeEd5bGhFWERINDJsTTdsWVlBMWE5c2VkWlVncEZBU29DTWZSYjU3T1hQc3lCdWhuOGFDWkNIV2dQVGpzbjc1eURoUU9xc1p3VkplVEhmcXBCS1JUTzkyRWg3cml2UFFjYWR5aUtVSlhR0gH_AUFVX3lxTFBBVkIyVUJTVFJyRzMyc2l3RVh2UDVDSm40UXpjakh0WHhseGdzdkdMX2JZNWZfMXNuT1lKWlRnaFlEdVdHRC00Mmt6NVBUekg1ZENibEJmZU1pc2RWTGZ4b2oyck5oSEd5dm9Wbjc5SHlVTjhSUUxvY01sazAwLUVRS2pFdUdPQmpranMxMTVEZEphY2UzWWZ2eFJ3aElIYUJXQnRWYmluNUNUaHNMOWFuZ2U1ZnRkSk9oeFhmcjdLdHU1UUhHX0JRS1ludThuNDlUSFpjNXNQbGRDb096MVpzR0c0a3FkMmJuV25YdERWb3pwYUJDMUZneWY0TU1fSQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 30/11/2026 a las 16:22 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "30/11/2026 16:22",
+      "fecha_iso": "2026-11-30T16:22:00-03:00",
+      "fecha_raw": "30/11/2026 16:22 hs",
+      "antiguedad_horas": 4.4,
+      "timestamp": 1796066520.0,
+      "peso": 1.25
     },
     {
       "titulo": "Peñarol ya vende entradas para la final decisiva de la Liga AUF Uruguaya del domingo ante Liverpool en el Estadio Campeón del Siglo; precios y cronograma",
@@ -129,7 +153,7 @@
       "fecha": "30/11/2026 14:49",
       "fecha_iso": "2026-11-30T14:49:00-03:00",
       "fecha_raw": "30/11/2026 14:49 hs",
-      "antiguedad_horas": 5.4,
+      "antiguedad_horas": 5.9,
       "timestamp": 1796060940.0,
       "peso": 1.25
     },
@@ -141,7 +165,7 @@
       "fecha": "30/11/2026 13:52",
       "fecha_iso": "2026-11-30T13:52:28-03:00",
       "fecha_raw": "30/11/2026 13:52 hs",
-      "antiguedad_horas": 6.4,
+      "antiguedad_horas": 6.9,
       "timestamp": 1796057548.0,
       "peso": 1.05
     },
@@ -153,7 +177,7 @@
       "fecha": "30/11/2026 13:51",
       "fecha_iso": "2026-11-30T13:51:43-03:00",
       "fecha_raw": "30/11/2026 13:51 hs",
-      "antiguedad_horas": 6.4,
+      "antiguedad_horas": 6.9,
       "timestamp": 1796057503.0,
       "peso": 1.25
     },
@@ -165,7 +189,7 @@
       "fecha": "30/11/2026 03:31",
       "fecha_iso": "2026-11-30T03:31:23-03:00",
       "fecha_raw": "30/11/2026 03:31 hs",
-      "antiguedad_horas": 16.7,
+      "antiguedad_horas": 17.2,
       "timestamp": 1796020283.0,
       "peso": 1.25
     },
@@ -177,32 +201,8 @@
       "fecha": "29/11/2026 17:15",
       "fecha_iso": "2026-11-29T17:15:00-03:00",
       "fecha_raw": "29/11/2026 17:15 hs",
-      "antiguedad_horas": 27.0,
+      "antiguedad_horas": 27.5,
       "timestamp": 1795983300.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Ruglio: \"Evaristo y Damiani son muy malos para Peñarol\" y por qué no puede \"ni mirar\" a José Decurnex",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTjB2MXNNUVFMRVY1c2hFVndoWkltU25jQXVmQVRSeGRPY053QklsXzJCMC0xS0QzZnZSczkyalJHZGFjeExTYVVWRjdKbGJERkszamp5MmhjQzVlOFVaejBmcU1LVlRSOUVqbFVkM0drU1E5Y1RNVWZZYmNYUXhpZTczclhYUFhJbEFCbHItSmt5NHU2VWtQU3VpZmxhQmFvY3pTTkEtWFpjaE9nd21rSFdaMmVlZlJMeTJuckxtd21qSjdOMWduZ1Jqc0ZCZGFoT0dnSHpzbnJ0UQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 29/11/2026 a las 16:28 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "29/11/2026 16:28",
-      "fecha_iso": "2026-11-29T16:28:21-03:00",
-      "fecha_raw": "29/11/2026 16:28 hs",
-      "antiguedad_horas": 27.8,
-      "timestamp": 1795980501.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "La revancha esperada: el historial implacable que marca las finales entre Peñarol y Liverpool con una paridad que asombra",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONmVrYVFyb2puY2lzakprVWI4RXBkdmlvS25LcFRDLVlyQXdfaGZzSEdramVCYzFhTVpMcHlYM0lvQzg0MnYwbmNKRjl5T0cyT3lnNW5vMmZ3cEkxNE5qYmtyVmEtOTI4bzBGUGxzc09MX2otWXpSeWNyTFZjbmhYTGI3THpnczBNRGw0ZEJId0c3M2E4TzVGa08wSWdlaFFOa28yanRGdGs4a0FIbGF5MWxnZ1FoTGY3THlnZENKYlZ4bWY0WWFQblhvZ0owTlB2TXJFZTQ2UVcweXVVeEZyckMxQVMya2tVTVRGVmUxMNIB9AFBVV95cUxOeHdaR0lnQXRnOGZfeDVORHk1aFpaXzcxc3I5eml0c2VhaXRQNjJ2a0gyV3lTUWtGYzRaR2dLODktYmtKZkRwbmFleTUyZGlJUXdpVWhYYnNTd1p1OGk0OUZWeE5YRWoteHhveEhKSE1zQWpOM2dmM3l4NGNSazhCR1MxUGtOSkl3amJRR0E2NGRxVi10Qjdnd3EwalpOUDlaZTE2bUUyQkQtUk00ZjVfUjJOR0IyMm5zbUt2LTduWTJCME9XaXk5THhweWk2S2RJVElNU2h1Q2xibEd6M2l2SHRIRDlnaG1ya1ROTDlQUWVjZV9l?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 29/11/2026 a las 10:57 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "29/11/2026 10:57",
-      "fecha_iso": "2026-11-29T10:57:00-03:00",
-      "fecha_raw": "29/11/2026 10:57 hs",
-      "antiguedad_horas": 33.3,
-      "timestamp": 1795960620.0,
       "peso": 1.25
     }
   ]
