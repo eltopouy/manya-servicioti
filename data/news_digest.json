@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/11/2026 08:15",
+  "actualizado": "30/11/2026 08:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,8 +92,20 @@
       "fecha": "30/11/2026 03:31",
       "fecha_iso": "2026-11-30T03:31:23-03:00",
       "fecha_raw": "30/11/2026 03:31 hs",
-      "antiguedad_horas": 4.7,
+      "antiguedad_horas": 5.2,
       "timestamp": 1796020283.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Camino al Mundial de Clubes 2029: así quedó el ranking sudamericano tras la consagración de Palmeiras y cómo están Nacional y Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVWJtbWxvcGItck5xaW9ZcTN1UXZEVi16eFVmeXRxdTlybTRmMUk5WjRDb3pLZXkwT2g4ZUFFLXd5M0o0V0xRNnkxRkRHcm5tcTNZVzUwQmF2cTRpV255TC1hOWxqZ19kbnFLRVotM21OR2ZXdk5xR1JrbUJ1U0xrWGxWVE5ReTJYVnFsQVY0VTB2RTlabXhaRlhFY1JKN2lRN1g0aGd3cDJtX3Jubm9SOXlyU1hRVWxxeVhSeFE1cXZ4OXZOZFFqWm5rRGUxMk1WTDNXSjBGSzVFSkJ5cHB5VnFPWnU2UVZhRFpqUzBlWVJpS2hfc0pYZ280RzNsWjEtXzBfczVWck5na2lrakNCbdIBlgJBVV95cUxQOUdkMTc0WGFmc21TVmpQaWZMWE9KbU15NFpuTnRHRG5PNEtUZlNNQ2p2RmJYa1puUXhMTkplSnRVTHN2UWtvWHRRUWpCOWpGb3drR2w5a1JiUk1qVkZwaVBkcmlmMW5sSG5wdXJ5ZWpLWWZnUElSb2VSaHAxbTFTaEpmQzE2OUI0eFdVLTZfbFF3d2tzNlo4bndCazkxX3QzeUNQQVI5ZWZORVpFUWtzZDY4LXp0YWRtblJXRFVZakc0enhKSGJIZ1p5bDZUeVFSNGp3RURBSzFxVTBaYXJUZFpmUHBKc0NHdXlSX2JHSnlXTkJMdHJWOTlzZ3F1LXhsbzVNVV9Qaml3NmthRXBHaXNYcHUyZw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 29/11/2026 a las 17:15 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "29/11/2026 17:15",
+      "fecha_iso": "2026-11-29T17:15:00-03:00",
+      "fecha_raw": "29/11/2026 17:15 hs",
+      "antiguedad_horas": 15.5,
+      "timestamp": 1795983300.0,
       "peso": 1.25
     },
     {
@@ -104,7 +116,7 @@
       "fecha": "29/11/2026 16:28",
       "fecha_iso": "2026-11-29T16:28:21-03:00",
       "fecha_raw": "29/11/2026 16:28 hs",
-      "antiguedad_horas": 15.8,
+      "antiguedad_horas": 16.3,
       "timestamp": 1795980501.0,
       "peso": 1.25
     },
@@ -116,7 +128,7 @@
       "fecha": "29/11/2026 10:57",
       "fecha_iso": "2026-11-29T10:57:00-03:00",
       "fecha_raw": "29/11/2026 10:57 hs",
-      "antiguedad_horas": 21.3,
+      "antiguedad_horas": 21.8,
       "timestamp": 1795960620.0,
       "peso": 1.25
     },
@@ -128,7 +140,7 @@
       "fecha": "29/11/2026 06:35",
       "fecha_iso": "2026-11-29T06:35:00-03:00",
       "fecha_raw": "29/11/2026 06:35 hs",
-      "antiguedad_horas": 25.7,
+      "antiguedad_horas": 26.2,
       "timestamp": 1795944900.0,
       "peso": 1.2
     },
@@ -140,7 +152,7 @@
       "fecha": "28/11/2026 15:48",
       "fecha_iso": "2026-11-28T15:48:00-03:00",
       "fecha_raw": "28/11/2026 15:48 hs",
-      "antiguedad_horas": 40.5,
+      "antiguedad_horas": 41.0,
       "timestamp": 1795891680.0,
       "peso": 1.2
     },
@@ -152,7 +164,7 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 45.2,
+      "antiguedad_horas": 45.7,
       "timestamp": 1795874580.0,
       "peso": 1.1
     },
@@ -164,7 +176,7 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 51.4,
+      "antiguedad_horas": 51.9,
       "timestamp": 1795852236.0,
       "peso": 1.05
     },
@@ -176,7 +188,7 @@
       "fecha": "28/11/2026 03:06",
       "fecha_iso": "2026-11-28T03:06:12-03:00",
       "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 53.2,
+      "antiguedad_horas": 53.7,
       "timestamp": 1795845972.0,
       "peso": 1.25
     },
@@ -188,20 +200,8 @@
       "fecha": "28/11/2026 00:06",
       "fecha_iso": "2026-11-28T00:06:00-03:00",
       "fecha_raw": "28/11/2026 00:06 hs",
-      "antiguedad_horas": 56.2,
+      "antiguedad_horas": 56.7,
       "timestamp": 1795835160.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Peñarol y Liverpool jugarán las finales de la Liga AUF Uruguaya: ¿cuándo y dónde?",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFRvdHEwRURWTFBmNjkyVWFoai1Kai11VHkwUUtGOU5yOVhUZlVjbzJTVmp6N0lxaUkyR1ZSa290Tm5NNWVLS0laOEpUT20tUmRxREIyWDRMMWZVSVJ4am5yMjZNZmExb1JvQTdscjgzNFpyQVNPelZ1bEZ3UmxyU0IxU0U3Tkg3V3RXX294NUF6UXdscm1sRXZ2V2JJVHNuWl9mMTFxU1FLT1A1QXlvaERIMEpBTHp2dXBlMEdWXzdHSnlTTDJB0gHrAUFVX3lxTE5BYjlQQWFIMnNaT0pBYXR6VzJNUHA1c1R1aHBRV2xGQTVnQnJ4REdmR1NMX3FlamFDdGRoUEtNWVBlWmg2cmpxOVBWc2lKZE8zbjBtd24zdExCNm5wSGs5UWQzLWNkUWczaE1fbWM1M3lqUVhYRzdCQjdlN3R3bVEzeW9JZmc4ZUhabTVQeVg2empfejdCamxHSTh5UXZpVE9FaGxoMldDUGtyQTVCQnNHVGF0UkhhWW5HM085eGNNc2UzNHRhRDJZb1dNRnVfN3BFWFlZSEE4NWFwTVFoWmNZRlZPcFRsc0E3QWc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 28/11/2026 a las 00:01 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "28/11/2026 00:01",
-      "fecha_iso": "2026-11-28T00:01:00-03:00",
-      "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 56.2,
-      "timestamp": 1795834860.0,
       "peso": 1.2
     }
   ]
