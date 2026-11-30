@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/11/2026 00:45",
+  "actualizado": "30/11/2026 01:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "29/11/2026 17:15",
       "fecha_iso": "2026-11-29T17:15:00-03:00",
       "fecha_raw": "29/11/2026 17:15 hs",
-      "antiguedad_horas": 7.5,
+      "antiguedad_horas": 8.0,
       "timestamp": 1795983300.0,
       "peso": 1.25
     },
@@ -104,7 +104,7 @@
       "fecha": "29/11/2026 10:57",
       "fecha_iso": "2026-11-29T10:57:00-03:00",
       "fecha_raw": "29/11/2026 10:57 hs",
-      "antiguedad_horas": 13.8,
+      "antiguedad_horas": 14.3,
       "timestamp": 1795960620.0,
       "peso": 1.25
     },
@@ -116,7 +116,7 @@
       "fecha": "29/11/2026 06:35",
       "fecha_iso": "2026-11-29T06:35:00-03:00",
       "fecha_raw": "29/11/2026 06:35 hs",
-      "antiguedad_horas": 18.2,
+      "antiguedad_horas": 18.7,
       "timestamp": 1795944900.0,
       "peso": 1.2
     },
@@ -128,7 +128,7 @@
       "fecha": "28/11/2026 15:48",
       "fecha_iso": "2026-11-28T15:48:00-03:00",
       "fecha_raw": "28/11/2026 15:48 hs",
-      "antiguedad_horas": 33.0,
+      "antiguedad_horas": 33.5,
       "timestamp": 1795891680.0,
       "peso": 1.2
     },
@@ -140,7 +140,7 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 37.7,
+      "antiguedad_horas": 38.2,
       "timestamp": 1795874580.0,
       "peso": 1.1
     },
@@ -152,7 +152,7 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 43.9,
+      "antiguedad_horas": 44.4,
       "timestamp": 1795852236.0,
       "peso": 1.05
     },
@@ -164,9 +164,21 @@
       "fecha": "28/11/2026 03:06",
       "fecha_iso": "2026-11-28T03:06:12-03:00",
       "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 45.7,
+      "antiguedad_horas": 46.2,
       "timestamp": 1795845972.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Jorge Fossati analizó el triunfo y proyectó las finales con Peñarol: “Estamos fuertes”",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWXJIX2M1ZTEwRVFTR3BQRGxabkN3SHRDSF9pVjlqUzFzNVdkTkxwX1FwSVNCalh2UGwyWndEQ1VhNndDVU4tQ0FBdXFZTEFHTFdpZXdhYVlXdE9ERUNlLUR1TC1JR3M4c1hmUVJ0VS05VEQ5V1E2eXc5Q2dhTnREbXYwcTh4di1KMU9TajVBc093cll1VXQ5aUhQc2xJNTV1YjZDYWR1ZlNlVTJpX01SU3E0LUxVRHNvQ29LQlJtS2NwOHQ3UlV3bnB0aTdEUdIB8gFBVV95cUxQNWRZN2R2RDZONUVhS1VHT2wycWJZZE56NlhNcVBzZjJzTDNxMFpMX1NDZVloZnRBbDk3Vl84aDZtZ3M2dFlIUThsSnFabHZjRXpnbl9ka3YzVUhTTklqMEdIUFVSWUFMaUVGYUxwMlFBVTVXTXhvV3J2Sk9XQW05a1dLOWpPamI5NUkwbEZJSFN6MHRPb3hyMURKZUlSd3Y0bmU5Y2lUeW85bnBIbDZRektoVnpBSFJCbjBkTlQ0cEZBQlEtVEQ1d3hBTFVTYzJDNWhsTkVRVmdwd1VMNTlWUHdrQXpfQkFSbmJQQzZJX3N5UQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 28/11/2026 a las 00:06 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "28/11/2026 00:06",
+      "fecha_iso": "2026-11-28T00:06:00-03:00",
+      "fecha_raw": "28/11/2026 00:06 hs",
+      "antiguedad_horas": 49.2,
+      "timestamp": 1795835160.0,
+      "peso": 1.2
     },
     {
       "titulo": "Peñarol y Liverpool jugarán las finales de la Liga AUF Uruguaya: ¿cuándo y dónde?",
@@ -176,7 +188,7 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 48.7,
+      "antiguedad_horas": 49.2,
       "timestamp": 1795834860.0,
       "peso": 1.2
     },
@@ -188,21 +200,9 @@
       "fecha": "27/11/2026 23:25",
       "fecha_iso": "2026-11-27T23:25:00-03:00",
       "fecha_raw": "27/11/2026 23:25 hs",
-      "antiguedad_horas": 49.3,
+      "antiguedad_horas": 49.8,
       "timestamp": 1795832700.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "SE VIENEN LAS FINALES POR EL CAMPEONATO URUGUAYO: PEÑAROL ESPERA POR RACING O LIVERPOOL",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSDlkRmFIVmJRdDVDOEZ0cllwcXRKdUt3eDRmTjlRS1V5ZndVOVczREtfT1JyMnpuTGxjY2FranNlbzhCdTl5M1lrbDVLU0VvaTVEa0RpY25lSFE5Q0t6MnhkTXFTSmY4ampzR1BSVW9zZmVzTzh6Z2d0cU14V0hHR0dvanVZeDI4aml2UXJxN25YbUZYSmExdElYWmxmbkV0UlppMFM0a252OHBYeGtDd2JyeEhGZHBIS1FLRmxiQ0o5STl2QUNlNw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por La oral deportiva - el 27/11/2026 a las 15:27 hs.",
-      "fuente": "La oral deportiva -",
-      "fecha": "27/11/2026 15:27",
-      "fecha_iso": "2026-11-27T15:27:10-03:00",
-      "fecha_raw": "27/11/2026 15:27 hs",
-      "antiguedad_horas": 57.3,
-      "timestamp": 1795804030.0,
-      "peso": 1.05
     }
   ]
 }
