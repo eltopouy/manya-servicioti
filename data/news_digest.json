@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/11/2026 13:15",
+  "actualizado": "30/11/2026 13:19",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -81,7 +81,7 @@
     },
     {
       "q": "¿Cuántos puntos tiene Peñarol en la Tabla Anual?",
-      "a": "Peñarol lidera la Tabla Anual con 66 puntos oficiales (+24 DG)."
+      "a": "Peñarol lidera la Tabla Anual con 69 puntos oficiales (+27 DG)."
     }
   ],
   "noticias_fuentes": [

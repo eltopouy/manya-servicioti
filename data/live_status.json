@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/11/2026 13:15",
+  "actualizado": "30/11/2026 13:19",
   "schema_version": "11.0",
   "fase_partido": "PREVIA",
   "estado_ciclo_vida": "PREVIA",
@@ -10,10 +10,10 @@
   "historial_file": "data/historial_activo.json",
   "alerta_banner": "⚡ PRÓXIMO PARTIDO: Liverpool vs Peñarol el Jueves 03/12/2026 a las 20:00 hs (Parque Alfredo Víctor Viera) • VTV Plus / Disney+ Premium.",
   "resumen_temporada": {
-    "penarol_anual_pts": 66,
+    "penarol_anual_pts": 69,
     "penarol_anual_pos": 1,
-    "penarol_anual_pj": 36,
-    "penarol_anual_dg": "+24",
+    "penarol_anual_pj": 37,
+    "penarol_anual_dg": "+27",
     "penarol_clausura_pts": 26,
     "penarol_clausura_pos": 4,
     "penarol_clausura_pj": 15,
@@ -484,7 +484,7 @@
       "pg": 20,
       "pe": 10,
       "pp": 7,
-      "gf": 53,
+      "gf": 56,
       "gc": 29,
       "dg": "+27"
     },
@@ -496,7 +496,7 @@
       "pts": 65,
       "pj": 37,
       "pg": 19,
-      "pe": 7,
+      "pe": 8,
       "pp": 10,
       "gf": 62,
       "gc": 44,
@@ -511,7 +511,7 @@
       "pj": 37,
       "pg": 18,
       "pe": 9,
-      "pp": 9,
+      "pp": 10,
       "gf": 54,
       "gc": 34,
       "dg": "+20"
@@ -546,8 +546,8 @@
     },
     {
       "pos": 6,
-      "equipo": "Racing",
-      "escudo": "assets/img/escudos/escudo_racing.webp",
+      "equipo": "Nacional",
+      "escudo": "assets/img/escudos/escudo_nacional.webp",
       "es_penarol": false,
       "pts": 62,
       "pj": 37,
@@ -568,7 +568,7 @@
       "pg": 16,
       "pe": 9,
       "pp": 12,
-      "gf": 44,
+      "gf": 46,
       "gc": 45,
       "dg": "+1"
     },
@@ -595,7 +595,7 @@
       "pj": 37,
       "pg": 12,
       "pe": 8,
-      "pp": 16,
+      "pp": 17,
       "gf": 36,
       "gc": 49,
       "dg": "-13"
@@ -665,24 +665,10 @@
       "pj": 37,
       "pg": 9,
       "pe": 11,
-      "pp": 16,
+      "pp": 17,
       "gf": 35,
       "gc": 46,
       "dg": "-11"
-    },
-    {
-      "pos": 14,
-      "equipo": "Boston River",
-      "escudo": "assets/img/escudos/escudo_boston_river.webp",
-      "es_penarol": false,
-      "pj": 36,
-      "pg": 10,
-      "pe": 7,
-      "pp": 19,
-      "gf": 34,
-      "gc": 48,
-      "dg": "-14",
-      "pts": 37
     },
     {
       "pos": 15,
@@ -692,7 +678,7 @@
       "pts": 37,
       "pj": 37,
       "pg": 10,
-      "pe": 6,
+      "pe": 7,
       "pp": 20,
       "gf": 34,
       "gc": 52,
@@ -724,7 +710,7 @@
       "pg": 20,
       "pe": 10,
       "pp": 7,
-      "gf": 53,
+      "gf": 56,
       "gc": 29,
       "dg": "+27"
     },
@@ -736,7 +722,7 @@
       "pts": 65,
       "pj": 37,
       "pg": 19,
-      "pe": 7,
+      "pe": 8,
       "pp": 10,
       "gf": 62,
       "gc": 44,
@@ -751,7 +737,7 @@
       "pj": 37,
       "pg": 18,
       "pe": 9,
-      "pp": 9,
+      "pp": 10,
       "gf": 54,
       "gc": 34,
       "dg": "+20"
@@ -786,8 +772,8 @@
     },
     {
       "pos": 6,
-      "equipo": "Racing",
-      "escudo": "assets/img/escudos/escudo_racing.webp",
+      "equipo": "Nacional",
+      "escudo": "assets/img/escudos/escudo_nacional.webp",
       "es_penarol": false,
       "pts": 62,
       "pj": 37,
@@ -808,7 +794,7 @@
       "pg": 16,
       "pe": 9,
       "pp": 12,
-      "gf": 44,
+      "gf": 46,
       "gc": 45,
       "dg": "+1"
     },
@@ -835,7 +821,7 @@
       "pj": 37,
       "pg": 12,
       "pe": 8,
-      "pp": 16,
+      "pp": 17,
       "gf": 36,
       "gc": 49,
       "dg": "-13"
@@ -905,24 +891,10 @@
       "pj": 37,
       "pg": 9,
       "pe": 11,
-      "pp": 16,
+      "pp": 17,
       "gf": 35,
       "gc": 46,
       "dg": "-11"
-    },
-    {
-      "pos": 14,
-      "equipo": "Boston River",
-      "escudo": "assets/img/escudos/escudo_boston_river.webp",
-      "es_penarol": false,
-      "pj": 36,
-      "pg": 10,
-      "pe": 7,
-      "pp": 19,
-      "gf": 34,
-      "gc": 48,
-      "dg": "-14",
-      "pts": 37
     },
     {
       "pos": 15,
@@ -932,7 +904,7 @@
       "pts": 37,
       "pj": 37,
       "pg": 10,
-      "pe": 6,
+      "pe": 7,
       "pp": 20,
       "gf": 34,
       "gc": 52,
@@ -1263,7 +1235,7 @@
       "nombre": "Tabla Anual Acumulada Oficial (AUF)",
       "nombre_corto": "Tabla Anual",
       "icono": "🏆",
-      "badge": "Campeón Anual • 66 pts",
+      "badge": "Campeón Anual • 69 pts",
       "es_proximo": true,
       "datos": [
         {
@@ -1276,7 +1248,7 @@
           "pg": 20,
           "pe": 10,
           "pp": 7,
-          "gf": 53,
+          "gf": 56,
           "gc": 29,
           "dg": "+27"
         },
@@ -1288,7 +1260,7 @@
           "pts": 65,
           "pj": 37,
           "pg": 19,
-          "pe": 7,
+          "pe": 8,
           "pp": 10,
           "gf": 62,
           "gc": 44,
@@ -1303,7 +1275,7 @@
           "pj": 37,
           "pg": 18,
           "pe": 9,
-          "pp": 9,
+          "pp": 10,
           "gf": 54,
           "gc": 34,
           "dg": "+20"
@@ -1338,8 +1310,8 @@
         },
         {
           "pos": 6,
-          "equipo": "Racing",
-          "escudo": "assets/img/escudos/escudo_racing.webp",
+          "equipo": "Nacional",
+          "escudo": "assets/img/escudos/escudo_nacional.webp",
           "es_penarol": false,
           "pts": 62,
           "pj": 37,
@@ -1360,7 +1332,7 @@
           "pg": 16,
           "pe": 9,
           "pp": 12,
-          "gf": 44,
+          "gf": 46,
           "gc": 45,
           "dg": "+1"
         },
@@ -1387,7 +1359,7 @@
           "pj": 37,
           "pg": 12,
           "pe": 8,
-          "pp": 16,
+          "pp": 17,
           "gf": 36,
           "gc": 49,
           "dg": "-13"
@@ -1457,24 +1429,10 @@
           "pj": 37,
           "pg": 9,
           "pe": 11,
-          "pp": 16,
+          "pp": 17,
           "gf": 35,
           "gc": 46,
           "dg": "-11"
-        },
-        {
-          "pos": 14,
-          "equipo": "Boston River",
-          "escudo": "assets/img/escudos/escudo_boston_river.webp",
-          "es_penarol": false,
-          "pj": 36,
-          "pg": 10,
-          "pe": 7,
-          "pp": 19,
-          "gf": 34,
-          "gc": 48,
-          "dg": "-14",
-          "pts": 37
         },
         {
           "pos": 15,
@@ -1484,7 +1442,7 @@
           "pts": 37,
           "pj": 37,
           "pg": 10,
-          "pe": 6,
+          "pe": 7,
           "pp": 20,
           "gf": 34,
           "gc": 52,
@@ -1851,7 +1809,7 @@
       "condicion": "Cielo despejado sobre Bañados de Carrasco",
       "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana."
     },
-    "actualizado": "30/11/2026 13:15"
+    "actualizado": "30/11/2026 13:19"
   },
   "minuto_a_minuto": [
     {

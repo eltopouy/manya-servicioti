@@ -296,7 +296,7 @@ def semantic_git_sync(mensaje: str, force: bool = False) -> bool:
     subprocess.run(["git", "fetch", "origin", "main"], cwd=str(BASE_DIR), env=git_env, check=False, timeout=30)
     if subprocess.run(["git", "rebase", "origin/main"], cwd=str(BASE_DIR), env=git_env, capture_output=True, text=True, timeout=30).returncode != 0:
         subprocess.run(["git", "rebase", "--abort"], cwd=str(BASE_DIR), env=git_env, check=False)
-        subprocess.run(["git", "merge", "-s", "ort", "-X", "ours", "origin/main", "-m", f"merge: '{mensaje}'"], cwd=str(BASE_DIR), env=git_env, check=False, timeout=30)
+        subprocess.run(["git", "merge", "-s", "ours", "origin/main", "-m", f"merge: '{mensaje}'"], cwd=str(BASE_DIR), env=git_env, check=False, timeout=30)
 
     if subprocess.run(["git", "push", "origin", "main"], cwd=str(BASE_DIR), env=git_env, capture_output=True, text=True, timeout=45).returncode == 0:
         state.update({"last_pushed_hash": current_hash, "last_pushed_at": datetime.now(UY_TZ).isoformat()})
