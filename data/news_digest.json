@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/11/2026 15:15",
+  "actualizado": "30/11/2026 15:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,7 +93,7 @@
       "fecha": "30/11/2026 14:02",
       "fecha_iso": "2026-11-30T14:02:12-03:00",
       "fecha_raw": "30/11/2026 14:02 hs",
-      "antiguedad_horas": 1.2,
+      "antiguedad_horas": 1.7,
       "timestamp": 1796058132.0,
       "peso": 1.05
     },
@@ -105,7 +105,7 @@
       "fecha": "30/11/2026 03:31",
       "fecha_iso": "2026-11-30T03:31:23-03:00",
       "fecha_raw": "30/11/2026 03:31 hs",
-      "antiguedad_horas": 11.7,
+      "antiguedad_horas": 12.2,
       "timestamp": 1796020283.0,
       "peso": 1.25
     },
@@ -117,7 +117,7 @@
       "fecha": "29/11/2026 17:15",
       "fecha_iso": "2026-11-29T17:15:00-03:00",
       "fecha_raw": "29/11/2026 17:15 hs",
-      "antiguedad_horas": 22.0,
+      "antiguedad_horas": 22.5,
       "timestamp": 1795983300.0,
       "peso": 1.25
     },
@@ -129,7 +129,7 @@
       "fecha": "29/11/2026 16:28",
       "fecha_iso": "2026-11-29T16:28:21-03:00",
       "fecha_raw": "29/11/2026 16:28 hs",
-      "antiguedad_horas": 22.8,
+      "antiguedad_horas": 23.3,
       "timestamp": 1795980501.0,
       "peso": 1.25
     },
@@ -141,7 +141,7 @@
       "fecha": "29/11/2026 15:07",
       "fecha_iso": "2026-11-29T15:07:25-03:00",
       "fecha_raw": "29/11/2026 15:07 hs",
-      "antiguedad_horas": 24.1,
+      "antiguedad_horas": 24.6,
       "timestamp": 1795975645.0,
       "peso": 1.05
     },
@@ -153,21 +153,9 @@
       "fecha": "29/11/2026 10:57",
       "fecha_iso": "2026-11-29T10:57:00-03:00",
       "fecha_raw": "29/11/2026 10:57 hs",
-      "antiguedad_horas": 28.3,
+      "antiguedad_horas": 28.8,
       "timestamp": 1795960620.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol y Liverpool reeditarán la final del Uruguayo 2023: ¿qué jugadores repiten?",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONWZ1ZWp3N216b1dwa3l0akxZVWZUTnAtcko2RkZYd3I4QVV5eVlrRTRFZzNiQm13Q21fWlVwT2JqYmgxdnN2bUdMLS1XaElaRmhJT3dUZFhzMUxPN2tJWmRreW04VFlpSnl0aXhHVDZZbWttOUJ1VEJSVnR3ZDJ3QzNOcHgxNXpGY0YzSGtkNGxmbFhTVnltaXBYWU9oMFJtdjRmV1hVQTVVWmkwa0I0b1htblBIV2QyQ0Z4TTZNc1VVNFhUMzJrTdIB7AFBVV95cUxPeEhSVTg2c1VXRjQxcFZHbjY0M2dfd0ZTRVdmT3UtT2lqZ2RzbWFHVHRMUHV6U1hQRm55d1V2bjc0Qks5ZldadE1wUXZqZWl6Mlhlcm14djZRR0QxdTJMSTBzaDdHSFZqeGkxRHN4Z2o0RVRQS1FLbGx0ZDNkWHFodXM3S1VXYWhzWkRROEYwOWRodjRqd1JUOFRvQXY0aWd5SHBRcXE1NDBZZnhaYVY2eG80dndDelFyUm1YN1B0SU9KSHJRM3hNWkFJdFUtX0s2aFd6M0VfcXVhRFNXV1ItXzVtZW1TMXpsMThWSw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 29/11/2026 a las 06:35 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "29/11/2026 06:35",
-      "fecha_iso": "2026-11-29T06:35:00-03:00",
-      "fecha_raw": "29/11/2026 06:35 hs",
-      "antiguedad_horas": 32.7,
-      "timestamp": 1795944900.0,
-      "peso": 1.2
     },
     {
       "titulo": "Bentancourt: El triunfo ante Racing y la “muy reñida” final que se viene con Peñarol",
@@ -177,7 +165,7 @@
       "fecha": "28/11/2026 15:48",
       "fecha_iso": "2026-11-28T15:48:00-03:00",
       "fecha_raw": "28/11/2026 15:48 hs",
-      "antiguedad_horas": 47.5,
+      "antiguedad_horas": 48.0,
       "timestamp": 1795891680.0,
       "peso": 1.2
     },
@@ -189,7 +177,7 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 52.2,
+      "antiguedad_horas": 52.7,
       "timestamp": 1795874580.0,
       "peso": 1.1
     },
@@ -201,9 +189,21 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 58.4,
+      "antiguedad_horas": 58.9,
       "timestamp": 1795852236.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Alejandro Ruibal: de la dura crítica a Evaristo a las tres fuertes medidas internas a implementar en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaTZZSzM0WXE4LWhsVXN4RnRlZTdyZkJSRXdoLWFVOVBYUEdlRjAxZm1WUE5aTlYwTGNFanduYVhZajctaHlvLXhvMExnVUZYc21qMHdCdmg2d1VOekZZRV8xMjY0N1ZuWjZzLXc4cGJjajBITmczaEdGY0hyYUpIc1pCdFBzUFdsaVZ5bkhHQmZYQkUtN01tUXNTbjVfUVdaSXJ4Nnh3UFFEUjhtUlVDSHVvSkJhaldUZF9aUlBZczVUZi1ObmZRamxQMlRmSzFkNXI1WjdxSXRxX0FvY1NxSzd3?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 28/11/2026 a las 03:06 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "28/11/2026 03:06",
+      "fecha_iso": "2026-11-28T03:06:12-03:00",
+      "fecha_raw": "28/11/2026 03:06 hs",
+      "antiguedad_horas": 60.6,
+      "timestamp": 1795845972.0,
+      "peso": 1.25
     }
   ]
 }
