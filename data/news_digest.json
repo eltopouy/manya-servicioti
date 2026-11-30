@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/11/2026 19:45",
+  "actualizado": "30/11/2026 20:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,7 +93,7 @@
       "fecha": "30/11/2026 17:22",
       "fecha_iso": "2026-11-30T17:22:00-03:00",
       "fecha_raw": "30/11/2026 17:22 hs",
-      "antiguedad_horas": 2.4,
+      "antiguedad_horas": 2.9,
       "timestamp": 1796070120.0,
       "peso": 1.2
     },
@@ -105,7 +105,7 @@
       "fecha": "30/11/2026 17:15",
       "fecha_iso": "2026-11-30T17:15:43-03:00",
       "fecha_raw": "30/11/2026 17:15 hs",
-      "antiguedad_horas": 2.5,
+      "antiguedad_horas": 3.0,
       "timestamp": 1796069743.0,
       "peso": 1.25
     },
@@ -117,7 +117,7 @@
       "fecha": "30/11/2026 16:39",
       "fecha_iso": "2026-11-30T16:39:00-03:00",
       "fecha_raw": "30/11/2026 16:39 hs",
-      "antiguedad_horas": 3.1,
+      "antiguedad_horas": 3.6,
       "timestamp": 1796067540.0,
       "peso": 1.2
     },
@@ -129,20 +129,20 @@
       "fecha": "30/11/2026 14:49",
       "fecha_iso": "2026-11-30T14:49:00-03:00",
       "fecha_raw": "30/11/2026 14:49 hs",
-      "antiguedad_horas": 4.9,
+      "antiguedad_horas": 5.4,
       "timestamp": 1796060940.0,
       "peso": 1.25
     },
     {
       "titulo": "Campeonato Uruguayo (definición): Liverpool clasificó a la final y enfrentará a Peñarol. - Cadena del Mar",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQck1GRmlXRXN4TmJuNzRtV0dVOFhnczh0MU9zUGR3WGR6dFpBT0hZdUl6aUVVR1gyb1R2MW9NUFd2d3M3R2VFQjRTdEVhRWF0NGJaaF85d0N6Y01yQVA3MlVvdjFYX3FzNzEwSWhfajVhX1NuTkpPTWRUWGgxTHJRbW1Jb2hOV1RxVnlRcU1aRXB2Vm4yQXNuUTc4dkMyVWdHWDNJN3BPWjVlckhrYmR0Mzl1aFBhSzRqRmdpM29aTQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 30/11/2026 a las 14:02 hs.",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBaeUU3OE5EOVA1VHN0N1prWTFfWEZTNXRmVkVTR2RZdFNCRGFaUW9IZnl2MEFqbkZKbHk0U29laFBSUzVq?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 30/11/2026 a las 13:52 hs.",
       "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "30/11/2026 14:02",
-      "fecha_iso": "2026-11-30T14:02:12-03:00",
-      "fecha_raw": "30/11/2026 14:02 hs",
-      "antiguedad_horas": 5.7,
-      "timestamp": 1796058132.0,
+      "fecha": "30/11/2026 13:52",
+      "fecha_iso": "2026-11-30T13:52:28-03:00",
+      "fecha_raw": "30/11/2026 13:52 hs",
+      "antiguedad_horas": 6.4,
+      "timestamp": 1796057548.0,
       "peso": 1.05
     },
     {
@@ -153,7 +153,7 @@
       "fecha": "30/11/2026 13:51",
       "fecha_iso": "2026-11-30T13:51:43-03:00",
       "fecha_raw": "30/11/2026 13:51 hs",
-      "antiguedad_horas": 5.9,
+      "antiguedad_horas": 6.4,
       "timestamp": 1796057503.0,
       "peso": 1.25
     },
@@ -165,7 +165,7 @@
       "fecha": "30/11/2026 03:31",
       "fecha_iso": "2026-11-30T03:31:23-03:00",
       "fecha_raw": "30/11/2026 03:31 hs",
-      "antiguedad_horas": 16.2,
+      "antiguedad_horas": 16.7,
       "timestamp": 1796020283.0,
       "peso": 1.25
     },
@@ -177,7 +177,7 @@
       "fecha": "29/11/2026 17:15",
       "fecha_iso": "2026-11-29T17:15:00-03:00",
       "fecha_raw": "29/11/2026 17:15 hs",
-      "antiguedad_horas": 26.5,
+      "antiguedad_horas": 27.0,
       "timestamp": 1795983300.0,
       "peso": 1.25
     },
@@ -189,21 +189,21 @@
       "fecha": "29/11/2026 16:28",
       "fecha_iso": "2026-11-29T16:28:21-03:00",
       "fecha_raw": "29/11/2026 16:28 hs",
-      "antiguedad_horas": 27.3,
+      "antiguedad_horas": 27.8,
       "timestamp": 1795980501.0,
       "peso": 1.25
     },
     {
-      "titulo": "SE VIENEN LAS FINALES POR EL CAMPEONATO URUGUAYO: PEÑAROL JUGARÁ ANTE LIVERPOOL - La oral deportiva",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPelc4dVUwN0djakZ4bkFwRXN0NUpyLTlDVVNYYkhvT2UyeWx1YXBQd2JCMmUyOWFXXzRiT3ljS3R3ZkNTbWNKYjhoR2xPSkpraFo0aE5HaEJ2dEtlYzhocU1jdVBLNHhCeDhPM0xiQXBGaXlqSVNRTWtVbEpHQ1p5ckFYLTdpQnJUNHRaOC1nSVp3TmoxV1RYcDJKN2JEWGJCR1V0Uml5dHJzVjl6T3dvV19hM3R6MlZ0M2VKeVktcUtkcUw1TzV6MQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 29/11/2026 a las 15:07 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "29/11/2026 15:07",
-      "fecha_iso": "2026-11-29T15:07:25-03:00",
-      "fecha_raw": "29/11/2026 15:07 hs",
-      "antiguedad_horas": 28.6,
-      "timestamp": 1795975645.0,
-      "peso": 1.05
+      "titulo": "La revancha esperada: el historial implacable que marca las finales entre Peñarol y Liverpool con una paridad que asombra",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONmVrYVFyb2puY2lzakprVWI4RXBkdmlvS25LcFRDLVlyQXdfaGZzSEdramVCYzFhTVpMcHlYM0lvQzg0MnYwbmNKRjl5T0cyT3lnNW5vMmZ3cEkxNE5qYmtyVmEtOTI4bzBGUGxzc09MX2otWXpSeWNyTFZjbmhYTGI3THpnczBNRGw0ZEJId0c3M2E4TzVGa08wSWdlaFFOa28yanRGdGs4a0FIbGF5MWxnZ1FoTGY3THlnZENKYlZ4bWY0WWFQblhvZ0owTlB2TXJFZTQ2UVcweXVVeEZyckMxQVMya2tVTVRGVmUxMNIB9AFBVV95cUxOeHdaR0lnQXRnOGZfeDVORHk1aFpaXzcxc3I5eml0c2VhaXRQNjJ2a0gyV3lTUWtGYzRaR2dLODktYmtKZkRwbmFleTUyZGlJUXdpVWhYYnNTd1p1OGk0OUZWeE5YRWoteHhveEhKSE1zQWpOM2dmM3l4NGNSazhCR1MxUGtOSkl3amJRR0E2NGRxVi10Qjdnd3EwalpOUDlaZTE2bUUyQkQtUk00ZjVfUjJOR0IyMm5zbUt2LTduWTJCME9XaXk5THhweWk2S2RJVElNU2h1Q2xibEd6M2l2SHRIRDlnaG1ya1ROTDlQUWVjZV9l?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 29/11/2026 a las 10:57 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "29/11/2026 10:57",
+      "fecha_iso": "2026-11-29T10:57:00-03:00",
+      "fecha_raw": "29/11/2026 10:57 hs",
+      "antiguedad_horas": 33.3,
+      "timestamp": 1795960620.0,
+      "peso": 1.25
     }
   ]
 }
