@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/11/2026 07:45",
+  "actualizado": "30/11/2026 08:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,20 +92,20 @@
       "fecha": "30/11/2026 03:31",
       "fecha_iso": "2026-11-30T03:31:23-03:00",
       "fecha_raw": "30/11/2026 03:31 hs",
-      "antiguedad_horas": 4.2,
+      "antiguedad_horas": 4.7,
       "timestamp": 1796020283.0,
       "peso": 1.25
     },
     {
-      "titulo": "Camino al Mundial de Clubes 2029: así quedó el ranking sudamericano tras la consagración de Palmeiras y cómo están Nacional y Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVWJtbWxvcGItck5xaW9ZcTN1UXZEVi16eFVmeXRxdTlybTRmMUk5WjRDb3pLZXkwT2g4ZUFFLXd5M0o0V0xRNnkxRkRHcm5tcTNZVzUwQmF2cTRpV255TC1hOWxqZ19kbnFLRVotM21OR2ZXdk5xR1JrbUJ1U0xrWGxWVE5ReTJYVnFsQVY0VTB2RTlabXhaRlhFY1JKN2lRN1g0aGd3cDJtX3Jubm9SOXlyU1hRVWxxeVhSeFE1cXZ4OXZOZFFqWm5rRGUxMk1WTDNXSjBGSzVFSkJ5cHB5VnFPWnU2UVZhRFpqUzBlWVJpS2hfc0pYZ280RzNsWjEtXzBfczVWck5na2lrakNCbdIBlgJBVV95cUxQOUdkMTc0WGFmc21TVmpQaWZMWE9KbU15NFpuTnRHRG5PNEtUZlNNQ2p2RmJYa1puUXhMTkplSnRVTHN2UWtvWHRRUWpCOWpGb3drR2w5a1JiUk1qVkZwaVBkcmlmMW5sSG5wdXJ5ZWpLWWZnUElSb2VSaHAxbTFTaEpmQzE2OUI0eFdVLTZfbFF3d2tzNlo4bndCazkxX3QzeUNQQVI5ZWZORVpFUWtzZDY4LXp0YWRtblJXRFVZakc0enhKSGJIZ1p5bDZUeVFSNGp3RURBSzFxVTBaYXJUZFpmUHBKc0NHdXlSX2JHSnlXTkJMdHJWOTlzZ3F1LXhsbzVNVV9Qaml3NmthRXBHaXNYcHUyZw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 29/11/2026 a las 17:15 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "29/11/2026 17:15",
-      "fecha_iso": "2026-11-29T17:15:00-03:00",
-      "fecha_raw": "29/11/2026 17:15 hs",
-      "antiguedad_horas": 14.5,
-      "timestamp": 1795983300.0,
+      "titulo": "Ruglio: \"Evaristo y Damiani son muy malos para Peñarol\" y por qué no puede \"ni mirar\" a José Decurnex",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTjB2MXNNUVFMRVY1c2hFVndoWkltU25jQXVmQVRSeGRPY053QklsXzJCMC0xS0QzZnZSczkyalJHZGFjeExTYVVWRjdKbGJERkszamp5MmhjQzVlOFVaejBmcU1LVlRSOUVqbFVkM0drU1E5Y1RNVWZZYmNYUXhpZTczclhYUFhJbEFCbHItSmt5NHU2VWtQU3VpZmxhQmFvY3pTTkEtWFpjaE9nd21rSFdaMmVlZlJMeTJuckxtd21qSjdOMWduZ1Jqc0ZCZGFoT0dnSHpzbnJ0UQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 29/11/2026 a las 16:28 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "29/11/2026 16:28",
+      "fecha_iso": "2026-11-29T16:28:21-03:00",
+      "fecha_raw": "29/11/2026 16:28 hs",
+      "antiguedad_horas": 15.8,
+      "timestamp": 1795980501.0,
       "peso": 1.25
     },
     {
@@ -116,7 +116,7 @@
       "fecha": "29/11/2026 10:57",
       "fecha_iso": "2026-11-29T10:57:00-03:00",
       "fecha_raw": "29/11/2026 10:57 hs",
-      "antiguedad_horas": 20.8,
+      "antiguedad_horas": 21.3,
       "timestamp": 1795960620.0,
       "peso": 1.25
     },
@@ -128,7 +128,7 @@
       "fecha": "29/11/2026 06:35",
       "fecha_iso": "2026-11-29T06:35:00-03:00",
       "fecha_raw": "29/11/2026 06:35 hs",
-      "antiguedad_horas": 25.2,
+      "antiguedad_horas": 25.7,
       "timestamp": 1795944900.0,
       "peso": 1.2
     },
@@ -140,7 +140,7 @@
       "fecha": "28/11/2026 15:48",
       "fecha_iso": "2026-11-28T15:48:00-03:00",
       "fecha_raw": "28/11/2026 15:48 hs",
-      "antiguedad_horas": 40.0,
+      "antiguedad_horas": 40.5,
       "timestamp": 1795891680.0,
       "peso": 1.2
     },
@@ -152,7 +152,7 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 44.7,
+      "antiguedad_horas": 45.2,
       "timestamp": 1795874580.0,
       "peso": 1.1
     },
@@ -164,7 +164,7 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 50.9,
+      "antiguedad_horas": 51.4,
       "timestamp": 1795852236.0,
       "peso": 1.05
     },
@@ -176,7 +176,7 @@
       "fecha": "28/11/2026 03:06",
       "fecha_iso": "2026-11-28T03:06:12-03:00",
       "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 52.7,
+      "antiguedad_horas": 53.2,
       "timestamp": 1795845972.0,
       "peso": 1.25
     },
@@ -188,7 +188,7 @@
       "fecha": "28/11/2026 00:06",
       "fecha_iso": "2026-11-28T00:06:00-03:00",
       "fecha_raw": "28/11/2026 00:06 hs",
-      "antiguedad_horas": 55.7,
+      "antiguedad_horas": 56.2,
       "timestamp": 1795835160.0,
       "peso": 1.2
     },
@@ -200,7 +200,7 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 55.7,
+      "antiguedad_horas": 56.2,
       "timestamp": 1795834860.0,
       "peso": 1.2
     }
