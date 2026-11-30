@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/11/2026 18:45",
+  "actualizado": "30/11/2026 19:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -86,6 +86,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Peñarol: Diego Aguirre habló de las finales con Liverpool, Leo Fernández y su futuro",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU1hwcG1KbDBZUnRQbHY1VURNSHAwUHZUT2oyTE1QQlpOczZmOFJIcHEwNzNOSVlxNG9BM1lzN2pReW1qUG5ldHQ3bHVTRVBNd3JiazJUWVZqWU1ZcV9ybzdRYVRKOTZTc3kwLWxiMlBhUHpsOHBKWW5oOGxrZXZyZExKTDNqWEpicWtBMmp6WnNaWEQ3ZU5Ubi00aEVEODFSSFFfdVg2M3VpaEVJUVA0YzB1YW1zaTBZSlNDOXNvbEtCSTU1NktEN2ZB0gHuAUFVX3lxTFBRYmIwaW5xcVEzYkVnOG1TMXdieXdGby1PbURCdmF4OU94cnJXRS1Sc3lBVU1HSXduaDE4MWROWmVwNll6VjctbzJZbVU3cDN1M0NBQWY4Qk9lUGNtaDdpcFZ6Z2V5VGpUUW1hMF9Pa3dYNkFNWnlyX1JsSlNNcGRWY0JQc3RNOVFRSDV0dlVINkVremtZQ0p0YjRTdm5fQWtQbXhmWi0yS2oydUV1UGJxc2FSTEhRSjc4RXRnbWV5bVlKc3M0ejIyX085Rl95OE0xdjAwNlZlY3J1aVZNa2thRDZMRlRWTzJBVERkWGc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 30/11/2026 a las 17:22 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "30/11/2026 17:22",
+      "fecha_iso": "2026-11-30T17:22:00-03:00",
+      "fecha_raw": "30/11/2026 17:22 hs",
+      "antiguedad_horas": 1.9,
+      "timestamp": 1796070120.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "Nahuel Herrera: por qué la final con Liverpool no es revancha para Peñarol, qué significa Pezzella y su futuro",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMHZJRUxQTW9BeGhsUkFacy1lM09iekowWHFuS1l1TzBKUjJKWUM4V1lKcFhUcXplekhSejEwdDI4a1IwMVJkbHFWRmFWb2lrNFY2c3pvcjFZWHc1cnV5VDBjMUw4TC10VV83M1NHTjNTY1V6UUZKSlo4S1ZsV1RNdU52RkYweFdXLVlEV3lkSmxwMFNUZVpsN1Y1SDdMNU95MHBtZGc0dmVra3dzYkt2MzF4SVRMa1dicV9pVDFhWVEyTUdBRGpoZWVzUTJJYmszT0d2azN2M1hxajlaTndpRzI3cw?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 30/11/2026 a las 17:15 hs.",
@@ -93,8 +105,32 @@
       "fecha": "30/11/2026 17:15",
       "fecha_iso": "2026-11-30T17:15:43-03:00",
       "fecha_raw": "30/11/2026 17:15 hs",
-      "antiguedad_horas": 1.5,
+      "antiguedad_horas": 2.0,
       "timestamp": 1796069743.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Están a la venta las entradas para la final de vuelta entre Peñarol y Liverpool. Detalles",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOanBtajI0cVZud0pPQ3YxT1pnSi13NVI3bmlVeFFJa3hpUXZMSHo5TUp6LWVub18wNE00dmMtSDN3WEJDRzNKYzdVMEFTbmcwMVc5YmRYd25xOXd4eGY0Y0QzMnNvZ2hhMmlLMVU5N1Vla2ZVTG9LbTAxQkl5bk1XbEdqYnlpVzhvQTlYSXNDU1ZvU1Z1TjR2UmZwVHI2TFE2WHVVTGZBY09xZUxUTFhIQ1VhSzA5MWo2YjlSelRVN3FBdWltUDM3QmttVGtGTkF4RmfSAfYBQVVfeXFMUFU1M21WSjhZLXlpdi0zcFdjN2U1UTBucElsTV9RbG9tNkt1RTIwRDV0LTdod25BM0RtUERGOFByRXQ5RU5qdEVuU2hzM0FINWVGWURHYXpYZTRsb1NKYVdGaUNBVUZ0V0E1Y0w5eWQ5T1JEWnJCRTdjdTlUcXpCN3VpUlFITlROMy1lMWJwZExBN3FkWUM4UThWT1VpbmhGWUg1QWJPMmJWd2pVSlBocGxEVzRpOS02OFlBSUtSRkUwNlhqVFh5YjB6cU15Z2tMTjYxMDZIdTdoakNQdTJZWno1aUF3YzJRNzFTQXVlbDk4aFEtRUZR?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 30/11/2026 a las 16:39 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "30/11/2026 16:39",
+      "fecha_iso": "2026-11-30T16:39:00-03:00",
+      "fecha_raw": "30/11/2026 16:39 hs",
+      "antiguedad_horas": 2.6,
+      "timestamp": 1796067540.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Peñarol ya vende entradas para la final decisiva de la Liga AUF Uruguaya del domingo ante Liverpool en el Estadio Campeón del Siglo; precios y cronograma",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTW5LclJ3V24xRkxTdHZSN3FydHhmeUtaWEtDd3JfcGhJOGE1SHhDSVNfanBEUFBLblZNNFYwS2ZQMlNXSUJrWTJKU0R5MjJ6VXppTG9lR3NnTkhsVGlKUWtQZ2U3YV9vMUFuMDM5X1JvOVVKZmV4TlNIcHd5ZWZQYndYS3loUXNUUzg1TmoyS0F5WEFzdEhkNFJMRXdnek1fNGxTUFc2T18ySXAtRDRXSFRnQWVIUWxhVHQzLWJFWWZoS3lwQ29BRWdxVTUwWGpYQmJHcHB1RzFEV1ZVblBYNEMxZkJGSmxtR3BmX3dBbjhSV2Z1MVhnbXBxUVVTb2luaWNDUlBwMWNmTGpYbnNkdEZR0gGXAkFVX3lxTE1qanR6Wm9rZ3pOOVN5NDlGUGR1V21Dc0NqQ1AwVHFSRXh1eTlxQkJlcWpjRXdEWThPdXM4cXRVcEN5YWEydDhrajAzNWhXdmdNaVRSSWczc1ZoRjR0TmctQkd3bE5PMFlyQ0hqYm50RmJnWFFFMjV2NDZFVzZmSk1tMVJFekNYT3I0V1Z2Z0Zla2RpRUUzcnBQTHZQRS00Q3pWZ2FSNXllOXFabGp3MGloNmtmd0dPSXl2TjhiNlNxRUZJZk1oaHhPMlFCdExmRlQwR0JmdWhteVIxVzE5UFI1MG1panp1RzU5WVlneGJQN3NzdkZwY3JEUDdROTMwMUxTWHltZTBYR1pGbU4wWFR2eFB0bjN2RQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 30/11/2026 a las 14:49 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "30/11/2026 14:49",
+      "fecha_iso": "2026-11-30T14:49:00-03:00",
+      "fecha_raw": "30/11/2026 14:49 hs",
+      "antiguedad_horas": 4.4,
+      "timestamp": 1796060940.0,
       "peso": 1.25
     },
     {
@@ -105,7 +141,7 @@
       "fecha": "30/11/2026 14:02",
       "fecha_iso": "2026-11-30T14:02:12-03:00",
       "fecha_raw": "30/11/2026 14:02 hs",
-      "antiguedad_horas": 4.7,
+      "antiguedad_horas": 5.2,
       "timestamp": 1796058132.0,
       "peso": 1.05
     },
@@ -117,7 +153,7 @@
       "fecha": "30/11/2026 13:51",
       "fecha_iso": "2026-11-30T13:51:43-03:00",
       "fecha_raw": "30/11/2026 13:51 hs",
-      "antiguedad_horas": 4.9,
+      "antiguedad_horas": 5.4,
       "timestamp": 1796057503.0,
       "peso": 1.25
     },
@@ -129,20 +165,8 @@
       "fecha": "30/11/2026 03:31",
       "fecha_iso": "2026-11-30T03:31:23-03:00",
       "fecha_raw": "30/11/2026 03:31 hs",
-      "antiguedad_horas": 15.2,
+      "antiguedad_horas": 15.7,
       "timestamp": 1796020283.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Camino al Mundial de Clubes 2029: así quedó el ranking sudamericano tras la consagración de Palmeiras y cómo están Nacional y Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVWJtbWxvcGItck5xaW9ZcTN1UXZEVi16eFVmeXRxdTlybTRmMUk5WjRDb3pLZXkwT2g4ZUFFLXd5M0o0V0xRNnkxRkRHcm5tcTNZVzUwQmF2cTRpV255TC1hOWxqZ19kbnFLRVotM21OR2ZXdk5xR1JrbUJ1U0xrWGxWVE5ReTJYVnFsQVY0VTB2RTlabXhaRlhFY1JKN2lRN1g0aGd3cDJtX3Jubm9SOXlyU1hRVWxxeVhSeFE1cXZ4OXZOZFFqWm5rRGUxMk1WTDNXSjBGSzVFSkJ5cHB5VnFPWnU2UVZhRFpqUzBlWVJpS2hfc0pYZ280RzNsWjEtXzBfczVWck5na2lrakNCbdIBlgJBVV95cUxQOUdkMTc0WGFmc21TVmpQaWZMWE9KbU15NFpuTnRHRG5PNEtUZlNNQ2p2RmJYa1puUXhMTkplSnRVTHN2UWtvWHRRUWpCOWpGb3drR2w5a1JiUk1qVkZwaVBkcmlmMW5sSG5wdXJ5ZWpLWWZnUElSb2VSaHAxbTFTaEpmQzE2OUI0eFdVLTZfbFF3d2tzNlo4bndCazkxX3QzeUNQQVI5ZWZORVpFUWtzZDY4LXp0YWRtblJXRFVZakc0enhKSGJIZ1p5bDZUeVFSNGp3RURBSzFxVTBaYXJUZFpmUHBKc0NHdXlSX2JHSnlXTkJMdHJWOTlzZ3F1LXhsbzVNVV9Qaml3NmthRXBHaXNYcHUyZw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 29/11/2026 a las 17:15 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "29/11/2026 17:15",
-      "fecha_iso": "2026-11-29T17:15:00-03:00",
-      "fecha_raw": "29/11/2026 17:15 hs",
-      "antiguedad_horas": 25.5,
-      "timestamp": 1795983300.0,
       "peso": 1.25
     },
     {
@@ -153,7 +177,7 @@
       "fecha": "29/11/2026 16:28",
       "fecha_iso": "2026-11-29T16:28:21-03:00",
       "fecha_raw": "29/11/2026 16:28 hs",
-      "antiguedad_horas": 26.3,
+      "antiguedad_horas": 26.8,
       "timestamp": 1795980501.0,
       "peso": 1.25
     },
@@ -165,7 +189,7 @@
       "fecha": "29/11/2026 15:07",
       "fecha_iso": "2026-11-29T15:07:25-03:00",
       "fecha_raw": "29/11/2026 15:07 hs",
-      "antiguedad_horas": 27.6,
+      "antiguedad_horas": 28.1,
       "timestamp": 1795975645.0,
       "peso": 1.05
     },
@@ -177,33 +201,9 @@
       "fecha": "29/11/2026 10:57",
       "fecha_iso": "2026-11-29T10:57:00-03:00",
       "fecha_raw": "29/11/2026 10:57 hs",
-      "antiguedad_horas": 31.8,
+      "antiguedad_horas": 32.3,
       "timestamp": 1795960620.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol y Liverpool reeditarán la final del Uruguayo 2023: ¿qué jugadores repiten?",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONWZ1ZWp3N216b1dwa3l0akxZVWZUTnAtcko2RkZYd3I4QVV5eVlrRTRFZzNiQm13Q21fWlVwT2JqYmgxdnN2bUdMLS1XaElaRmhJT3dUZFhzMUxPN2tJWmRreW04VFlpSnl0aXhHVDZZbWttOUJ1VEJSVnR3ZDJ3QzNOcHgxNXpGY0YzSGtkNGxmbFhTVnltaXBYWU9oMFJtdjRmV1hVQTVVWmkwa0I0b1htblBIV2QyQ0Z4TTZNc1VVNFhUMzJrTdIB7AFBVV95cUxPeEhSVTg2c1VXRjQxcFZHbjY0M2dfd0ZTRVdmT3UtT2lqZ2RzbWFHVHRMUHV6U1hQRm55d1V2bjc0Qks5ZldadE1wUXZqZWl6Mlhlcm14djZRR0QxdTJMSTBzaDdHSFZqeGkxRHN4Z2o0RVRQS1FLbGx0ZDNkWHFodXM3S1VXYWhzWkRROEYwOWRodjRqd1JUOFRvQXY0aWd5SHBRcXE1NDBZZnhaYVY2eG80dndDelFyUm1YN1B0SU9KSHJRM3hNWkFJdFUtX0s2aFd6M0VfcXVhRFNXV1ItXzVtZW1TMXpsMThWSw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 29/11/2026 a las 06:35 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "29/11/2026 06:35",
-      "fecha_iso": "2026-11-29T06:35:00-03:00",
-      "fecha_raw": "29/11/2026 06:35 hs",
-      "antiguedad_horas": 36.2,
-      "timestamp": 1795944900.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Bentancourt: El triunfo ante Racing y la “muy reñida” final que se viene con Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc3NlSFhYV2NJcXNBeDRWMlBzTWE3SmdSNEJyUzZsY3Rfc0g1TF9GNTl5UkcwSGVLV0x0WlgyajVUMzgyLUdrbzU1VEZSM1pCZHkwYUxxV0h2TFkwM29zM3k1ODR4LWdKeUdaZjhwNzdsZTkzdjdvdHN3MzNsc1NXN1BzUEdtcmROVTRrWnhVemo0QW1teGxnNG96dXM4TkVvaUlUc1ZoWm1hSElvdkNDYkZ2Z1VIUzFCT2kyVlNpOFZLRWVIMEpZONIB7AFBVV95cUxNcEtmdVl4OEdqZEZ6Y1VqVU9kQ0lvaTZaeFZ0RWZYUUJKeDJhQ0dGUDg3d3NJaFI3TUxoeG9fMzBYU1o4R20tay1VUzRUT3pzcVRqaUdoUVFVSnVFeDRXUlBjb254Y01Xb2pzWUJjTGczVGJNc0hlRGw0bFBhcHRhWWdvZHVra1J2WVZFcnBUMlc4dzZFX2RiRnkyUDJMWjZ1d0I2RlpQZGJ5alVXeGxOTkRhRThhT1VJeHNQb0doYW96b1FRRGJoeXdnQjB2b0NVanJFTjR0Nk9VYkg3cWVuUEcyM204V2QxdnUzRQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 28/11/2026 a las 15:48 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "28/11/2026 15:48",
-      "fecha_iso": "2026-11-28T15:48:00-03:00",
-      "fecha_raw": "28/11/2026 15:48 hs",
-      "antiguedad_horas": 51.0,
-      "timestamp": 1795891680.0,
-      "peso": 1.2
     }
   ]
 }
