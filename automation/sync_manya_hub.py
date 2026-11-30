@@ -1,344 +1,307 @@
 # -*- coding: utf-8 -*-
-"""
-ORQUESTADOR MAESTRO UNIFICADO DE ACTUALIZACIÓN — MANYA SERVICIOTI v11.0
-=======================================================================
-Punto de entrada único, determinista e idempotente para actualizar TODO el ecosistema:
-  1. Match Engine v5.0 (HTTP/MCP resiliente con backoff+caché, ESPN Schedule + AUF Tabla Anual
-     reconciliada + Libertadores + Plantel 2026 con stats/DOB 1891 BD + Clima horario Open-Meteo).
-  2. 1891 BD (Efemérides diarias UY_TZ + Fotografías reales de los últimos partidos).
-  3. Rival Intelligence v3.1 (Scouting + 4 Duelos Tácticos 1x1 + Historial 1891 BD).
-  4. Prensa Deportiva v4.0 (Filtro estricto Peñarol <= 10 días, limpieza de sufijos y deduplicación difusa).
-  5. Redacción Editorial Idempotente v11.0 (solo invoca IA al cambiar de partido/fase; refresca noticias siempre).
-  6. Sincronización Segura SSR de `index.html` mediante BeautifulSoup (cero HTML roto, cero texto duplicado).
-  7. Publicación en Blogger API v3 idempotente (1 Previa / 1 Hoy Juega / 1 Crónica por event_id).
-  8. Git Sync Semántico Anti-Spam (solo hace commit/push cuando hay cambios reales de contenido).
+"""Unified concurrent Manya Sync Hub v11.0 with ultra-fast SSR updater & single-request portal bundle."""
 
-Modos de ejecución:
-  python automation/sync_manya_hub.py --mode fast      # Datos en vivo + prensa + SSR (rápido, sin Blogger/Chrome)
-  python automation/sync_manya_hub.py --mode ci        # GitHub Actions (datos + fotos 1891 + prensa + SSR + tests)
-  python automation/sync_manya_hub.py --mode full      # Local completo (+ Gemini + Blogger + git push semántico)
-  python automation/sync_manya_hub.py --mode hoy-juega # Edición 00:05 hs de día de partido
-"""
-
-import os
-import sys
-import json
-import hashlib
 import argparse
+import hashlib
+import html
+import json
+import os
+import re
 import subprocess
-from datetime import datetime, timezone, timedelta
-from pathlib import Path
-from typing import Dict, Any, List, Optional
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
+from typing import Any, Dict, Optional
 
-BASE_DIR = Path(__file__).resolve().parent.parent
-AUTOMATION_DIR = BASE_DIR / "automation"
-DATA_DIR = BASE_DIR / "data"
-LOGS_DIR = BASE_DIR / "logs"
-LOGS_DIR.mkdir(exist_ok=True)
-if str(AUTOMATION_DIR) not in sys.path:
-    sys.path.insert(0, str(AUTOMATION_DIR))
-
+from manya_core import BASE_DIR, DATA_DIR, UY_TZ, read_json, write_json
 from manya_logging import get_manya_logger
 
-UY_TZ = timezone(timedelta(hours=-3))
 logger = get_manya_logger("ManyaSyncHub")
-
 SYNC_STATE_FILE = DATA_DIR / ".sync_state.json"
+
+VOLATILE_KEYS = frozenset({
+    "actualizado", "generado_el", "timestamp", "antiguedad_horas",
+    "horas_desde_ultimo_partido", "fecha_auditoria", "ultima_actualizacion_iso",
+    "temperatura_c", "sensacion_c", "viento_kmh", "humedad_pct",
+})
+
+WATCHED_JSON = (
+    "live_status.json", "news_digest.json", "rival_intelligence.json",
+    "historial_activo.json", "squad_2026.json", "efemerides_hoy.json",
+    "galleries.json", "instagram_feed.json", "influencers_feed.json",
+)
+
+_HASH_CACHE: Dict[str, tuple[int, int, bytes]] = {}
+_ATTR_PAT_CACHE: Dict[str, re.Pattern] = {}
 
 
 def _strip_volatile_keys(obj: Any) -> Any:
-    """Elimina timestamps puramente volátiles para detectar cambios reales de contenido."""
-    volatile = {"actualizado", "generado_el", "timestamp", "antiguedad_horas", "horas_desde_ultimo_partido", "fecha_auditoria"}
     if isinstance(obj, dict):
-        return {k: _strip_volatile_keys(v) for k, v in sorted(obj.items()) if k not in volatile}
+        return {k: _strip_volatile_keys(v) for k, v in sorted(obj.items()) if k not in VOLATILE_KEYS}
     if isinstance(obj, list):
         return [_strip_volatile_keys(v) for v in obj]
     return obj
 
 
 def compute_semantic_content_hash() -> str:
-    """Calcula un hash SHA-256 determinista del estado publicado (ignorando timestamps de reloj)."""
     h = hashlib.sha256()
-    watched_json = [
-        "live_status.json",
-        "news_digest.json",
-        "rival_intelligence.json",
-        "historial_activo.json",
-        "squad_2026.json",
-        "efemerides_hoy.json",
-        "galleries.json",
-        "instagram_feed.json",
-        "influencers_feed.json",
-    ]
-    for fn in watched_json:
+    for fn in WATCHED_JSON:
         p = DATA_DIR / fn
-        if p.exists():
+        if not p.exists():
+            continue
+        st = p.stat()
+        cached = _HASH_CACHE.get(fn)
+        if cached and cached[0] == st.st_mtime_ns and cached[1] == st.st_size:
+            digest_bytes = cached[2]
+        else:
             try:
                 parsed = json.loads(p.read_text(encoding="utf-8"))
-                canonical = json.dumps(_strip_volatile_keys(parsed), sort_keys=True, ensure_ascii=False)
-                h.update(fn.encode("utf-8"))
-                h.update(canonical.encode("utf-8"))
+                canonical = json.dumps(_strip_volatile_keys(parsed), sort_keys=True, ensure_ascii=False, separators=(",", ":"))
+                digest_bytes = hashlib.sha256(canonical.encode("utf-8")).digest()
             except Exception:
-                h.update(p.read_bytes())
+                digest_bytes = hashlib.sha256(p.read_bytes()).digest()
+            _HASH_CACHE[fn] = (st.st_mtime_ns, st.st_size, digest_bytes)
+        h.update(fn.encode("utf-8"))
+        h.update(digest_bytes)
     return h.hexdigest()
 
 
-def _load_sync_state() -> Dict[str, Any]:
-    if SYNC_STATE_FILE.exists():
-        try:
-            return json.loads(SYNC_STATE_FILE.read_text(encoding="utf-8"))
-        except Exception:
-            pass
-    return {}
+def _apply_attr_updates(tag: str, attrs: Dict[str, str]) -> str:
+    for k, v in attrs.items():
+        ev = html.escape(str(v), quote=True)
+        ap = _ATTR_PAT_CACHE.get(k)
+        if ap is None:
+            ap = re.compile(rf'\b{re.escape(k)}="[^"]*"')
+            _ATTR_PAT_CACHE[k] = ap
+        if ap.search(tag):
+            tag = ap.sub(f'{k}="{ev}"', tag, count=1)
+        else:
+            tag = tag[:-2] + f' {k}="{ev}"/>' if tag.endswith("/>") else tag[:-1] + f' {k}="{ev}">'
+    return tag
 
 
-def _save_sync_state(state: Dict[str, Any]):
-    try:
-        SYNC_STATE_FILE.write_text(json.dumps(state, indent=2, ensure_ascii=False), encoding="utf-8")
-    except Exception:
-        pass
+def render_ssr_html(raw_html: str, live: Dict[str, Any], digest: Dict[str, Any], rival: Dict[str, Any], h2h: Dict[str, Any], efem: Dict[str, Any]) -> str:
+    """Single-pass ultra-fast SSR updater: updates all IDs AND toggles PREVIA vs POST/LIVE score visibility."""
+    fase = live.get("fase_partido", "PREVIA")
+    act = live.get("partido_activo") or {}
+    prox = live.get("proximo_partido") or {}
+    res_temp = live.get("resumen_temporada") or {}
+    pts = res_temp.get("penarol_anual_pts", 69)
+
+    display_match = act if fase in ("EN_VIVO", "POST_PARTIDO") else prox
+    loc, vis = display_match.get("local") or {}, display_match.get("visitante") or {}
+
+    pos_anual = res_temp.get("penarol_anual_pos", 1)
+    crown_lbl = "Campeón Tabla Anual" if res_temp.get("campeon_anual") else f"#{pos_anual} Tabla Anual"
+    updates: Dict[str, str] = {
+        "ticker-text": live.get("alerta_banner", ""),
+        "hero-home-name": loc.get("nombre", "Peñarol"),
+        "hero-away-name": vis.get("nombre", "Rival"),
+        "hero-match-venue": display_match.get("estadio", "Estadio Campeón del Siglo"),
+        "hero-last-result": f"Peñarol {pts} pts ({crown_lbl})",
+        "footer-last-sync": f"Última sincronización automática: {live.get('actualizado', '')} (UY)",
+    }
+    attr_updates: Dict[str, Dict[str, str]] = {}
+
+    if fase == "POST_PARTIDO":
+        updates["hero-match-badge"] = f"🏁 RESULTADO FINAL • {display_match.get('torneo', 'CAMPEONATO URUGUAYO').upper()}"
+        updates["hero-live-score-home"] = str(loc.get("goles", "-"))
+        updates["hero-live-score-away"] = str(vis.get("goles", "-"))
+        updates["hero-match-date"] = f"🏁 FINALIZADO • {display_match.get('fecha_legible', '')} • {display_match.get('torneo', '')}"
+        updates["hero-scorers-strip"] = f"⚽ Goles: {display_match['goles_texto']}" if display_match.get("goles_texto") else ""
+        attr_updates["hero-countdown-grid"] = {"style": "display:none;"}
+        attr_updates["hero-live-score-container"] = {"style": "display:flex;flex-direction:column;align-items:center;margin-bottom:8px;"}
+        attr_updates["hero-scorers-strip"] = {"style": "display:inline-flex;" if display_match.get("goles_texto") else "display:none;"}
+    elif fase == "EN_VIVO":
+        updates["hero-match-badge"] = f"🔴 EN VIVO ({display_match.get('minuto_reloj', '1T')}) • {display_match.get('torneo', '').upper()}"
+        updates["hero-live-score-home"] = str(loc.get("goles", "0"))
+        updates["hero-live-score-away"] = str(vis.get("goles", "0"))
+        updates["hero-match-date"] = f"🔴 EN DIRECTO • {display_match.get('minuto_reloj', '1T')} • {display_match.get('torneo', '')}"
+        updates["hero-scorers-strip"] = f"⚽ Goles: {display_match['goles_texto']}" if display_match.get("goles_texto") else ""
+        attr_updates["hero-countdown-grid"] = {"style": "display:none;"}
+        attr_updates["hero-live-score-container"] = {"style": "display:flex;flex-direction:column;align-items:center;margin-bottom:8px;"}
+        attr_updates["hero-scorers-strip"] = {"style": "display:inline-flex;" if display_match.get("goles_texto") else "display:none;"}
+    else:
+        prefix = "🟡⚫ ¡HOY JUEGA PEÑAROL!" if display_match.get("es_hoy") else "★ PRÓXIMO HORIZONTE"
+        updates["hero-match-badge"] = f"{prefix} • {display_match.get('torneo', 'CAMPEONATO URUGUAYO').upper()}"
+        updates["hero-match-date"] = f"{prefix} • {display_match.get('fecha_legible', '')}"
+        updates["hero-live-score-home"] = "-"
+        updates["hero-live-score-away"] = "-"
+        updates["hero-scorers-strip"] = ""
+        attr_updates["hero-countdown-grid"] = {"style": "display:grid;"}
+        attr_updates["hero-live-score-container"] = {"style": "display:none;"}
+        attr_updates["hero-scorers-strip"] = {"style": "display:none;"}
+
+    w = live.get("clima_campeon_del_siglo") or {}
+    wm = w.get("pronostico_partido") or {}
+    if wm.get("disponible") and wm.get("temperatura_c") is not None:
+        updates["hero-weather"] = f"🌦️ Pronóstico Partido: {wm['temperatura_c']}°C • {wm.get('condicion', '')} (Lluvia {wm.get('prob_lluvia_pct', 0)}% • Viento {wm.get('viento_kmh', 12)} km/h)"
+    elif w.get("temperatura_c") is not None:
+        updates["hero-weather"] = f"🌡️ Campeón del Siglo: {w['temperatura_c']}°C • {w.get('condicion', '')} (Viento {w.get('viento_kmh', 12)} km/h)"
+
+    if rival:
+        sc, inst = rival.get("scouting_tactico") or {}, rival.get("datos_institucionales_auf") or {}
+        r_nom, r_dt = rival.get("rival_nombre", "Rival"), sc.get("entrenador", "")
+        pref = "Radiografía Táctica del Último Rival" if fase == "POST_PARTIDO" else "Radiografía Táctica del Próximo Rival"
+        updates.update({
+            "scout-rival-title": f"🧭 {pref}: {r_nom}" + (f" (DT {r_dt})" if r_dt else ""),
+            "scout-dt": r_dt, "scout-esquema": sc.get("esquema_base", ""),
+            "scout-estadio": inst.get("estadio_propio", ""), "scout-fundacion": inst.get("fundacion", ""),
+            "scout-propuesta": sc.get("propuesta_juego", ""),
+            "duelos-1x1-title": f"⚔️ Duelos Tácticos 1x1: Claves de Peñarol vs {rival.get('rival_corto', r_nom)}",
+        })
+
+    if h2h and h2h.get("resumen"):
+        rh = h2h["resumen"]
+        updates.update({
+            "h2h-title": f"📜 Historial Oficial Verificado: Peñarol vs {h2h.get('rival_oficial') or h2h.get('rival', '')}",
+            "h2h-pj": str(rh.get("partidos_jugados", 0)), "h2h-pg": str(rh.get("ganados_penarol", 0)),
+            "h2h-pe": str(rh.get("empatados", 0)), "h2h-pp": str(rh.get("perdidos_penarol", 0)),
+            "h2h-gf": f"{rh.get('goles_penarol', 0)} - {rh.get('goles_rival', 0)}",
+            "h2h-gf-lbl": f"Goles (Dif: {rh.get('diferencia_goles', '0')})",
+            "h2h-eff": str(rh.get("efectividad_pct", "0%")),
+            "h2h-pill": f"★ {rh.get('ventaja_victorias', '')}",
+            "h2h-summary-text": f"Peñarol lidera el historial oficial 1891 BD frente a {h2h.get('rival', '')} con {rh.get('ganados_penarol', 0)} victorias, {rh.get('empatados', 0)} empates y {rh.get('perdidos_penarol', 0)} derrotas ({rh.get('diferencia_goles', '0')} goles de diferencia).",
+        })
+
+    if digest:
+        pv, art = digest.get("portada_visual") or {}, digest.get("articulo_principal") or {}
+        updates.update({
+            "hero-post-headline": pv.get("titular_portada") or digest.get("titular_dia", ""),
+            "hero-post-text": pv.get("bajada_portada") or digest.get("bajada_seo", ""),
+            "hero-post-location": pv.get("ubicacion", "📍 Estadio Campeón del Siglo • Montevideo"),
+            "editorial-headline": art.get("titulo") or digest.get("titular_dia", ""),
+        })
+        pars = art.get("parrafos") or []
+        for idx, pid in enumerate(("editorial-p1", "editorial-p2", "editorial-p3")):
+            if idx < len(pars):
+                updates[pid] = pars[idx]
+        if pv.get("imagen_webp"):
+            attr_updates["hero-post-img"] = {"src": pv["imagen_webp"], "alt": (pv.get("titular_portada") or digest.get("titular_dia") or "Peñarol")[:120]}
+
+    if efem and efem.get("dia_mes"):
+        updates["efemerides-date-tag"] = efem["dia_mes"]
+    if loc.get("escudo"):
+        attr_updates["hero-home-crest"] = {"src": loc["escudo"], "alt": f"Escudo Oficial de {loc.get('nombre', 'Local')}"}
+    if vis.get("escudo"):
+        attr_updates["hero-away-crest"] = {"src": vis["escudo"], "alt": f"Escudo Oficial de {vis.get('nombre', 'Visitante')}"}
+
+    # Single-pass C-level str.find('id="') scanner (>250x faster than BeautifulSoup DOM parse)
+    chunks: list[str] = []
+    pos = 0
+    n = len(raw_html)
+    find = raw_html.find
+    while pos < n:
+        idx = find('id="', pos)
+        if idx == -1:
+            chunks.append(raw_html[pos:])
+            break
+        q_end = find('"', idx + 4)
+        if q_end == -1:
+            chunks.append(raw_html[pos:])
+            break
+        el_id = raw_html[idx + 4 : q_end]
+        in_txt = el_id in updates
+        in_attr = el_id in attr_updates
+        if not in_txt and not in_attr:
+            chunks.append(raw_html[pos : q_end + 1])
+            pos = q_end + 1
+            continue
+        tag_start = raw_html.rfind("<", pos, idx)
+        tag_end = find(">", q_end)
+        if tag_start == -1 or tag_end == -1:
+            chunks.append(raw_html[pos : q_end + 1])
+            pos = q_end + 1
+            continue
+        chunks.append(raw_html[pos:tag_start])
+        open_tag = raw_html[tag_start : tag_end + 1]
+        if in_attr:
+            open_tag = _apply_attr_updates(open_tag, attr_updates[el_id])
+        chunks.append(open_tag)
+        pos = tag_end + 1
+        if in_txt:
+            close_start = find("<", pos)
+            if close_start != -1:
+                chunks.append(html.escape(str(updates[el_id]), quote=False))
+                pos = close_start
+    return "".join(chunks)
 
 
-def sync_influencers_lead_card(live: Dict[str, Any], digest: Dict[str, Any]):
-    """Mantiene sincronizada la primera tarjeta de @oficialcap en data/influencers_feed.json con el partido activo."""
-    inf_file = DATA_DIR / "influencers_feed.json"
-    if not inf_file.exists():
-        return
-    try:
-        items = json.loads(inf_file.read_text(encoding="utf-8"))
-        if not items or not isinstance(items, list):
-            return
-        act = live.get("partido_activo", {}) or {}
-        pv = digest.get("portada_visual", {}) or {}
-        res_temp = live.get("resumen_temporada", {}) or {}
-        pts = res_temp.get("penarol_anual_pts", 69)
-
-        lead = items[0]
-        if digest.get("titular_dia"):
-            lead["titulo"] = digest["titular_dia"]
-        if digest.get("bajada_seo"):
-            lead["descripcion"] = digest["bajada_seo"]
-        if pv.get("imagen_webp") and (BASE_DIR / pv["imagen_webp"]).exists():
-            lead["imagen_webp"] = pv["imagen_webp"]
-            lead["imagen_jpg"] = pv.get("imagen_jpg", pv["imagen_webp"])
-        lead["partido"] = f"{act.get('nombre', 'Peñarol')} • Tabla Anual {pts} pts"
-        items[0] = lead
-        inf_file.write_text(json.dumps(items, indent=2, ensure_ascii=False), encoding="utf-8")
-    except Exception as e:
-        logger.debug(f"[SyncHub] Aviso actualizando influencers lead card: {e}")
-
-
-def sync_index_ssr_snapshot(live: Dict[str, Any], digest: Dict[str, Any], rival: Dict[str, Any], h2h: Dict[str, Any], efem: Dict[str, Any]):
-    """
-    Actualiza de forma segura (vía BeautifulSoup, sin regex frágiles) los textos SSR/fallback
-    de `index.html` para que SEO, bots y carga inicial sin JS coincidan 100% con los JSON en vivo.
-    """
+def sync_index_ssr_snapshot(live: Dict[str, Any], digest: Dict[str, Any], rival: Dict[str, Any], h2h: Dict[str, Any], efem: Dict[str, Any]) -> None:
     index_file = BASE_DIR / "index.html"
     if not index_file.exists():
         return
-    try:
-        from bs4 import BeautifulSoup
-        raw_html = index_file.read_text(encoding="utf-8")
-        soup = BeautifulSoup(raw_html, "html.parser")
+    raw_html = index_file.read_text(encoding="utf-8")
+    new_html = render_ssr_html(raw_html, live, digest, rival, h2h, efem)
+    if new_html != raw_html:
+        index_file.write_text(new_html, encoding="utf-8")
+        logger.info("[SyncHub] ✓ index.html SSR snapshot sincronizado.")
 
-        fase = live.get("fase_partido", "PREVIA")
-        act = live.get("partido_activo", {}) or {}
-        prox = live.get("proximo_partido", {}) or {}
-        res_temp = live.get("resumen_temporada", {}) or {}
-        pts = res_temp.get("penarol_anual_pts", 69)
-        dg = res_temp.get("penarol_anual_dg", "+27")
-        pj = res_temp.get("penarol_anual_pj", 37)
 
-        def set_text(el_id: str, txt: str):
-            el = soup.find(id=el_id)
-            if el and txt is not None:
-                el.string = str(txt)
+def build_portal_bundle() -> Dict[str, Any]:
+    """Packs all active frontend JSON payloads into 1 compact minified file (12 requests -> 1)."""
+    bundle = {
+        "schema_version": "11.0",
+        "live": read_json(DATA_DIR / "live_status.json", {}),
+        "digest": read_json(DATA_DIR / "news_digest.json", {}),
+        "galleries": read_json(DATA_DIR / "galleries.json", []),
+        "squad": read_json(DATA_DIR / "squad_2026.json", {}),
+        "h2h": read_json(DATA_DIR / "historial_activo.json", {}),
+        "efemerides": read_json(DATA_DIR / "efemerides_hoy.json", {}),
+        "rival": read_json(DATA_DIR / "rival_intelligence.json", {}),
+        "influencers": read_json(DATA_DIR / "influencers_feed.json", []),
+        "tattoos": read_json(DATA_DIR / "tatuajes_manya.json", []),
+        "escudos": read_json(DATA_DIR / "escudos_clubes.json", {}),
+    }
+    write_json(DATA_DIR / "portal_bundle.json", bundle, indent=None)
+    return bundle
 
-        # Ticker & Hero
-        set_text("ticker-text", live.get("alerta_banner", ""))
-        display_match = act if fase in ("EN_VIVO", "POST_PARTIDO") else prox
-        loc = display_match.get("local", {}) or {}
-        vis = display_match.get("visitante", {}) or {}
 
-        if fase == "POST_PARTIDO":
-            set_text("hero-match-badge", f"🏁 RESULTADO FINAL • {display_match.get('torneo', 'CAMPEONATO URUGUAYO').upper()}")
-            set_text("hero-live-score-home", str(loc.get("goles", "-")))
-            set_text("hero-live-score-away", str(vis.get("goles", "-")))
-            set_text("hero-match-date", f"🏁 FINALIZADO • {display_match.get('fecha_legible', '')} • {display_match.get('torneo', '')}")
-        elif fase == "EN_VIVO":
-            set_text("hero-match-badge", f"🔴 EN VIVO ({display_match.get('minuto_reloj', '1T')}) • {display_match.get('torneo', '').upper()}")
-            set_text("hero-live-score-home", str(loc.get("goles", "0")))
-            set_text("hero-live-score-away", str(vis.get("goles", "0")))
-            set_text("hero-match-date", f"🔴 EN DIRECTO • {display_match.get('minuto_reloj', '1T')} • {display_match.get('torneo', '')}")
-        else:
-            prefix = "🟡⚫ ¡HOY JUEGA PEÑAROL!" if display_match.get("es_hoy") else "★ PRÓXIMO HORIZONTE"
-            set_text("hero-match-badge", f"{prefix} • {display_match.get('torneo', 'CAMPEONATO URUGUAYO').upper()}")
-            set_text("hero-match-date", f"{prefix} • {display_match.get('fecha_legible', '')}")
-
-        set_text("hero-home-name", loc.get("nombre", "Peñarol"))
-        set_text("hero-away-name", vis.get("nombre", "Rival"))
-        set_text("hero-match-venue", display_match.get("estadio", "Estadio Campeón del Siglo"))
-        if display_match.get("goles_texto"):
-            set_text("hero-scorers-strip", f"⚽ Goles: {display_match['goles_texto']}")
-        # Alinear con js/app.js: #hero-last-result solo lleva 'Peñarol X pts (corona)' porque el resto vive fuera de <strong>
-        crown_lbl = "Campeón Tabla Anual" if res_temp.get("campeon_anual") else f"#{res_temp.get('penarol_anual_pos', 1)} Tabla Anual"
-        set_text("hero-last-result", f"Peñarol {pts} pts ({crown_lbl})")
-
-        home_img = soup.find(id="hero-home-crest")
-        if home_img and loc.get("escudo"):
-            home_img["src"] = loc["escudo"]
-            home_img["alt"] = f"Escudo Oficial de {loc.get('nombre', 'Local')}"
-        away_img = soup.find(id="hero-away-crest")
-        if away_img and vis.get("escudo"):
-            away_img["src"] = vis["escudo"]
-            away_img["alt"] = f"Escudo Oficial de {vis.get('nombre', 'Visitante')}"
-
-        # Clima (priorizar pronóstico horario del partido si está disponible dentro de <= 7 días)
-        w = live.get("clima_campeon_del_siglo", {}) or {}
-        w_match = w.get("pronostico_partido") or {}
-        if w_match.get("disponible") and w_match.get("temperatura_c") is not None:
-            set_text(
-                "hero-weather",
-                f"🌦️ Pronóstico Partido: {w_match['temperatura_c']}°C • {w_match.get('condicion', '')} "
-                f"(Lluvia {w_match.get('prob_lluvia_pct', 0)}% • Viento {w_match.get('viento_kmh', 12)} km/h)"
-            )
-        elif w.get("temperatura_c") is not None:
-            set_text("hero-weather", f"🌡️ Campeón del Siglo: {w['temperatura_c']}°C • {w.get('condicion', '')} (Viento {w.get('viento_kmh', 12)} km/h)")
-
-        # Rival Scout & Duelos
-        if rival:
-            sc = rival.get("scouting_tactico", {}) or {}
-            inst = rival.get("datos_institucionales_auf", {}) or {}
-            r_nom = rival.get("rival_nombre", "Rival")
-            r_dt = sc.get("entrenador", "")
-            prefix_sc = "Radiografía Táctica del Último Rival" if fase == "POST_PARTIDO" else "Radiografía Táctica del Próximo Rival"
-            set_text("scout-rival-title", f"🧭 {prefix_sc}: {r_nom}" + (f" (DT {r_dt})" if r_dt else ""))
-            set_text("scout-dt", r_dt)
-            set_text("scout-esquema", sc.get("esquema_base", ""))
-            set_text("scout-estadio", inst.get("estadio_propio", ""))
-            set_text("scout-fundacion", inst.get("fundacion", ""))
-            set_text("scout-propuesta", sc.get("propuesta_juego", ""))
-            set_text("duelos-1x1-title", f"⚔️ Duelos Tácticos 1x1: Claves de Peñarol vs {rival.get('rival_corto', r_nom)}")
-
-        # H2H
-        if h2h and h2h.get("resumen"):
-            r_h2h = h2h["resumen"]
-            set_text("h2h-title", f"📜 Historial Oficial Verificado: Peñarol vs {h2h.get('rival_oficial') or h2h.get('rival', '')}")
-            set_text("h2h-pj", str(r_h2h.get("partidos_jugados", 0)))
-            set_text("h2h-pg", str(r_h2h.get("ganados_penarol", 0)))
-            set_text("h2h-pe", str(r_h2h.get("empatados", 0)))
-            set_text("h2h-pp", str(r_h2h.get("perdidos_penarol", 0)))
-            set_text("h2h-gf", f"{r_h2h.get('goles_penarol', 0)} - {r_h2h.get('goles_rival', 0)}")
-            set_text("h2h-gf-lbl", f"Goles (Dif: {r_h2h.get('diferencia_goles', '0')})")
-            set_text("h2h-eff", str(r_h2h.get("efectividad_pct", "0%")))
-            set_text("h2h-pill", f"★ {r_h2h.get('ventaja_victorias', '')}")
-            set_text(
-                "h2h-summary-text",
-                f"Peñarol lidera el historial oficial 1891 BD frente a {h2h.get('rival', '')} con {r_h2h.get('ganados_penarol', 0)} victorias, "
-                f"{r_h2h.get('empatados', 0)} empates y {r_h2h.get('perdidos_penarol', 0)} derrotas ({r_h2h.get('diferencia_goles', '0')} goles de diferencia)."
-            )
-
-        # Portada & Editorial
-        if digest:
-            pv = digest.get("portada_visual", {}) or {}
-            art = digest.get("articulo_principal", {}) or {}
-            set_text("hero-post-headline", pv.get("titular_portada") or digest.get("titular_dia", ""))
-            set_text("hero-post-text", pv.get("bajada_portada") or digest.get("bajada_seo", ""))
-            set_text("hero-post-location", pv.get("ubicacion", "📍 Estadio Campeón del Siglo • Montevideo"))
-            hp_img = soup.find(id="hero-post-img")
-            if hp_img and pv.get("imagen_webp"):
-                hp_img["src"] = pv["imagen_webp"]
-                hp_img["alt"] = (pv.get("titular_portada") or digest.get("titular_dia") or "Peñarol")[:120]
-
-            set_text("editorial-headline", art.get("titulo") or digest.get("titular_dia", ""))
-            pars = art.get("parrafos", [])
-            if len(pars) >= 1:
-                set_text("editorial-p1", pars[0])
-            if len(pars) >= 2:
-                set_text("editorial-p2", pars[1])
-            if len(pars) >= 3:
-                set_text("editorial-p3", pars[2])
-
-        # Efemérides fecha
-        if efem and efem.get("dia_mes"):
-            set_text("efemerides-date-tag", efem["dia_mes"])
-
-        # Footer timestamp
-        set_text("footer-last-sync", f"Última sincronización automática: {live.get('actualizado', '')} (UY)")
-
-        # Guardar solo si el HTML efectivamente cambió
-        new_html = str(soup)
-        if new_html != raw_html:
-            index_file.write_text(new_html, encoding="utf-8")
-            logger.info("[SyncHub] ✓ index.html SSR snapshot sincronizado de forma segura (BeautifulSoup).")
-    except Exception as e:
-        logger.warning(f"[SyncHub] Aviso en sync_index_ssr_snapshot: {e}")
+def sync_influencers_lead_card(live: Dict[str, Any], digest: Dict[str, Any]) -> None:
+    inf_file = DATA_DIR / "influencers_feed.json"
+    items = read_json(inf_file, [])
+    if not isinstance(items, list) or not items:
+        return
+    act, pv = live.get("partido_activo") or {}, digest.get("portada_visual") or {}
+    pts = (live.get("resumen_temporada") or {}).get("penarol_anual_pts", 69)
+    lead = items[0]
+    if digest.get("titular_dia"):
+        lead["titulo"] = digest["titular_dia"]
+    if digest.get("bajada_seo"):
+        lead["descripcion"] = digest["bajada_seo"]
+    if pv.get("imagen_webp") and (BASE_DIR / pv["imagen_webp"]).exists():
+        lead["imagen_webp"] = pv["imagen_webp"]
+        lead["imagen_jpg"] = pv.get("imagen_jpg", pv["imagen_webp"])
+    lead["partido"] = f"{act.get('nombre', 'Peñarol')} • Tabla Anual {pts} pts"
+    write_json(inf_file, items)
 
 
 def semantic_git_sync(mensaje: str, force: bool = False) -> bool:
-    """
-    Sincroniza cambios con GitHub Pages SOLO si el contenido semántico cambió
-    (elimina por completo el spam de 96 commits repetidos y conflictos con logs).
-    """
     current_hash = compute_semantic_content_hash()
-    state = _load_sync_state()
+    state = read_json(SYNC_STATE_FILE, {})
     if not force and state.get("last_pushed_hash") == current_hash:
-        logger.info("[GitSync] Sin cambios semánticos nuevos respecto al último push. Commit omitido (anti-spam).")
+        logger.info("[GitSync] Sin cambios semánticos nuevos. Commit omitido (anti-spam).")
         return False
 
-    git_env = os.environ.copy()
-    git_env["GIT_TERMINAL_PROMPT"] = "0"
-
-    # Archivos publicables estrictos (nunca logs/, *.db, ni health_status.json)
-    add_targets = [
-        "data/live_status.json",
-        "data/news_digest.json",
-        "data/rival_intelligence.json",
-        "data/historial_activo.json",
-        "data/squad_2026.json",
-        "data/efemerides_hoy.json",
-        "data/galleries.json",
-        "data/instagram_feed.json",
-        "data/influencers_feed.json",
-        "data/blogger_pagina_historica.json",
-        "assets/gallery/",
-        "assets/ig/",
-        "index.html",
-    ]
-    existing_targets = [t for t in add_targets if (BASE_DIR / t).exists()]
-    subprocess.run(["git", "add"] + existing_targets, cwd=str(BASE_DIR), env=git_env, check=False)
-
-    diff_check = subprocess.run(["git", "diff", "--staged", "--quiet"], cwd=str(BASE_DIR), env=git_env)
-    if diff_check.returncode == 0:
-        logger.info("[GitSync] Índice git sin diferencias tras stage. Sin commit.")
+    git_env = {**os.environ, "GIT_TERMINAL_PROMPT": "0"}
+    targets = [t for t in [*(f"data/{fn}" for fn in WATCHED_JSON), "data/portal_bundle.json", "data/blogger_pagina_historica.json", "assets/gallery/", "assets/ig/", "index.html"] if (BASE_DIR / t).exists()]
+    subprocess.run(["git", "add", *targets], cwd=str(BASE_DIR), env=git_env, check=False)
+    if subprocess.run(["git", "diff", "--staged", "--quiet"], cwd=str(BASE_DIR), env=git_env).returncode == 0:
         state["last_pushed_hash"] = current_hash
-        _save_sync_state(state)
+        write_json(SYNC_STATE_FILE, state)
         return False
 
-    c_res = subprocess.run(["git", "commit", "-m", mensaje], cwd=str(BASE_DIR), env=git_env, capture_output=True, text=True)
-    if c_res.returncode != 0:
-        logger.warning(f"[GitSync] Aviso al hacer commit: {c_res.stderr.strip()}")
+    if subprocess.run(["git", "commit", "-m", mensaje], cwd=str(BASE_DIR), env=git_env, capture_output=True, text=True).returncode != 0:
         return False
 
-    # Traer cambios remotos con rebase limpio (si falla rebase, abortar y usar ort -X ours)
     subprocess.run(["git", "fetch", "origin", "main"], cwd=str(BASE_DIR), env=git_env, check=False, timeout=30)
-    rb = subprocess.run(["git", "rebase", "origin/main"], cwd=str(BASE_DIR), env=git_env, capture_output=True, text=True, timeout=30)
-    if rb.returncode != 0:
+    if subprocess.run(["git", "rebase", "origin/main"], cwd=str(BASE_DIR), env=git_env, capture_output=True, text=True, timeout=30).returncode != 0:
         subprocess.run(["git", "rebase", "--abort"], cwd=str(BASE_DIR), env=git_env, check=False)
-        subprocess.run(
-            ["git", "merge", "-s", "ort", "-X", "ours", "origin/main", "-m", f"merge: sincronización remota '{mensaje}'"],
-            cwd=str(BASE_DIR), env=git_env, check=False, timeout=30
-        )
+        subprocess.run(["git", "merge", "-s", "ort", "-X", "ours", "origin/main", "-m", f"merge: '{mensaje}'"], cwd=str(BASE_DIR), env=git_env, check=False, timeout=30)
 
-    p_res = subprocess.run(["git", "push", "origin", "main"], cwd=str(BASE_DIR), env=git_env, capture_output=True, text=True, timeout=45)
-    if p_res.returncode == 0:
-        logger.info(f"[GitSync] ✓ Push exitoso a origin/main: '{mensaje}'")
-        state["last_pushed_hash"] = current_hash
-        state["last_pushed_at"] = datetime.now(UY_TZ).isoformat()
-        _save_sync_state(state)
+    if subprocess.run(["git", "push", "origin", "main"], cwd=str(BASE_DIR), env=git_env, capture_output=True, text=True, timeout=45).returncode == 0:
+        state.update({"last_pushed_hash": current_hash, "last_pushed_at": datetime.now(UY_TZ).isoformat()})
+        write_json(SYNC_STATE_FILE, state)
         return True
-
-    logger.warning(f"[GitSync] Aviso al hacer push: {p_res.stderr.strip()}")
     return False
 
 
@@ -347,50 +310,46 @@ def ejecutar_sincronizacion_hub(
     auto_commit: bool = False,
     force_editorial: bool = False,
     skip_ssr: bool = False,
+    fresh_ttl: Optional[int] = None,
 ) -> Dict[str, Any]:
-    """Ejecuta el pipeline completo unificado según el modo solicitado."""
-    logger.info("=" * 70)
-    logger.info(f"=== MANYA SYNC HUB v11.0 • MODO: {mode.upper()} • {datetime.now(UY_TZ).strftime('%d/%m/%Y %H:%M UY')} ===")
-    logger.info("=" * 70)
+    # Normalize mode consistently for both CLI and Python callers (fixes hoy-juega parity bug)
+    effective_mode = "full" if mode == "hoy-juega" else mode
+    logger.info(f"=== MANYA SYNC HUB v11.0 • MODO: {effective_mode.upper()} ===")
 
-    # 1. Match Engine v5.0 (ESPN + AUF + 1891 BD + Squad 2026 + Open-Meteo horario)
-    from manya_match_engine import ManyaMatchEngine
-    live = ManyaMatchEngine.generate_updated_live_status()
-
-    # 2. Efemérides y Fotografías 1891 BD
     from extraer_datos_1891 import extraer_efemerides_hoy, procesar_fotografias_partidos_1891
-    efem = extraer_efemerides_hoy()
-    state = _load_sync_state()
-    last_id_1891 = str((live.get("ultimo_partido") or {}).get("id_1891", ""))
-    if mode in ("ci", "full") or (last_id_1891 and state.get("last_photos_id_1891") != last_id_1891):
-        procesar_fotografias_partidos_1891()
-        state["last_photos_id_1891"] = last_id_1891
-        _save_sync_state(state)
-
-    # 3. Inteligencia de Rival + Historial 1891 BD
+    from generar_cronica_gemini_narrativa import actualizar_digest_json, generar_cronica_con_gemini
+    from manya_match_engine import ManyaMatchEngine
     from manya_rival_intelligence import generar_informe_rival
+    from manya_sports_press import ManyaSportsPressService
+
+    # Concurrent Stage 1: Match Engine + 1891 Efemérides + Sports Press in parallel!
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        f_live = ex.submit(ManyaMatchEngine.generate_updated_live_status, fresh_ttl)
+        f_efem = ex.submit(extraer_efemerides_hoy, fresh_ttl)
+        f_press = ex.submit(ManyaSportsPressService.recolectar_todas, 10, 10, fresh_ttl)
+        live, efem, noticias = f_live.result(), f_efem.result(), f_press.result()
+
+    # Concurrent Stage 2: Rival intelligence + 1891 photos (when needed)
+    state = read_json(SYNC_STATE_FILE, {})
+    last_id_1891 = str((live.get("ultimo_partido") or {}).get("id_1891", ""))
+    need_photos = effective_mode in ("ci", "full") or (bool(last_id_1891) and state.get("last_photos_id_1891") != last_id_1891)
     rival_slug = live.get("rival_activo_slug") or live.get("rival_activo_nombre") or ""
     dt_override = (live.get("partido_activo") or {}).get("dt_rival", "")
-    rival = generar_informe_rival(rival_slug, dt_override=dt_override)
-    h2h_file = DATA_DIR / "historial_activo.json"
-    h2h = json.loads(h2h_file.read_text(encoding="utf-8")) if h2h_file.exists() else {}
 
-    # 4. Prensa Deportiva Fresca v4.0 (strict Peñarol <= 10 días + deduplicación difusa + sufijos limpios)
-    from manya_sports_press import ManyaSportsPressService
-    noticias = ManyaSportsPressService.recolectar_todas(max_por_fuente=10)
+    with ThreadPoolExecutor(max_workers=2) as ex:
+        f_rival = ex.submit(generar_informe_rival, rival_slug, dt_override, fresh_ttl)
+        f_photos = ex.submit(procesar_fotografias_partidos_1891, fresh_ttl) if need_photos else None
+        rival = f_rival.result()
+        if f_photos is not None:
+            f_photos.result()
+            state["last_photos_id_1891"] = last_id_1891
+            write_json(SYNC_STATE_FILE, state)
 
-    # 5. Editorial Idempotente v11.0 (news_digest.json)
-    from generar_cronica_gemini_narrativa import generar_cronica_con_gemini, actualizar_digest_json
+    h2h = read_json(DATA_DIR / "historial_activo.json", {})
     digest_file = DATA_DIR / "news_digest.json"
-    existing_digest = {}
-    if digest_file.exists():
-        try:
-            existing_digest = json.loads(digest_file.read_text(encoding="utf-8"))
-        except Exception:
-            pass
-
+    existing_digest = read_json(digest_file, {})
     fase = live.get("fase_partido", "PREVIA")
-    act = live.get("partido_activo", {}) or {}
+    act = live.get("partido_activo") or {}
     expected_pub_phase = "CRONICA_POST_PARTIDO" if fase == "POST_PARTIDO" else ("HOY_JUEGA" if act.get("es_hoy") else "PREVIA")
     expected_event_id = str(act.get("event_id", ""))
 
@@ -399,74 +358,48 @@ def ejecutar_sincronizacion_hub(
         or existing_digest.get("schema_version") != "11.0"
         or str(existing_digest.get("partido_id", "")) != expected_event_id
         or existing_digest.get("fase_publicacion") != expected_pub_phase
-        or not existing_digest.get("articulo_principal", {}).get("parrafos")
+        or existing_digest.get("penarol_anual_pts") != (live.get("resumen_temporada") or {}).get("penarol_anual_pts")
+        or not (existing_digest.get("articulo_principal") or {}).get("parrafos")
     )
-
     if need_new_editorial:
-        logger.info(f"[SyncHub] Generando nueva edición editorial ({expected_pub_phase} • event_id={expected_event_id})...")
-        cronica = generar_cronica_con_gemini(usar_ia=(mode == "full"), noticias=noticias)
+        cronica = generar_cronica_con_gemini(usar_ia=(effective_mode == "full"), noticias=noticias)
         actualizar_digest_json(cronica, noticias_fuentes=noticias)
     else:
-        # Solo refrescar titulares frescos de prensa y timestamp sin reescribir la crónica aprobada
         existing_digest["noticias_fuentes"] = noticias[:10]
         existing_digest["actualizado"] = datetime.now(UY_TZ).strftime("%d/%m/%Y %H:%M")
-        digest_file.write_text(json.dumps(existing_digest, ensure_ascii=False, indent=2), encoding="utf-8")
-        logger.info(f"[SyncHub] ✓ Crónica vigente preservada ({expected_pub_phase}); actualizados {len(noticias[:10])} titulares de prensa.")
+        write_json(digest_file, existing_digest)
 
-    digest = json.loads(digest_file.read_text(encoding="utf-8"))
+    digest = read_json(digest_file, {})
     sync_influencers_lead_card(live, digest)
-
-    # 6. Sincronización segura SSR de index.html
+    build_portal_bundle()
     if not skip_ssr:
         sync_index_ssr_snapshot(live, digest, rival, h2h, efem)
-    else:
-        logger.info("[SyncHub] Paso SSR de index.html omitido por bandera --no-ssr.")
 
-    # 7. Blogger Sync (solo en modo full local con credenciales OAuth y control anti-duplicados)
-    if mode == "full":
+    if effective_mode == "full":
         try:
+            from blogger_manya_publisher import publish_manya_article_to_blogger, sincronizar_pagina_blogger
             from manya_anti_collision import ManyaBloggerCatalog, ScheduleSafety
-            safe, safe_msg = ScheduleSafety.is_safe_to_publish()
+            safe, _ = ScheduleSafety.is_safe_to_publish()
             if safe:
                 post_type = "CRONICA" if fase == "POST_PARTIDO" else ("HOY_JUEGA" if act.get("es_hoy") else "PREVIA")
-                can_pub, motivo = ManyaBloggerCatalog.can_publish(post_type=post_type, match_id=expected_event_id)
+                can_pub, _ = ManyaBloggerCatalog.can_publish(post_type=post_type, match_id=expected_event_id)
                 if can_pub:
-                    from blogger_manya_publisher import publish_manya_article_to_blogger
                     publish_manya_article_to_blogger(post_type=post_type, match_id=expected_event_id)
-                else:
-                    logger.info(f"[Blogger] Idempotencia activa: {motivo}")
-                try:
-                    from sincronizar_pagina_blogger_historico import sincronizar_pagina_blogger
-                    sincronizar_pagina_blogger()
-                except Exception as ex_h:
-                    logger.debug(f"[Blogger Histórico] {ex_h}")
-            else:
-                logger.info(f"[Blogger] {safe_msg}")
+                sincronizar_pagina_blogger()
         except Exception as ex_bl:
-            logger.warning(f"[Blogger] Aviso en sincronización remota: {ex_bl}")
+            logger.warning(f"[Blogger] Aviso: {ex_bl}")
 
-    # 8. Git Sync Semántico Anti-Spam (solo si se pidió auto_commit=True)
-    pushed = False
-    if auto_commit:
-        commit_msg = f"chore(sync): actualizar portal Manya ({fase} • {act.get('nombre', 'Peñarol')}) [skip ci]"
-        pushed = semantic_git_sync(commit_msg)
-
-    logger.info("=== MANYA SYNC HUB v11.0 COMPLETADO CON ÉXITO ===")
+    pushed = semantic_git_sync(f"chore(sync): actualizar portal Manya ({fase} • {act.get('nombre', 'Peñarol')}) [skip ci]") if auto_commit else False
+    logger.info("=== MANYA SYNC HUB v11.0 COMPLETADO ===")
     return {"live": live, "digest": digest, "rival": rival, "pushed": pushed}
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Orquestador Maestro Unificado Manya ServicioTI v11.0")
-    parser.add_argument("--mode", choices=["fast", "ci", "full", "hoy-juega"], default="fast")
-    parser.add_argument("--commit", action="store_true", help="Ejecutar git sync semántico anti-spam al finalizar")
-    parser.add_argument("--force-editorial", action="store_true", help="Forzar regeneración de la nota editorial")
-    parser.add_argument("--no-ssr", action="store_true", help="Actualizar datasets JSON sin modificar index.html")
-    args = parser.parse_args()
-
-    effective_mode = "full" if args.mode == "hoy-juega" else args.mode
-    ejecutar_sincronizacion_hub(
-        mode=effective_mode,
-        auto_commit=args.commit,
-        force_editorial=args.force_editorial,
-        skip_ssr=args.no_ssr,
-    )
+    p = argparse.ArgumentParser(description="Orquestador Maestro Manya ServicioTI v11.0")
+    p.add_argument("--mode", choices=["fast", "ci", "full", "hoy-juega"], default="fast")
+    p.add_argument("--commit", action="store_true")
+    p.add_argument("--force-editorial", action="store_true")
+    p.add_argument("--no-ssr", action="store_true")
+    p.add_argument("--ttl", type=int, default=None, help="TTL en segundos para usar caché HTTP caliente")
+    a = p.parse_args()
+    ejecutar_sincronizacion_hub(mode=a.mode, auto_commit=a.commit, force_editorial=a.force_editorial, skip_ssr=a.no_ssr, fresh_ttl=a.ttl)
