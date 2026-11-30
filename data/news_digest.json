@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/11/2026 11:15",
+  "actualizado": "30/11/2026 11:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,8 +92,20 @@
       "fecha": "30/11/2026 03:31",
       "fecha_iso": "2026-11-30T03:31:23-03:00",
       "fecha_raw": "30/11/2026 03:31 hs",
-      "antiguedad_horas": 7.7,
+      "antiguedad_horas": 8.2,
       "timestamp": 1796020283.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Camino al Mundial de Clubes 2029: así quedó el ranking sudamericano tras la consagración de Palmeiras y cómo están Nacional y Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVWJtbWxvcGItck5xaW9ZcTN1UXZEVi16eFVmeXRxdTlybTRmMUk5WjRDb3pLZXkwT2g4ZUFFLXd5M0o0V0xRNnkxRkRHcm5tcTNZVzUwQmF2cTRpV255TC1hOWxqZ19kbnFLRVotM21OR2ZXdk5xR1JrbUJ1U0xrWGxWVE5ReTJYVnFsQVY0VTB2RTlabXhaRlhFY1JKN2lRN1g0aGd3cDJtX3Jubm9SOXlyU1hRVWxxeVhSeFE1cXZ4OXZOZFFqWm5rRGUxMk1WTDNXSjBGSzVFSkJ5cHB5VnFPWnU2UVZhRFpqUzBlWVJpS2hfc0pYZ280RzNsWjEtXzBfczVWck5na2lrakNCbdIBlgJBVV95cUxQOUdkMTc0WGFmc21TVmpQaWZMWE9KbU15NFpuTnRHRG5PNEtUZlNNQ2p2RmJYa1puUXhMTkplSnRVTHN2UWtvWHRRUWpCOWpGb3drR2w5a1JiUk1qVkZwaVBkcmlmMW5sSG5wdXJ5ZWpLWWZnUElSb2VSaHAxbTFTaEpmQzE2OUI0eFdVLTZfbFF3d2tzNlo4bndCazkxX3QzeUNQQVI5ZWZORVpFUWtzZDY4LXp0YWRtblJXRFVZakc0enhKSGJIZ1p5bDZUeVFSNGp3RURBSzFxVTBaYXJUZFpmUHBKc0NHdXlSX2JHSnlXTkJMdHJWOTlzZ3F1LXhsbzVNVV9Qaml3NmthRXBHaXNYcHUyZw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 29/11/2026 a las 17:15 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "29/11/2026 17:15",
+      "fecha_iso": "2026-11-29T17:15:00-03:00",
+      "fecha_raw": "29/11/2026 17:15 hs",
+      "antiguedad_horas": 18.5,
+      "timestamp": 1795983300.0,
       "peso": 1.25
     },
     {
@@ -104,7 +116,7 @@
       "fecha": "29/11/2026 16:28",
       "fecha_iso": "2026-11-29T16:28:21-03:00",
       "fecha_raw": "29/11/2026 16:28 hs",
-      "antiguedad_horas": 18.8,
+      "antiguedad_horas": 19.3,
       "timestamp": 1795980501.0,
       "peso": 1.25
     },
@@ -116,7 +128,7 @@
       "fecha": "29/11/2026 10:57",
       "fecha_iso": "2026-11-29T10:57:00-03:00",
       "fecha_raw": "29/11/2026 10:57 hs",
-      "antiguedad_horas": 24.3,
+      "antiguedad_horas": 24.8,
       "timestamp": 1795960620.0,
       "peso": 1.25
     },
@@ -128,7 +140,7 @@
       "fecha": "28/11/2026 15:48",
       "fecha_iso": "2026-11-28T15:48:00-03:00",
       "fecha_raw": "28/11/2026 15:48 hs",
-      "antiguedad_horas": 43.5,
+      "antiguedad_horas": 44.0,
       "timestamp": 1795891680.0,
       "peso": 1.2
     },
@@ -140,7 +152,7 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 48.2,
+      "antiguedad_horas": 48.7,
       "timestamp": 1795874580.0,
       "peso": 1.1
     },
@@ -152,7 +164,7 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 54.4,
+      "antiguedad_horas": 54.9,
       "timestamp": 1795852236.0,
       "peso": 1.05
     },
@@ -164,7 +176,7 @@
       "fecha": "28/11/2026 03:06",
       "fecha_iso": "2026-11-28T03:06:12-03:00",
       "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 56.2,
+      "antiguedad_horas": 56.7,
       "timestamp": 1795845972.0,
       "peso": 1.25
     },
@@ -176,7 +188,7 @@
       "fecha": "28/11/2026 00:06",
       "fecha_iso": "2026-11-28T00:06:00-03:00",
       "fecha_raw": "28/11/2026 00:06 hs",
-      "antiguedad_horas": 59.2,
+      "antiguedad_horas": 59.7,
       "timestamp": 1795835160.0,
       "peso": 1.2
     },
@@ -188,21 +200,9 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 59.2,
+      "antiguedad_horas": 59.7,
       "timestamp": 1795834860.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Elecciones en Peñarol: sorpresa en la recta final, con el anuncio de Edgardo Lasalvia quien apoyará a la lista de Marcelo Solomita",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPalhjM2Mwb2pEdnN4VXk5NmwycEp0dmZhbUVZRV9pNVM1NHFDcFM0UV9JZGN0QndFQ2V1WFFCUWduN0dZV3JCcDlsT3FiejcxQTU4UzZDVTRJY1RHb2VyTXI0REFJb1VCMUhrVFhQanZwN29WeEs4anJOZVhacmJnbUZDMnlfdmdJUF8xYmQtc3BCU3p6dzFDazE4RFhWQ2pSM0FyNVU1aDl0S1ZMZ3hUbDljYndRM01kR0I0VlhPUml5OFcxNWkyYl90V1V2ZUxQVmJ4MDNXdEtNZUpQRV8xN0hOM1JfM2trMC1vdDltQdIB9AFBVV95cUxOSkp4YnVONUk4X1dvbmNDc3Rrb0JjM3pFZFNlamxabE9wM1pjZjZrMU93N2JaVG5yTjRQNVZ2bkpob2RZWE5PRGNsWXBmUHBENXFTMnBDa3VBMFNlVEc5YmRYdmdwaGxKaklTc3ZSc3YtX28wTHM4TlhZRHJGSVEtU0FibUduMmR3QUdFMmRQSzY2VThJUmxEcE95QnpLak1fWU1fVzBmQ3gxTFNxelVyTW1RM0MzOFBQU0VTaWctaHE4SG1qVFUxamNjQmFKY2ZkVDF0aDRfb1d0aTJNM1RubU1ZQ2pfX2taSElIUmtGcGwzbmFJ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 27/11/2026 a las 23:54 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "27/11/2026 23:54",
-      "fecha_iso": "2026-11-27T23:54:00-03:00",
-      "fecha_raw": "27/11/2026 23:54 hs",
-      "antiguedad_horas": 59.4,
-      "timestamp": 1795834440.0,
-      "peso": 1.25
     }
   ]
 }
