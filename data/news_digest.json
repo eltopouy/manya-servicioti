@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/11/2026 18:15",
+  "actualizado": "30/11/2026 18:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -86,6 +86,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Nahuel Herrera: por qué la final con Liverpool no es revancha para Peñarol, qué significa Pezzella y su futuro",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMHZJRUxQTW9BeGhsUkFacy1lM09iekowWHFuS1l1TzBKUjJKWUM4V1lKcFhUcXplekhSejEwdDI4a1IwMVJkbHFWRmFWb2lrNFY2c3pvcjFZWHc1cnV5VDBjMUw4TC10VV83M1NHTjNTY1V6UUZKSlo4S1ZsV1RNdU52RkYweFdXLVlEV3lkSmxwMFNUZVpsN1Y1SDdMNU95MHBtZGc0dmVra3dzYkt2MzF4SVRMa1dicV9pVDFhWVEyTUdBRGpoZWVzUTJJYmszT0d2azN2M1hxajlaTndpRzI3cw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 30/11/2026 a las 17:15 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "30/11/2026 17:15",
+      "fecha_iso": "2026-11-30T17:15:43-03:00",
+      "fecha_raw": "30/11/2026 17:15 hs",
+      "antiguedad_horas": 1.5,
+      "timestamp": 1796069743.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Campeonato Uruguayo (definición): Liverpool clasificó a la final y enfrentará a Peñarol. - Cadena del Mar",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQck1GRmlXRXN4TmJuNzRtV0dVOFhnczh0MU9zUGR3WGR6dFpBT0hZdUl6aUVVR1gyb1R2MW9NUFd2d3M3R2VFQjRTdEVhRWF0NGJaaF85d0N6Y01yQVA3MlVvdjFYX3FzNzEwSWhfajVhX1NuTkpPTWRUWGgxTHJRbW1Jb2hOV1RxVnlRcU1aRXB2Vm4yQXNuUTc4dkMyVWdHWDNJN3BPWjVlckhrYmR0Mzl1aFBhSzRqRmdpM29aTQ?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 30/11/2026 a las 14:02 hs.",
@@ -93,7 +105,7 @@
       "fecha": "30/11/2026 14:02",
       "fecha_iso": "2026-11-30T14:02:12-03:00",
       "fecha_raw": "30/11/2026 14:02 hs",
-      "antiguedad_horas": 4.2,
+      "antiguedad_horas": 4.7,
       "timestamp": 1796058132.0,
       "peso": 1.05
     },
@@ -105,7 +117,7 @@
       "fecha": "30/11/2026 13:51",
       "fecha_iso": "2026-11-30T13:51:43-03:00",
       "fecha_raw": "30/11/2026 13:51 hs",
-      "antiguedad_horas": 4.4,
+      "antiguedad_horas": 4.9,
       "timestamp": 1796057503.0,
       "peso": 1.25
     },
@@ -117,7 +129,7 @@
       "fecha": "30/11/2026 03:31",
       "fecha_iso": "2026-11-30T03:31:23-03:00",
       "fecha_raw": "30/11/2026 03:31 hs",
-      "antiguedad_horas": 14.7,
+      "antiguedad_horas": 15.2,
       "timestamp": 1796020283.0,
       "peso": 1.25
     },
@@ -129,7 +141,7 @@
       "fecha": "29/11/2026 17:15",
       "fecha_iso": "2026-11-29T17:15:00-03:00",
       "fecha_raw": "29/11/2026 17:15 hs",
-      "antiguedad_horas": 25.0,
+      "antiguedad_horas": 25.5,
       "timestamp": 1795983300.0,
       "peso": 1.25
     },
@@ -141,7 +153,7 @@
       "fecha": "29/11/2026 16:28",
       "fecha_iso": "2026-11-29T16:28:21-03:00",
       "fecha_raw": "29/11/2026 16:28 hs",
-      "antiguedad_horas": 25.8,
+      "antiguedad_horas": 26.3,
       "timestamp": 1795980501.0,
       "peso": 1.25
     },
@@ -153,7 +165,7 @@
       "fecha": "29/11/2026 15:07",
       "fecha_iso": "2026-11-29T15:07:25-03:00",
       "fecha_raw": "29/11/2026 15:07 hs",
-      "antiguedad_horas": 27.1,
+      "antiguedad_horas": 27.6,
       "timestamp": 1795975645.0,
       "peso": 1.05
     },
@@ -165,7 +177,7 @@
       "fecha": "29/11/2026 10:57",
       "fecha_iso": "2026-11-29T10:57:00-03:00",
       "fecha_raw": "29/11/2026 10:57 hs",
-      "antiguedad_horas": 31.3,
+      "antiguedad_horas": 31.8,
       "timestamp": 1795960620.0,
       "peso": 1.25
     },
@@ -177,7 +189,7 @@
       "fecha": "29/11/2026 06:35",
       "fecha_iso": "2026-11-29T06:35:00-03:00",
       "fecha_raw": "29/11/2026 06:35 hs",
-      "antiguedad_horas": 35.7,
+      "antiguedad_horas": 36.2,
       "timestamp": 1795944900.0,
       "peso": 1.2
     },
@@ -189,21 +201,9 @@
       "fecha": "28/11/2026 15:48",
       "fecha_iso": "2026-11-28T15:48:00-03:00",
       "fecha_raw": "28/11/2026 15:48 hs",
-      "antiguedad_horas": 50.5,
+      "antiguedad_horas": 51.0,
       "timestamp": 1795891680.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Liverpool ganó por penales la semifinal ante Racing y jugará la final del Uruguayo ante Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR1NlaHhDd3c4R1Z6SGdkMFg1RnRUbm1sWFlSN25uLWFUVUNaaUpjbmpKRXZzMTI3dFFsNTUxM0tTY3VvSklEOHp3Nmx1NXJpM01XYXBURUg0VDgtSnhGY284bFNWbENsVEJzMTNyRVdVVlY0bG1uNW1XMm5nVEJOQ3pDMzRuQXlVQ0R0YzRSeXRkQTNYRUFSUHlUVFFHT2VoaTdhN2I2eE5yUndWYmVld3Q2OUNZcVV0RllF0gHAAUFVX3lxTE5uWHozckNnQm5pVVh3UU1ZSmIybEFDd1lwYmU2WGx3SU1oMTRmWFRoM3F0X0dCWlJBSDZPdjFFdGhDYXRtRFc4Q2RmM184WUYzeWFSdnV1LVo4STQyU29SUkMxd05hNGJUeGFoX2FQcV9IU0R1Rmhuck0wV09MSTlxYnBtS1VxU09lUmJiQ3RQZGdOT2VTTm5JbXNrTUJkVTJUVzVjZ0R6Wkw0bGpydFgzVlVXUjlBTDQyUnFNYkNoLQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 28/11/2026 a las 11:03 hs.",
-      "fuente": "Subrayado Deportes",
-      "fecha": "28/11/2026 11:03",
-      "fecha_iso": "2026-11-28T11:03:00-03:00",
-      "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 55.2,
-      "timestamp": 1795874580.0,
-      "peso": 1.1
     }
   ]
 }
