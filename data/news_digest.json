@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/11/2026 02:15",
+  "actualizado": "30/11/2026 02:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -92,7 +92,7 @@
       "fecha": "29/11/2026 17:15",
       "fecha_iso": "2026-11-29T17:15:00-03:00",
       "fecha_raw": "29/11/2026 17:15 hs",
-      "antiguedad_horas": 9.0,
+      "antiguedad_horas": 9.5,
       "timestamp": 1795983300.0,
       "peso": 1.25
     },
@@ -104,7 +104,7 @@
       "fecha": "29/11/2026 10:57",
       "fecha_iso": "2026-11-29T10:57:00-03:00",
       "fecha_raw": "29/11/2026 10:57 hs",
-      "antiguedad_horas": 15.3,
+      "antiguedad_horas": 15.8,
       "timestamp": 1795960620.0,
       "peso": 1.25
     },
@@ -116,7 +116,7 @@
       "fecha": "29/11/2026 06:35",
       "fecha_iso": "2026-11-29T06:35:00-03:00",
       "fecha_raw": "29/11/2026 06:35 hs",
-      "antiguedad_horas": 19.7,
+      "antiguedad_horas": 20.2,
       "timestamp": 1795944900.0,
       "peso": 1.2
     },
@@ -128,7 +128,7 @@
       "fecha": "28/11/2026 15:48",
       "fecha_iso": "2026-11-28T15:48:00-03:00",
       "fecha_raw": "28/11/2026 15:48 hs",
-      "antiguedad_horas": 34.5,
+      "antiguedad_horas": 35.0,
       "timestamp": 1795891680.0,
       "peso": 1.2
     },
@@ -140,7 +140,7 @@
       "fecha": "28/11/2026 11:03",
       "fecha_iso": "2026-11-28T11:03:00-03:00",
       "fecha_raw": "28/11/2026 11:03 hs",
-      "antiguedad_horas": 39.2,
+      "antiguedad_horas": 39.7,
       "timestamp": 1795874580.0,
       "peso": 1.1
     },
@@ -152,33 +152,9 @@
       "fecha": "28/11/2026 04:50",
       "fecha_iso": "2026-11-28T04:50:36-03:00",
       "fecha_raw": "28/11/2026 04:50 hs",
-      "antiguedad_horas": 45.4,
+      "antiguedad_horas": 45.9,
       "timestamp": 1795852236.0,
       "peso": 1.05
-    },
-    {
-      "titulo": "Alejandro Ruibal: de la dura crítica a Evaristo a las tres fuertes medidas internas a implementar en Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaTZZSzM0WXE4LWhsVXN4RnRlZTdyZkJSRXdoLWFVOVBYUEdlRjAxZm1WUE5aTlYwTGNFanduYVhZajctaHlvLXhvMExnVUZYc21qMHdCdmg2d1VOekZZRV8xMjY0N1ZuWjZzLXc4cGJjajBITmczaEdGY0hyYUpIc1pCdFBzUFdsaVZ5bkhHQmZYQkUtN01tUXNTbjVfUVdaSXJ4Nnh3UFFEUjhtUlVDSHVvSkJhaldUZF9aUlBZczVUZi1ObmZRamxQMlRmSzFkNXI1WjdxSXRxX0FvY1NxSzd3?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 28/11/2026 a las 03:06 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "28/11/2026 03:06",
-      "fecha_iso": "2026-11-28T03:06:12-03:00",
-      "fecha_raw": "28/11/2026 03:06 hs",
-      "antiguedad_horas": 47.2,
-      "timestamp": 1795845972.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Jorge Fossati analizó el triunfo y proyectó las finales con Peñarol: “Estamos fuertes”",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWXJIX2M1ZTEwRVFTR3BQRGxabkN3SHRDSF9pVjlqUzFzNVdkTkxwX1FwSVNCalh2UGwyWndEQ1VhNndDVU4tQ0FBdXFZTEFHTFdpZXdhYVlXdE9ERUNlLUR1TC1JR3M4c1hmUVJ0VS05VEQ5V1E2eXc5Q2dhTnREbXYwcTh4di1KMU9TajVBc093cll1VXQ5aUhQc2xJNTV1YjZDYWR1ZlNlVTJpX01SU3E0LUxVRHNvQ29LQlJtS2NwOHQ3UlV3bnB0aTdEUdIB8gFBVV95cUxQNWRZN2R2RDZONUVhS1VHT2wycWJZZE56NlhNcVBzZjJzTDNxMFpMX1NDZVloZnRBbDk3Vl84aDZtZ3M2dFlIUThsSnFabHZjRXpnbl9ka3YzVUhTTklqMEdIUFVSWUFMaUVGYUxwMlFBVTVXTXhvV3J2Sk9XQW05a1dLOWpPamI5NUkwbEZJSFN6MHRPb3hyMURKZUlSd3Y0bmU5Y2lUeW85bnBIbDZRektoVnpBSFJCbjBkTlQ0cEZBQlEtVEQ1d3hBTFVTYzJDNWhsTkVRVmdwd1VMNTlWUHdrQXpfQkFSbmJQQzZJX3N5UQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 28/11/2026 a las 00:06 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "28/11/2026 00:06",
-      "fecha_iso": "2026-11-28T00:06:00-03:00",
-      "fecha_raw": "28/11/2026 00:06 hs",
-      "antiguedad_horas": 50.2,
-      "timestamp": 1795835160.0,
-      "peso": 1.2
     },
     {
       "titulo": "Peñarol y Liverpool jugarán las finales de la Liga AUF Uruguaya: ¿cuándo y dónde?",
@@ -188,7 +164,7 @@
       "fecha": "28/11/2026 00:01",
       "fecha_iso": "2026-11-28T00:01:00-03:00",
       "fecha_raw": "28/11/2026 00:01 hs",
-      "antiguedad_horas": 50.2,
+      "antiguedad_horas": 50.7,
       "timestamp": 1795834860.0,
       "peso": 1.2
     },
@@ -200,9 +176,33 @@
       "fecha": "27/11/2026 23:25",
       "fecha_iso": "2026-11-27T23:25:00-03:00",
       "fecha_raw": "27/11/2026 23:25 hs",
-      "antiguedad_horas": 50.8,
+      "antiguedad_horas": 51.3,
       "timestamp": 1795832700.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Peñarol: Chino Lasalvia anunció su apoyó a la candidatura del oficialista Marcelo Solomita",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcmNKMVZmdHQxbHhNWUwtZHBNOFB0dGI2bXdIS28wMnJSb0dCMndNajJDVGlSMFRLZ2dMczcwWUhlc1gzYmJtOS1LUzdNbHA5MDVfQkkwdGtsaGdSUlFnS3lzUTIxZl93WkI3R2VNOEhSMzlqUFBmVTRtSGhkTWc4ZkpQN0J1a1BRY2dvUEZSYUN3ODFHQUFwaWhydnJ5QTRIQjc4U29aMXk0d0dPZDdjRzdheThGRXdvUk95cG5jbU1Xd082eFcyRmk2RUw2bHcwZ2xB0gH3AUFVX3lxTE5ST0JrWE1WQXN1Nk0xZE9CRWJhRnBYNG8zZUFjN2p1SkkzTVVoeVBYVlRYWHlTeVowQTRwbG1aQk83OFM2S3RQS2lPVUFjUzBtMXFoLVhnRktqT29oXzdOdDZoMFAxckFLQ2NNN1lvV3J6b1NHSUVNbnpsOWxJenVPX1p5dWJQWGlDN1dRYjJWaVhUcnYwZXBlbUFDeGw4cEFaN2pHazFTU2doQUQwRDI3REViZmttVXFnOW1TUHRuSnlxWEgyQXc5TnBZUTVJQ0RyRlAwV3M5RDVQUFNpT00yU2lGMTBleFY5RG9wTHFNdWlxZVNYT00?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 27/11/2026 a las 21:31 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "27/11/2026 21:31",
+      "fecha_iso": "2026-11-27T21:31:00-03:00",
+      "fecha_raw": "27/11/2026 21:31 hs",
+      "antiguedad_horas": 53.2,
+      "timestamp": 1795825860.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Elecciones en Peñarol: Freddy García anunció que Federico Gedanke será su candidato a vicepresidente por la lista 1414",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcmRjcm80MXYxMkJVZm1qZVdudnNVS1QzVkdNWmstX0VkQXVUSmYzZHhkVGJ2ekplNTloUnAzaTZxQVR2eFhpY2h4dGlMQ1dHM0JsTEpleXRpM1lpNUMxYzlScW5ESG9qY0wwTWt6TUFFWEdROWQwTnBlckhmU21EWUZsUEc2cDRnRHRHRHdQR08wWFlIQ2trNzBuQWRWazlWWmNmN2Q0d2Vsa2FmV0VlSmpjOE52Z0JPeGJRUWgxVm9TT2R5YjNad0lKMVRPY2p0c2ZCeWhyMG9MbTY2WVhSNjZUcVMxdjRGWUQtWNIB8gFBVV95cUxNd19oU1A5bldvVVZHSGl5N0N5WnFGbFBBWGlET21Xak9TZF9Weno4eHNYdUh6X2VPR1NHOHJySUd6U19EX2lBaFZWQlJDZlFLTXNSMm1SYXpMM3lXSXdDWU9aek9NMTg3cFdlLXNndVBQLVNua1hDQXg3X2loTm1YZVBENjBxRy0zTk5JQk1ELTZfeGYwMVkxNWs2aGctbDNRdWFRZk9yX2lhdTF0NC0zalQwenA5bHAxTGxJQlM0aEJYZ2lVLVlkaE9pWExlMFpyMVJMVHptUXNvaTQ3T2pITDB5cndZRHA1VXJjR2thc09YUQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 27/11/2026 a las 18:09 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "27/11/2026 18:09",
+      "fecha_iso": "2026-11-27T18:09:00-03:00",
+      "fecha_raw": "27/11/2026 18:09 hs",
+      "antiguedad_horas": 56.6,
+      "timestamp": 1795813740.0,
+      "peso": 1.25
     }
   ]
 }
