@@ -1,5 +1,5 @@
 {
-  "actualizado": "01/12/2026 17:15",
+  "actualizado": "01/12/2026 17:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,21 +93,9 @@
       "fecha": "01/12/2026 13:00",
       "fecha_iso": "2026-12-01T13:00:00-03:00",
       "fecha_raw": "01/12/2026 13:00 hs",
-      "antiguedad_horas": 4.3,
+      "antiguedad_horas": 4.8,
       "timestamp": 1796140800.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Nahuel Herrera quiere mantenerse de titular en Peñarol: la pulseada en el fondo aurinegro antes de las finales contra Liverpool en el día que cumple 22 años",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNby1BQXFJRUIxNzRkckVibGVmTkRXcHJQcVZyWHhfY2twWmVjTEhwQ3R2Qk43NzdSZ2RJV3RScEZsTG1tUEV1SnJPX0p1cFFBZmdXbWFza0FKY1lodkFwYWhXTHpxTmhfbEpxdktvTEdqVHpEX1lxUHppNmxjYTFKdlZnUTM2ZjJLUmwyU2ViZEhhalU3dHVSYlMtcFRRelJabWFMTkU2QTlzVUFHQ3pWcWl1dXRrLTlOcFp5akN6OWplNlh3a1JNdTVVV3piX0w4OC1CSTQxMHBmOXNyLTlESVlMRVY2OGcyOURlcl96YXJweUlzdTM4d1puRnVJbThrdThMQlRwV0pWczjSAZACQVVfeXFMTjFlX2dVMl95OF83Y1V0a0xIYmhJYm52ejJpNEd1THdZOTFZb09fcDY4dGJCYTJlNTVMWWpYVjNabkhQaHg0XzVlUExCS3VyRVNNV29UYm9vTktxTkg3c0pSbGlzSGtHbXcxUlNvdmZjbnNaMmtOMnppbWt2NWx6QzdjZ1dURXQ5VHRaLXNObFpHbm10a2p5Ulp5SE43WUlKTW1RWXB1VUZpOG1BYllPRTVLZGp3ZVJuam81SnhXa1VWN0dfNUxSZW53MTd1ajBrUXBWSlNrbjVUSkJTNTFyQTZZZEk1dENVVDZtTVVsVjJrNHVtUl9yc0VabE13dXhlNzZVLTYta3VvZks0XzctVTI?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 01/12/2026 a las 12:27 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "01/12/2026 12:27",
-      "fecha_iso": "2026-12-01T12:27:00-03:00",
-      "fecha_raw": "01/12/2026 12:27 hs",
-      "antiguedad_horas": 4.8,
-      "timestamp": 1796138820.0,
-      "peso": 1.25
     },
     {
       "titulo": "Santiago Sánchez: su error en campaña, el cargo innovador que creará en Peñarol y quién será el director deportivo",
@@ -117,7 +105,7 @@
       "fecha": "01/12/2026 11:17",
       "fecha_iso": "2026-12-01T11:17:39-03:00",
       "fecha_raw": "01/12/2026 11:17 hs",
-      "antiguedad_horas": 6.0,
+      "antiguedad_horas": 6.5,
       "timestamp": 1796134659.0,
       "peso": 1.25
     },
@@ -129,7 +117,7 @@
       "fecha": "01/12/2026 10:03",
       "fecha_iso": "2026-12-01T10:03:54-03:00",
       "fecha_raw": "01/12/2026 10:03 hs",
-      "antiguedad_horas": 7.2,
+      "antiguedad_horas": 7.7,
       "timestamp": 1796130234.0,
       "peso": 1.25
     },
@@ -141,7 +129,7 @@
       "fecha": "01/12/2026 10:00",
       "fecha_iso": "2026-12-01T10:00:00-03:00",
       "fecha_raw": "01/12/2026 10:00 hs",
-      "antiguedad_horas": 7.3,
+      "antiguedad_horas": 7.8,
       "timestamp": 1796130000.0,
       "peso": 1.05
     },
@@ -153,7 +141,7 @@
       "fecha": "01/12/2026 09:10",
       "fecha_iso": "2026-12-01T09:10:08-03:00",
       "fecha_raw": "01/12/2026 09:10 hs",
-      "antiguedad_horas": 8.1,
+      "antiguedad_horas": 8.6,
       "timestamp": 1796127008.0,
       "peso": 1.25
     },
@@ -165,7 +153,7 @@
       "fecha": "30/11/2026 21:56",
       "fecha_iso": "2026-11-30T21:56:37-03:00",
       "fecha_raw": "30/11/2026 21:56 hs",
-      "antiguedad_horas": 19.3,
+      "antiguedad_horas": 19.8,
       "timestamp": 1796086597.0,
       "peso": 1.25
     },
@@ -177,7 +165,7 @@
       "fecha": "30/11/2026 20:39",
       "fecha_iso": "2026-11-30T20:39:00-03:00",
       "fecha_raw": "30/11/2026 20:39 hs",
-      "antiguedad_horas": 20.6,
+      "antiguedad_horas": 21.1,
       "timestamp": 1796081940.0,
       "peso": 1.2
     },
@@ -189,7 +177,7 @@
       "fecha": "30/11/2026 20:36",
       "fecha_iso": "2026-11-30T20:36:00-03:00",
       "fecha_raw": "30/11/2026 20:36 hs",
-      "antiguedad_horas": 20.7,
+      "antiguedad_horas": 21.2,
       "timestamp": 1796081760.0,
       "peso": 1.1
     },
@@ -201,9 +189,21 @@
       "fecha": "30/11/2026 18:35",
       "fecha_iso": "2026-11-30T18:35:00-03:00",
       "fecha_raw": "30/11/2026 18:35 hs",
-      "antiguedad_horas": 22.7,
+      "antiguedad_horas": 23.2,
       "timestamp": 1796074500.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol: Diego Aguirre habló de las finales con Liverpool, Leo Fernández y su futuro",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU1hwcG1KbDBZUnRQbHY1VURNSHAwUHZUT2oyTE1QQlpOczZmOFJIcHEwNzNOSVlxNG9BM1lzN2pReW1qUG5ldHQ3bHVTRVBNd3JiazJUWVZqWU1ZcV9ybzdRYVRKOTZTc3kwLWxiMlBhUHpsOHBKWW5oOGxrZXZyZExKTDNqWEpicWtBMmp6WnNaWEQ3ZU5Ubi00aEVEODFSSFFfdVg2M3VpaEVJUVA0YzB1YW1zaTBZSlNDOXNvbEtCSTU1NktEN2ZB0gHuAUFVX3lxTFBRYmIwaW5xcVEzYkVnOG1TMXdieXdGby1PbURCdmF4OU94cnJXRS1Sc3lBVU1HSXduaDE4MWROWmVwNll6VjctbzJZbVU3cDN1M0NBQWY4Qk9lUGNtaDdpcFZ6Z2V5VGpUUW1hMF9Pa3dYNkFNWnlyX1JsSlNNcGRWY0JQc3RNOVFRSDV0dlVINkVremtZQ0p0YjRTdm5fQWtQbXhmWi0yS2oydUV1UGJxc2FSTEhRSjc4RXRnbWV5bVlKc3M0ejIyX085Rl95OE0xdjAwNlZlY3J1aVZNa2thRDZMRlRWTzJBVERkWGc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 30/11/2026 a las 17:22 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "30/11/2026 17:22",
+      "fecha_iso": "2026-11-30T17:22:00-03:00",
+      "fecha_raw": "30/11/2026 17:22 hs",
+      "antiguedad_horas": 24.4,
+      "timestamp": 1796070120.0,
+      "peso": 1.2
     }
   ]
 }
