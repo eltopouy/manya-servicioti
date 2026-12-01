@@ -1,10 +1,10 @@
 {
-  "actualizado": "30/11/2026 23:15",
+  "actualizado": "30/11/2026 23:43",
   "schema_version": "11.0",
   "fase_partido": "PREVIA",
   "estado_ciclo_vida": "PREVIA",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 268.8,
+  "horas_desde_ultimo_partido": 269.2,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
@@ -1788,28 +1788,17 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 22.9,
-    "sensacion_c": 25.1,
-    "viento_kmh": 9.4,
-    "humedad_pct": 81,
-    "weather_code": 3,
-    "condicion": "Cielo cubierto sobre la Catedral Aurinegra",
+    "temperatura_c": 19.0,
+    "sensacion_c": 19.0,
+    "viento_kmh": 12.0,
+    "humedad_pct": 65,
+    "weather_code": 1,
+    "condicion": "Mayormente despejado en el Campeón del Siglo",
     "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
     "pronostico_partido": {
-      "disponible": true,
-      "partido": "Liverpool vs Peñarol",
-      "estadio": "Parque Alfredo Víctor Viera",
-      "hora_objetivo": "2026-12-03T20:00",
-      "fecha_legible": "Jueves 03/12/2026 20:00 hs",
-      "temperatura_c": 14.2,
-      "sensacion_c": 12.9,
-      "prob_lluvia_pct": 0,
-      "viento_kmh": 4.5,
-      "weather_code": 0,
-      "condicion": "Cielo despejado sobre Bañados de Carrasco",
-      "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana."
+      "disponible": false
     },
-    "actualizado": "30/11/2026 23:15"
+    "actualizado": "30/11/2026 23:43"
   },
   "minuto_a_minuto": [
     {
