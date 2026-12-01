@@ -1,5 +1,5 @@
 {
-  "actualizado": "01/12/2026 10:45",
+  "actualizado": "01/12/2026 11:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -86,16 +86,52 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "SE VIENEN LAS FINALES DEL CAMPEONATO URUGUAYO ENTRE PEÑAROL Y LIVERPOOL - La oral deportiva",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXoxTEtEOGZBekxLSzN6SVllUjNSd285RXNMMW90a0Y0WnFhNnJxb3dZUXBmWDJLU1hCQTFrdklHVkxmZDJETV9OanRNUWM0WXpQN0l5RUdTWU5ubHZrdjFaX2pUVi1EMk1sTFA2aHlLcVBmUklaVjlsZnRZLWNqUktjbWJldi1XcFp6RElpSHZiZEVjWEI0Q2FVYU5Kek90VGpLVzdBZGNGZDRCSWhJVDIyMm4?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 30/11/2026 a las 22:22 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "30/11/2026 22:22",
-      "fecha_iso": "2026-11-30T22:22:32-03:00",
-      "fecha_raw": "30/11/2026 22:22 hs",
-      "antiguedad_horas": 12.4,
-      "timestamp": 1796088152.0,
+      "titulo": "Los jugadores de Peñarol que buscarán su revancha ante Liverpool",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcHlqSWFRbGliaU5veU5obVBxNmNGTzJEX0RtZ3ZJdERTa3F0RXExXzE1LTQxY2FoeDR6ZC02SkhiOXBybUVvSVBXNHBNTHpyVUFVSGk3QUhwYjVKdWpxZ0hLVXlkeHlHMjRPSzVLdkFLM21ubzJWVE9KbEhKQmVzbExnbWdrbDZUZVRzQlFBc0ZsWjVZaG9OOGZ4UXl3YW9tSkFYOGdZRlFwc2lNUFo2ZUhn?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por ESPN Uruguay el 01/12/2026 a las 11:09 hs.",
+      "fuente": "ESPN Uruguay",
+      "fecha": "01/12/2026 11:09",
+      "fecha_iso": "2026-12-01T11:09:49-03:00",
+      "fecha_raw": "01/12/2026 11:09 hs",
+      "antiguedad_horas": 0.1,
+      "timestamp": 1796134189.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Otra baja en el oficialismo de cara a las elecciones en Peñarol: Jorge Nirenberg no integrará la lista",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObVRINjBPRnY1NjdMRzJ4WHduYUVGUk5UUTc1S3gwYnN5ckpoOHFuaUpWQnEtUUpKX01MWnJfR3I5TDgxclRWOHZCdGZfcEVxRmtjMDYzd3dYalFJazdlaUQ1M3d5bW4yUTNVdkdmTmk4QXBDOFY2dkRLWjd5azRBclY0dm43VEFuZHFXcVZPSFhaZU0yZzB6aU8wQWVtRG5vZGFkMUpPVTltdHVKSmJOV1JDbkN0OUlob1U2a09xMmQ1RGZXYUc5UV9tUFBibUJnTVlVbTJ2dXN1QQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 01/12/2026 a las 10:03 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "01/12/2026 10:03",
+      "fecha_iso": "2026-12-01T10:03:54-03:00",
+      "fecha_raw": "01/12/2026 10:03 hs",
+      "antiguedad_horas": 1.2,
+      "timestamp": 1796130234.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Elecciones en Peñarol: los resultados de una nueva encuesta que divulgó el oficialismo de cara al 12 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdDNHbldnbWhGaTFyS2VaRGh3d09QYVVKekxfVEF4LWQwQ0RzTy0tVmNVS214Q2JhWTR1OFJnWkc0NUlFZmozdklKUkp3VUFONFZyVDM0cXkxaEliMUhzZXFXWmlFWWZZWU1ZRWRKLWUyV3R3N2VOSmhaUlA3RXpKbkZmRjJ5WDBCZFh2Vm9wUmcxdGM2eVktQkg2S1pCaWhidVlSeFU3QkpmUjdMTGlZNFJhY1lKY0pibkFXUkwycEZ0S2xFeG5NNWc0SGZlS3BkWklxU2hzRWg3S2lPVW93eGZvOWhVVUlC?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 01/12/2026 a las 09:10 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "01/12/2026 09:10",
+      "fecha_iso": "2026-12-01T09:10:08-03:00",
+      "fecha_raw": "01/12/2026 09:10 hs",
+      "antiguedad_horas": 2.1,
+      "timestamp": 1796127008.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "El expresidente de Palmeiras con el que podría contar Evaristo González si gana las elecciones en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWW9YVjZMbk1yb2VPcUpOc2FXSzVqMUpER3hqcDhUTl9qM0FkNjFvMVNIRUtaMFZLWHBnX1I5Y0xGbFVVVTVSMDd3eTBMTU9MRHgxcnVrQTlxVVNUNEFtOG02dEVSZW53R0t1UnZ4RkxrdlphZkVQeUJCQ3RrVmF5ZHA3WGxlVU1qLVFVRUNxa05rYnRUVEV2N2c3eHFMdDJRMllVakh4SWVnLVp4c3VwcW41RGRkaFlsMlFfT05FMklPbHZwYjVMZk1xRWtwTk9MOV9XdG9HdHB5MWtMRC04?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 30/11/2026 a las 21:56 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "30/11/2026 21:56",
+      "fecha_iso": "2026-11-30T21:56:37-03:00",
+      "fecha_raw": "30/11/2026 21:56 hs",
+      "antiguedad_horas": 13.3,
+      "timestamp": 1796086597.0,
+      "peso": 1.25
     },
     {
       "titulo": "“No es una revancha”: Nahuel Herrera palpitó Liverpool-Peñarol y se refirió a su futuro",
@@ -105,7 +141,7 @@
       "fecha": "30/11/2026 20:39",
       "fecha_iso": "2026-11-30T20:39:00-03:00",
       "fecha_raw": "30/11/2026 20:39 hs",
-      "antiguedad_horas": 14.1,
+      "antiguedad_horas": 14.6,
       "timestamp": 1796081940.0,
       "peso": 1.2
     },
@@ -117,21 +153,9 @@
       "fecha": "30/11/2026 20:36",
       "fecha_iso": "2026-11-30T20:36:00-03:00",
       "fecha_raw": "30/11/2026 20:36 hs",
-      "antiguedad_horas": 14.2,
+      "antiguedad_horas": 14.7,
       "timestamp": 1796081760.0,
       "peso": 1.1
-    },
-    {
-      "titulo": "Peñarol con \"todos los jugadores bien y a disposición\" para las finales ante Liverpool, dijo Diego Aguirre",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ2l3MUVJS29iSlhtUE5NelpFOHB6YlJvTUkyQW1saDFjUkZ3UE1Mb0toRmdkVExyazZYWk5aMXVrNWlkTzNha29jWGFFLVBlVHdubGpnZ1NwcHVHSmdmMHdGbHliRlRCa1VfcDhjdWdjdklxY19wSU8yNF80aWJnWGlJcUUxeGZkVWVLMDJId2dMN2F1Ukh1dEFSYmNCSUZKMlkxdTNtRnQ2TUVKWHFUYk4zY2lZOVEtanJadTh3b19kRWh1THpwRUJER2hiMk3SAdQBQVVfeXFMT253YUxrMmY2eWxSX092M1R2Tnpxb3pOVG0wVE1lWXowOXZKcG02SzBwNHNxX0JUM0VDSWRYYzJ6eWxBTy13RjJDSFFoVFZSaWw0czBLbnRENFlSaTdZTlg0c0lMc1RjQ2pkZk9VeWdoa3dwYjBCS1NXeXpBOTU2Nk1YYkFOanFFNlJIMGVhZEdFZEF3V0lhS203aHpJUk1VQl9QMnVzNG8yVjlZMmxMU0Z1OFRWWFdZMF9yNXZuSUw1QTlnWWYtc0RldEk0RWRNSlVfSWo?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Telenoche el 30/11/2026 a las 18:17 hs.",
-      "fuente": "Telenoche",
-      "fecha": "30/11/2026 18:17",
-      "fecha_iso": "2026-11-30T18:17:00-03:00",
-      "fecha_raw": "30/11/2026 18:17 hs",
-      "antiguedad_horas": 16.5,
-      "timestamp": 1796073420.0,
-      "peso": 1.05
     },
     {
       "titulo": "Peñarol: Diego Aguirre habló de las finales con Liverpool, Leo Fernández y su futuro",
@@ -141,7 +165,7 @@
       "fecha": "30/11/2026 17:22",
       "fecha_iso": "2026-11-30T17:22:00-03:00",
       "fecha_raw": "30/11/2026 17:22 hs",
-      "antiguedad_horas": 17.4,
+      "antiguedad_horas": 17.9,
       "timestamp": 1796070120.0,
       "peso": 1.2
     },
@@ -153,7 +177,7 @@
       "fecha": "30/11/2026 16:39",
       "fecha_iso": "2026-11-30T16:39:00-03:00",
       "fecha_raw": "30/11/2026 16:39 hs",
-      "antiguedad_horas": 18.1,
+      "antiguedad_horas": 18.6,
       "timestamp": 1796067540.0,
       "peso": 1.2
     },
@@ -165,7 +189,7 @@
       "fecha": "30/11/2026 14:49",
       "fecha_iso": "2026-11-30T14:49:00-03:00",
       "fecha_raw": "30/11/2026 14:49 hs",
-      "antiguedad_horas": 19.9,
+      "antiguedad_horas": 20.4,
       "timestamp": 1796060940.0,
       "peso": 1.25
     },
@@ -177,33 +201,9 @@
       "fecha": "30/11/2026 13:52",
       "fecha_iso": "2026-11-30T13:52:28-03:00",
       "fecha_raw": "30/11/2026 13:52 hs",
-      "antiguedad_horas": 20.9,
+      "antiguedad_horas": 21.4,
       "timestamp": 1796057548.0,
       "peso": 1.05
-    },
-    {
-      "titulo": "De las lágrimas en el Centenario a la revancha en el Viera: la hora de Leonel Jaime, la carta de Peñarol para destrabar a su rival más incómodo en las finales",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQaVk1ZWtrekVISnJ6VjNpTnNRNC1mRk1ZcHFyWG9rNXFLYnpIb2pTSVlGT2hWWU02OGo4aFlldlMtakp5WDQtMTNyUDJ0VWQ2Y3l1Y3JQQXBoMHRVWU5ZWUJXLXV5QTZRMXVSR3JZcFZkbmVXcTNPNU1zbWZFZ1luVnhabll6Z2txWU9zdm5BM0ZqS2RNVmVJZUlsRnU0ZVhJT3RyUXpVbFhNTzJjbkZzOWhQdkttcDNIMnpXSjZkbTJuZEZyUE0tRjhQR2E2SkZkM19UM0hEeXk5eEFaQW9GcGxkUnlFaGRQdDViV2RVMDFvS0Y3Ukt3WjlNclRxUUxoSXdwcUJHMGw1aV9C0gGSAkFVX3lxTE8yWFVzZy1HT2xrSl9rZ3Q4OXhuSW9jSXpIR01YN055cUllbEN4Q20wQVlheTdmaFJxcDA1MVFjVTlkV3JIQnREYU8yTlFrZDhlREVPVVlOb2ZOT01sR0czS1JMY05EM25NeENzMUEwa3ZtbXItaVhHOUVTcHVNdERCTzJSU1RhM3o1YVlYMjRUZEZIVVp5SmVOcFV4c3FFaFhoTWc1dENZNkg0TEwyWTkydEpSQVdDczlRaFJCTVhSb2pQNXJydmZ0VXJ0V2VDcGpvTUVTdnJYM0ozaHdfRUJKaTh1OWp5ZlVvNDdUbFFZUVNHVmh3RHY1VDVRdGltV0cyTjhibENhVWdWZEp3SmVDMUE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 30/11/2026 a las 13:05 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "30/11/2026 13:05",
-      "fecha_iso": "2026-11-30T13:05:00-03:00",
-      "fecha_raw": "30/11/2026 13:05 hs",
-      "antiguedad_horas": 21.7,
-      "timestamp": 1796054700.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Camino al Mundial de Clubes 2029: así quedó el ranking sudamericano tras la consagración de Palmeiras y cómo están Nacional y Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVWJtbWxvcGItck5xaW9ZcTN1UXZEVi16eFVmeXRxdTlybTRmMUk5WjRDb3pLZXkwT2g4ZUFFLXd5M0o0V0xRNnkxRkRHcm5tcTNZVzUwQmF2cTRpV255TC1hOWxqZ19kbnFLRVotM21OR2ZXdk5xR1JrbUJ1U0xrWGxWVE5ReTJYVnFsQVY0VTB2RTlabXhaRlhFY1JKN2lRN1g0aGd3cDJtX3Jubm9SOXlyU1hRVWxxeVhSeFE1cXZ4OXZOZFFqWm5rRGUxMk1WTDNXSjBGSzVFSkJ5cHB5VnFPWnU2UVZhRFpqUzBlWVJpS2hfc0pYZ280RzNsWjEtXzBfczVWck5na2lrakNCbdIBlgJBVV95cUxQOUdkMTc0WGFmc21TVmpQaWZMWE9KbU15NFpuTnRHRG5PNEtUZlNNQ2p2RmJYa1puUXhMTkplSnRVTHN2UWtvWHRRUWpCOWpGb3drR2w5a1JiUk1qVkZwaVBkcmlmMW5sSG5wdXJ5ZWpLWWZnUElSb2VSaHAxbTFTaEpmQzE2OUI0eFdVLTZfbFF3d2tzNlo4bndCazkxX3QzeUNQQVI5ZWZORVpFUWtzZDY4LXp0YWRtblJXRFVZakc0enhKSGJIZ1p5bDZUeVFSNGp3RURBSzFxVTBaYXJUZFpmUHBKc0NHdXlSX2JHSnlXTkJMdHJWOTlzZ3F1LXhsbzVNVV9Qaml3NmthRXBHaXNYcHUyZw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 29/11/2026 a las 17:15 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "29/11/2026 17:15",
-      "fecha_iso": "2026-11-29T17:15:00-03:00",
-      "fecha_raw": "29/11/2026 17:15 hs",
-      "antiguedad_horas": 41.5,
-      "timestamp": 1795983300.0,
-      "peso": 1.25
     }
   ]
 }
