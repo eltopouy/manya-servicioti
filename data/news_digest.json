@@ -1,5 +1,5 @@
 {
-  "actualizado": "01/12/2026 09:45",
+  "actualizado": "01/12/2026 10:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,7 +93,7 @@
       "fecha": "30/11/2026 22:22",
       "fecha_iso": "2026-11-30T22:22:32-03:00",
       "fecha_raw": "30/11/2026 22:22 hs",
-      "antiguedad_horas": 11.4,
+      "antiguedad_horas": 11.9,
       "timestamp": 1796088152.0,
       "peso": 1.05
     },
@@ -105,7 +105,7 @@
       "fecha": "30/11/2026 21:56",
       "fecha_iso": "2026-11-30T21:56:37-03:00",
       "fecha_raw": "30/11/2026 21:56 hs",
-      "antiguedad_horas": 11.8,
+      "antiguedad_horas": 12.3,
       "timestamp": 1796086597.0,
       "peso": 1.25
     },
@@ -117,7 +117,7 @@
       "fecha": "30/11/2026 20:39",
       "fecha_iso": "2026-11-30T20:39:00-03:00",
       "fecha_raw": "30/11/2026 20:39 hs",
-      "antiguedad_horas": 13.1,
+      "antiguedad_horas": 13.6,
       "timestamp": 1796081940.0,
       "peso": 1.2
     },
@@ -129,21 +129,9 @@
       "fecha": "30/11/2026 20:36",
       "fecha_iso": "2026-11-30T20:36:00-03:00",
       "fecha_raw": "30/11/2026 20:36 hs",
-      "antiguedad_horas": 13.2,
+      "antiguedad_horas": 13.7,
       "timestamp": 1796081760.0,
       "peso": 1.1
-    },
-    {
-      "titulo": "Peñarol con \"todos los jugadores bien y a disposición\" para las finales ante Liverpool, dijo Diego Aguirre",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ2l3MUVJS29iSlhtUE5NelpFOHB6YlJvTUkyQW1saDFjUkZ3UE1Mb0toRmdkVExyazZYWk5aMXVrNWlkTzNha29jWGFFLVBlVHdubGpnZ1NwcHVHSmdmMHdGbHliRlRCa1VfcDhjdWdjdklxY19wSU8yNF80aWJnWGlJcUUxeGZkVWVLMDJId2dMN2F1Ukh1dEFSYmNCSUZKMlkxdTNtRnQ2TUVKWHFUYk4zY2lZOVEtanJadTh3b19kRWh1THpwRUJER2hiMk3SAdQBQVVfeXFMT253YUxrMmY2eWxSX092M1R2Tnpxb3pOVG0wVE1lWXowOXZKcG02SzBwNHNxX0JUM0VDSWRYYzJ6eWxBTy13RjJDSFFoVFZSaWw0czBLbnRENFlSaTdZTlg0c0lMc1RjQ2pkZk9VeWdoa3dwYjBCS1NXeXpBOTU2Nk1YYkFOanFFNlJIMGVhZEdFZEF3V0lhS203aHpJUk1VQl9QMnVzNG8yVjlZMmxMU0Z1OFRWWFdZMF9yNXZuSUw1QTlnWWYtc0RldEk0RWRNSlVfSWo?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Telenoche el 30/11/2026 a las 18:17 hs.",
-      "fuente": "Telenoche",
-      "fecha": "30/11/2026 18:17",
-      "fecha_iso": "2026-11-30T18:17:00-03:00",
-      "fecha_raw": "30/11/2026 18:17 hs",
-      "antiguedad_horas": 15.5,
-      "timestamp": 1796073420.0,
-      "peso": 1.05
     },
     {
       "titulo": "Peñarol: Diego Aguirre habló de las finales con Liverpool, Leo Fernández y su futuro",
@@ -153,7 +141,7 @@
       "fecha": "30/11/2026 17:22",
       "fecha_iso": "2026-11-30T17:22:00-03:00",
       "fecha_raw": "30/11/2026 17:22 hs",
-      "antiguedad_horas": 16.4,
+      "antiguedad_horas": 16.9,
       "timestamp": 1796070120.0,
       "peso": 1.2
     },
@@ -165,7 +153,7 @@
       "fecha": "30/11/2026 16:39",
       "fecha_iso": "2026-11-30T16:39:00-03:00",
       "fecha_raw": "30/11/2026 16:39 hs",
-      "antiguedad_horas": 17.1,
+      "antiguedad_horas": 17.6,
       "timestamp": 1796067540.0,
       "peso": 1.2
     },
@@ -177,7 +165,7 @@
       "fecha": "30/11/2026 13:52",
       "fecha_iso": "2026-11-30T13:52:28-03:00",
       "fecha_raw": "30/11/2026 13:52 hs",
-      "antiguedad_horas": 19.9,
+      "antiguedad_horas": 20.4,
       "timestamp": 1796057548.0,
       "peso": 1.05
     },
@@ -189,7 +177,7 @@
       "fecha": "30/11/2026 13:51",
       "fecha_iso": "2026-11-30T13:51:43-03:00",
       "fecha_raw": "30/11/2026 13:51 hs",
-      "antiguedad_horas": 19.9,
+      "antiguedad_horas": 20.4,
       "timestamp": 1796057503.0,
       "peso": 1.25
     },
@@ -201,8 +189,20 @@
       "fecha": "30/11/2026 13:05",
       "fecha_iso": "2026-11-30T13:05:00-03:00",
       "fecha_raw": "30/11/2026 13:05 hs",
-      "antiguedad_horas": 20.7,
+      "antiguedad_horas": 21.2,
       "timestamp": 1796054700.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Beneficios a socios de Peñarol en las elecciones: críticas a Ruglio, evolución de la cuota y promesas de Damiani",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOXzVlNDdnWXljdzg1NTVyMTNjY3FxOUtlS01Dd2pnYlZ5R245T05XaVY1VW54ZV9YVkQxOENFcjhKZFhLNkZlZ3FacnB5Wkd1UWRIUHhZNHZGMG9xY28wY3Z1NHJOUmQ4TkRnOFBNdHFhSXZtOVpnSHJpYTI4SHpnRFg3akpwZHpCRzhSVkdMNXFIZ3RoajlaUFpLcHNxY3IyUUxybElsel9yczV0WWhkalc2SUJYWEpLWmZCYWgxUjl5R1hQVGFmenNjVFJuUXRSbzhJbWlKcEFMZWdGLWZsZDNucU94UQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 30/11/2026 a las 03:31 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "30/11/2026 03:31",
+      "fecha_iso": "2026-11-30T03:31:23-03:00",
+      "fecha_raw": "30/11/2026 03:31 hs",
+      "antiguedad_horas": 30.7,
+      "timestamp": 1796020283.0,
       "peso": 1.25
     }
   ]
