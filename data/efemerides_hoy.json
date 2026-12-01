@@ -2,95 +2,95 @@
   "fecha_consulta": "30/11/2026",
   "dia_mes": "30 de Noviembre",
   "fuente": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
-  "total_partidos_dia": 9,
+  "total_partidos_dia": 8,
   "partidos_historicos": [
     {
-      "fecha": "2003-11-30",
-      "ano": "2003",
-      "rival": "Miramar Misiones",
+      "fecha": "2024-12-01",
+      "ano": "2024",
+      "rival": "Fénix",
       "goles_penarol": 3,
       "goles_rival": 1,
-      "resultado": "Peñarol 3 - 1 Miramar Misiones",
+      "resultado": "Peñarol 3 - 1 Fénix",
+      "torneo": "Torneo Clausura",
+      "estadio": "Campeón del Siglo",
+      "goles_detalle": "Eduardo Darias (P) 1', Guillermo Pereira (F e/c) 23', Guillermo Pereira (F) 28' y Leonardo Fernández (P) 51'"
+    },
+    {
+      "fecha": "2002-12-01",
+      "ano": "2002",
+      "rival": "Danubio",
+      "goles_penarol": 3,
+      "goles_rival": 1,
+      "resultado": "Peñarol 3 - 1 Danubio",
       "torneo": "Torneo Clausura",
       "estadio": "Centenario",
-      "goles_detalle": "Ricardo Varela (M) 4', Fabián Césaro (P) 10', Pablo Javier Bengoechea (P) 73' y Daniel Jiménez (P) 82'"
+      "goles_detalle": "Fabián Estoyanoff (P) 22', Darwin Quintana (D e/c) 52', Juan Manuel Olivera (D) 81' y Pablo Javier Bengoechea (P) 82' de penal"
     },
     {
-      "fecha": "1995-11-30",
-      "ano": "1995",
-      "rival": "Frontera Rivera",
-      "goles_penarol": 2,
+      "fecha": "1997-12-01",
+      "ano": "1997",
+      "rival": "Huracán Buceo",
+      "goles_penarol": 1,
       "goles_rival": 0,
-      "resultado": "Peñarol 2 - 0 Frontera Rivera",
+      "resultado": "Peñarol 1 - 0 Huracán Buceo",
       "torneo": "Torneo Liguilla Pre Libertadores",
       "estadio": "Centenario",
-      "goles_detalle": "Luis Romero (P) 32' y Pablo Javier Bengoechea (P) 80'"
+      "goles_detalle": "Marcelo Zalayeta (P) 43'"
     },
     {
-      "fecha": "1991-11-30",
-      "ano": "1991",
-      "rival": "Liverpool",
-      "goles_penarol": 2,
-      "goles_rival": 0,
-      "resultado": "Peñarol 2 - 0 Liverpool",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Sergio Martínez (P) 23' y William Castro (P) 28'"
-    },
-    {
-      "fecha": "1986-11-30",
-      "ano": "1986",
+      "fecha": "1968-12-01",
+      "ano": "1968",
       "rival": "Cerro",
       "goles_penarol": 2,
       "goles_rival": 0,
       "resultado": "Peñarol 2 - 0 Cerro",
       "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Diego Aguirre (2) 16' y 56'"
+      "estadio": "Luis Alberto Tróccoli",
+      "goles_detalle": "Pedro Rocha 10' y Alberto Spencer 61'"
     },
     {
-      "fecha": "1982-11-30",
-      "ano": "1982",
-      "rival": "Cobreloa (Chi)",
+      "fecha": "1962-12-01",
+      "ano": "1962",
+      "rival": "Cerro",
+      "goles_penarol": 4,
+      "goles_rival": 0,
+      "resultado": "Peñarol 4 - 0 Cerro",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Juan Joya 19', Alberto Spencer (2) 49' y 55' y Pedro Rocha 61'"
+    },
+    {
+      "fecha": "1935-12-01",
+      "ano": "1935",
+      "rival": "Racing",
       "goles_penarol": 1,
       "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 Cobreloa (Chi)",
-      "torneo": "Copa Libertadores de América",
-      "estadio": "Nacional de Santiago de Chile",
-      "goles_detalle": "Fernando Morena 90'"
+      "resultado": "Peñarol 1 - 0 Racing",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Adelaido Camaití (P) 14'"
     },
     {
-      "fecha": "1974-11-30",
-      "ano": "1974",
-      "rival": "River Plate",
-      "goles_penarol": 2,
+      "fecha": "1918-12-01",
+      "ano": "1918",
+      "rival": "Independiente (Arg)",
+      "goles_penarol": 4,
       "goles_rival": 0,
-      "resultado": "Peñarol 2 - 0 River Plate",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Daniel Quevedo 37' y Luis Angrissani en contra 68'"
+      "resultado": "Peñarol 4 - 0 Independiente (Arg)",
+      "torneo": "Copa de Honor (Copa Cusenier) (Serie Rioplatense)",
+      "estadio": "Parque Pereira",
+      "goles_detalle": "José Pérez (P) 7', Armando Artigas (P) 55', Guillermo Ferrero (P) 86' y Guillermo Ferrero (P) 88'"
     },
     {
-      "fecha": "1963-11-30",
-      "ano": "1963",
-      "rival": "Rampla Juniors",
-      "goles_penarol": 3,
-      "goles_rival": 1,
-      "resultado": "Peñarol 3 - 1 Rampla Juniors",
+      "fecha": "1909-12-01",
+      "ano": "1909",
+      "rival": "Oriental",
+      "goles_penarol": 0,
+      "goles_rival": 0,
+      "resultado": "Peñarol 0 - 0 Oriental",
       "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Juan Joya 12', Pedro Rocha 66' y Miguel Ángel Reznik 85'"
-    },
-    {
-      "fecha": "1957-11-30",
-      "ano": "1957",
-      "rival": "Racing",
-      "goles_penarol": 3,
-      "goles_rival": 2,
-      "resultado": "Peñarol 3 - 2 Racing",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Oscar Leicht (P) 7', M. Custodio (R e/c) 49' y Elio Montaño (P) 61'"
+      "estadio": "Villa Peñarol",
+      "goles_detalle": null
     }
   ],
   "cumpleanos_glorias": [
@@ -104,6 +104,20 @@
     {
       "nombre": "Luis Garisto",
       "fecha_nacimiento": "1945-12-03T00:00:00.000Z",
+      "partidos": null,
+      "goles": null,
+      "titulos": 0
+    },
+    {
+      "nombre": "Óscar Míguez",
+      "fecha_nacimiento": "1927-12-05T00:00:00.000Z",
+      "partidos": null,
+      "goles": null,
+      "titulos": 0
+    },
+    {
+      "nombre": "Marcelo Zalayeta",
+      "fecha_nacimiento": "1978-12-05T00:00:00.000Z",
       "partidos": null,
       "goles": null,
       "titulos": 0
