@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/11/2026 23:45",
+  "actualizado": "01/12/2026 00:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,9 +93,21 @@
       "fecha": "30/11/2026 21:56",
       "fecha_iso": "2026-11-30T21:56:37-03:00",
       "fecha_raw": "30/11/2026 21:56 hs",
-      "antiguedad_horas": 1.8,
+      "antiguedad_horas": 2.8,
       "timestamp": 1796086597.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "“No es una revancha”: Nahuel Herrera palpitó Liverpool-Peñarol y se refirió a su futuro",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNR3JvakY4Z2lyVlp0Q1J2WVAtTnRxdGxHMVBBZFZrdllvRFI3WUFlNGV6dkNSdnpGQ183Ml9JWTlZQnRkOG8zb3NYWWZWOVl6b0FpeEp3aFdYQ3JqckJqVG4zNjMxLUFfX2hLa19GYTZhWnRfR3NtYUtPVnBnZW5jOEowMGpyWmNHZzFEV0xCOXdVaWJMTlpYb0dGUUMyZnRWdWtHdVhGLUsxTEkteW5ZckNJQUpFeUlKMUpzcEFuTHpwOGZ6cVVJQWdHUkdCS0XSAfMBQVVfeXFMTTdEYlExNlNmeElPQk92ZGtxZ1cya09JRmI4ZXpjSGI3NmZWX0VnUVpmRFRqOFU0a3h1SFVLN2tqWkJGc0ktd1pFUFNxMFJsenV5WVRTZk4xV25tcmFrdjlWYUtYWS04c0FFY1FoVjVUVTVXY0NRVDk4cE5DallqX2UzU1BuX1pfdjE0c1FUZ0ZWdXpZMTBtRGlobFZ5NWxGU3Q4ajN2ekJJMXcwVVpxdWo1QVpXVUdsS19qU1NZc3pYa1pQbmNHcVVTM2JFWHNyRmJfUmctN2RhdWtQSkhyNWRQLVZnUnk1LXFEVm1jcTh3UEJj?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 30/11/2026 a las 20:39 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "30/11/2026 20:39",
+      "fecha_iso": "2026-11-30T20:39:00-03:00",
+      "fecha_raw": "30/11/2026 20:39 hs",
+      "antiguedad_horas": 4.1,
+      "timestamp": 1796081940.0,
+      "peso": 1.2
     },
     {
       "titulo": "Bomberos trabajan en incendio en un depósito de Peñarol; al momento el fuego está controlado",
@@ -105,7 +117,7 @@
       "fecha": "30/11/2026 20:36",
       "fecha_iso": "2026-11-30T20:36:00-03:00",
       "fecha_raw": "30/11/2026 20:36 hs",
-      "antiguedad_horas": 3.2,
+      "antiguedad_horas": 4.2,
       "timestamp": 1796081760.0,
       "peso": 1.1
     },
@@ -117,21 +129,9 @@
       "fecha": "30/11/2026 17:22",
       "fecha_iso": "2026-11-30T17:22:00-03:00",
       "fecha_raw": "30/11/2026 17:22 hs",
-      "antiguedad_horas": 6.4,
+      "antiguedad_horas": 7.4,
       "timestamp": 1796070120.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Nahuel Herrera: por qué la final con Liverpool no es revancha para Peñarol, qué significa Pezzella y su futuro",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMHZJRUxQTW9BeGhsUkFacy1lM09iekowWHFuS1l1TzBKUjJKWUM4V1lKcFhUcXplekhSejEwdDI4a1IwMVJkbHFWRmFWb2lrNFY2c3pvcjFZWHc1cnV5VDBjMUw4TC10VV83M1NHTjNTY1V6UUZKSlo4S1ZsV1RNdU52RkYweFdXLVlEV3lkSmxwMFNUZVpsN1Y1SDdMNU95MHBtZGc0dmVra3dzYkt2MzF4SVRMa1dicV9pVDFhWVEyTUdBRGpoZWVzUTJJYmszT0d2azN2M1hxajlaTndpRzI3cw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 30/11/2026 a las 17:15 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "30/11/2026 17:15",
-      "fecha_iso": "2026-11-30T17:15:43-03:00",
-      "fecha_raw": "30/11/2026 17:15 hs",
-      "antiguedad_horas": 6.5,
-      "timestamp": 1796069743.0,
-      "peso": 1.25
     },
     {
       "titulo": "Están a la venta las entradas para la final de vuelta entre Peñarol y Liverpool. Detalles",
@@ -141,7 +141,7 @@
       "fecha": "30/11/2026 16:39",
       "fecha_iso": "2026-11-30T16:39:00-03:00",
       "fecha_raw": "30/11/2026 16:39 hs",
-      "antiguedad_horas": 7.1,
+      "antiguedad_horas": 8.1,
       "timestamp": 1796067540.0,
       "peso": 1.2
     },
@@ -153,7 +153,7 @@
       "fecha": "30/11/2026 16:22",
       "fecha_iso": "2026-11-30T16:22:00-03:00",
       "fecha_raw": "30/11/2026 16:22 hs",
-      "antiguedad_horas": 7.4,
+      "antiguedad_horas": 8.4,
       "timestamp": 1796066520.0,
       "peso": 1.25
     },
@@ -165,7 +165,7 @@
       "fecha": "30/11/2026 14:49",
       "fecha_iso": "2026-11-30T14:49:00-03:00",
       "fecha_raw": "30/11/2026 14:49 hs",
-      "antiguedad_horas": 8.9,
+      "antiguedad_horas": 9.9,
       "timestamp": 1796060940.0,
       "peso": 1.25
     },
@@ -177,7 +177,7 @@
       "fecha": "30/11/2026 13:52",
       "fecha_iso": "2026-11-30T13:52:28-03:00",
       "fecha_raw": "30/11/2026 13:52 hs",
-      "antiguedad_horas": 9.9,
+      "antiguedad_horas": 10.9,
       "timestamp": 1796057548.0,
       "peso": 1.05
     },
@@ -189,7 +189,7 @@
       "fecha": "30/11/2026 13:51",
       "fecha_iso": "2026-11-30T13:51:43-03:00",
       "fecha_raw": "30/11/2026 13:51 hs",
-      "antiguedad_horas": 9.9,
+      "antiguedad_horas": 10.9,
       "timestamp": 1796057503.0,
       "peso": 1.25
     },
@@ -201,7 +201,7 @@
       "fecha": "30/11/2026 03:31",
       "fecha_iso": "2026-11-30T03:31:23-03:00",
       "fecha_raw": "30/11/2026 03:31 hs",
-      "antiguedad_horas": 20.2,
+      "antiguedad_horas": 21.2,
       "timestamp": 1796020283.0,
       "peso": 1.25
     }
