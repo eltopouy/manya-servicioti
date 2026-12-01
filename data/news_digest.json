@@ -1,5 +1,5 @@
 {
-  "actualizado": "01/12/2026 02:45",
+  "actualizado": "01/12/2026 03:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -86,6 +86,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "SE VIENEN LAS FINALES DEL CAMPEONATO URUGUAYO ENTRE PEÑAROL Y LIVERPOOL - La oral deportiva",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXoxTEtEOGZBekxLSzN6SVllUjNSd285RXNMMW90a0Y0WnFhNnJxb3dZUXBmWDJLU1hCQTFrdklHVkxmZDJETV9OanRNUWM0WXpQN0l5RUdTWU5ubHZrdjFaX2pUVi1EMk1sTFA2aHlLcVBmUklaVjlsZnRZLWNqUktjbWJldi1XcFp6RElpSHZiZEVjWEI0Q2FVYU5Kek90VGpLVzdBZGNGZDRCSWhJVDIyMm4?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 30/11/2026 a las 22:22 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "30/11/2026 22:22",
+      "fecha_iso": "2026-11-30T22:22:32-03:00",
+      "fecha_raw": "30/11/2026 22:22 hs",
+      "antiguedad_horas": 5.4,
+      "timestamp": 1796088152.0,
+      "peso": 1.05
+    },
+    {
       "titulo": "El expresidente de Palmeiras con el que podría contar Evaristo González si gana las elecciones en Peñarol",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWW9YVjZMbk1yb2VPcUpOc2FXSzVqMUpER3hqcDhUTl9qM0FkNjFvMVNIRUtaMFZLWHBnX1I5Y0xGbFVVVTVSMDd3eTBMTU9MRHgxcnVrQTlxVVNUNEFtOG02dEVSZW53R0t1UnZ4RkxrdlphZkVQeUJCQ3RrVmF5ZHA3WGxlVU1qLVFVRUNxa05rYnRUVEV2N2c3eHFMdDJRMllVakh4SWVnLVp4c3VwcW41RGRkaFlsMlFfT05FMklPbHZwYjVMZk1xRWtwTk9MOV9XdG9HdHB5MWtMRC04?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 30/11/2026 a las 21:56 hs.",
@@ -93,7 +105,7 @@
       "fecha": "30/11/2026 21:56",
       "fecha_iso": "2026-11-30T21:56:37-03:00",
       "fecha_raw": "30/11/2026 21:56 hs",
-      "antiguedad_horas": 4.8,
+      "antiguedad_horas": 5.8,
       "timestamp": 1796086597.0,
       "peso": 1.25
     },
@@ -105,7 +117,7 @@
       "fecha": "30/11/2026 20:39",
       "fecha_iso": "2026-11-30T20:39:00-03:00",
       "fecha_raw": "30/11/2026 20:39 hs",
-      "antiguedad_horas": 6.1,
+      "antiguedad_horas": 7.1,
       "timestamp": 1796081940.0,
       "peso": 1.2
     },
@@ -117,7 +129,7 @@
       "fecha": "30/11/2026 20:36",
       "fecha_iso": "2026-11-30T20:36:00-03:00",
       "fecha_raw": "30/11/2026 20:36 hs",
-      "antiguedad_horas": 6.2,
+      "antiguedad_horas": 7.2,
       "timestamp": 1796081760.0,
       "peso": 1.1
     },
@@ -129,7 +141,7 @@
       "fecha": "30/11/2026 17:22",
       "fecha_iso": "2026-11-30T17:22:00-03:00",
       "fecha_raw": "30/11/2026 17:22 hs",
-      "antiguedad_horas": 9.4,
+      "antiguedad_horas": 10.4,
       "timestamp": 1796070120.0,
       "peso": 1.2
     },
@@ -141,7 +153,7 @@
       "fecha": "30/11/2026 16:39",
       "fecha_iso": "2026-11-30T16:39:00-03:00",
       "fecha_raw": "30/11/2026 16:39 hs",
-      "antiguedad_horas": 10.1,
+      "antiguedad_horas": 11.1,
       "timestamp": 1796067540.0,
       "peso": 1.2
     },
@@ -153,7 +165,7 @@
       "fecha": "30/11/2026 14:49",
       "fecha_iso": "2026-11-30T14:49:00-03:00",
       "fecha_raw": "30/11/2026 14:49 hs",
-      "antiguedad_horas": 11.9,
+      "antiguedad_horas": 12.9,
       "timestamp": 1796060940.0,
       "peso": 1.25
     },
@@ -165,7 +177,7 @@
       "fecha": "30/11/2026 13:52",
       "fecha_iso": "2026-11-30T13:52:28-03:00",
       "fecha_raw": "30/11/2026 13:52 hs",
-      "antiguedad_horas": 12.9,
+      "antiguedad_horas": 13.9,
       "timestamp": 1796057548.0,
       "peso": 1.05
     },
@@ -177,7 +189,7 @@
       "fecha": "30/11/2026 13:51",
       "fecha_iso": "2026-11-30T13:51:43-03:00",
       "fecha_raw": "30/11/2026 13:51 hs",
-      "antiguedad_horas": 12.9,
+      "antiguedad_horas": 13.9,
       "timestamp": 1796057503.0,
       "peso": 1.25
     },
@@ -189,20 +201,8 @@
       "fecha": "30/11/2026 03:31",
       "fecha_iso": "2026-11-30T03:31:23-03:00",
       "fecha_raw": "30/11/2026 03:31 hs",
-      "antiguedad_horas": 23.2,
+      "antiguedad_horas": 24.2,
       "timestamp": 1796020283.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Camino al Mundial de Clubes 2029: así quedó el ranking sudamericano tras la consagración de Palmeiras y cómo están Nacional y Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVWJtbWxvcGItck5xaW9ZcTN1UXZEVi16eFVmeXRxdTlybTRmMUk5WjRDb3pLZXkwT2g4ZUFFLXd5M0o0V0xRNnkxRkRHcm5tcTNZVzUwQmF2cTRpV255TC1hOWxqZ19kbnFLRVotM21OR2ZXdk5xR1JrbUJ1U0xrWGxWVE5ReTJYVnFsQVY0VTB2RTlabXhaRlhFY1JKN2lRN1g0aGd3cDJtX3Jubm9SOXlyU1hRVWxxeVhSeFE1cXZ4OXZOZFFqWm5rRGUxMk1WTDNXSjBGSzVFSkJ5cHB5VnFPWnU2UVZhRFpqUzBlWVJpS2hfc0pYZ280RzNsWjEtXzBfczVWck5na2lrakNCbdIBlgJBVV95cUxQOUdkMTc0WGFmc21TVmpQaWZMWE9KbU15NFpuTnRHRG5PNEtUZlNNQ2p2RmJYa1puUXhMTkplSnRVTHN2UWtvWHRRUWpCOWpGb3drR2w5a1JiUk1qVkZwaVBkcmlmMW5sSG5wdXJ5ZWpLWWZnUElSb2VSaHAxbTFTaEpmQzE2OUI0eFdVLTZfbFF3d2tzNlo4bndCazkxX3QzeUNQQVI5ZWZORVpFUWtzZDY4LXp0YWRtblJXRFVZakc0enhKSGJIZ1p5bDZUeVFSNGp3RURBSzFxVTBaYXJUZFpmUHBKc0NHdXlSX2JHSnlXTkJMdHJWOTlzZ3F1LXhsbzVNVV9Qaml3NmthRXBHaXNYcHUyZw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 29/11/2026 a las 17:15 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "29/11/2026 17:15",
-      "fecha_iso": "2026-11-29T17:15:00-03:00",
-      "fecha_raw": "29/11/2026 17:15 hs",
-      "antiguedad_horas": 33.5,
-      "timestamp": 1795983300.0,
       "peso": 1.25
     }
   ]
