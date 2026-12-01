@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/11/2026 22:45",
+  "actualizado": "30/11/2026 23:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -86,6 +86,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "El expresidente de Palmeiras con el que podría contar Evaristo González si gana las elecciones en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWW9YVjZMbk1yb2VPcUpOc2FXSzVqMUpER3hqcDhUTl9qM0FkNjFvMVNIRUtaMFZLWHBnX1I5Y0xGbFVVVTVSMDd3eTBMTU9MRHgxcnVrQTlxVVNUNEFtOG02dEVSZW53R0t1UnZ4RkxrdlphZkVQeUJCQ3RrVmF5ZHA3WGxlVU1qLVFVRUNxa05rYnRUVEV2N2c3eHFMdDJRMllVakh4SWVnLVp4c3VwcW41RGRkaFlsMlFfT05FMklPbHZwYjVMZk1xRWtwTk9MOV9XdG9HdHB5MWtMRC04?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 30/11/2026 a las 21:56 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "30/11/2026 21:56",
+      "fecha_iso": "2026-11-30T21:56:37-03:00",
+      "fecha_raw": "30/11/2026 21:56 hs",
+      "antiguedad_horas": 1.3,
+      "timestamp": 1796086597.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Bomberos trabajan en incendio en un depósito de Peñarol; al momento el fuego está controlado",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNk1PNEwtM0VxLVktZkFfeHZLbmZhX3g0T1p4N1NkNGVQX05JMzhBZ0dKR2JaUW1sYWU1b2ZzdTh1WWh1SEx3S3oxd3lmNy1oRzVHSG1pcXUxSUhXR1ZjUkJoMkl6eHJxRm5tUVVQNkZKeUpmdndvYm5rT3Y4S09OZzd5aThqQ3JZOUItZ2VGSW5tZ3l3Z3g4TXFhNlJvbjRXcWhrX2VFQkhNWUhyVkl6RVBnQk9ZSHBzUDVFcdIBwgFBVV95cUxNV3ZyY2QtbmNNaFkzbUUtSnE4UmRZaXY0dE9JM09BSUxFenY4MDQ0Mk94MW9tcDdXZi1ocFMyT0dNc2JobDVTdm9EaUlDaGRUM2hHTG9qS3I0VHkzV0lBcjlhMjhreW1OQlNBa2x4UWFVdFd1cEJCQTFDcmh6a2JoYV9iRzROSjBHOWdhMTZUMzl0LXo0cDBJXzI4aFFWNGRnU2pHblEyV01tSmRyTnNQSmRXYWtJckc1cENELWk3UjZ4Zw?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 30/11/2026 a las 20:36 hs.",
@@ -93,7 +105,7 @@
       "fecha": "30/11/2026 20:36",
       "fecha_iso": "2026-11-30T20:36:00-03:00",
       "fecha_raw": "30/11/2026 20:36 hs",
-      "antiguedad_horas": 2.2,
+      "antiguedad_horas": 2.7,
       "timestamp": 1796081760.0,
       "peso": 1.1
     },
@@ -105,7 +117,7 @@
       "fecha": "30/11/2026 17:22",
       "fecha_iso": "2026-11-30T17:22:00-03:00",
       "fecha_raw": "30/11/2026 17:22 hs",
-      "antiguedad_horas": 5.4,
+      "antiguedad_horas": 5.9,
       "timestamp": 1796070120.0,
       "peso": 1.2
     },
@@ -117,7 +129,7 @@
       "fecha": "30/11/2026 17:15",
       "fecha_iso": "2026-11-30T17:15:43-03:00",
       "fecha_raw": "30/11/2026 17:15 hs",
-      "antiguedad_horas": 5.5,
+      "antiguedad_horas": 6.0,
       "timestamp": 1796069743.0,
       "peso": 1.25
     },
@@ -129,7 +141,7 @@
       "fecha": "30/11/2026 16:39",
       "fecha_iso": "2026-11-30T16:39:00-03:00",
       "fecha_raw": "30/11/2026 16:39 hs",
-      "antiguedad_horas": 6.1,
+      "antiguedad_horas": 6.6,
       "timestamp": 1796067540.0,
       "peso": 1.2
     },
@@ -141,7 +153,7 @@
       "fecha": "30/11/2026 16:22",
       "fecha_iso": "2026-11-30T16:22:00-03:00",
       "fecha_raw": "30/11/2026 16:22 hs",
-      "antiguedad_horas": 6.4,
+      "antiguedad_horas": 6.9,
       "timestamp": 1796066520.0,
       "peso": 1.25
     },
@@ -153,7 +165,7 @@
       "fecha": "30/11/2026 14:49",
       "fecha_iso": "2026-11-30T14:49:00-03:00",
       "fecha_raw": "30/11/2026 14:49 hs",
-      "antiguedad_horas": 7.9,
+      "antiguedad_horas": 8.4,
       "timestamp": 1796060940.0,
       "peso": 1.25
     },
@@ -165,7 +177,7 @@
       "fecha": "30/11/2026 13:52",
       "fecha_iso": "2026-11-30T13:52:28-03:00",
       "fecha_raw": "30/11/2026 13:52 hs",
-      "antiguedad_horas": 8.9,
+      "antiguedad_horas": 9.4,
       "timestamp": 1796057548.0,
       "peso": 1.05
     },
@@ -177,7 +189,7 @@
       "fecha": "30/11/2026 13:51",
       "fecha_iso": "2026-11-30T13:51:43-03:00",
       "fecha_raw": "30/11/2026 13:51 hs",
-      "antiguedad_horas": 8.9,
+      "antiguedad_horas": 9.4,
       "timestamp": 1796057503.0,
       "peso": 1.25
     },
@@ -189,20 +201,8 @@
       "fecha": "30/11/2026 03:31",
       "fecha_iso": "2026-11-30T03:31:23-03:00",
       "fecha_raw": "30/11/2026 03:31 hs",
-      "antiguedad_horas": 19.2,
+      "antiguedad_horas": 19.7,
       "timestamp": 1796020283.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Ruglio: \"Evaristo y Damiani son muy malos para Peñarol\" y por qué no puede \"ni mirar\" a José Decurnex",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTjB2MXNNUVFMRVY1c2hFVndoWkltU25jQXVmQVRSeGRPY053QklsXzJCMC0xS0QzZnZSczkyalJHZGFjeExTYVVWRjdKbGJERkszamp5MmhjQzVlOFVaejBmcU1LVlRSOUVqbFVkM0drU1E5Y1RNVWZZYmNYUXhpZTczclhYUFhJbEFCbHItSmt5NHU2VWtQU3VpZmxhQmFvY3pTTkEtWFpjaE9nd21rSFdaMmVlZlJMeTJuckxtd21qSjdOMWduZ1Jqc0ZCZGFoT0dnSHpzbnJ0UQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 29/11/2026 a las 16:28 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "29/11/2026 16:28",
-      "fecha_iso": "2026-11-29T16:28:21-03:00",
-      "fecha_raw": "29/11/2026 16:28 hs",
-      "antiguedad_horas": 30.3,
-      "timestamp": 1795980501.0,
       "peso": 1.25
     }
   ]
