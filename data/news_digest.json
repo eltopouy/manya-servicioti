@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/11/2026 21:15",
+  "actualizado": "30/11/2026 21:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -91,10 +91,10 @@
       "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 30/11/2026 a las 20:36 hs.",
       "fuente": "Subrayado Deportes",
       "fecha": "30/11/2026 20:36",
-      "fecha_iso": "2026-11-30T20:36:19-03:00",
+      "fecha_iso": "2026-11-30T20:36:00-03:00",
       "fecha_raw": "30/11/2026 20:36 hs",
-      "antiguedad_horas": 0.6,
-      "timestamp": 1796081779.0,
+      "antiguedad_horas": 1.2,
+      "timestamp": 1796081760.0,
       "peso": 1.1
     },
     {
@@ -105,7 +105,7 @@
       "fecha": "30/11/2026 17:22",
       "fecha_iso": "2026-11-30T17:22:00-03:00",
       "fecha_raw": "30/11/2026 17:22 hs",
-      "antiguedad_horas": 3.9,
+      "antiguedad_horas": 4.4,
       "timestamp": 1796070120.0,
       "peso": 1.2
     },
@@ -117,7 +117,7 @@
       "fecha": "30/11/2026 17:15",
       "fecha_iso": "2026-11-30T17:15:43-03:00",
       "fecha_raw": "30/11/2026 17:15 hs",
-      "antiguedad_horas": 4.0,
+      "antiguedad_horas": 4.5,
       "timestamp": 1796069743.0,
       "peso": 1.25
     },
@@ -129,9 +129,21 @@
       "fecha": "30/11/2026 16:39",
       "fecha_iso": "2026-11-30T16:39:00-03:00",
       "fecha_raw": "30/11/2026 16:39 hs",
-      "antiguedad_horas": 4.6,
+      "antiguedad_horas": 5.1,
       "timestamp": 1796067540.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Elecciones en Peñarol: el equipo económico de Freddy García pidió conocer cuánto dinero tiene el club y cuáles son sus deudas",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOU2ZLdTVuQTV6N0Zjb1Bha1pXQ1B3cERsc3hjUnZnMXYtVFpPV3gwRWFtN1g2a25aQ3JMN0REWXBuRnhob3JhNF9kcVFzeG9CWXM0Nm9VX0dQSXROa2dHRERkdzhaYVFpV2ZqeGFLQkVfUHotV1JObG1abFFaUFI5UHRldGhsTGhrWmtvcjdRaUdSeEd5bGhFWERINDJsTTdsWVlBMWE5c2VkWlVncEZBU29DTWZSYjU3T1hQc3lCdWhuOGFDWkNIV2dQVGpzbjc1eURoUU9xc1p3VkplVEhmcXBCS1JUTzkyRWg3cml2UFFjYWR5aUtVSlhR0gH_AUFVX3lxTFBBVkIyVUJTVFJyRzMyc2l3RVh2UDVDSm40UXpjakh0WHhseGdzdkdMX2JZNWZfMXNuT1lKWlRnaFlEdVdHRC00Mmt6NVBUekg1ZENibEJmZU1pc2RWTGZ4b2oyck5oSEd5dm9Wbjc5SHlVTjhSUUxvY01sazAwLUVRS2pFdUdPQmpranMxMTVEZEphY2UzWWZ2eFJ3aElIYUJXQnRWYmluNUNUaHNMOWFuZ2U1ZnRkSk9oeFhmcjdLdHU1UUhHX0JRS1ludThuNDlUSFpjNXNQbGRDb096MVpzR0c0a3FkMmJuV25YdERWb3pwYUJDMUZneWY0TU1fSQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 30/11/2026 a las 16:22 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "30/11/2026 16:22",
+      "fecha_iso": "2026-11-30T16:22:00-03:00",
+      "fecha_raw": "30/11/2026 16:22 hs",
+      "antiguedad_horas": 5.4,
+      "timestamp": 1796066520.0,
+      "peso": 1.25
     },
     {
       "titulo": "Peñarol ya vende entradas para la final decisiva de la Liga AUF Uruguaya del domingo ante Liverpool en el Estadio Campeón del Siglo; precios y cronograma",
@@ -141,7 +153,7 @@
       "fecha": "30/11/2026 14:49",
       "fecha_iso": "2026-11-30T14:49:00-03:00",
       "fecha_raw": "30/11/2026 14:49 hs",
-      "antiguedad_horas": 6.4,
+      "antiguedad_horas": 6.9,
       "timestamp": 1796060940.0,
       "peso": 1.25
     },
@@ -153,7 +165,7 @@
       "fecha": "30/11/2026 13:52",
       "fecha_iso": "2026-11-30T13:52:28-03:00",
       "fecha_raw": "30/11/2026 13:52 hs",
-      "antiguedad_horas": 7.4,
+      "antiguedad_horas": 7.9,
       "timestamp": 1796057548.0,
       "peso": 1.05
     },
@@ -165,7 +177,7 @@
       "fecha": "30/11/2026 13:51",
       "fecha_iso": "2026-11-30T13:51:43-03:00",
       "fecha_raw": "30/11/2026 13:51 hs",
-      "antiguedad_horas": 7.4,
+      "antiguedad_horas": 7.9,
       "timestamp": 1796057503.0,
       "peso": 1.25
     },
@@ -177,7 +189,7 @@
       "fecha": "30/11/2026 03:31",
       "fecha_iso": "2026-11-30T03:31:23-03:00",
       "fecha_raw": "30/11/2026 03:31 hs",
-      "antiguedad_horas": 17.7,
+      "antiguedad_horas": 18.2,
       "timestamp": 1796020283.0,
       "peso": 1.25
     },
@@ -189,20 +201,8 @@
       "fecha": "29/11/2026 17:15",
       "fecha_iso": "2026-11-29T17:15:00-03:00",
       "fecha_raw": "29/11/2026 17:15 hs",
-      "antiguedad_horas": 28.0,
+      "antiguedad_horas": 28.5,
       "timestamp": 1795983300.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Ruglio: \"Evaristo y Damiani son muy malos para Peñarol\" y por qué no puede \"ni mirar\" a José Decurnex",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTjB2MXNNUVFMRVY1c2hFVndoWkltU25jQXVmQVRSeGRPY053QklsXzJCMC0xS0QzZnZSczkyalJHZGFjeExTYVVWRjdKbGJERkszamp5MmhjQzVlOFVaejBmcU1LVlRSOUVqbFVkM0drU1E5Y1RNVWZZYmNYUXhpZTczclhYUFhJbEFCbHItSmt5NHU2VWtQU3VpZmxhQmFvY3pTTkEtWFpjaE9nd21rSFdaMmVlZlJMeTJuckxtd21qSjdOMWduZ1Jqc0ZCZGFoT0dnSHpzbnJ0UQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 29/11/2026 a las 16:28 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "29/11/2026 16:28",
-      "fecha_iso": "2026-11-29T16:28:21-03:00",
-      "fecha_raw": "29/11/2026 16:28 hs",
-      "antiguedad_horas": 28.8,
-      "timestamp": 1795980501.0,
       "peso": 1.25
     }
   ]
