@@ -1,10 +1,10 @@
 {
-  "actualizado": "01/12/2026 15:45",
+  "actualizado": "01/12/2026 16:15",
   "schema_version": "11.0",
   "fase_partido": "PREVIA",
   "estado_ciclo_vida": "PREVIA",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 285.3,
+  "horas_desde_ultimo_partido": 285.8,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
@@ -1788,10 +1788,10 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 23.4,
-    "sensacion_c": 26.1,
-    "viento_kmh": 7.7,
-    "humedad_pct": 81,
+    "temperatura_c": 23.3,
+    "sensacion_c": 26.2,
+    "viento_kmh": 10.1,
+    "humedad_pct": 87,
     "weather_code": 3,
     "condicion": "Cielo cubierto sobre la Catedral Aurinegra",
     "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
@@ -1802,14 +1802,14 @@
       "hora_objetivo": "2026-12-03T20:00",
       "fecha_legible": "Jueves 03/12/2026 20:00 hs",
       "temperatura_c": 14.7,
-      "sensacion_c": 13.3,
+      "sensacion_c": 13.5,
       "prob_lluvia_pct": 0,
-      "viento_kmh": 3.2,
+      "viento_kmh": 3.0,
       "weather_code": 0,
       "condicion": "Cielo despejado sobre Bañados de Carrasco",
       "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana."
     },
-    "actualizado": "01/12/2026 15:45"
+    "actualizado": "01/12/2026 16:15"
   },
   "minuto_a_minuto": [
     {
