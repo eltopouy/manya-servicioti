@@ -1,5 +1,5 @@
 {
-  "actualizado": "01/12/2026 16:15",
+  "actualizado": "01/12/2026 16:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,7 +93,7 @@
       "fecha": "01/12/2026 13:13",
       "fecha_iso": "2026-12-01T13:13:00-03:00",
       "fecha_raw": "01/12/2026 13:13 hs",
-      "antiguedad_horas": 3.0,
+      "antiguedad_horas": 3.5,
       "timestamp": 1796141580.0,
       "peso": 1.2
     },
@@ -105,7 +105,7 @@
       "fecha": "01/12/2026 13:00",
       "fecha_iso": "2026-12-01T13:00:00-03:00",
       "fecha_raw": "01/12/2026 13:00 hs",
-      "antiguedad_horas": 3.3,
+      "antiguedad_horas": 3.8,
       "timestamp": 1796140800.0,
       "peso": 1.2
     },
@@ -117,8 +117,20 @@
       "fecha": "01/12/2026 12:27",
       "fecha_iso": "2026-12-01T12:27:00-03:00",
       "fecha_raw": "01/12/2026 12:27 hs",
-      "antiguedad_horas": 3.8,
+      "antiguedad_horas": 4.3,
       "timestamp": 1796138820.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Santiago Sánchez: su error en campaña, el cargo innovador que creará en Peñarol y quién será el director deportivo",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZXdEVHFYejViOXYxTnpwWDE0TElYRFppMC03NzhSc0l3eC1ndEt6RHo4N2paWFloR09MeERzRDhMNXNsT2dtSV9GaHFSWWROaVZNSTZVVkhYLU9ITXVGSzBwRXU0ZHV1N2hEUHFUMzJnSmVZMEZSbGVMbDM2SHhfNmxCWkdQQ2xkLVI4UDdSMy1PaTJVT25tMEtwak1laXhIenlwUEF0cnRaU2NrWG1mc1B2QlYycTB2NHk1Wmo0QmRuaHM2Z284UEp1QzBzei0xX0Q5N0ZPaGV0eXE0MzJrclRNZTgzT1N6?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 01/12/2026 a las 11:17 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "01/12/2026 11:17",
+      "fecha_iso": "2026-12-01T11:17:39-03:00",
+      "fecha_raw": "01/12/2026 11:17 hs",
+      "antiguedad_horas": 5.5,
+      "timestamp": 1796134659.0,
       "peso": 1.25
     },
     {
@@ -129,7 +141,7 @@
       "fecha": "01/12/2026 10:03",
       "fecha_iso": "2026-12-01T10:03:54-03:00",
       "fecha_raw": "01/12/2026 10:03 hs",
-      "antiguedad_horas": 6.2,
+      "antiguedad_horas": 6.7,
       "timestamp": 1796130234.0,
       "peso": 1.25
     },
@@ -141,7 +153,7 @@
       "fecha": "01/12/2026 10:00",
       "fecha_iso": "2026-12-01T10:00:00-03:00",
       "fecha_raw": "01/12/2026 10:00 hs",
-      "antiguedad_horas": 6.3,
+      "antiguedad_horas": 6.8,
       "timestamp": 1796130000.0,
       "peso": 1.05
     },
@@ -153,32 +165,20 @@
       "fecha": "01/12/2026 09:10",
       "fecha_iso": "2026-12-01T09:10:08-03:00",
       "fecha_raw": "01/12/2026 09:10 hs",
-      "antiguedad_horas": 7.1,
+      "antiguedad_horas": 7.6,
       "timestamp": 1796127008.0,
       "peso": 1.25
     },
     {
-      "titulo": "Tablero electoral completo: estos son los cinco candidatos a presidente de Peñarol y sus equipos",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOenVkQzFFUVhKbDhxNXRTd1JRS0tWMGlFYlVSUVBLXzZzaDA4SUc2dm9SaVVSWnlRZUtnS01UVXlRWmNVeGFHcXRPZUh3OHpmX29TOW1USlI3WnlINXFTTlFMc1VQSmdMMFpRVElKU1g2MjZmTURVWXNwd0xkOWh4M3V0V0NScWRjYjFvQ2hPNEcxdTBuRkliYU95d3BKQmdEZmdzSFJCYUpTSUMta3ZDV2Rud0tXXzZ1YW5sOVBaeGppT3l1VVhkRWlmR085Q0J3bVE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 01/12/2026 a las 03:31 hs.",
+      "titulo": "El expresidente de Palmeiras con el que podría contar Evaristo González si gana las elecciones en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWW9YVjZMbk1yb2VPcUpOc2FXSzVqMUpER3hqcDhUTl9qM0FkNjFvMVNIRUtaMFZLWHBnX1I5Y0xGbFVVVTVSMDd3eTBMTU9MRHgxcnVrQTlxVVNUNEFtOG02dEVSZW53R0t1UnZ4RkxrdlphZkVQeUJCQ3RrVmF5ZHA3WGxlVU1qLVFVRUNxa05rYnRUVEV2N2c3eHFMdDJRMllVakh4SWVnLVp4c3VwcW41RGRkaFlsMlFfT05FMklPbHZwYjVMZk1xRWtwTk9MOV9XdG9HdHB5MWtMRC04?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 30/11/2026 a las 21:56 hs.",
       "fuente": "Ovación Digital (El País)",
-      "fecha": "01/12/2026 03:31",
-      "fecha_iso": "2026-12-01T03:31:29-03:00",
-      "fecha_raw": "01/12/2026 03:31 hs",
-      "antiguedad_horas": 12.7,
-      "timestamp": 1796106689.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Bomberos combate un incendio de grandes dimensiones en un depósito de carpintería en Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdmJlcVhSbXJ2OGdLY0t3Mk9RUGZ5aC1KMThadVl3WG4yNkZGNW5nMHVYb0NZOUZ5a2o1dWNwUDRzQWUwanJtX3ZyMWRaVlQ3bHVjOERQYVBxMFVleGwwbTRQcGo1eDRTS3JqbU83emg5aC1RcXRwLU5xREQ4MnpoTzFsZDFycjVuZEQzNGdvOWFuNVNxRE94bTNUZnFxamFqRXVPQXhZTkd4aVIwdWpDeXE1TG1ub0ZpcVljR01vaVRTdE9fR3N1aE9MdlN0SGFyRDhxQ1BuSVo?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 30/11/2026 a las 20:55 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "30/11/2026 20:55",
-      "fecha_iso": "2026-11-30T20:55:27-03:00",
-      "fecha_raw": "30/11/2026 20:55 hs",
-      "antiguedad_horas": 19.3,
-      "timestamp": 1796082927.0,
+      "fecha": "30/11/2026 21:56",
+      "fecha_iso": "2026-11-30T21:56:37-03:00",
+      "fecha_raw": "30/11/2026 21:56 hs",
+      "antiguedad_horas": 18.8,
+      "timestamp": 1796086597.0,
       "peso": 1.25
     },
     {
@@ -189,7 +189,7 @@
       "fecha": "30/11/2026 20:39",
       "fecha_iso": "2026-11-30T20:39:00-03:00",
       "fecha_raw": "30/11/2026 20:39 hs",
-      "antiguedad_horas": 19.6,
+      "antiguedad_horas": 20.1,
       "timestamp": 1796081940.0,
       "peso": 1.2
     },
@@ -201,7 +201,7 @@
       "fecha": "30/11/2026 20:36",
       "fecha_iso": "2026-11-30T20:36:00-03:00",
       "fecha_raw": "30/11/2026 20:36 hs",
-      "antiguedad_horas": 19.7,
+      "antiguedad_horas": 20.2,
       "timestamp": 1796081760.0,
       "peso": 1.1
     }
