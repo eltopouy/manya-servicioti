@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 14:15",
+  "actualizado": "02/12/2026 14:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,7 +93,7 @@
       "fecha": "02/12/2026 12:32",
       "fecha_iso": "2026-12-02T12:32:07-03:00",
       "fecha_raw": "02/12/2026 12:32 hs",
-      "antiguedad_horas": 1.7,
+      "antiguedad_horas": 2.2,
       "timestamp": 1796225527.0,
       "peso": 1.25
     },
@@ -105,21 +105,21 @@
       "fecha": "02/12/2026 11:56",
       "fecha_iso": "2026-12-02T11:56:00-03:00",
       "fecha_raw": "02/12/2026 11:56 hs",
-      "antiguedad_horas": 2.3,
+      "antiguedad_horas": 2.8,
       "timestamp": 1796223360.0,
       "peso": 1.2
     },
     {
-      "titulo": "Damiani sorprende con un captador y formador de juveniles para Peñarol que trabajó 10 años en Nacional",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSFhLUkUyZ3ZOQXdKTnlvZ0pzb2NpRTA5YkJZdm1MZjFpWnB3X1E5ZTVRdmFBbmNQYnVua2pCbmw3LVlHdkdta0JSeDRXSE12ZHB0UjFkekdGNDcwSWZYMHB3ODJBU3AwOXNaM0FRT1hCdXZWazE5eU11QnZvWTdlcGRvcmhyY2FlZGdJbGZKWG1KWXNJWUZQTElmU3gtSHVJRER5Nm9MTWNiWFN6QTIzbWdobVBZTzRvMmNnMGgxcnIzZkRZc3hYcWgwckJ4UmdEeHR3cVAxNmJ2MDg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 02/12/2026 a las 11:46 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "02/12/2026 11:46",
-      "fecha_iso": "2026-12-02T11:46:21-03:00",
-      "fecha_raw": "02/12/2026 11:46 hs",
-      "antiguedad_horas": 2.5,
-      "timestamp": 1796222781.0,
-      "peso": 1.25
+      "titulo": "“Quiero toda mi vida con vos”: Leo Fernández se comprometió con Victoria Mazzoni",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUThtLTRYNzBiMDBrZVRvRjEtY19tTEZMWWY4VjcwTTk1d25PWXY0eUV4MGFiMVMybU8zQXFZM09mQmVpeXlPVlJxQmxyY0tiYkpka1dyOVNYRDZLRGltZjJXX1k2d01YNzIwN09pMHRfcVFrM0x0Nkp2b2ZXZE5jVzlHTG1rZmRWeDBBeGdha3J2T1hSemJYZEg2RFQwQWxncnZtTzBrLVJHZnM1SnhCRjZNejNybVNNWHVhSFMzV1hoVDhjVE5XOdIB7AFBVV95cUxPRVo4LXhuUWx4T3R1MHk3TWpYbEN5bmNKZlo1NzRCcUtIODNiRzljd0k5cDZrSnBVRjlWaF9YeFkxeFE3TmJOLTN0RGZER2VnbDhmd1h5bnI3ckhIdVZzTVN6Nm5GTnROYzV6aVZROVRQUVI0NDhyX3E5V0RKckYxTm55X2paTnoxdUFmM2VRTlAyUWs2VmtEWEJWLTZZX1hwT3FxTG9HQTQ2MURVQm9WTFlHeTFGaDd5aFhlcEhwUENhdktLZmt2SHR0TlZKWVZCTXpjMTFHVHptTG1WamxuYTNKM0dlSFdWSnN5bA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 09:41 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "02/12/2026 09:41",
+      "fecha_iso": "2026-12-02T09:41:00-03:00",
+      "fecha_raw": "02/12/2026 09:41 hs",
+      "antiguedad_horas": 5.1,
+      "timestamp": 1796215260.0,
+      "peso": 1.2
     },
     {
       "titulo": "SE VIENEN LAS FINALES DEL CAMPEONATO URUGUAYO ENTRE PEÑAROL Y LIVERPOOL - La oral deportiva",
@@ -129,7 +129,7 @@
       "fecha": "02/12/2026 08:42",
       "fecha_iso": "2026-12-02T08:42:54-03:00",
       "fecha_raw": "02/12/2026 08:42 hs",
-      "antiguedad_horas": 5.5,
+      "antiguedad_horas": 6.0,
       "timestamp": 1796211774.0,
       "peso": 1.05
     },
@@ -141,7 +141,7 @@
       "fecha": "02/12/2026 07:39",
       "fecha_iso": "2026-12-02T07:39:25-03:00",
       "fecha_raw": "02/12/2026 07:39 hs",
-      "antiguedad_horas": 6.6,
+      "antiguedad_horas": 7.1,
       "timestamp": 1796207965.0,
       "peso": 1.25
     },
@@ -153,7 +153,7 @@
       "fecha": "02/12/2026 06:48",
       "fecha_iso": "2026-12-02T06:48:00-03:00",
       "fecha_raw": "02/12/2026 06:48 hs",
-      "antiguedad_horas": 7.5,
+      "antiguedad_horas": 8.0,
       "timestamp": 1796204880.0,
       "peso": 1.2
     },
@@ -165,7 +165,7 @@
       "fecha": "02/12/2026 04:03",
       "fecha_iso": "2026-12-02T04:03:31-03:00",
       "fecha_raw": "02/12/2026 04:03 hs",
-      "antiguedad_horas": 10.2,
+      "antiguedad_horas": 10.7,
       "timestamp": 1796195011.0,
       "peso": 1.25
     },
@@ -177,7 +177,7 @@
       "fecha": "01/12/2026 19:57",
       "fecha_iso": "2026-12-01T19:57:00-03:00",
       "fecha_raw": "01/12/2026 19:57 hs",
-      "antiguedad_horas": 18.3,
+      "antiguedad_horas": 18.8,
       "timestamp": 1796165820.0,
       "peso": 1.25
     },
@@ -189,7 +189,7 @@
       "fecha": "01/12/2026 17:41",
       "fecha_iso": "2026-12-01T17:41:00-03:00",
       "fecha_raw": "01/12/2026 17:41 hs",
-      "antiguedad_horas": 20.6,
+      "antiguedad_horas": 21.1,
       "timestamp": 1796157660.0,
       "peso": 1.2
     },
@@ -201,7 +201,7 @@
       "fecha": "01/12/2026 17:26",
       "fecha_iso": "2026-12-01T17:26:00-03:00",
       "fecha_raw": "01/12/2026 17:26 hs",
-      "antiguedad_horas": 20.8,
+      "antiguedad_horas": 21.3,
       "timestamp": 1796156760.0,
       "peso": 1.2
     }
