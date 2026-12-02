@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 17:45",
+  "actualizado": "02/12/2026 19:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -86,6 +86,30 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "José Luis Palma y las finales ante Peñarol: “Yo tengo una importante carta de triunfo”",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR2xLYWpTMElKQkVxZDdBYUVBS0FQYjg5THpfekFBMWEtZW0wRmtZMWxsaWc1MVprYUVzUlNKa2cyNUFNR2Vfb01iQWZsX2RBbXVqT2JwSGd0S1lncS00NGtMa2tJOTBGaWVTeTdPV1Z2dVFJM3lQTTFKQTBkek1rYlA2Tld2bWhwaG92bHVlOTktbnQtOFJvWVRacmF5ZnBkSXJNdENYR3hyeTZKYUpmaXdJbFlMaW02SXM0c1RnR19IcTY3TmppdUoyajA4d9IB8gFBVV95cUxOSENYRVVteDF4X2ZQaGpCclhfU3V0bGt0M1VXUWxFR05rYVVTRkVNbXJ1N1FYYTRNTzF0cFdaaVdUdUVtdTRUTmVHY0xKLXUyT2pLc0dYaEMzalNEVDE5SUgxQTNETzB3eEEyUXVzRHZ0VTVkWmFlSTZPNFZqVjMtWENSMDlqLU1sLVJXRXJQT3lhTko2bEtBQnVEQWZmWmFCQWZyaW9JOHJ5NzNJUzBjb3ZPUnJDeHhyNjBSVXQwZlJxdUNGdktaMUJJdDJzc3BpSVNkdV9PQ2kwNTA1NWJ5c0dOYTRxU0ROX2E1Nk0zY213QQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 17:30 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "02/12/2026 17:30",
+      "fecha_iso": "2026-12-02T17:30:00-03:00",
+      "fecha_raw": "02/12/2026 17:30 hs",
+      "antiguedad_horas": 1.8,
+      "timestamp": 1796243400.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "El gran gesto de Valverde con una uruguaya de Peñarol que fue al partido del Real Madrid",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEtIczVwWjRiRzFsTWNzdnZHMDNVVDcxN0EwVjFjRFpLWHpQOW96SFRuUnBUSU9PUy1SRnFVbWFmeTVHaGhnQ3BjUndoZm93cnl5SkZBNzRkYjNfYVhVNk9LUkxJeXVnWWFFSFZBSDI2b1lUWkhseV9ScmVqUzNaSHRLRlFZTzJacEY3NzdaTDNJdGwtTGlTNGZvbnVZNlFHbW0tVTF3dVoyS0Z2Ulg2WGl6ZkluaGRqM1ZqNzYzeVBzaW9lSy1QTjN1MTF4dnY2dFE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 17:04 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "02/12/2026 17:04",
+      "fecha_iso": "2026-12-02T17:04:00-03:00",
+      "fecha_raw": "02/12/2026 17:04 hs",
+      "antiguedad_horas": 2.2,
+      "timestamp": 1796241840.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "Dos detenidos por el asesinato a tiros de un hombre en Peñarol; uno es alumno de la Escuela de Policía",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMXRDdUdCQnlGbHNmZjZmNmFjTmx1U2N1WXZ4VGdraW1tYVUta29CelhuVlVkd0FGcGtOVkVOR2pfc05QNlNLdklFcWJpUVZNaEtXeWh4WFQ3WjVvbjM5RENKcnhaN3Rzd2lRVGlicFptd3pTM3hDWTYtOUxrdFQ5R08zaVFsME45eFBHWlBlRkFhNUt2VWhidFNlY1dYRUxuOXZhRHd0d0tObll3eTlEampMY2dfQUhCLTdqU3Z30gHDAUFVX3lxTFByU1Bid2NrU2JnRGI2N0RfY3E0SjVSTU4wTF9CU2dZVUxFM0d0WlFHMWVHcUV3UjhjaFdiNEllVEJNNldRTk1QOEVkcWZwMTdxc1oxcFhvUXFma2pzZ1gtMFN0OG9aVVYzTUt1SFJxei1fZlp4YU9oeTJYcW9LLTNjMWZpSVVwV1M2OTMtODFMcU55R041Wk9zUlI3U09xRjdaVENEVDRMeDFqa1JZdk85cDlETDFKYkFfR2FHVW94Zm5QZw?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 02/12/2026 a las 15:58 hs.",
@@ -93,7 +117,7 @@
       "fecha": "02/12/2026 15:58",
       "fecha_iso": "2026-12-02T15:58:00-03:00",
       "fecha_raw": "02/12/2026 15:58 hs",
-      "antiguedad_horas": 1.8,
+      "antiguedad_horas": 3.3,
       "timestamp": 1796237880.0,
       "peso": 1.1
     },
@@ -105,7 +129,7 @@
       "fecha": "02/12/2026 15:53",
       "fecha_iso": "2026-12-02T15:53:00-03:00",
       "fecha_raw": "02/12/2026 15:53 hs",
-      "antiguedad_horas": 1.9,
+      "antiguedad_horas": 3.4,
       "timestamp": 1796237580.0,
       "peso": 1.1
     },
@@ -117,7 +141,7 @@
       "fecha": "02/12/2026 15:02",
       "fecha_iso": "2026-12-02T15:02:00-03:00",
       "fecha_raw": "02/12/2026 15:02 hs",
-      "antiguedad_horas": 2.7,
+      "antiguedad_horas": 4.2,
       "timestamp": 1796234520.0,
       "peso": 1.05
     },
@@ -129,7 +153,7 @@
       "fecha": "02/12/2026 13:32",
       "fecha_iso": "2026-12-02T13:32:00-03:00",
       "fecha_raw": "02/12/2026 13:32 hs",
-      "antiguedad_horas": 4.2,
+      "antiguedad_horas": 5.7,
       "timestamp": 1796229120.0,
       "peso": 1.2
     },
@@ -141,7 +165,7 @@
       "fecha": "02/12/2026 12:50",
       "fecha_iso": "2026-12-02T12:50:00-03:00",
       "fecha_raw": "02/12/2026 12:50 hs",
-      "antiguedad_horas": 4.9,
+      "antiguedad_horas": 6.4,
       "timestamp": 1796226600.0,
       "peso": 1.25
     },
@@ -153,7 +177,7 @@
       "fecha": "02/12/2026 12:32",
       "fecha_iso": "2026-12-02T12:32:07-03:00",
       "fecha_raw": "02/12/2026 12:32 hs",
-      "antiguedad_horas": 5.2,
+      "antiguedad_horas": 6.7,
       "timestamp": 1796225527.0,
       "peso": 1.25
     },
@@ -165,7 +189,7 @@
       "fecha": "02/12/2026 12:28",
       "fecha_iso": "2026-12-02T12:28:00-03:00",
       "fecha_raw": "02/12/2026 12:28 hs",
-      "antiguedad_horas": 5.3,
+      "antiguedad_horas": 6.8,
       "timestamp": 1796225280.0,
       "peso": 1.2
     },
@@ -177,33 +201,9 @@
       "fecha": "02/12/2026 11:56",
       "fecha_iso": "2026-12-02T11:56:00-03:00",
       "fecha_raw": "02/12/2026 11:56 hs",
-      "antiguedad_horas": 5.8,
+      "antiguedad_horas": 7.3,
       "timestamp": 1796223360.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Damiani sorprende con un captador y formador de juveniles para Peñarol que trabajó 10 años en Nacional",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSFhLUkUyZ3ZOQXdKTnlvZ0pzb2NpRTA5YkJZdm1MZjFpWnB3X1E5ZTVRdmFBbmNQYnVua2pCbmw3LVlHdkdta0JSeDRXSE12ZHB0UjFkekdGNDcwSWZYMHB3ODJBU3AwOXNaM0FRT1hCdXZWazE5eU11QnZvWTdlcGRvcmhyY2FlZGdJbGZKWG1KWXNJWUZQTElmU3gtSHVJRER5Nm9MTWNiWFN6QTIzbWdobVBZTzRvMmNnMGgxcnIzZkRZc3hYcWgwckJ4UmdEeHR3cVAxNmJ2MDg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 02/12/2026 a las 11:46 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "02/12/2026 11:46",
-      "fecha_iso": "2026-12-02T11:46:21-03:00",
-      "fecha_raw": "02/12/2026 11:46 hs",
-      "antiguedad_horas": 6.0,
-      "timestamp": 1796222781.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Andrés Matonte y Esteban Ostojich arbitrarán las finales de la Liga AUF entre Peñarol y Liverpool - DSports",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPenNadHg4WkxCTVpkMFRxSmF6WUJUdGdSMGdxMW9EeFp4NmJ2UktnemhzODNjNzZRWDA5Y2swRzR6SUZNRmlUOXVlVElvc3pRX3NRMExNTkZjdklNYTl0VllEeXZ4ejhVeUplRzBjV2x1OW9jcUUtSTU1cVlueGFGNU5qNGhEaTk2OVN4c0lHVWI4dFBFQ2ZNamdYSngxeldvOTBUbldPVXpNQjVpdzNpSWFRSXp2LVowWE9Ma1ZtY2hCTDVhYXhsc25RczZKWEppY2hNZzNNQlNnYndnQnlJdmlHRUJTdzhj0gHuAUFVX3lxTE5DVmo3bmFucVRPSF9CUDRpbFRsWGlwWTJ2TzMtR01tbG9yRGF1MTlfUkZjY2c4NkZsY0VabjU4dkE3d09USXVDYk9WbURjYk5WQ1FNVjBRcXpjOUN6U2NHT3FRYkl2NWFPZzc1a0luS3liRlZSRzdwV0c1Q05SSG1ucGZLQ3Z5dDNkbzdRMUg0SVZVM2pSc1lpLS1oY3o5TEp4TEp6Ni04NEVnYVdkYmJZNWVVa0dkMkpudjFFXzZiUkQtTG5lYnFoUGVmb19vdHd3MG1pdnFaSlpRcUVqX2xGUTFiaEczTXV0VVhnMFE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 02/12/2026 a las 10:04 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "02/12/2026 10:04",
-      "fecha_iso": "2026-12-02T10:04:13-03:00",
-      "fecha_raw": "02/12/2026 10:04 hs",
-      "antiguedad_horas": 7.7,
-      "timestamp": 1796216653.0,
-      "peso": 1.05
     }
   ]
 }
