@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 14:45",
+  "actualizado": "02/12/2026 15:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -86,6 +86,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Liverpool-Peñarol: Primeros 90 minutos para decidir al nuevo campeón uruguayo - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZHhuQW4tZ08xU2U4d2JtQ3YyTEJBQS0waDl6TkJTYjBwOTNrMjNGclNQNFhuUUE5allvWjdwSXpjY01vamxMdGhwd29aaHRZeTR4SnNuV2J5OWdnSkFPZ0k5bmJXRjlJbktvTWNHMGh5RE53TkRPU1ZDQXFWTGhIakNEUDVUX3hOZnM3MGgtTEl3SU5iMHJtT2RaMnRLMlQxMW8yWHBJUTV0bTdHczE0YzhmQU1yMV9RdDV3ZERjTy1sakRvNmUxM9IB4wFBVV95cUxNSzVDLW1hZnBQUllIZW1kTDJ5RzlQcFptckpTd2pJLVJyOUdsOHZpRlhsMktMaGthclRKeUF5YTh5X2haY1N4SXZXTHliVWtIZHl4UC0zNk9PU2FsRzZUY2FRRmFXdzlZMG1INmlCRnNrVElnbDBuSTN0RGxLTERwNUdRRDZMYnF1MjRCZ2pJbWNVUXF4OW1zUU50WmJDVWM0Y3YxRjdkVW5yUWZvZ2FxWFVjcXRFOWpoZ0VJSmdWNTVZbHB1em84UjYwT3F2Nl9QaGlHcHlwR1pOLUFwbVVxdzNXNA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 02/12/2026 a las 15:02 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "02/12/2026 15:02",
+      "fecha_iso": "2026-12-02T15:02:00-03:00",
+      "fecha_raw": "02/12/2026 15:02 hs",
+      "antiguedad_horas": 0.2,
+      "timestamp": 1796234520.0,
+      "peso": 1.05
+    },
+    {
       "titulo": "Los jugadores de Peñarol y Liverpool que se perderán la segunda final de Liga AUF si son amonestados en el Viera",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZVlkZkRvdEdaZmtJTWFuYnBHVDdfeHVjbnBpWHdSeXRnZzRJX3ZzN2dHbExsODZRaFRMM3oyWk1qVm9FTV85Vk9UT3RqTmtJeEV6cXpvWkk3eEl1am5kb0ZZXy1UaVEwVDFTWjVkSy1kOXdDYnd4aVNYODUxbVFHNS1mV3ktYWZZQ242MXVLRmppWXY0Rkdubm5kX3ltaWl5SnIyNk8yUzdlTm5MdWFVOThNejZVT2EzNm0yc3B2WDRPak9ocnlheGlKRVNVN3dKcTJMTXoxTmtqcTVNQVU1ejNxd0lfbnRG?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 02/12/2026 a las 12:32 hs.",
@@ -93,7 +105,7 @@
       "fecha": "02/12/2026 12:32",
       "fecha_iso": "2026-12-02T12:32:07-03:00",
       "fecha_raw": "02/12/2026 12:32 hs",
-      "antiguedad_horas": 2.2,
+      "antiguedad_horas": 2.7,
       "timestamp": 1796225527.0,
       "peso": 1.25
     },
@@ -105,7 +117,7 @@
       "fecha": "02/12/2026 11:56",
       "fecha_iso": "2026-12-02T11:56:00-03:00",
       "fecha_raw": "02/12/2026 11:56 hs",
-      "antiguedad_horas": 2.8,
+      "antiguedad_horas": 3.3,
       "timestamp": 1796223360.0,
       "peso": 1.2
     },
@@ -117,7 +129,7 @@
       "fecha": "02/12/2026 09:41",
       "fecha_iso": "2026-12-02T09:41:00-03:00",
       "fecha_raw": "02/12/2026 09:41 hs",
-      "antiguedad_horas": 5.1,
+      "antiguedad_horas": 5.6,
       "timestamp": 1796215260.0,
       "peso": 1.2
     },
@@ -129,7 +141,7 @@
       "fecha": "02/12/2026 08:42",
       "fecha_iso": "2026-12-02T08:42:54-03:00",
       "fecha_raw": "02/12/2026 08:42 hs",
-      "antiguedad_horas": 6.0,
+      "antiguedad_horas": 6.5,
       "timestamp": 1796211774.0,
       "peso": 1.05
     },
@@ -141,7 +153,7 @@
       "fecha": "02/12/2026 07:39",
       "fecha_iso": "2026-12-02T07:39:25-03:00",
       "fecha_raw": "02/12/2026 07:39 hs",
-      "antiguedad_horas": 7.1,
+      "antiguedad_horas": 7.6,
       "timestamp": 1796207965.0,
       "peso": 1.25
     },
@@ -153,7 +165,7 @@
       "fecha": "02/12/2026 06:48",
       "fecha_iso": "2026-12-02T06:48:00-03:00",
       "fecha_raw": "02/12/2026 06:48 hs",
-      "antiguedad_horas": 8.0,
+      "antiguedad_horas": 8.5,
       "timestamp": 1796204880.0,
       "peso": 1.2
     },
@@ -165,7 +177,7 @@
       "fecha": "02/12/2026 04:03",
       "fecha_iso": "2026-12-02T04:03:31-03:00",
       "fecha_raw": "02/12/2026 04:03 hs",
-      "antiguedad_horas": 10.7,
+      "antiguedad_horas": 11.2,
       "timestamp": 1796195011.0,
       "peso": 1.25
     },
@@ -177,7 +189,7 @@
       "fecha": "01/12/2026 19:57",
       "fecha_iso": "2026-12-01T19:57:00-03:00",
       "fecha_raw": "01/12/2026 19:57 hs",
-      "antiguedad_horas": 18.8,
+      "antiguedad_horas": 19.3,
       "timestamp": 1796165820.0,
       "peso": 1.25
     },
@@ -189,20 +201,8 @@
       "fecha": "01/12/2026 17:41",
       "fecha_iso": "2026-12-01T17:41:00-03:00",
       "fecha_raw": "01/12/2026 17:41 hs",
-      "antiguedad_horas": 21.1,
+      "antiguedad_horas": 21.6,
       "timestamp": 1796157660.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Hinchas de Peñarol agotaron sus entradas para la primera final contra Liverpool",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUGEyMkk4Q3ZQd2FkVVg4ZmVXSnJWUjVBRVptTzZ4a3FVc05EdE93amdLYXlRR3FLazBIamVJVmVsM29DMFU4WkdiN3c0TnpSR0xnOXVYY0x1aXNnQzh1RDZCTkpPQjFVN190TW5jSTlyOXFsVVF1VEVkNWNiaXZTbERSYU5vU3NJZnVDcTJrcEpBM1dYNmcwaDBLazhRZGEwb3NNWTVUTmtNX21ZMUNzLUV2VGtyMG0wOUY5YU9iTXFFMTY2aFHSAeoBQVVfeXFMTUZGTzNtZElVU2JrcE9WY2lBRTJ3SGFCRlBEang2RzJRWWlGMy1Rb1pldUVLVlJxMlhjeTVJUVpVMlk0ejdHU081M2prbnJmYmVaRXF1cTFLWmVPMkNGMzNjY29acFY5TllQUms3X0drRk91MktxZmJNT3NUZjRsYzFiUVI1d1NaN0dUTEQ0TDVPMlVoSC13d1ZBUmVrY05vRm5fLUFqQXJmd0ZZNG9JbXlGa2xWLXNUbWZ0QmFxazlTSGpVM1Rhc2tDTS1Va3Z5R3c0RVEyX3JRU0JMR3dlVlBlTVFXVmFiZXhB?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 01/12/2026 a las 17:26 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "01/12/2026 17:26",
-      "fecha_iso": "2026-12-01T17:26:00-03:00",
-      "fecha_raw": "01/12/2026 17:26 hs",
-      "antiguedad_horas": 21.3,
-      "timestamp": 1796156760.0,
       "peso": 1.2
     }
   ]
