@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 06:15",
+  "actualizado": "02/12/2026 08:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -86,16 +86,28 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Con una duda en nombres y sistema: el equipo que se perfila en Peñarol para la primera final contra Liverpool",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORjVNOWJLd1pjeFJmQmhIRTZ6Ujk2cjFyZ1hUbTBPV0Z0UXgwbDBYYXlHdGZySTJhWm9KOFVaVU5fRFR3QnNLX19OcmFEeFVxMTVEdFVTdFUwRktLUGpwQzlKMFhaT21HTXU0M3pSMnRscjBoc1Z1ajkza3FPU3ZjUGNwSGljOWsydkdMNV8tVm5QaTdTZjg4MFpvTUwwNktZM0dDZVAxLTk0ZmU0NmdVM1dLMTZST1NoYjhqLUc4R0QxTUJZUFlLQW12SEI2bUV3RnZGcUtwa1BOLWFZalVicUZscw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 02/12/2026 a las 04:03 hs.",
+      "titulo": "Cuatro hinchas de Peñarol detenidos por quemar un mural de Nacional previo al clásico del Clausura",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcDZmZG1KcV9Gd1BSVDlfNW9ZVUFBZS1ZV0JZRGNnd1o5U2xpWTdyODM0clIwY1NIOU92V0x3NTRLajRrVnZqUXpkazM2dnBGVXlQT2doc1NXaEF3SXh1b0Z6amRjd2s0em1qckhLaXp4c3hlQ05Pb2lMVW1UZHE0N2Q2WE5vQWdGMS1sWDRwYWJYbWNYdFR1czhSSGk2WlNGV1ZsR285NXpCOFNEN2txYkQ0TzVSNlRZR3hPUEMta1NEVUQydzVEN0hYdkx5cmU5MkdSOHRpeHBob21UZDRSdA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 02/12/2026 a las 07:39 hs.",
       "fuente": "Ovación Digital (El País)",
-      "fecha": "02/12/2026 04:03",
-      "fecha_iso": "2026-12-02T04:03:31-03:00",
-      "fecha_raw": "02/12/2026 04:03 hs",
-      "antiguedad_horas": 2.2,
-      "timestamp": 1796195011.0,
+      "fecha": "02/12/2026 07:39",
+      "fecha_iso": "2026-12-02T07:39:25-03:00",
+      "fecha_raw": "02/12/2026 07:39 hs",
+      "antiguedad_horas": 0.6,
+      "timestamp": 1796207965.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Finales: designaron a 14 árbitros para los dos partidos entre Liverpool y Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa3d5UEdkTlVPRUFZNUVPNjFXMmloc3RkakxFS0ZEYTB0Rld0UDdSZ2tHRXpDMzNJeHY3UlZ1dk1sSkR3Z1oxREYyNGZwNF95My01TGF3NFBOZ1F4Z3JRT2dRcTdTNERLZkFJVzFyaFBxeE82YmZwX3REY3pDX01HMjBiNG1GTGRQZ0ZodllPbHpiWHRYQTFRSUF5WEZINm1tVkFSQ01VZ3dxNkdCV2JRZDEzR1kzbEZnMTBMajdyNGhQQW5JTWdV0gHrAUFVX3lxTE1QR20zMkVNeEIzYkY3ZGthUnJxdFpBX2FNZGgzaVRBU0ZMMjZNWjNzWHdxdHhYNkZzdjA2NTVNRlZIVmRlOHFRbzRVY21Ud1gyQkNtMFY4UXFwT295VW1kZzQxRVBybnpnWnhHLUp1bEM0NWxtVkNvaE5KZ2p2dEVaWnE4bmVhR3NfQmxBNnVuMy0xZWY0WlFTQXRPSHQ0T2t4aTVrUVNTYVhqbDBES1RWd1Jqb2REcEZldTFqWmFzN2xtSWZSNndoa0ItWUFPcmdDNUpfUHFKcEZhTVRNNWZLdklfX0UwZWFTZjg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 06:48 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "02/12/2026 06:48",
+      "fecha_iso": "2026-12-02T06:48:00-03:00",
+      "fecha_raw": "02/12/2026 06:48 hs",
+      "antiguedad_horas": 1.5,
+      "timestamp": 1796204880.0,
+      "peso": 1.2
     },
     {
       "titulo": "Cuatro integrantes de la barra de Peñarol fueron imputados por violencia previo al clásico ante Nacional de agosto en el Campeón del Siglo",
@@ -105,7 +117,7 @@
       "fecha": "01/12/2026 19:57",
       "fecha_iso": "2026-12-01T19:57:00-03:00",
       "fecha_raw": "01/12/2026 19:57 hs",
-      "antiguedad_horas": 10.3,
+      "antiguedad_horas": 12.3,
       "timestamp": 1796165820.0,
       "peso": 1.25
     },
@@ -117,7 +129,7 @@
       "fecha": "01/12/2026 17:41",
       "fecha_iso": "2026-12-01T17:41:00-03:00",
       "fecha_raw": "01/12/2026 17:41 hs",
-      "antiguedad_horas": 12.6,
+      "antiguedad_horas": 14.6,
       "timestamp": 1796157660.0,
       "peso": 1.2
     },
@@ -129,7 +141,7 @@
       "fecha": "01/12/2026 17:26",
       "fecha_iso": "2026-12-01T17:26:00-03:00",
       "fecha_raw": "01/12/2026 17:26 hs",
-      "antiguedad_horas": 12.8,
+      "antiguedad_horas": 14.8,
       "timestamp": 1796156760.0,
       "peso": 1.2
     },
@@ -141,7 +153,7 @@
       "fecha": "01/12/2026 13:13",
       "fecha_iso": "2026-12-01T13:13:00-03:00",
       "fecha_raw": "01/12/2026 13:13 hs",
-      "antiguedad_horas": 17.0,
+      "antiguedad_horas": 19.0,
       "timestamp": 1796141580.0,
       "peso": 1.2
     },
@@ -153,7 +165,7 @@
       "fecha": "01/12/2026 13:00",
       "fecha_iso": "2026-12-01T13:00:00-03:00",
       "fecha_raw": "01/12/2026 13:00 hs",
-      "antiguedad_horas": 17.3,
+      "antiguedad_horas": 19.3,
       "timestamp": 1796140800.0,
       "peso": 1.2
     },
@@ -165,7 +177,7 @@
       "fecha": "01/12/2026 10:42",
       "fecha_iso": "2026-12-01T10:42:35-03:00",
       "fecha_raw": "01/12/2026 10:42 hs",
-      "antiguedad_horas": 19.5,
+      "antiguedad_horas": 21.5,
       "timestamp": 1796132555.0,
       "peso": 1.05
     },
@@ -177,7 +189,7 @@
       "fecha": "01/12/2026 10:03",
       "fecha_iso": "2026-12-01T10:03:54-03:00",
       "fecha_raw": "01/12/2026 10:03 hs",
-      "antiguedad_horas": 20.2,
+      "antiguedad_horas": 22.2,
       "timestamp": 1796130234.0,
       "peso": 1.25
     },
@@ -189,21 +201,9 @@
       "fecha": "01/12/2026 10:00",
       "fecha_iso": "2026-12-01T10:00:00-03:00",
       "fecha_raw": "01/12/2026 10:00 hs",
-      "antiguedad_horas": 20.3,
+      "antiguedad_horas": 22.3,
       "timestamp": 1796130000.0,
       "peso": 1.05
-    },
-    {
-      "titulo": "Elecciones en Peñarol: los resultados de una nueva encuesta que divulgó el oficialismo de cara al 12 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdDNHbldnbWhGaTFyS2VaRGh3d09QYVVKekxfVEF4LWQwQ0RzTy0tVmNVS214Q2JhWTR1OFJnWkc0NUlFZmozdklKUkp3VUFONFZyVDM0cXkxaEliMUhzZXFXWmlFWWZZWU1ZRWRKLWUyV3R3N2VOSmhaUlA3RXpKbkZmRjJ5WDBCZFh2Vm9wUmcxdGM2eVktQkg2S1pCaWhidVlSeFU3QkpmUjdMTGlZNFJhY1lKY0pibkFXUkwycEZ0S2xFeG5NNWc0SGZlS3BkWklxU2hzRWg3S2lPVW93eGZvOWhVVUlC?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 01/12/2026 a las 09:10 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "01/12/2026 09:10",
-      "fecha_iso": "2026-12-01T09:10:08-03:00",
-      "fecha_raw": "01/12/2026 09:10 hs",
-      "antiguedad_horas": 21.1,
-      "timestamp": 1796127008.0,
-      "peso": 1.25
     }
   ]
 }
