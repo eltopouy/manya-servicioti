@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 19:45",
+  "actualizado": "02/12/2026 20:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -86,6 +86,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "José Luis Palma y las finales ante Peñarol: “Yo tengo una importante carta de triunfo”",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR2xLYWpTMElKQkVxZDdBYUVBS0FQYjg5THpfekFBMWEtZW0wRmtZMWxsaWc1MVprYUVzUlNKa2cyNUFNR2Vfb01iQWZsX2RBbXVqT2JwSGd0S1lncS00NGtMa2tJOTBGaWVTeTdPV1Z2dVFJM3lQTTFKQTBkek1rYlA2Tld2bWhwaG92bHVlOTktbnQtOFJvWVRacmF5ZnBkSXJNdENYR3hyeTZKYUpmaXdJbFlMaW02SXM0c1RnR19IcTY3TmppdUoyajA4d9IB8gFBVV95cUxOSENYRVVteDF4X2ZQaGpCclhfU3V0bGt0M1VXUWxFR05rYVVTRkVNbXJ1N1FYYTRNTzF0cFdaaVdUdUVtdTRUTmVHY0xKLXUyT2pLc0dYaEMzalNEVDE5SUgxQTNETzB3eEEyUXVzRHZ0VTVkWmFlSTZPNFZqVjMtWENSMDlqLU1sLVJXRXJQT3lhTko2bEtBQnVEQWZmWmFCQWZyaW9JOHJ5NzNJUzBjb3ZPUnJDeHhyNjBSVXQwZlJxdUNGdktaMUJJdDJzc3BpSVNkdV9PQ2kwNTA1NWJ5c0dOYTRxU0ROX2E1Nk0zY213QQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 17:30 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "02/12/2026 17:30",
+      "fecha_iso": "2026-12-02T17:30:00-03:00",
+      "fecha_raw": "02/12/2026 17:30 hs",
+      "antiguedad_horas": 2.8,
+      "timestamp": 1796243400.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "El gran gesto de Valverde con una uruguaya de Peñarol que fue al partido del Real Madrid",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEtIczVwWjRiRzFsTWNzdnZHMDNVVDcxN0EwVjFjRFpLWHpQOW96SFRuUnBUSU9PUy1SRnFVbWFmeTVHaGhnQ3BjUndoZm93cnl5SkZBNzRkYjNfYVhVNk9LUkxJeXVnWWFFSFZBSDI2b1lUWkhseV9ScmVqUzNaSHRLRlFZTzJacEY3NzdaTDNJdGwtTGlTNGZvbnVZNlFHbW0tVTF3dVoyS0Z2Ulg2WGl6ZkluaGRqM1ZqNzYzeVBzaW9lSy1QTjN1MTF4dnY2dFE?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 17:04 hs.",
@@ -93,7 +105,7 @@
       "fecha": "02/12/2026 17:04",
       "fecha_iso": "2026-12-02T17:04:00-03:00",
       "fecha_raw": "02/12/2026 17:04 hs",
-      "antiguedad_horas": 2.7,
+      "antiguedad_horas": 3.2,
       "timestamp": 1796241840.0,
       "peso": 1.2
     },
@@ -105,7 +117,7 @@
       "fecha": "02/12/2026 15:58",
       "fecha_iso": "2026-12-02T15:58:00-03:00",
       "fecha_raw": "02/12/2026 15:58 hs",
-      "antiguedad_horas": 3.8,
+      "antiguedad_horas": 4.3,
       "timestamp": 1796237880.0,
       "peso": 1.1
     },
@@ -117,7 +129,7 @@
       "fecha": "02/12/2026 15:53",
       "fecha_iso": "2026-12-02T15:53:00-03:00",
       "fecha_raw": "02/12/2026 15:53 hs",
-      "antiguedad_horas": 3.9,
+      "antiguedad_horas": 4.4,
       "timestamp": 1796237580.0,
       "peso": 1.1
     },
@@ -129,21 +141,9 @@
       "fecha": "02/12/2026 15:02",
       "fecha_iso": "2026-12-02T15:02:00-03:00",
       "fecha_raw": "02/12/2026 15:02 hs",
-      "antiguedad_horas": 4.7,
+      "antiguedad_horas": 5.2,
       "timestamp": 1796234520.0,
       "peso": 1.05
-    },
-    {
-      "titulo": "Los antecedentes entre Liverpool y Peñarol y el recuerdo de las históricas finales de 2023",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOFh4VG96dV85bXpzZldsbFIzcm50ZUdwVjc5SjFtWXBfSU5lOTFreUkyVXc0RUF6LXNxNE83YzltTnk1a2RuZGIzRnhaWlhiekZ4M2NDanN5Slp2cXVmX3ZiV0kxaXh4dWlXMU1Jdkg0RGtxV2F5X0Y4NHpENm1raWw2VWl6dFdoOHRYa3NQTXBDZmlMaFJZclNueENYLVhmbmxWRE5sdnRucFdYMkh6UFdkT09ROUp1cDN5TEI3M21tdVlvUm56NUFSUGduZ0YzMks1RdIB-AFBVV95cUxQOHVUeG16NVNaZGRoTW16TEZtNEpNcGFnUmV5RW9DempjREhmRWRpckZSYTZPZXo5YzVxVmFRT0RieFlQNU01Y0RJQ21DQzlXS0Z2SHExTy01UG8xRTVlQ3FHbGFQeEQtcnowOGhtZVhuWEs2X0I2aUVKSnhRNzRtaVhWS01pQ19HWVBWM0tPaE1DdE1NS0JvQ2RVUlE2X2hVeEo3MmwyT25ZemJSbUtKREstWm9Wal93dnhPclBvdl9MYkh1Um5jTTNSUk80bEhCNGRlZjE1eWkxbEY5WU5zZ2d5Z0wwNHB0blFPbmllUGY1R1VzOGpMcg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 13:32 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "02/12/2026 13:32",
-      "fecha_iso": "2026-12-02T13:32:00-03:00",
-      "fecha_raw": "02/12/2026 13:32 hs",
-      "antiguedad_horas": 6.2,
-      "timestamp": 1796229120.0,
-      "peso": 1.2
     },
     {
       "titulo": "Diego Aguirre repite una fórmula que no le funcionó y arriesga mucho en la final de la Liga AUF Uruguaya ante Liverpool",
@@ -153,7 +153,7 @@
       "fecha": "02/12/2026 12:50",
       "fecha_iso": "2026-12-02T12:50:00-03:00",
       "fecha_raw": "02/12/2026 12:50 hs",
-      "antiguedad_horas": 6.9,
+      "antiguedad_horas": 7.4,
       "timestamp": 1796226600.0,
       "peso": 1.25
     },
@@ -165,7 +165,7 @@
       "fecha": "02/12/2026 12:32",
       "fecha_iso": "2026-12-02T12:32:07-03:00",
       "fecha_raw": "02/12/2026 12:32 hs",
-      "antiguedad_horas": 7.2,
+      "antiguedad_horas": 7.7,
       "timestamp": 1796225527.0,
       "peso": 1.25
     },
@@ -177,7 +177,7 @@
       "fecha": "02/12/2026 12:28",
       "fecha_iso": "2026-12-02T12:28:00-03:00",
       "fecha_raw": "02/12/2026 12:28 hs",
-      "antiguedad_horas": 7.3,
+      "antiguedad_horas": 7.8,
       "timestamp": 1796225280.0,
       "peso": 1.2
     },
@@ -189,7 +189,7 @@
       "fecha": "02/12/2026 11:56",
       "fecha_iso": "2026-12-02T11:56:00-03:00",
       "fecha_raw": "02/12/2026 11:56 hs",
-      "antiguedad_horas": 7.8,
+      "antiguedad_horas": 8.3,
       "timestamp": 1796223360.0,
       "peso": 1.2
     },
@@ -201,7 +201,7 @@
       "fecha": "02/12/2026 11:46",
       "fecha_iso": "2026-12-02T11:46:21-03:00",
       "fecha_raw": "02/12/2026 11:46 hs",
-      "antiguedad_horas": 8.0,
+      "antiguedad_horas": 8.5,
       "timestamp": 1796222781.0,
       "peso": 1.25
     }
