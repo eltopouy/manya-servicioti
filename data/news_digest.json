@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 09:15",
+  "actualizado": "02/12/2026 09:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,7 +93,7 @@
       "fecha": "02/12/2026 08:42",
       "fecha_iso": "2026-12-02T08:42:54-03:00",
       "fecha_raw": "02/12/2026 08:42 hs",
-      "antiguedad_horas": 0.5,
+      "antiguedad_horas": 1.0,
       "timestamp": 1796211774.0,
       "peso": 1.05
     },
@@ -105,7 +105,7 @@
       "fecha": "02/12/2026 07:39",
       "fecha_iso": "2026-12-02T07:39:25-03:00",
       "fecha_raw": "02/12/2026 07:39 hs",
-      "antiguedad_horas": 1.6,
+      "antiguedad_horas": 2.1,
       "timestamp": 1796207965.0,
       "peso": 1.25
     },
@@ -117,7 +117,7 @@
       "fecha": "02/12/2026 06:48",
       "fecha_iso": "2026-12-02T06:48:00-03:00",
       "fecha_raw": "02/12/2026 06:48 hs",
-      "antiguedad_horas": 2.5,
+      "antiguedad_horas": 3.0,
       "timestamp": 1796204880.0,
       "peso": 1.2
     },
@@ -129,7 +129,7 @@
       "fecha": "02/12/2026 04:03",
       "fecha_iso": "2026-12-02T04:03:31-03:00",
       "fecha_raw": "02/12/2026 04:03 hs",
-      "antiguedad_horas": 5.2,
+      "antiguedad_horas": 5.7,
       "timestamp": 1796195011.0,
       "peso": 1.25
     },
@@ -141,7 +141,7 @@
       "fecha": "01/12/2026 19:57",
       "fecha_iso": "2026-12-01T19:57:00-03:00",
       "fecha_raw": "01/12/2026 19:57 hs",
-      "antiguedad_horas": 13.3,
+      "antiguedad_horas": 13.8,
       "timestamp": 1796165820.0,
       "peso": 1.25
     },
@@ -153,7 +153,7 @@
       "fecha": "01/12/2026 17:41",
       "fecha_iso": "2026-12-01T17:41:00-03:00",
       "fecha_raw": "01/12/2026 17:41 hs",
-      "antiguedad_horas": 15.6,
+      "antiguedad_horas": 16.1,
       "timestamp": 1796157660.0,
       "peso": 1.2
     },
@@ -165,20 +165,8 @@
       "fecha": "01/12/2026 17:26",
       "fecha_iso": "2026-12-01T17:26:00-03:00",
       "fecha_raw": "01/12/2026 17:26 hs",
-      "antiguedad_horas": 15.8,
+      "antiguedad_horas": 16.3,
       "timestamp": 1796156760.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Elecciones Peñarol: Schiavi apoyará a Damiani y quedaron confirmadas todas las fórmulas",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU0V3UEJxYi1JS0Y2WGprT0cwNDlEWW10OU9fZUt4SnZEcE5mZ2x2QjVvTTNjVEhTaTJ6bTVRT2VhQ0NoejRyMkRjUllGOHA2dXFpd1RSQW05MGtGTmxSR3FjbXNBa0pIcUNNTmtMdHpLZElJZ1YxbC1OVlAtLWMwZlJXRmJnbjFUYlk3V3RGSVNFVmVGcHp2WXZWMXB1cXZ5Y0ItQ3JBcTZTdDJtZm1WaVZ0SWozUzJ3TGxLcFFFSHNTVFdKajZlUl9JU0J1bG_SAfMBQVVfeXFMUG1QR1p5bFpaUVlmN08xdm5COGtBc2k0Nmg5MnJFWnlmLUtTR0VSQ2FWcFZyR1VkcE1KUU94OWVudi1MVi1GRUF3RUFmVlNYNnA4N3d0VDF3MWdqX1k0STl1dzJCZTBGTzFUOE52WWZNSDVUekYyTG01U2JNQVhxLVQ1LWwyQnNJQWlBTkZwSVVPamo5SlpUVExkMU1ONGZTMmxPTjRMMHhvbF9jeGh0VkxrRHZIaGRveW94ZUFxVkFjclU3Y2xqZkR0Yi1uVzd4ZE4yV3d5eTlINExBUHBtNHlGZkNTQ2FkQmFEZC1yM2pYM0pR?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 01/12/2026 a las 13:13 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "01/12/2026 13:13",
-      "fecha_iso": "2026-12-01T13:13:00-03:00",
-      "fecha_raw": "01/12/2026 13:13 hs",
-      "antiguedad_horas": 20.0,
-      "timestamp": 1796141580.0,
       "peso": 1.2
     },
     {
@@ -189,7 +177,7 @@
       "fecha": "01/12/2026 13:00",
       "fecha_iso": "2026-12-01T13:00:00-03:00",
       "fecha_raw": "01/12/2026 13:00 hs",
-      "antiguedad_horas": 20.3,
+      "antiguedad_horas": 20.8,
       "timestamp": 1796140800.0,
       "peso": 1.2
     },
@@ -201,9 +189,21 @@
       "fecha": "01/12/2026 10:03",
       "fecha_iso": "2026-12-01T10:03:54-03:00",
       "fecha_raw": "01/12/2026 10:03 hs",
-      "antiguedad_horas": 23.2,
+      "antiguedad_horas": 23.7,
       "timestamp": 1796130234.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Los jugadores de Peñarol que buscarán su revancha ante Liverpool",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTmRYaDVqaEM3YV8yMWJWaGpaTG9BeTczQV8ta2dVTHNsVnV5RFktYmtaYkRub1lXaUg4T2NIVUNsNlpMYTdJdTZRcTFFTExmMVg1VHNad3ZhWVZ3czk4bjRSYlg4emN0NWFBdkNtdUJmQlFjQkZTVzk5cndUV1FUT1ItVzJfS1RsMVdoZ1FtS21HRHRJUXBtVFNKcUN0ZzBzTzFzVUxMbjlvUGxMYVZRejlJRnZ2VmxSQ1E?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por ESPN Uruguay el 01/12/2026 a las 10:00 hs.",
+      "fuente": "ESPN Uruguay",
+      "fecha": "01/12/2026 10:00",
+      "fecha_iso": "2026-12-01T10:00:00-03:00",
+      "fecha_raw": "01/12/2026 10:00 hs",
+      "antiguedad_horas": 23.8,
+      "timestamp": 1796130000.0,
+      "peso": 1.05
     }
   ]
 }
