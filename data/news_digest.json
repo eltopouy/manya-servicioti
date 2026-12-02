@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 15:45",
+  "actualizado": "02/12/2026 16:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -86,6 +86,30 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Dos detenidos por el asesinato a tiros de un hombre en Peñarol; uno es alumno de la Escuela de Policía",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMXRDdUdCQnlGbHNmZjZmNmFjTmx1U2N1WXZ4VGdraW1tYVUta29CelhuVlVkd0FGcGtOVkVOR2pfc05QNlNLdklFcWJpUVZNaEtXeWh4WFQ3WjVvbjM5RENKcnhaN3Rzd2lRVGlicFptd3pTM3hDWTYtOUxrdFQ5R08zaVFsME45eFBHWlBlRkFhNUt2VWhidFNlY1dYRUxuOXZhRHd0d0tObll3eTlEampMY2dfQUhCLTdqU3Z30gHDAUFVX3lxTFByU1Bid2NrU2JnRGI2N0RfY3E0SjVSTU4wTF9CU2dZVUxFM0d0WlFHMWVHcUV3UjhjaFdiNEllVEJNNldRTk1QOEVkcWZwMTdxc1oxcFhvUXFma2pzZ1gtMFN0OG9aVVYzTUt1SFJxei1fZlp4YU9oeTJYcW9LLTNjMWZpSVVwV1M2OTMtODFMcU55R041Wk9zUlI3U09xRjdaVENEVDRMeDFqa1JZdk85cDlETDFKYkFfR2FHVW94Zm5QZw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 02/12/2026 a las 15:58 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "02/12/2026 15:58",
+      "fecha_iso": "2026-12-02T15:58:00-03:00",
+      "fecha_raw": "02/12/2026 15:58 hs",
+      "antiguedad_horas": 0.3,
+      "timestamp": 1796237880.0,
+      "peso": 1.1
+    },
+    {
+      "titulo": "Cuatro hinchas de Peñarol imputados por incendiar un mural de Nacional en La Blanqueada antes del último clásico",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdktWeGVObDgtUWFnWUxQSUdrUWpCbldhN2MzN3NhQ2IzS2hBT1hWVUcxMnJOZ1ZDMzdoZ1ZJUmUwUkJvaHFtYUYzdDJxZU5kSFRlZmlIYVZpY0wwUWJpcHdic2hFSE10MG9WWUpzYXVLc2s2YXZIbFZCSWFKb294c1dIMjVBZzJJclB0dXBwOG5tQzBpcXBGR0txay1JZHRENXBnNDhyeTVWcWdnekFGOEE3eUpwS0VueVNwSW9xc2xzNFR6MFgyeHYwT0x1a01qeGVj0gHYAUFVX3lxTE1yVzN3SDNHRk5hTE9mN29IRkZVczFUamVHdE1ZNVpsWEpiZXJfRVJhd0xOaXFCUG1CdU9UbEZjcjlHc2t6QkctUGpDdzBhVWFudll5ZHg1SG1WQXhrV3RfbkhCMUVjNHdaOHdLWFRRcGtnUzBiUXIzNndJWlN5S2hvWXNRc1hhMk13TUpTanNNZ1UxckZwOUFkUHZ2Z3pwS1E0eWM2Tzljajk1SkNZV1dYRnpfMWxxaGFadmc5T1hCUUlra09zTlB0UEJlcFZaUXJGX2lVU1E1WQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 02/12/2026 a las 15:53 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "02/12/2026 15:53",
+      "fecha_iso": "2026-12-02T15:53:00-03:00",
+      "fecha_raw": "02/12/2026 15:53 hs",
+      "antiguedad_horas": 0.4,
+      "timestamp": 1796237580.0,
+      "peso": 1.1
+    },
+    {
       "titulo": "Liverpool-Peñarol: Primeros 90 minutos para decidir al nuevo campeón uruguayo - Infobae",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZHhuQW4tZ08xU2U4d2JtQ3YyTEJBQS0waDl6TkJTYjBwOTNrMjNGclNQNFhuUUE5allvWjdwSXpjY01vamxMdGhwd29aaHRZeTR4SnNuV2J5OWdnSkFPZ0k5bmJXRjlJbktvTWNHMGh5RE53TkRPU1ZDQXFWTGhIakNEUDVUX3hOZnM3MGgtTEl3SU5iMHJtT2RaMnRLMlQxMW8yWHBJUTV0bTdHczE0YzhmQU1yMV9RdDV3ZERjTy1sakRvNmUxM9IB4wFBVV95cUxNSzVDLW1hZnBQUllIZW1kTDJ5RzlQcFptckpTd2pJLVJyOUdsOHZpRlhsMktMaGthclRKeUF5YTh5X2haY1N4SXZXTHliVWtIZHl4UC0zNk9PU2FsRzZUY2FRRmFXdzlZMG1INmlCRnNrVElnbDBuSTN0RGxLTERwNUdRRDZMYnF1MjRCZ2pJbWNVUXF4OW1zUU50WmJDVWM0Y3YxRjdkVW5yUWZvZ2FxWFVjcXRFOWpoZ0VJSmdWNTVZbHB1em84UjYwT3F2Nl9QaGlHcHlwR1pOLUFwbVVxdzNXNA?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 02/12/2026 a las 15:02 hs.",
@@ -93,9 +117,21 @@
       "fecha": "02/12/2026 15:02",
       "fecha_iso": "2026-12-02T15:02:00-03:00",
       "fecha_raw": "02/12/2026 15:02 hs",
-      "antiguedad_horas": 0.7,
+      "antiguedad_horas": 1.2,
       "timestamp": 1796234520.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Los antecedentes entre Liverpool y Peñarol y el recuerdo de las históricas finales de 2023",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOFh4VG96dV85bXpzZldsbFIzcm50ZUdwVjc5SjFtWXBfSU5lOTFreUkyVXc0RUF6LXNxNE83YzltTnk1a2RuZGIzRnhaWlhiekZ4M2NDanN5Slp2cXVmX3ZiV0kxaXh4dWlXMU1Jdkg0RGtxV2F5X0Y4NHpENm1raWw2VWl6dFdoOHRYa3NQTXBDZmlMaFJZclNueENYLVhmbmxWRE5sdnRucFdYMkh6UFdkT09ROUp1cDN5TEI3M21tdVlvUm56NUFSUGduZ0YzMks1RdIB-AFBVV95cUxQOHVUeG16NVNaZGRoTW16TEZtNEpNcGFnUmV5RW9DempjREhmRWRpckZSYTZPZXo5YzVxVmFRT0RieFlQNU01Y0RJQ21DQzlXS0Z2SHExTy01UG8xRTVlQ3FHbGFQeEQtcnowOGhtZVhuWEs2X0I2aUVKSnhRNzRtaVhWS01pQ19HWVBWM0tPaE1DdE1NS0JvQ2RVUlE2X2hVeEo3MmwyT25ZemJSbUtKREstWm9Wal93dnhPclBvdl9MYkh1Um5jTTNSUk80bEhCNGRlZjE1eWkxbEY5WU5zZ2d5Z0wwNHB0blFPbmllUGY1R1VzOGpMcg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 13:32 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "02/12/2026 13:32",
+      "fecha_iso": "2026-12-02T13:32:00-03:00",
+      "fecha_raw": "02/12/2026 13:32 hs",
+      "antiguedad_horas": 2.7,
+      "timestamp": 1796229120.0,
+      "peso": 1.2
     },
     {
       "titulo": "Los jugadores de Peñarol y Liverpool que se perderán la segunda final de Liga AUF si son amonestados en el Viera",
@@ -105,9 +141,21 @@
       "fecha": "02/12/2026 12:32",
       "fecha_iso": "2026-12-02T12:32:07-03:00",
       "fecha_raw": "02/12/2026 12:32 hs",
-      "antiguedad_horas": 3.2,
+      "antiguedad_horas": 3.7,
       "timestamp": 1796225527.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Juan Pedro Damiani propone a Sebastián Taramasco como director de formativas de Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOVgzNUljMk82SmZ0VmVWbHo3LVplVXBIRF9lSExlVHJzdVdiXzkteVA2cUZVOUtUc3JEMkI2TUx5Y1JDdkdiT3l6YkdxaTRfSDhYbVUtbzU1NVpjWVRyODVheXhFZXNvZzcyME9DcVg3X2Z3Z2JISFhiRE1DOFNlRDhDX01hWThZWkJSVjd4cnZoOTFKTmEwNlpHRzdhR3NORkJGQUpFc3NHendHb0RrT2NuWjBpNkdyODlCdUJGUGw1dHhSbHlrcFdzOUhmZmY50gH0AUFVX3lxTE5pTnY3b3hVTno1OFFCS25IRU1UemkyWjh4Mm9uNEVESDNEM3ota2hqbHZOYWZ2UUVkN1dvLWE5Z1o0Y0V6R1J6OURZdU9DSFE4bVB6NF9vRUExcEs1UzcyczA2Z2ZaODV3SVdSczR1MElJT1JKWUJ3NXpZQXZxM19VNWx6N2c1eWJXNUhFWnRHaTFMcXMyZXpWdERxZ1JEWTQ4SGo0QTVQN2NDaWJXQ2hFYy1wQ2xjWkFTX2RueXNhdmUzMXZ5a2l5a1FicnZGNE0yZUpqUkNSNzI3dXI0TmhLcU15R0dpTVdVNmhDVGM2c1p6Wmg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 12:28 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "02/12/2026 12:28",
+      "fecha_iso": "2026-12-02T12:28:00-03:00",
+      "fecha_raw": "02/12/2026 12:28 hs",
+      "antiguedad_horas": 3.8,
+      "timestamp": 1796225280.0,
+      "peso": 1.2
     },
     {
       "titulo": "Miramar Misiones recordó el primer gol de Papelito Fernández: a Peñarol y con curiosidades",
@@ -117,9 +165,21 @@
       "fecha": "02/12/2026 11:56",
       "fecha_iso": "2026-12-02T11:56:00-03:00",
       "fecha_raw": "02/12/2026 11:56 hs",
-      "antiguedad_horas": 3.8,
+      "antiguedad_horas": 4.3,
       "timestamp": 1796223360.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Andrés Matonte y Esteban Ostojich arbitrarán las finales de la Liga AUF entre Peñarol y Liverpool - DSports",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPenNadHg4WkxCTVpkMFRxSmF6WUJUdGdSMGdxMW9EeFp4NmJ2UktnemhzODNjNzZRWDA5Y2swRzR6SUZNRmlUOXVlVElvc3pRX3NRMExNTkZjdklNYTl0VllEeXZ4ejhVeUplRzBjV2x1OW9jcUUtSTU1cVlueGFGNU5qNGhEaTk2OVN4c0lHVWI4dFBFQ2ZNamdYSngxeldvOTBUbldPVXpNQjVpdzNpSWFRSXp2LVowWE9Ma1ZtY2hCTDVhYXhsc25RczZKWEppY2hNZzNNQlNnYndnQnlJdmlHRUJTdzhj0gHuAUFVX3lxTE5DVmo3bmFucVRPSF9CUDRpbFRsWGlwWTJ2TzMtR01tbG9yRGF1MTlfUkZjY2c4NkZsY0VabjU4dkE3d09USXVDYk9WbURjYk5WQ1FNVjBRcXpjOUN6U2NHT3FRYkl2NWFPZzc1a0luS3liRlZSRzdwV0c1Q05SSG1ucGZLQ3Z5dDNkbzdRMUg0SVZVM2pSc1lpLS1oY3o5TEp4TEp6Ni04NEVnYVdkYmJZNWVVa0dkMkpudjFFXzZiUkQtTG5lYnFoUGVmb19vdHd3MG1pdnFaSlpRcUVqX2xGUTFiaEczTXV0VVhnMFE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 02/12/2026 a las 10:04 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "02/12/2026 10:04",
+      "fecha_iso": "2026-12-02T10:04:13-03:00",
+      "fecha_raw": "02/12/2026 10:04 hs",
+      "antiguedad_horas": 6.2,
+      "timestamp": 1796216653.0,
+      "peso": 1.05
     },
     {
       "titulo": "“Quiero toda mi vida con vos”: Leo Fernández se comprometió con Victoria Mazzoni",
@@ -129,7 +189,7 @@
       "fecha": "02/12/2026 09:41",
       "fecha_iso": "2026-12-02T09:41:00-03:00",
       "fecha_raw": "02/12/2026 09:41 hs",
-      "antiguedad_horas": 6.1,
+      "antiguedad_horas": 6.6,
       "timestamp": 1796215260.0,
       "peso": 1.2
     },
@@ -141,69 +201,9 @@
       "fecha": "02/12/2026 07:39",
       "fecha_iso": "2026-12-02T07:39:25-03:00",
       "fecha_raw": "02/12/2026 07:39 hs",
-      "antiguedad_horas": 8.1,
+      "antiguedad_horas": 8.6,
       "timestamp": 1796207965.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Finales: designaron a 14 árbitros para los dos partidos entre Liverpool y Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa3d5UEdkTlVPRUFZNUVPNjFXMmloc3RkakxFS0ZEYTB0Rld0UDdSZ2tHRXpDMzNJeHY3UlZ1dk1sSkR3Z1oxREYyNGZwNF95My01TGF3NFBOZ1F4Z3JRT2dRcTdTNERLZkFJVzFyaFBxeE82YmZwX3REY3pDX01HMjBiNG1GTGRQZ0ZodllPbHpiWHRYQTFRSUF5WEZINm1tVkFSQ01VZ3dxNkdCV2JRZDEzR1kzbEZnMTBMajdyNGhQQW5JTWdV0gHrAUFVX3lxTE1QR20zMkVNeEIzYkY3ZGthUnJxdFpBX2FNZGgzaVRBU0ZMMjZNWjNzWHdxdHhYNkZzdjA2NTVNRlZIVmRlOHFRbzRVY21Ud1gyQkNtMFY4UXFwT295VW1kZzQxRVBybnpnWnhHLUp1bEM0NWxtVkNvaE5KZ2p2dEVaWnE4bmVhR3NfQmxBNnVuMy0xZWY0WlFTQXRPSHQ0T2t4aTVrUVNTYVhqbDBES1RWd1Jqb2REcEZldTFqWmFzN2xtSWZSNndoa0ItWUFPcmdDNUpfUHFKcEZhTVRNNWZLdklfX0UwZWFTZjg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 06:48 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "02/12/2026 06:48",
-      "fecha_iso": "2026-12-02T06:48:00-03:00",
-      "fecha_raw": "02/12/2026 06:48 hs",
-      "antiguedad_horas": 9.0,
-      "timestamp": 1796204880.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Con una duda en nombres y sistema: el equipo que se perfila en Peñarol para la primera final contra Liverpool",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORjVNOWJLd1pjeFJmQmhIRTZ6Ujk2cjFyZ1hUbTBPV0Z0UXgwbDBYYXlHdGZySTJhWm9KOFVaVU5fRFR3QnNLX19OcmFEeFVxMTVEdFVTdFUwRktLUGpwQzlKMFhaT21HTXU0M3pSMnRscjBoc1Z1ajkza3FPU3ZjUGNwSGljOWsydkdMNV8tVm5QaTdTZjg4MFpvTUwwNktZM0dDZVAxLTk0ZmU0NmdVM1dLMTZST1NoYjhqLUc4R0QxTUJZUFlLQW12SEI2bUV3RnZGcUtwa1BOLWFZalVicUZscw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 02/12/2026 a las 04:03 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "02/12/2026 04:03",
-      "fecha_iso": "2026-12-02T04:03:31-03:00",
-      "fecha_raw": "02/12/2026 04:03 hs",
-      "antiguedad_horas": 11.7,
-      "timestamp": 1796195011.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Cuatro integrantes de la barra de Peñarol fueron imputados por violencia previo al clásico ante Nacional de agosto en el Campeón del Siglo",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZVFCY0NfeDEwekNJaGNlWlRfcVRybDFEOWFNSFBMaDJiUHNXN1ozTVlWX2NpRmM5MFZuTXVGb09pTGUza2hBM3M5WHJZbDFUNE0tbkQweF9HUW15Z0gweFVXWng5dWFjNENCRlZLMDAyMURJd3RMWGxsa1EzSVFiRjhSdmhlSXBDVHNkbll5Mzc1S2NXMVUyR1ZYQWNCdHFnSDlpREtiWnBIZ0lrOWdneXFLb3hEN2dnX3cyMU1meEVaTV9Fb3FUX2R2aGNSaExPTmMwSXRKRXNMSEh0dDhqNEtZYU1vVi1kd1NGUUlKaTNLV2ZQQzFCUdIB_gFBVV95cUxOcE9rRUROVVdHZERfTUhLRlBVcmpkSkhKVEotSGt4aU5vLTBhQV8taGI2dEhkelF2dU5Ca1pndEtOWHlGaGpNd29RRlZUWHltbjZhbC04amI5eGZOb1BTV2dqWE5fSDBtS21hQlhCckFKaUZKS3FSd2Ywcmw4d21jNlhBWVk1STEyd2JjM09QNDFhdkdSUHlXZzd6ZFYtTnNWLTI5RTE3T2MzTS01bEZKUTRvSExMNUtNdkRsZXJtOGdhbExHMlZndFhQNF92TmEwd2lhdC1GZnd2czdtUGJxNk9RUjlUX0RieXd4N25IMUx0RzVyX1BkeEthckhKUQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 01/12/2026 a las 19:57 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "01/12/2026 19:57",
-      "fecha_iso": "2026-12-01T19:57:00-03:00",
-      "fecha_raw": "01/12/2026 19:57 hs",
-      "antiguedad_horas": 19.8,
-      "timestamp": 1796165820.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "“Una mística bien ganada”: Gustavo Ferrín y cómo encara Liverpool la final con Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaW5WZnRBZXZwMjRLSW5MQVN4VW04a1IxU21HcE1sTGozaDVfaGdlT3R0SzI0cDlLOVVfaW04ZnJyQUczOGUyLUJMc0JMNGc1TUFHbEVzRHBsVk05Unp5NmdUWU1ZVUd6a1NZVC13SlFjbkg4N3Q5NExoS0NDV3pnMEdWcTg2MUM5aVhmZHMtdVhWUjVNLXI0WEo1T2VTWHN3dlE5R2dkY3BzbFJLQVBWNFd0ZDJZRWpsVGVHbE5QcHUxWmpJWXBNR0ZjcEs5UdIB8gFBVV95cUxNeTBNOUJMMDdmVnFRdE5INXpLWExkRHVwNXpMTnFIeWhrWXJZME9TSnBvOTRTbHpvbGg3ZWttN1BRMHkxMUp6ZEZxV1JWWW05dV8tVVRHWEkwVDVzeF9KRHBYeE1hbmNYWFBFSmtIVUlEWjhhYWxyTTJmN3dSQV8yVXROcnUtYkNWSHlPSmdqczdYazZFbVhBZ1lWU3dZYXhMeUVORlJEeUU5SHRCVjdRejJnME1Uak14eWJzdUh5c2lpYk0tS0RvTFB2T3lqbWxJSzZuRmE5MktBSThKWU5oRDdSSF9jUERkQTNNRTd5RzduQQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 01/12/2026 a las 17:41 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "01/12/2026 17:41",
-      "fecha_iso": "2026-12-01T17:41:00-03:00",
-      "fecha_raw": "01/12/2026 17:41 hs",
-      "antiguedad_horas": 22.1,
-      "timestamp": 1796157660.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Hinchas de Peñarol agotaron sus entradas para la primera final contra Liverpool",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUGEyMkk4Q3ZQd2FkVVg4ZmVXSnJWUjVBRVptTzZ4a3FVc05EdE93amdLYXlRR3FLazBIamVJVmVsM29DMFU4WkdiN3c0TnpSR0xnOXVYY0x1aXNnQzh1RDZCTkpPQjFVN190TW5jSTlyOXFsVVF1VEVkNWNiaXZTbERSYU5vU3NJZnVDcTJrcEpBM1dYNmcwaDBLazhRZGEwb3NNWTVUTmtNX21ZMUNzLUV2VGtyMG0wOUY5YU9iTXFFMTY2aFHSAeoBQVVfeXFMTUZGTzNtZElVU2JrcE9WY2lBRTJ3SGFCRlBEang2RzJRWWlGMy1Rb1pldUVLVlJxMlhjeTVJUVpVMlk0ejdHU081M2prbnJmYmVaRXF1cTFLWmVPMkNGMzNjY29acFY5TllQUms3X0drRk91MktxZmJNT3NUZjRsYzFiUVI1d1NaN0dUTEQ0TDVPMlVoSC13d1ZBUmVrY05vRm5fLUFqQXJmd0ZZNG9JbXlGa2xWLXNUbWZ0QmFxazlTSGpVM1Rhc2tDTS1Va3Z5R3c0RVEyX3JRU0JMR3dlVlBlTVFXVmFiZXhB?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 01/12/2026 a las 17:26 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "01/12/2026 17:26",
-      "fecha_iso": "2026-12-01T17:26:00-03:00",
-      "fecha_raw": "01/12/2026 17:26 hs",
-      "antiguedad_horas": 22.3,
-      "timestamp": 1796156760.0,
-      "peso": 1.2
     }
   ]
 }
