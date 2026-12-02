@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 17:45",
+  "actualizado": "02/12/2026 18:46",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,7 +93,7 @@
       "fecha": "02/12/2026 15:58",
       "fecha_iso": "2026-12-02T15:58:00-03:00",
       "fecha_raw": "02/12/2026 15:58 hs",
-      "antiguedad_horas": 1.8,
+      "antiguedad_horas": 2.8,
       "timestamp": 1796237880.0,
       "peso": 1.1
     },
@@ -105,7 +105,7 @@
       "fecha": "02/12/2026 15:53",
       "fecha_iso": "2026-12-02T15:53:00-03:00",
       "fecha_raw": "02/12/2026 15:53 hs",
-      "antiguedad_horas": 1.9,
+      "antiguedad_horas": 2.9,
       "timestamp": 1796237580.0,
       "peso": 1.1
     },
@@ -117,7 +117,7 @@
       "fecha": "02/12/2026 15:02",
       "fecha_iso": "2026-12-02T15:02:00-03:00",
       "fecha_raw": "02/12/2026 15:02 hs",
-      "antiguedad_horas": 2.7,
+      "antiguedad_horas": 3.7,
       "timestamp": 1796234520.0,
       "peso": 1.05
     },
@@ -129,7 +129,7 @@
       "fecha": "02/12/2026 13:32",
       "fecha_iso": "2026-12-02T13:32:00-03:00",
       "fecha_raw": "02/12/2026 13:32 hs",
-      "antiguedad_horas": 4.2,
+      "antiguedad_horas": 5.2,
       "timestamp": 1796229120.0,
       "peso": 1.2
     },
@@ -141,7 +141,7 @@
       "fecha": "02/12/2026 12:50",
       "fecha_iso": "2026-12-02T12:50:00-03:00",
       "fecha_raw": "02/12/2026 12:50 hs",
-      "antiguedad_horas": 4.9,
+      "antiguedad_horas": 5.9,
       "timestamp": 1796226600.0,
       "peso": 1.25
     },
@@ -153,7 +153,7 @@
       "fecha": "02/12/2026 12:32",
       "fecha_iso": "2026-12-02T12:32:07-03:00",
       "fecha_raw": "02/12/2026 12:32 hs",
-      "antiguedad_horas": 5.2,
+      "antiguedad_horas": 6.2,
       "timestamp": 1796225527.0,
       "peso": 1.25
     },
@@ -165,7 +165,7 @@
       "fecha": "02/12/2026 12:28",
       "fecha_iso": "2026-12-02T12:28:00-03:00",
       "fecha_raw": "02/12/2026 12:28 hs",
-      "antiguedad_horas": 5.3,
+      "antiguedad_horas": 6.3,
       "timestamp": 1796225280.0,
       "peso": 1.2
     },
@@ -177,7 +177,7 @@
       "fecha": "02/12/2026 11:56",
       "fecha_iso": "2026-12-02T11:56:00-03:00",
       "fecha_raw": "02/12/2026 11:56 hs",
-      "antiguedad_horas": 5.8,
+      "antiguedad_horas": 6.8,
       "timestamp": 1796223360.0,
       "peso": 1.2
     },
@@ -189,20 +189,20 @@
       "fecha": "02/12/2026 11:46",
       "fecha_iso": "2026-12-02T11:46:21-03:00",
       "fecha_raw": "02/12/2026 11:46 hs",
-      "antiguedad_horas": 6.0,
+      "antiguedad_horas": 7.0,
       "timestamp": 1796222781.0,
       "peso": 1.25
     },
     {
-      "titulo": "Andrés Matonte y Esteban Ostojich arbitrarán las finales de la Liga AUF entre Peñarol y Liverpool - DSports",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPenNadHg4WkxCTVpkMFRxSmF6WUJUdGdSMGdxMW9EeFp4NmJ2UktnemhzODNjNzZRWDA5Y2swRzR6SUZNRmlUOXVlVElvc3pRX3NRMExNTkZjdklNYTl0VllEeXZ4ejhVeUplRzBjV2x1OW9jcUUtSTU1cVlueGFGNU5qNGhEaTk2OVN4c0lHVWI4dFBFQ2ZNamdYSngxeldvOTBUbldPVXpNQjVpdzNpSWFRSXp2LVowWE9Ma1ZtY2hCTDVhYXhsc25RczZKWEppY2hNZzNNQlNnYndnQnlJdmlHRUJTdzhj0gHuAUFVX3lxTE5DVmo3bmFucVRPSF9CUDRpbFRsWGlwWTJ2TzMtR01tbG9yRGF1MTlfUkZjY2c4NkZsY0VabjU4dkE3d09USXVDYk9WbURjYk5WQ1FNVjBRcXpjOUN6U2NHT3FRYkl2NWFPZzc1a0luS3liRlZSRzdwV0c1Q05SSG1ucGZLQ3Z5dDNkbzdRMUg0SVZVM2pSc1lpLS1oY3o5TEp4TEp6Ni04NEVnYVdkYmJZNWVVa0dkMkpudjFFXzZiUkQtTG5lYnFoUGVmb19vdHd3MG1pdnFaSlpRcUVqX2xGUTFiaEczTXV0VVhnMFE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 02/12/2026 a las 10:04 hs.",
+      "titulo": "SE VIENEN LAS FINALES DEL CAMPEONATO URUGUAYO ENTRE PEÑAROL Y LIVERPOOL - La oral deportiva",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkFudk5TVU42QkhUMkt5SWU0Ui1KQkxwM2d2ZXlzcTZUMmNRSWkxamxhVlpJT1JtUlY3bndNS0JsRXAwSVNoQ2NEcVo2cVJkZmFrdFhibkhkMUoyeDNLMU5jZzI0VXM1LU5PNlA0QzZySUh4VE83dklxWXlTNjJ4SGFjZG9KeUNNRDFxUmJjdlJHRFJfSWN4NVhWUjY4enluZnl0Nk5nLUhoZDJCcV8tUEU3Q0s?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 02/12/2026 a las 08:42 hs.",
       "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "02/12/2026 10:04",
-      "fecha_iso": "2026-12-02T10:04:13-03:00",
-      "fecha_raw": "02/12/2026 10:04 hs",
-      "antiguedad_horas": 7.7,
-      "timestamp": 1796216653.0,
+      "fecha": "02/12/2026 08:42",
+      "fecha_iso": "2026-12-02T08:42:54-03:00",
+      "fecha_raw": "02/12/2026 08:42 hs",
+      "antiguedad_horas": 10.1,
+      "timestamp": 1796211774.0,
       "peso": 1.05
     }
   ]
