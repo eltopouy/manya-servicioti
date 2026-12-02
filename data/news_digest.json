@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 08:15",
+  "actualizado": "02/12/2026 08:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -86,18 +86,6 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Cuatro hinchas de Peñarol detenidos por quemar un mural de Nacional previo al clásico del Clausura",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcDZmZG1KcV9Gd1BSVDlfNW9ZVUFBZS1ZV0JZRGNnd1o5U2xpWTdyODM0clIwY1NIOU92V0x3NTRLajRrVnZqUXpkazM2dnBGVXlQT2doc1NXaEF3SXh1b0Z6amRjd2s0em1qckhLaXp4c3hlQ05Pb2lMVW1UZHE0N2Q2WE5vQWdGMS1sWDRwYWJYbWNYdFR1czhSSGk2WlNGV1ZsR285NXpCOFNEN2txYkQ0TzVSNlRZR3hPUEMta1NEVUQydzVEN0hYdkx5cmU5MkdSOHRpeHBob21UZDRSdA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 02/12/2026 a las 07:39 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "02/12/2026 07:39",
-      "fecha_iso": "2026-12-02T07:39:25-03:00",
-      "fecha_raw": "02/12/2026 07:39 hs",
-      "antiguedad_horas": 0.6,
-      "timestamp": 1796207965.0,
-      "peso": 1.25
-    },
-    {
       "titulo": "Finales: designaron a 14 árbitros para los dos partidos entre Liverpool y Peñarol",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa3d5UEdkTlVPRUFZNUVPNjFXMmloc3RkakxFS0ZEYTB0Rld0UDdSZ2tHRXpDMzNJeHY3UlZ1dk1sSkR3Z1oxREYyNGZwNF95My01TGF3NFBOZ1F4Z3JRT2dRcTdTNERLZkFJVzFyaFBxeE82YmZwX3REY3pDX01HMjBiNG1GTGRQZ0ZodllPbHpiWHRYQTFRSUF5WEZINm1tVkFSQ01VZ3dxNkdCV2JRZDEzR1kzbEZnMTBMajdyNGhQQW5JTWdV0gHrAUFVX3lxTE1QR20zMkVNeEIzYkY3ZGthUnJxdFpBX2FNZGgzaVRBU0ZMMjZNWjNzWHdxdHhYNkZzdjA2NTVNRlZIVmRlOHFRbzRVY21Ud1gyQkNtMFY4UXFwT295VW1kZzQxRVBybnpnWnhHLUp1bEM0NWxtVkNvaE5KZ2p2dEVaWnE4bmVhR3NfQmxBNnVuMy0xZWY0WlFTQXRPSHQ0T2t4aTVrUVNTYVhqbDBES1RWd1Jqb2REcEZldTFqWmFzN2xtSWZSNndoa0ItWUFPcmdDNUpfUHFKcEZhTVRNNWZLdklfX0UwZWFTZjg?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 06:48 hs.",
@@ -105,21 +93,9 @@
       "fecha": "02/12/2026 06:48",
       "fecha_iso": "2026-12-02T06:48:00-03:00",
       "fecha_raw": "02/12/2026 06:48 hs",
-      "antiguedad_horas": 1.5,
+      "antiguedad_horas": 2.0,
       "timestamp": 1796204880.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Cuatro integrantes de la barra de Peñarol fueron imputados por violencia previo al clásico ante Nacional de agosto en el Campeón del Siglo",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZVFCY0NfeDEwekNJaGNlWlRfcVRybDFEOWFNSFBMaDJiUHNXN1ozTVlWX2NpRmM5MFZuTXVGb09pTGUza2hBM3M5WHJZbDFUNE0tbkQweF9HUW15Z0gweFVXWng5dWFjNENCRlZLMDAyMURJd3RMWGxsa1EzSVFiRjhSdmhlSXBDVHNkbll5Mzc1S2NXMVUyR1ZYQWNCdHFnSDlpREtiWnBIZ0lrOWdneXFLb3hEN2dnX3cyMU1meEVaTV9Fb3FUX2R2aGNSaExPTmMwSXRKRXNMSEh0dDhqNEtZYU1vVi1kd1NGUUlKaTNLV2ZQQzFCUdIB_gFBVV95cUxOcE9rRUROVVdHZERfTUhLRlBVcmpkSkhKVEotSGt4aU5vLTBhQV8taGI2dEhkelF2dU5Ca1pndEtOWHlGaGpNd29RRlZUWHltbjZhbC04amI5eGZOb1BTV2dqWE5fSDBtS21hQlhCckFKaUZKS3FSd2Ywcmw4d21jNlhBWVk1STEyd2JjM09QNDFhdkdSUHlXZzd6ZFYtTnNWLTI5RTE3T2MzTS01bEZKUTRvSExMNUtNdkRsZXJtOGdhbExHMlZndFhQNF92TmEwd2lhdC1GZnd2czdtUGJxNk9RUjlUX0RieXd4N25IMUx0RzVyX1BkeEthckhKUQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 01/12/2026 a las 19:57 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "01/12/2026 19:57",
-      "fecha_iso": "2026-12-01T19:57:00-03:00",
-      "fecha_raw": "01/12/2026 19:57 hs",
-      "antiguedad_horas": 12.3,
-      "timestamp": 1796165820.0,
-      "peso": 1.25
     },
     {
       "titulo": "“Una mística bien ganada”: Gustavo Ferrín y cómo encara Liverpool la final con Peñarol",
@@ -129,7 +105,7 @@
       "fecha": "01/12/2026 17:41",
       "fecha_iso": "2026-12-01T17:41:00-03:00",
       "fecha_raw": "01/12/2026 17:41 hs",
-      "antiguedad_horas": 14.6,
+      "antiguedad_horas": 15.1,
       "timestamp": 1796157660.0,
       "peso": 1.2
     },
@@ -141,7 +117,7 @@
       "fecha": "01/12/2026 17:26",
       "fecha_iso": "2026-12-01T17:26:00-03:00",
       "fecha_raw": "01/12/2026 17:26 hs",
-      "antiguedad_horas": 14.8,
+      "antiguedad_horas": 15.3,
       "timestamp": 1796156760.0,
       "peso": 1.2
     },
@@ -153,7 +129,7 @@
       "fecha": "01/12/2026 13:13",
       "fecha_iso": "2026-12-01T13:13:00-03:00",
       "fecha_raw": "01/12/2026 13:13 hs",
-      "antiguedad_horas": 19.0,
+      "antiguedad_horas": 19.5,
       "timestamp": 1796141580.0,
       "peso": 1.2
     },
@@ -165,45 +141,69 @@
       "fecha": "01/12/2026 13:00",
       "fecha_iso": "2026-12-01T13:00:00-03:00",
       "fecha_raw": "01/12/2026 13:00 hs",
-      "antiguedad_horas": 19.3,
+      "antiguedad_horas": 19.8,
       "timestamp": 1796140800.0,
       "peso": 1.2
     },
     {
-      "titulo": "SE VIENEN LAS FINALES DEL CAMPEONATO URUGUAYO ENTRE PEÑAROL Y LIVERPOOL - La oral deportiva",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ3lxUm1yRUlick9FTTJfNXgxd1hheWYtaHJvVWx3dzdHREo5blV2SkFvbXRlUEdxY2RxXy1xZTdGdm5XTHBNWnNRaHNCSllqTzRtZTdJNnVTb2lGMEcybVUxN0pVXzA4WUZzcEhKaXpBcE4ydlNMemQ4T3ZveGJsdjZ2UWl0MHNkSWE1d09GOERpYVBlM2dDS3Q1VS1iN0JmVHRVRUt3R0dST3FRQ2hjQWp4XzE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 01/12/2026 a las 10:42 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "01/12/2026 10:42",
-      "fecha_iso": "2026-12-01T10:42:35-03:00",
-      "fecha_raw": "01/12/2026 10:42 hs",
-      "antiguedad_horas": 21.5,
-      "timestamp": 1796132555.0,
-      "peso": 1.05
+      "titulo": "“No es una revancha”: Nahuel Herrera palpitó Liverpool-Peñarol y se refirió a su futuro",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNR3JvakY4Z2lyVlp0Q1J2WVAtTnRxdGxHMVBBZFZrdllvRFI3WUFlNGV6dkNSdnpGQ183Ml9JWTlZQnRkOG8zb3NYWWZWOVl6b0FpeEp3aFdYQ3JqckJqVG4zNjMxLUFfX2hLa19GYTZhWnRfR3NtYUtPVnBnZW5jOEowMGpyWmNHZzFEV0xCOXdVaWJMTlpYb0dGUUMyZnRWdWtHdVhGLUsxTEkteW5ZckNJQUpFeUlKMUpzcEFuTHpwOGZ6cVVJQWdHUkdCS0XSAfMBQVVfeXFMTTdEYlExNlNmeElPQk92ZGtxZ1cya09JRmI4ZXpjSGI3NmZWX0VnUVpmRFRqOFU0a3h1SFVLN2tqWkJGc0ktd1pFUFNxMFJsenV5WVRTZk4xV25tcmFrdjlWYUtYWS04c0FFY1FoVjVUVTVXY0NRVDk4cE5DallqX2UzU1BuX1pfdjE0c1FUZ0ZWdXpZMTBtRGlobFZ5NWxGU3Q4ajN2ekJJMXcwVVpxdWo1QVpXVUdsS19qU1NZc3pYa1pQbmNHcVVTM2JFWHNyRmJfUmctN2RhdWtQSkhyNWRQLVZnUnk1LXFEVm1jcTh3UEJj?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 30/11/2026 a las 20:39 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "30/11/2026 20:39",
+      "fecha_iso": "2026-11-30T20:39:00-03:00",
+      "fecha_raw": "30/11/2026 20:39 hs",
+      "antiguedad_horas": 36.1,
+      "timestamp": 1796081940.0,
+      "peso": 1.2
     },
     {
-      "titulo": "Otra baja en el oficialismo de cara a las elecciones en Peñarol: Jorge Nirenberg no integrará la lista",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObVRINjBPRnY1NjdMRzJ4WHduYUVGUk5UUTc1S3gwYnN5ckpoOHFuaUpWQnEtUUpKX01MWnJfR3I5TDgxclRWOHZCdGZfcEVxRmtjMDYzd3dYalFJazdlaUQ1M3d5bW4yUTNVdkdmTmk4QXBDOFY2dkRLWjd5azRBclY0dm43VEFuZHFXcVZPSFhaZU0yZzB6aU8wQWVtRG5vZGFkMUpPVTltdHVKSmJOV1JDbkN0OUlob1U2a09xMmQ1RGZXYUc5UV9tUFBibUJnTVlVbTJ2dXN1QQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 01/12/2026 a las 10:03 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "01/12/2026 10:03",
-      "fecha_iso": "2026-12-01T10:03:54-03:00",
-      "fecha_raw": "01/12/2026 10:03 hs",
-      "antiguedad_horas": 22.2,
-      "timestamp": 1796130234.0,
-      "peso": 1.25
+      "titulo": "Bomberos trabajan en incendio en un depósito de Peñarol; al momento el fuego está controlado",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNk1PNEwtM0VxLVktZkFfeHZLbmZhX3g0T1p4N1NkNGVQX05JMzhBZ0dKR2JaUW1sYWU1b2ZzdTh1WWh1SEx3S3oxd3lmNy1oRzVHSG1pcXUxSUhXR1ZjUkJoMkl6eHJxRm5tUVVQNkZKeUpmdndvYm5rT3Y4S09OZzd5aThqQ3JZOUItZ2VGSW5tZ3l3Z3g4TXFhNlJvbjRXcWhrX2VFQkhNWUhyVkl6RVBnQk9ZSHBzUDVFcdIBwgFBVV95cUxNV3ZyY2QtbmNNaFkzbUUtSnE4UmRZaXY0dE9JM09BSUxFenY4MDQ0Mk94MW9tcDdXZi1ocFMyT0dNc2JobDVTdm9EaUlDaGRUM2hHTG9qS3I0VHkzV0lBcjlhMjhreW1OQlNBa2x4UWFVdFd1cEJCQTFDcmh6a2JoYV9iRzROSjBHOWdhMTZUMzl0LXo0cDBJXzI4aFFWNGRnU2pHblEyV01tSmRyTnNQSmRXYWtJckc1cENELWk3UjZ4Zw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 30/11/2026 a las 20:36 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "30/11/2026 20:36",
+      "fecha_iso": "2026-11-30T20:36:00-03:00",
+      "fecha_raw": "30/11/2026 20:36 hs",
+      "antiguedad_horas": 36.2,
+      "timestamp": 1796081760.0,
+      "peso": 1.1
     },
     {
-      "titulo": "Los jugadores de Peñarol que buscarán su revancha ante Liverpool",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTmRYaDVqaEM3YV8yMWJWaGpaTG9BeTczQV8ta2dVTHNsVnV5RFktYmtaYkRub1lXaUg4T2NIVUNsNlpMYTdJdTZRcTFFTExmMVg1VHNad3ZhWVZ3czk4bjRSYlg4emN0NWFBdkNtdUJmQlFjQkZTVzk5cndUV1FUT1ItVzJfS1RsMVdoZ1FtS21HRHRJUXBtVFNKcUN0ZzBzTzFzVUxMbjlvUGxMYVZRejlJRnZ2VmxSQ1E?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por ESPN Uruguay el 01/12/2026 a las 10:00 hs.",
-      "fuente": "ESPN Uruguay",
-      "fecha": "01/12/2026 10:00",
-      "fecha_iso": "2026-12-01T10:00:00-03:00",
-      "fecha_raw": "01/12/2026 10:00 hs",
-      "antiguedad_horas": 22.3,
-      "timestamp": 1796130000.0,
-      "peso": 1.05
+      "titulo": "Peñarol: Diego Aguirre habló de las finales con Liverpool, Leo Fernández y su futuro",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU1hwcG1KbDBZUnRQbHY1VURNSHAwUHZUT2oyTE1QQlpOczZmOFJIcHEwNzNOSVlxNG9BM1lzN2pReW1qUG5ldHQ3bHVTRVBNd3JiazJUWVZqWU1ZcV9ybzdRYVRKOTZTc3kwLWxiMlBhUHpsOHBKWW5oOGxrZXZyZExKTDNqWEpicWtBMmp6WnNaWEQ3ZU5Ubi00aEVEODFSSFFfdVg2M3VpaEVJUVA0YzB1YW1zaTBZSlNDOXNvbEtCSTU1NktEN2ZB?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 30/11/2026 a las 17:22 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "30/11/2026 17:22",
+      "fecha_iso": "2026-11-30T17:22:00-03:00",
+      "fecha_raw": "30/11/2026 17:22 hs",
+      "antiguedad_horas": 39.4,
+      "timestamp": 1796070120.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Liverpool ganó por penales la semifinal ante Racing y jugará la final del Uruguayo ante Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR1NlaHhDd3c4R1Z6SGdkMFg1RnRUbm1sWFlSN25uLWFUVUNaaUpjbmpKRXZzMTI3dFFsNTUxM0tTY3VvSklEOHp3Nmx1NXJpM01XYXBURUg0VDgtSnhGY284bFNWbENsVEJzMTNyRVdVVlY0bG1uNW1XMm5nVEJOQ3pDMzRuQXlVQ0R0YzRSeXRkQTNYRUFSUHlUVFFHT2VoaTdhN2I2eE5yUndWYmVld3Q2OUNZcVV0RllF0gHAAUFVX3lxTE5uWHozckNnQm5pVVh3UU1ZSmIybEFDd1lwYmU2WGx3SU1oMTRmWFRoM3F0X0dCWlJBSDZPdjFFdGhDYXRtRFc4Q2RmM184WUYzeWFSdnV1LVo4STQyU29SUkMxd05hNGJUeGFoX2FQcV9IU0R1Rmhuck0wV09MSTlxYnBtS1VxU09lUmJiQ3RQZGdOT2VTTm5JbXNrTUJkVTJUVzVjZ0R6Wkw0bGpydFgzVlVXUjlBTDQyUnFNYkNoLQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 28/11/2026 a las 11:03 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "28/11/2026 11:03",
+      "fecha_iso": "2026-11-28T11:03:00-03:00",
+      "fecha_raw": "28/11/2026 11:03 hs",
+      "antiguedad_horas": 93.7,
+      "timestamp": 1795874580.0,
+      "peso": 1.1
+    },
+    {
+      "titulo": "Cacique Medina: “La unión” de Peñarol y Nacional con Estudiantes y charlas con Muslera",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblcxN3lqTVNoWGRZMERzeTlpcXJPcXYweGZlc2pyLVoxWG5FZ3lMaWlDdXRWUVV3R25DRkVaSThreC1DVlNkbmhMZ0NuQ0I0VkozUlkxVFdjSTg2ZGZfWDI3UnBxSThwY0YtT3U0TWJpcjNDSUMxUHRMbDBhRnBxcXpkbng3bnNYdDR0a2lnZ1FULXd1QXoyUWttdjZWcThEajRXX1p6VnBfYlZhaEp4MlF1dl9HNlpEMVdsdXkwQWdhVWNrRS1qcVZVdk7SAfABQVVfeXFMUEZUQXJaOVJHMnpySzVoTGp2RU5XWEZaTlNnQkJ4X3Y1d0lmTkRMZDVZNWNqYUV2cEJDVlFaLWwzdGcxRUttRkJqQnNJR3RHTmNJemVIdmtqbHNjV21GU3hiMHFodUw3LVNwXy1PbkxodkRMSXZYaUdDaDRwR0tsaG8wMndwckxJS0dzYWdSbHRCTGFqeE1UYy1wLXdQLUtNUmVBMzNqMm9qb1hfSFhQV21tWWtsU0ItMW85MGJxM0dFRDJnRnpmMEZDblk0TEs2TnZpZkhHdnh6MUdtNEFqbTRQV3Fud2NsR1RhdDI1dEJU?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 27/11/2026 a las 18:38 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "27/11/2026 18:38",
+      "fecha_iso": "2026-11-27T18:38:00-03:00",
+      "fecha_raw": "27/11/2026 18:38 hs",
+      "antiguedad_horas": 110.1,
+      "timestamp": 1795815480.0,
+      "peso": 1.2
     }
   ]
 }
