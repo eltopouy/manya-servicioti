@@ -1,5 +1,5 @@
 {
-  "actualizado": "01/12/2026 21:15",
+  "actualizado": "01/12/2026 21:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,8 +93,20 @@
       "fecha": "01/12/2026 17:41",
       "fecha_iso": "2026-12-01T17:41:00-03:00",
       "fecha_raw": "01/12/2026 17:41 hs",
-      "antiguedad_horas": 3.6,
+      "antiguedad_horas": 4.1,
       "timestamp": 1796157660.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Elecciones Peñarol: Schiavi apoyará a Damiani y quedaron confirmadas todas las fórmulas",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU0V3UEJxYi1JS0Y2WGprT0cwNDlEWW10OU9fZUt4SnZEcE5mZ2x2QjVvTTNjVEhTaTJ6bTVRT2VhQ0NoejRyMkRjUllGOHA2dXFpd1RSQW05MGtGTmxSR3FjbXNBa0pIcUNNTmtMdHpLZElJZ1YxbC1OVlAtLWMwZlJXRmJnbjFUYlk3V3RGSVNFVmVGcHp2WXZWMXB1cXZ5Y0ItQ3JBcTZTdDJtZm1WaVZ0SWozUzJ3TGxLcFFFSHNTVFdKajZlUl9JU0J1bG_SAfMBQVVfeXFMUG1QR1p5bFpaUVlmN08xdm5COGtBc2k0Nmg5MnJFWnlmLUtTR0VSQ2FWcFZyR1VkcE1KUU94OWVudi1MVi1GRUF3RUFmVlNYNnA4N3d0VDF3MWdqX1k0STl1dzJCZTBGTzFUOE52WWZNSDVUekYyTG01U2JNQVhxLVQ1LWwyQnNJQWlBTkZwSVVPamo5SlpUVExkMU1ONGZTMmxPTjRMMHhvbF9jeGh0VkxrRHZIaGRveW94ZUFxVkFjclU3Y2xqZkR0Yi1uVzd4ZE4yV3d5eTlINExBUHBtNHlGZkNTQ2FkQmFEZC1yM2pYM0pR?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 01/12/2026 a las 13:13 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "01/12/2026 13:13",
+      "fecha_iso": "2026-12-01T13:13:00-03:00",
+      "fecha_raw": "01/12/2026 13:13 hs",
+      "antiguedad_horas": 8.5,
+      "timestamp": 1796141580.0,
       "peso": 1.2
     },
     {
@@ -105,7 +117,7 @@
       "fecha": "01/12/2026 13:00",
       "fecha_iso": "2026-12-01T13:00:00-03:00",
       "fecha_raw": "01/12/2026 13:00 hs",
-      "antiguedad_horas": 8.3,
+      "antiguedad_horas": 8.8,
       "timestamp": 1796140800.0,
       "peso": 1.2
     },
@@ -117,7 +129,7 @@
       "fecha": "01/12/2026 11:17",
       "fecha_iso": "2026-12-01T11:17:39-03:00",
       "fecha_raw": "01/12/2026 11:17 hs",
-      "antiguedad_horas": 10.0,
+      "antiguedad_horas": 10.5,
       "timestamp": 1796134659.0,
       "peso": 1.25
     },
@@ -129,7 +141,7 @@
       "fecha": "01/12/2026 10:42",
       "fecha_iso": "2026-12-01T10:42:35-03:00",
       "fecha_raw": "01/12/2026 10:42 hs",
-      "antiguedad_horas": 10.5,
+      "antiguedad_horas": 11.0,
       "timestamp": 1796132555.0,
       "peso": 1.05
     },
@@ -141,7 +153,7 @@
       "fecha": "01/12/2026 10:03",
       "fecha_iso": "2026-12-01T10:03:54-03:00",
       "fecha_raw": "01/12/2026 10:03 hs",
-      "antiguedad_horas": 11.2,
+      "antiguedad_horas": 11.7,
       "timestamp": 1796130234.0,
       "peso": 1.25
     },
@@ -153,7 +165,7 @@
       "fecha": "01/12/2026 10:00",
       "fecha_iso": "2026-12-01T10:00:00-03:00",
       "fecha_raw": "01/12/2026 10:00 hs",
-      "antiguedad_horas": 11.3,
+      "antiguedad_horas": 11.8,
       "timestamp": 1796130000.0,
       "peso": 1.05
     },
@@ -165,7 +177,7 @@
       "fecha": "01/12/2026 09:10",
       "fecha_iso": "2026-12-01T09:10:08-03:00",
       "fecha_raw": "01/12/2026 09:10 hs",
-      "antiguedad_horas": 12.1,
+      "antiguedad_horas": 12.6,
       "timestamp": 1796127008.0,
       "peso": 1.25
     },
@@ -177,7 +189,7 @@
       "fecha": "30/11/2026 21:56",
       "fecha_iso": "2026-11-30T21:56:37-03:00",
       "fecha_raw": "30/11/2026 21:56 hs",
-      "antiguedad_horas": 23.3,
+      "antiguedad_horas": 23.8,
       "timestamp": 1796086597.0,
       "peso": 1.25
     },
@@ -189,21 +201,9 @@
       "fecha": "30/11/2026 20:39",
       "fecha_iso": "2026-11-30T20:39:00-03:00",
       "fecha_raw": "30/11/2026 20:39 hs",
-      "antiguedad_horas": 24.6,
+      "antiguedad_horas": 25.1,
       "timestamp": 1796081940.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Bomberos trabajan en incendio en un depósito de Peñarol; al momento el fuego está controlado",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNk1PNEwtM0VxLVktZkFfeHZLbmZhX3g0T1p4N1NkNGVQX05JMzhBZ0dKR2JaUW1sYWU1b2ZzdTh1WWh1SEx3S3oxd3lmNy1oRzVHSG1pcXUxSUhXR1ZjUkJoMkl6eHJxRm5tUVVQNkZKeUpmdndvYm5rT3Y4S09OZzd5aThqQ3JZOUItZ2VGSW5tZ3l3Z3g4TXFhNlJvbjRXcWhrX2VFQkhNWUhyVkl6RVBnQk9ZSHBzUDVFcdIBwgFBVV95cUxNV3ZyY2QtbmNNaFkzbUUtSnE4UmRZaXY0dE9JM09BSUxFenY4MDQ0Mk94MW9tcDdXZi1ocFMyT0dNc2JobDVTdm9EaUlDaGRUM2hHTG9qS3I0VHkzV0lBcjlhMjhreW1OQlNBa2x4UWFVdFd1cEJCQTFDcmh6a2JoYV9iRzROSjBHOWdhMTZUMzl0LXo0cDBJXzI4aFFWNGRnU2pHblEyV01tSmRyTnNQSmRXYWtJckc1cENELWk3UjZ4Zw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 30/11/2026 a las 20:36 hs.",
-      "fuente": "Subrayado Deportes",
-      "fecha": "30/11/2026 20:36",
-      "fecha_iso": "2026-11-30T20:36:00-03:00",
-      "fecha_raw": "30/11/2026 20:36 hs",
-      "antiguedad_horas": 24.7,
-      "timestamp": 1796081760.0,
-      "peso": 1.1
     }
   ]
 }
