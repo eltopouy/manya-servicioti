@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 19:15",
+  "actualizado": "02/12/2026 19:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -86,18 +86,6 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "José Luis Palma y las finales ante Peñarol: “Yo tengo una importante carta de triunfo”",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR2xLYWpTMElKQkVxZDdBYUVBS0FQYjg5THpfekFBMWEtZW0wRmtZMWxsaWc1MVprYUVzUlNKa2cyNUFNR2Vfb01iQWZsX2RBbXVqT2JwSGd0S1lncS00NGtMa2tJOTBGaWVTeTdPV1Z2dVFJM3lQTTFKQTBkek1rYlA2Tld2bWhwaG92bHVlOTktbnQtOFJvWVRacmF5ZnBkSXJNdENYR3hyeTZKYUpmaXdJbFlMaW02SXM0c1RnR19IcTY3TmppdUoyajA4d9IB8gFBVV95cUxOSENYRVVteDF4X2ZQaGpCclhfU3V0bGt0M1VXUWxFR05rYVVTRkVNbXJ1N1FYYTRNTzF0cFdaaVdUdUVtdTRUTmVHY0xKLXUyT2pLc0dYaEMzalNEVDE5SUgxQTNETzB3eEEyUXVzRHZ0VTVkWmFlSTZPNFZqVjMtWENSMDlqLU1sLVJXRXJQT3lhTko2bEtBQnVEQWZmWmFCQWZyaW9JOHJ5NzNJUzBjb3ZPUnJDeHhyNjBSVXQwZlJxdUNGdktaMUJJdDJzc3BpSVNkdV9PQ2kwNTA1NWJ5c0dOYTRxU0ROX2E1Nk0zY213QQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 17:30 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "02/12/2026 17:30",
-      "fecha_iso": "2026-12-02T17:30:00-03:00",
-      "fecha_raw": "02/12/2026 17:30 hs",
-      "antiguedad_horas": 1.8,
-      "timestamp": 1796243400.0,
-      "peso": 1.2
-    },
-    {
       "titulo": "El gran gesto de Valverde con una uruguaya de Peñarol que fue al partido del Real Madrid",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEtIczVwWjRiRzFsTWNzdnZHMDNVVDcxN0EwVjFjRFpLWHpQOW96SFRuUnBUSU9PUy1SRnFVbWFmeTVHaGhnQ3BjUndoZm93cnl5SkZBNzRkYjNfYVhVNk9LUkxJeXVnWWFFSFZBSDI2b1lUWkhseV9ScmVqUzNaSHRLRlFZTzJacEY3NzdaTDNJdGwtTGlTNGZvbnVZNlFHbW0tVTF3dVoyS0Z2Ulg2WGl6ZkluaGRqM1ZqNzYzeVBzaW9lSy1QTjN1MTF4dnY2dFE?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 17:04 hs.",
@@ -105,7 +93,7 @@
       "fecha": "02/12/2026 17:04",
       "fecha_iso": "2026-12-02T17:04:00-03:00",
       "fecha_raw": "02/12/2026 17:04 hs",
-      "antiguedad_horas": 2.2,
+      "antiguedad_horas": 2.7,
       "timestamp": 1796241840.0,
       "peso": 1.2
     },
@@ -117,7 +105,7 @@
       "fecha": "02/12/2026 15:58",
       "fecha_iso": "2026-12-02T15:58:00-03:00",
       "fecha_raw": "02/12/2026 15:58 hs",
-      "antiguedad_horas": 3.3,
+      "antiguedad_horas": 3.8,
       "timestamp": 1796237880.0,
       "peso": 1.1
     },
@@ -129,7 +117,7 @@
       "fecha": "02/12/2026 15:53",
       "fecha_iso": "2026-12-02T15:53:00-03:00",
       "fecha_raw": "02/12/2026 15:53 hs",
-      "antiguedad_horas": 3.4,
+      "antiguedad_horas": 3.9,
       "timestamp": 1796237580.0,
       "peso": 1.1
     },
@@ -141,7 +129,7 @@
       "fecha": "02/12/2026 15:02",
       "fecha_iso": "2026-12-02T15:02:00-03:00",
       "fecha_raw": "02/12/2026 15:02 hs",
-      "antiguedad_horas": 4.2,
+      "antiguedad_horas": 4.7,
       "timestamp": 1796234520.0,
       "peso": 1.05
     },
@@ -153,7 +141,7 @@
       "fecha": "02/12/2026 13:32",
       "fecha_iso": "2026-12-02T13:32:00-03:00",
       "fecha_raw": "02/12/2026 13:32 hs",
-      "antiguedad_horas": 5.7,
+      "antiguedad_horas": 6.2,
       "timestamp": 1796229120.0,
       "peso": 1.2
     },
@@ -165,7 +153,7 @@
       "fecha": "02/12/2026 12:50",
       "fecha_iso": "2026-12-02T12:50:00-03:00",
       "fecha_raw": "02/12/2026 12:50 hs",
-      "antiguedad_horas": 6.4,
+      "antiguedad_horas": 6.9,
       "timestamp": 1796226600.0,
       "peso": 1.25
     },
@@ -177,7 +165,7 @@
       "fecha": "02/12/2026 12:32",
       "fecha_iso": "2026-12-02T12:32:07-03:00",
       "fecha_raw": "02/12/2026 12:32 hs",
-      "antiguedad_horas": 6.7,
+      "antiguedad_horas": 7.2,
       "timestamp": 1796225527.0,
       "peso": 1.25
     },
@@ -189,7 +177,7 @@
       "fecha": "02/12/2026 12:28",
       "fecha_iso": "2026-12-02T12:28:00-03:00",
       "fecha_raw": "02/12/2026 12:28 hs",
-      "antiguedad_horas": 6.8,
+      "antiguedad_horas": 7.3,
       "timestamp": 1796225280.0,
       "peso": 1.2
     },
@@ -201,9 +189,21 @@
       "fecha": "02/12/2026 11:56",
       "fecha_iso": "2026-12-02T11:56:00-03:00",
       "fecha_raw": "02/12/2026 11:56 hs",
-      "antiguedad_horas": 7.3,
+      "antiguedad_horas": 7.8,
       "timestamp": 1796223360.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Damiani sorprende con un captador y formador de juveniles para Peñarol que trabajó 10 años en Nacional",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSFhLUkUyZ3ZOQXdKTnlvZ0pzb2NpRTA5YkJZdm1MZjFpWnB3X1E5ZTVRdmFBbmNQYnVua2pCbmw3LVlHdkdta0JSeDRXSE12ZHB0UjFkekdGNDcwSWZYMHB3ODJBU3AwOXNaM0FRT1hCdXZWazE5eU11QnZvWTdlcGRvcmhyY2FlZGdJbGZKWG1KWXNJWUZQTElmU3gtSHVJRER5Nm9MTWNiWFN6QTIzbWdobVBZTzRvMmNnMGgxcnIzZkRZc3hYcWgwckJ4UmdEeHR3cVAxNmJ2MDg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 02/12/2026 a las 11:46 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "02/12/2026 11:46",
+      "fecha_iso": "2026-12-02T11:46:21-03:00",
+      "fecha_raw": "02/12/2026 11:46 hs",
+      "antiguedad_horas": 8.0,
+      "timestamp": 1796222781.0,
+      "peso": 1.25
     }
   ]
 }
