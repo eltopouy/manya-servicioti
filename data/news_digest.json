@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 04:15",
+  "actualizado": "02/12/2026 04:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -86,30 +86,6 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Andrés Matonte y Esteban Ostojich serán los árbitros de las finales de la Liga AUF entre Peñarol y Liverpool",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdGpqbHpDVy1wZk1yaTJUY00xQWxVblZVTW1MaXNpQXhxRWZUN3pQWlNtSDZMOFZUdW5wZ2RTR1RKZS1yTlJhcUgtNkNrdXlSdnJZNHNBNTlFQUpJczQ4bGJXWC1ZUjVOYXdHY19tNmtjZWpmLXFUdDl6R0FYZVJwY1FGQkZXcmxlOGxCbFdFUXc3WWhiVXJYLXU3RnJkZ0Eya3Q1OFdnUE53N3R4bF9ZVUNqZW1JN3VQanRfZmtiY0gzcWlKdzlZMURjb0hya21RQVlYTGpqU05odXZFRjE2RWNTNA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 01/12/2026 a las 22:27 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "01/12/2026 22:27",
-      "fecha_iso": "2026-12-01T22:27:27-03:00",
-      "fecha_raw": "01/12/2026 22:27 hs",
-      "antiguedad_horas": 5.8,
-      "timestamp": 1796174847.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Cuatro integrantes de la barra de Peñarol fueron imputados por violencia previo al clásico ante Nacional de agosto en el Campeón del Siglo",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZVFCY0NfeDEwekNJaGNlWlRfcVRybDFEOWFNSFBMaDJiUHNXN1ozTVlWX2NpRmM5MFZuTXVGb09pTGUza2hBM3M5WHJZbDFUNE0tbkQweF9HUW15Z0gweFVXWng5dWFjNENCRlZLMDAyMURJd3RMWGxsa1EzSVFiRjhSdmhlSXBDVHNkbll5Mzc1S2NXMVUyR1ZYQWNCdHFnSDlpREtiWnBIZ0lrOWdneXFLb3hEN2dnX3cyMU1meEVaTV9Fb3FUX2R2aGNSaExPTmMwSXRKRXNMSEh0dDhqNEtZYU1vVi1kd1NGUUlKaTNLV2ZQQzFCUdIB_gFBVV95cUxOcE9rRUROVVdHZERfTUhLRlBVcmpkSkhKVEotSGt4aU5vLTBhQV8taGI2dEhkelF2dU5Ca1pndEtOWHlGaGpNd29RRlZUWHltbjZhbC04amI5eGZOb1BTV2dqWE5fSDBtS21hQlhCckFKaUZKS3FSd2Ywcmw4d21jNlhBWVk1STEyd2JjM09QNDFhdkdSUHlXZzd6ZFYtTnNWLTI5RTE3T2MzTS01bEZKUTRvSExMNUtNdkRsZXJtOGdhbExHMlZndFhQNF92TmEwd2lhdC1GZnd2czdtUGJxNk9RUjlUX0RieXd4N25IMUx0RzVyX1BkeEthckhKUQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 01/12/2026 a las 19:57 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "01/12/2026 19:57",
-      "fecha_iso": "2026-12-01T19:57:00-03:00",
-      "fecha_raw": "01/12/2026 19:57 hs",
-      "antiguedad_horas": 8.3,
-      "timestamp": 1796165820.0,
-      "peso": 1.25
-    },
-    {
       "titulo": "“Una mística bien ganada”: Gustavo Ferrín y cómo encara Liverpool la final con Peñarol",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaW5WZnRBZXZwMjRLSW5MQVN4VW04a1IxU21HcE1sTGozaDVfaGdlT3R0SzI0cDlLOVVfaW04ZnJyQUczOGUyLUJMc0JMNGc1TUFHbEVzRHBsVk05Unp5NmdUWU1ZVUd6a1NZVC13SlFjbkg4N3Q5NExoS0NDV3pnMEdWcTg2MUM5aVhmZHMtdVhWUjVNLXI0WEo1T2VTWHN3dlE5R2dkY3BzbFJLQVBWNFd0ZDJZRWpsVGVHbE5QcHUxWmpJWXBNR0ZjcEs5UdIB8gFBVV95cUxNeTBNOUJMMDdmVnFRdE5INXpLWExkRHVwNXpMTnFIeWhrWXJZME9TSnBvOTRTbHpvbGg3ZWttN1BRMHkxMUp6ZEZxV1JWWW05dV8tVVRHWEkwVDVzeF9KRHBYeE1hbmNYWFBFSmtIVUlEWjhhYWxyTTJmN3dSQV8yVXROcnUtYkNWSHlPSmdqczdYazZFbVhBZ1lWU3dZYXhMeUVORlJEeUU5SHRCVjdRejJnME1Uak14eWJzdUh5c2lpYk0tS0RvTFB2T3lqbWxJSzZuRmE5MktBSThKWU5oRDdSSF9jUERkQTNNRTd5RzduQQ?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 01/12/2026 a las 17:41 hs.",
@@ -117,7 +93,7 @@
       "fecha": "01/12/2026 17:41",
       "fecha_iso": "2026-12-01T17:41:00-03:00",
       "fecha_raw": "01/12/2026 17:41 hs",
-      "antiguedad_horas": 10.6,
+      "antiguedad_horas": 11.1,
       "timestamp": 1796157660.0,
       "peso": 1.2
     },
@@ -129,7 +105,7 @@
       "fecha": "01/12/2026 17:26",
       "fecha_iso": "2026-12-01T17:26:00-03:00",
       "fecha_raw": "01/12/2026 17:26 hs",
-      "antiguedad_horas": 10.8,
+      "antiguedad_horas": 11.3,
       "timestamp": 1796156760.0,
       "peso": 1.2
     },
@@ -141,7 +117,7 @@
       "fecha": "01/12/2026 13:13",
       "fecha_iso": "2026-12-01T13:13:00-03:00",
       "fecha_raw": "01/12/2026 13:13 hs",
-      "antiguedad_horas": 15.0,
+      "antiguedad_horas": 15.5,
       "timestamp": 1796141580.0,
       "peso": 1.2
     },
@@ -153,9 +129,21 @@
       "fecha": "01/12/2026 13:00",
       "fecha_iso": "2026-12-01T13:00:00-03:00",
       "fecha_raw": "01/12/2026 13:00 hs",
-      "antiguedad_horas": 15.3,
+      "antiguedad_horas": 15.8,
       "timestamp": 1796140800.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Santiago Sánchez: su error en campaña, el cargo innovador que creará en Peñarol y quién será el director deportivo",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZXdEVHFYejViOXYxTnpwWDE0TElYRFppMC03NzhSc0l3eC1ndEt6RHo4N2paWFloR09MeERzRDhMNXNsT2dtSV9GaHFSWWROaVZNSTZVVkhYLU9ITXVGSzBwRXU0ZHV1N2hEUHFUMzJnSmVZMEZSbGVMbDM2SHhfNmxCWkdQQ2xkLVI4UDdSMy1PaTJVT25tMEtwak1laXhIenlwUEF0cnRaU2NrWG1mc1B2QlYycTB2NHk1Wmo0QmRuaHM2Z284UEp1QzBzei0xX0Q5N0ZPaGV0eXE0MzJrclRNZTgzT1N6?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 01/12/2026 a las 11:17 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "01/12/2026 11:17",
+      "fecha_iso": "2026-12-01T11:17:39-03:00",
+      "fecha_raw": "01/12/2026 11:17 hs",
+      "antiguedad_horas": 17.5,
+      "timestamp": 1796134659.0,
+      "peso": 1.25
     },
     {
       "titulo": "SE VIENEN LAS FINALES DEL CAMPEONATO URUGUAYO ENTRE PEÑAROL Y LIVERPOOL - La oral deportiva",
@@ -165,7 +153,7 @@
       "fecha": "01/12/2026 10:42",
       "fecha_iso": "2026-12-01T10:42:35-03:00",
       "fecha_raw": "01/12/2026 10:42 hs",
-      "antiguedad_horas": 17.5,
+      "antiguedad_horas": 18.0,
       "timestamp": 1796132555.0,
       "peso": 1.05
     },
@@ -177,7 +165,7 @@
       "fecha": "01/12/2026 10:03",
       "fecha_iso": "2026-12-01T10:03:54-03:00",
       "fecha_raw": "01/12/2026 10:03 hs",
-      "antiguedad_horas": 18.2,
+      "antiguedad_horas": 18.7,
       "timestamp": 1796130234.0,
       "peso": 1.25
     },
@@ -189,7 +177,7 @@
       "fecha": "01/12/2026 10:00",
       "fecha_iso": "2026-12-01T10:00:00-03:00",
       "fecha_raw": "01/12/2026 10:00 hs",
-      "antiguedad_horas": 18.3,
+      "antiguedad_horas": 18.8,
       "timestamp": 1796130000.0,
       "peso": 1.05
     },
@@ -201,8 +189,20 @@
       "fecha": "01/12/2026 09:10",
       "fecha_iso": "2026-12-01T09:10:08-03:00",
       "fecha_raw": "01/12/2026 09:10 hs",
-      "antiguedad_horas": 19.1,
+      "antiguedad_horas": 19.6,
       "timestamp": 1796127008.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "El expresidente de Palmeiras con el que podría contar Evaristo González si gana las elecciones en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWW9YVjZMbk1yb2VPcUpOc2FXSzVqMUpER3hqcDhUTl9qM0FkNjFvMVNIRUtaMFZLWHBnX1I5Y0xGbFVVVTVSMDd3eTBMTU9MRHgxcnVrQTlxVVNUNEFtOG02dEVSZW53R0t1UnZ4RkxrdlphZkVQeUJCQ3RrVmF5ZHA3WGxlVU1qLVFVRUNxa05rYnRUVEV2N2c3eHFMdDJRMllVakh4SWVnLVp4c3VwcW41RGRkaFlsMlFfT05FMklPbHZwYjVMZk1xRWtwTk9MOV9XdG9HdHB5MWtMRC04?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 30/11/2026 a las 21:56 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "30/11/2026 21:56",
+      "fecha_iso": "2026-11-30T21:56:37-03:00",
+      "fecha_raw": "30/11/2026 21:56 hs",
+      "antiguedad_horas": 30.8,
+      "timestamp": 1796086597.0,
       "peso": 1.25
     }
   ]
