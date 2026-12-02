@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 16:45",
+  "actualizado": "02/12/2026 17:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,7 +93,7 @@
       "fecha": "02/12/2026 15:58",
       "fecha_iso": "2026-12-02T15:58:00-03:00",
       "fecha_raw": "02/12/2026 15:58 hs",
-      "antiguedad_horas": 0.8,
+      "antiguedad_horas": 1.3,
       "timestamp": 1796237880.0,
       "peso": 1.1
     },
@@ -105,7 +105,7 @@
       "fecha": "02/12/2026 15:53",
       "fecha_iso": "2026-12-02T15:53:00-03:00",
       "fecha_raw": "02/12/2026 15:53 hs",
-      "antiguedad_horas": 0.9,
+      "antiguedad_horas": 1.4,
       "timestamp": 1796237580.0,
       "peso": 1.1
     },
@@ -117,9 +117,21 @@
       "fecha": "02/12/2026 15:02",
       "fecha_iso": "2026-12-02T15:02:00-03:00",
       "fecha_raw": "02/12/2026 15:02 hs",
-      "antiguedad_horas": 1.7,
+      "antiguedad_horas": 2.2,
       "timestamp": 1796234520.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Los antecedentes entre Liverpool y Peñarol y el recuerdo de las históricas finales de 2023",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOFh4VG96dV85bXpzZldsbFIzcm50ZUdwVjc5SjFtWXBfSU5lOTFreUkyVXc0RUF6LXNxNE83YzltTnk1a2RuZGIzRnhaWlhiekZ4M2NDanN5Slp2cXVmX3ZiV0kxaXh4dWlXMU1Jdkg0RGtxV2F5X0Y4NHpENm1raWw2VWl6dFdoOHRYa3NQTXBDZmlMaFJZclNueENYLVhmbmxWRE5sdnRucFdYMkh6UFdkT09ROUp1cDN5TEI3M21tdVlvUm56NUFSUGduZ0YzMks1RdIB-AFBVV95cUxQOHVUeG16NVNaZGRoTW16TEZtNEpNcGFnUmV5RW9DempjREhmRWRpckZSYTZPZXo5YzVxVmFRT0RieFlQNU01Y0RJQ21DQzlXS0Z2SHExTy01UG8xRTVlQ3FHbGFQeEQtcnowOGhtZVhuWEs2X0I2aUVKSnhRNzRtaVhWS01pQ19HWVBWM0tPaE1DdE1NS0JvQ2RVUlE2X2hVeEo3MmwyT25ZemJSbUtKREstWm9Wal93dnhPclBvdl9MYkh1Um5jTTNSUk80bEhCNGRlZjE1eWkxbEY5WU5zZ2d5Z0wwNHB0blFPbmllUGY1R1VzOGpMcg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 13:32 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "02/12/2026 13:32",
+      "fecha_iso": "2026-12-02T13:32:00-03:00",
+      "fecha_raw": "02/12/2026 13:32 hs",
+      "antiguedad_horas": 3.7,
+      "timestamp": 1796229120.0,
+      "peso": 1.2
     },
     {
       "titulo": "Diego Aguirre repite una fórmula que no le funcionó y arriesga mucho en la final de la Liga AUF Uruguaya ante Liverpool",
@@ -129,7 +141,7 @@
       "fecha": "02/12/2026 12:50",
       "fecha_iso": "2026-12-02T12:50:00-03:00",
       "fecha_raw": "02/12/2026 12:50 hs",
-      "antiguedad_horas": 3.9,
+      "antiguedad_horas": 4.4,
       "timestamp": 1796226600.0,
       "peso": 1.25
     },
@@ -141,21 +153,9 @@
       "fecha": "02/12/2026 12:32",
       "fecha_iso": "2026-12-02T12:32:07-03:00",
       "fecha_raw": "02/12/2026 12:32 hs",
-      "antiguedad_horas": 4.2,
+      "antiguedad_horas": 4.7,
       "timestamp": 1796225527.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Juan Pedro Damiani propone a Sebastián Taramasco como director de formativas de Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOVgzNUljMk82SmZ0VmVWbHo3LVplVXBIRF9lSExlVHJzdVdiXzkteVA2cUZVOUtUc3JEMkI2TUx5Y1JDdkdiT3l6YkdxaTRfSDhYbVUtbzU1NVpjWVRyODVheXhFZXNvZzcyME9DcVg3X2Z3Z2JISFhiRE1DOFNlRDhDX01hWThZWkJSVjd4cnZoOTFKTmEwNlpHRzdhR3NORkJGQUpFc3NHendHb0RrT2NuWjBpNkdyODlCdUJGUGw1dHhSbHlrcFdzOUhmZmY50gH0AUFVX3lxTE5pTnY3b3hVTno1OFFCS25IRU1UemkyWjh4Mm9uNEVESDNEM3ota2hqbHZOYWZ2UUVkN1dvLWE5Z1o0Y0V6R1J6OURZdU9DSFE4bVB6NF9vRUExcEs1UzcyczA2Z2ZaODV3SVdSczR1MElJT1JKWUJ3NXpZQXZxM19VNWx6N2c1eWJXNUhFWnRHaTFMcXMyZXpWdERxZ1JEWTQ4SGo0QTVQN2NDaWJXQ2hFYy1wQ2xjWkFTX2RueXNhdmUzMXZ5a2l5a1FicnZGNE0yZUpqUkNSNzI3dXI0TmhLcU15R0dpTVdVNmhDVGM2c1p6Wmg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 12:28 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "02/12/2026 12:28",
-      "fecha_iso": "2026-12-02T12:28:00-03:00",
-      "fecha_raw": "02/12/2026 12:28 hs",
-      "antiguedad_horas": 4.3,
-      "timestamp": 1796225280.0,
-      "peso": 1.2
     },
     {
       "titulo": "Miramar Misiones recordó el primer gol de Papelito Fernández: a Peñarol y con curiosidades",
@@ -165,7 +165,7 @@
       "fecha": "02/12/2026 11:56",
       "fecha_iso": "2026-12-02T11:56:00-03:00",
       "fecha_raw": "02/12/2026 11:56 hs",
-      "antiguedad_horas": 4.8,
+      "antiguedad_horas": 5.3,
       "timestamp": 1796223360.0,
       "peso": 1.2
     },
@@ -177,7 +177,7 @@
       "fecha": "02/12/2026 10:04",
       "fecha_iso": "2026-12-02T10:04:13-03:00",
       "fecha_raw": "02/12/2026 10:04 hs",
-      "antiguedad_horas": 6.7,
+      "antiguedad_horas": 7.2,
       "timestamp": 1796216653.0,
       "peso": 1.05
     },
@@ -189,7 +189,7 @@
       "fecha": "02/12/2026 09:41",
       "fecha_iso": "2026-12-02T09:41:00-03:00",
       "fecha_raw": "02/12/2026 09:41 hs",
-      "antiguedad_horas": 7.1,
+      "antiguedad_horas": 7.6,
       "timestamp": 1796215260.0,
       "peso": 1.2
     },
@@ -201,7 +201,7 @@
       "fecha": "02/12/2026 07:39",
       "fecha_iso": "2026-12-02T07:39:25-03:00",
       "fecha_raw": "02/12/2026 07:39 hs",
-      "antiguedad_horas": 9.1,
+      "antiguedad_horas": 9.6,
       "timestamp": 1796207965.0,
       "peso": 1.25
     }
