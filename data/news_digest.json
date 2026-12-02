@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 11:15",
+  "actualizado": "02/12/2026 12:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -86,6 +86,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Andrés Matonte y Esteban Ostojich arbitrarán las finales de la Liga AUF entre Peñarol y Liverpool - DSports",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPenNadHg4WkxCTVpkMFRxSmF6WUJUdGdSMGdxMW9EeFp4NmJ2UktnemhzODNjNzZRWDA5Y2swRzR6SUZNRmlUOXVlVElvc3pRX3NRMExNTkZjdklNYTl0VllEeXZ4ejhVeUplRzBjV2x1OW9jcUUtSTU1cVlueGFGNU5qNGhEaTk2OVN4c0lHVWI4dFBFQ2ZNamdYSngxeldvOTBUbldPVXpNQjVpdzNpSWFRSXp2LVowWE9Ma1ZtY2hCTDVhYXhsc25RczZKWEppY2hNZzNNQlNnYndnQnlJdmlHRUJTdzhj0gHuAUFVX3lxTE5DVmo3bmFucVRPSF9CUDRpbFRsWGlwWTJ2TzMtR01tbG9yRGF1MTlfUkZjY2c4NkZsY0VabjU4dkE3d09USXVDYk9WbURjYk5WQ1FNVjBRcXpjOUN6U2NHT3FRYkl2NWFPZzc1a0luS3liRlZSRzdwV0c1Q05SSG1ucGZLQ3Z5dDNkbzdRMUg0SVZVM2pSc1lpLS1oY3o5TEp4TEp6Ni04NEVnYVdkYmJZNWVVa0dkMkpudjFFXzZiUkQtTG5lYnFoUGVmb19vdHd3MG1pdnFaSlpRcUVqX2xGUTFiaEczTXV0VVhnMFE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 02/12/2026 a las 10:04 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "02/12/2026 10:04",
+      "fecha_iso": "2026-12-02T10:04:13-03:00",
+      "fecha_raw": "02/12/2026 10:04 hs",
+      "antiguedad_horas": 2.2,
+      "timestamp": 1796216653.0,
+      "peso": 1.05
+    },
+    {
       "titulo": "SE VIENEN LAS FINALES DEL CAMPEONATO URUGUAYO ENTRE PEÑAROL Y LIVERPOOL - La oral deportiva",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkFudk5TVU42QkhUMkt5SWU0Ui1KQkxwM2d2ZXlzcTZUMmNRSWkxamxhVlpJT1JtUlY3bndNS0JsRXAwSVNoQ2NEcVo2cVJkZmFrdFhibkhkMUoyeDNLMU5jZzI0VXM1LU5PNlA0QzZySUh4VE83dklxWXlTNjJ4SGFjZG9KeUNNRDFxUmJjdlJHRFJfSWN4NVhWUjY4enluZnl0Nk5nLUhoZDJCcV8tUEU3Q0s?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 02/12/2026 a las 08:42 hs.",
@@ -93,21 +105,9 @@
       "fecha": "02/12/2026 08:42",
       "fecha_iso": "2026-12-02T08:42:54-03:00",
       "fecha_raw": "02/12/2026 08:42 hs",
-      "antiguedad_horas": 2.5,
+      "antiguedad_horas": 3.5,
       "timestamp": 1796211774.0,
       "peso": 1.05
-    },
-    {
-      "titulo": "Andrés Matonte y Esteban Ostojich serán los árbitros de las finales de la Liga AUF Uruguaya entre Liverpool y Peñarol: así serán las ternas",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQekpiZDlubGlwdEtPTHB1LTdYbWNrNUJfNkotTFU5M2RnRzJKcmJlc3FjSDNCU3MyQjZrSVkyOUZZZ19lMHBFQTdwNmU1NVZyaFlYVlpFY1BjbWdpNWhTM3pPUlY4M2VlUEd0RlNlWk5OdEpPRUN1ZnF5YmJ3NzB1akUtUmRqaXRWaEhDZWVqX0tYMDFLZnpOQUxCNERsM0dKWE4xdl9NSnhtRmNsN1hRZ1dMOC0xTE8wbUJvN2dpcDJ0eC1kZW5HRDgtRjl3NWJfX1lqbFpvUXUzdEVlaG9ocERfSC1WQkJRRTZST2E3SUdMMUt5QjJFWDJfaXdTd2puVzFjV9IBigJBVV95cUxPbGJHRnBNTEtfSERQWFplckdJWFFob21qdGtPVnNqbmdHYW1rLXZSRWRCN1ZiMFFETDhFUU5RbWRlR3BMaG1JVkgzZzZobkZxT1JCTXB4YXc1QTA2U1dpUzJmdkpUTTNjZk42aUNJSUgtWXJXNkFxU0Z2RlhZMENSYnBsUzRLSkFRS18tTmFkU2xUNjA5bk05ckFDbGVEOHVDTFVIY255QXUxQ3FfaVJZcWR4MnFxbGhmZUV3VXFsaG83Nm91dGxmcXg0VXRnSnktbk9zMkdaV3pzR0ExdEFWWXVLWlhObWZsdXo5N0gwYmkxeVhSdVVCU1ZTcldqRGpscFhvVC1CR1MwQQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 02/12/2026 a las 08:06 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "02/12/2026 08:06",
-      "fecha_iso": "2026-12-02T08:06:00-03:00",
-      "fecha_raw": "02/12/2026 08:06 hs",
-      "antiguedad_horas": 3.2,
-      "timestamp": 1796209560.0,
-      "peso": 1.25
     },
     {
       "titulo": "Cuatro hinchas de Peñarol detenidos por quemar un mural de Nacional previo al clásico del Clausura",
@@ -117,7 +117,7 @@
       "fecha": "02/12/2026 07:39",
       "fecha_iso": "2026-12-02T07:39:25-03:00",
       "fecha_raw": "02/12/2026 07:39 hs",
-      "antiguedad_horas": 3.6,
+      "antiguedad_horas": 4.6,
       "timestamp": 1796207965.0,
       "peso": 1.25
     },
@@ -129,7 +129,7 @@
       "fecha": "02/12/2026 06:48",
       "fecha_iso": "2026-12-02T06:48:00-03:00",
       "fecha_raw": "02/12/2026 06:48 hs",
-      "antiguedad_horas": 4.5,
+      "antiguedad_horas": 5.5,
       "timestamp": 1796204880.0,
       "peso": 1.2
     },
@@ -141,7 +141,7 @@
       "fecha": "02/12/2026 04:03",
       "fecha_iso": "2026-12-02T04:03:31-03:00",
       "fecha_raw": "02/12/2026 04:03 hs",
-      "antiguedad_horas": 7.2,
+      "antiguedad_horas": 8.2,
       "timestamp": 1796195011.0,
       "peso": 1.25
     },
@@ -153,7 +153,7 @@
       "fecha": "01/12/2026 19:57",
       "fecha_iso": "2026-12-01T19:57:00-03:00",
       "fecha_raw": "01/12/2026 19:57 hs",
-      "antiguedad_horas": 15.3,
+      "antiguedad_horas": 16.3,
       "timestamp": 1796165820.0,
       "peso": 1.25
     },
@@ -165,7 +165,7 @@
       "fecha": "01/12/2026 17:41",
       "fecha_iso": "2026-12-01T17:41:00-03:00",
       "fecha_raw": "01/12/2026 17:41 hs",
-      "antiguedad_horas": 17.6,
+      "antiguedad_horas": 18.6,
       "timestamp": 1796157660.0,
       "peso": 1.2
     },
@@ -177,7 +177,7 @@
       "fecha": "01/12/2026 17:26",
       "fecha_iso": "2026-12-01T17:26:00-03:00",
       "fecha_raw": "01/12/2026 17:26 hs",
-      "antiguedad_horas": 17.8,
+      "antiguedad_horas": 18.8,
       "timestamp": 1796156760.0,
       "peso": 1.2
     },
@@ -189,20 +189,20 @@
       "fecha": "01/12/2026 13:00",
       "fecha_iso": "2026-12-01T13:00:00-03:00",
       "fecha_raw": "01/12/2026 13:00 hs",
-      "antiguedad_horas": 22.3,
+      "antiguedad_horas": 23.3,
       "timestamp": 1796140800.0,
       "peso": 1.2
     },
     {
-      "titulo": "Otra baja en el oficialismo de cara a las elecciones en Peñarol: Jorge Nirenberg no integrará la lista",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObVRINjBPRnY1NjdMRzJ4WHduYUVGUk5UUTc1S3gwYnN5ckpoOHFuaUpWQnEtUUpKX01MWnJfR3I5TDgxclRWOHZCdGZfcEVxRmtjMDYzd3dYalFJazdlaUQ1M3d5bW4yUTNVdkdmTmk4QXBDOFY2dkRLWjd5azRBclY0dm43VEFuZHFXcVZPSFhaZU0yZzB6aU8wQWVtRG5vZGFkMUpPVTltdHVKSmJOV1JDbkN0OUlob1U2a09xMmQ1RGZXYUc5UV9tUFBibUJnTVlVbTJ2dXN1QQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 01/12/2026 a las 10:03 hs.",
+      "titulo": "Santiago Sánchez: su error en campaña, el cargo innovador que creará en Peñarol y quién será el director deportivo",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZXdEVHFYejViOXYxTnpwWDE0TElYRFppMC03NzhSc0l3eC1ndEt6RHo4N2paWFloR09MeERzRDhMNXNsT2dtSV9GaHFSWWROaVZNSTZVVkhYLU9ITXVGSzBwRXU0ZHV1N2hEUHFUMzJnSmVZMEZSbGVMbDM2SHhfNmxCWkdQQ2xkLVI4UDdSMy1PaTJVT25tMEtwak1laXhIenlwUEF0cnRaU2NrWG1mc1B2QlYycTB2NHk1Wmo0QmRuaHM2Z284UEp1QzBzei0xX0Q5N0ZPaGV0eXE0MzJrclRNZTgzT1N6?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 01/12/2026 a las 11:17 hs.",
       "fuente": "Ovación Digital (El País)",
-      "fecha": "01/12/2026 10:03",
-      "fecha_iso": "2026-12-01T10:03:54-03:00",
-      "fecha_raw": "01/12/2026 10:03 hs",
-      "antiguedad_horas": 25.2,
-      "timestamp": 1796130234.0,
+      "fecha": "01/12/2026 11:17",
+      "fecha_iso": "2026-12-01T11:17:39-03:00",
+      "fecha_raw": "01/12/2026 11:17 hs",
+      "antiguedad_horas": 25.0,
+      "timestamp": 1796134659.0,
       "peso": 1.25
     }
   ]
