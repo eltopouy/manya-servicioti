@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 17:15",
+  "actualizado": "02/12/2026 17:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,7 +93,7 @@
       "fecha": "02/12/2026 15:58",
       "fecha_iso": "2026-12-02T15:58:00-03:00",
       "fecha_raw": "02/12/2026 15:58 hs",
-      "antiguedad_horas": 1.3,
+      "antiguedad_horas": 1.8,
       "timestamp": 1796237880.0,
       "peso": 1.1
     },
@@ -105,7 +105,7 @@
       "fecha": "02/12/2026 15:53",
       "fecha_iso": "2026-12-02T15:53:00-03:00",
       "fecha_raw": "02/12/2026 15:53 hs",
-      "antiguedad_horas": 1.4,
+      "antiguedad_horas": 1.9,
       "timestamp": 1796237580.0,
       "peso": 1.1
     },
@@ -117,7 +117,7 @@
       "fecha": "02/12/2026 15:02",
       "fecha_iso": "2026-12-02T15:02:00-03:00",
       "fecha_raw": "02/12/2026 15:02 hs",
-      "antiguedad_horas": 2.2,
+      "antiguedad_horas": 2.7,
       "timestamp": 1796234520.0,
       "peso": 1.05
     },
@@ -129,7 +129,7 @@
       "fecha": "02/12/2026 13:32",
       "fecha_iso": "2026-12-02T13:32:00-03:00",
       "fecha_raw": "02/12/2026 13:32 hs",
-      "antiguedad_horas": 3.7,
+      "antiguedad_horas": 4.2,
       "timestamp": 1796229120.0,
       "peso": 1.2
     },
@@ -141,7 +141,7 @@
       "fecha": "02/12/2026 12:50",
       "fecha_iso": "2026-12-02T12:50:00-03:00",
       "fecha_raw": "02/12/2026 12:50 hs",
-      "antiguedad_horas": 4.4,
+      "antiguedad_horas": 4.9,
       "timestamp": 1796226600.0,
       "peso": 1.25
     },
@@ -153,9 +153,21 @@
       "fecha": "02/12/2026 12:32",
       "fecha_iso": "2026-12-02T12:32:07-03:00",
       "fecha_raw": "02/12/2026 12:32 hs",
-      "antiguedad_horas": 4.7,
+      "antiguedad_horas": 5.2,
       "timestamp": 1796225527.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Juan Pedro Damiani propone a Sebastián Taramasco como director de formativas de Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOVgzNUljMk82SmZ0VmVWbHo3LVplVXBIRF9lSExlVHJzdVdiXzkteVA2cUZVOUtUc3JEMkI2TUx5Y1JDdkdiT3l6YkdxaTRfSDhYbVUtbzU1NVpjWVRyODVheXhFZXNvZzcyME9DcVg3X2Z3Z2JISFhiRE1DOFNlRDhDX01hWThZWkJSVjd4cnZoOTFKTmEwNlpHRzdhR3NORkJGQUpFc3NHendHb0RrT2NuWjBpNkdyODlCdUJGUGw1dHhSbHlrcFdzOUhmZmY50gH0AUFVX3lxTE5pTnY3b3hVTno1OFFCS25IRU1UemkyWjh4Mm9uNEVESDNEM3ota2hqbHZOYWZ2UUVkN1dvLWE5Z1o0Y0V6R1J6OURZdU9DSFE4bVB6NF9vRUExcEs1UzcyczA2Z2ZaODV3SVdSczR1MElJT1JKWUJ3NXpZQXZxM19VNWx6N2c1eWJXNUhFWnRHaTFMcXMyZXpWdERxZ1JEWTQ4SGo0QTVQN2NDaWJXQ2hFYy1wQ2xjWkFTX2RueXNhdmUzMXZ5a2l5a1FicnZGNE0yZUpqUkNSNzI3dXI0TmhLcU15R0dpTVdVNmhDVGM2c1p6Wmg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 12:28 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "02/12/2026 12:28",
+      "fecha_iso": "2026-12-02T12:28:00-03:00",
+      "fecha_raw": "02/12/2026 12:28 hs",
+      "antiguedad_horas": 5.3,
+      "timestamp": 1796225280.0,
+      "peso": 1.2
     },
     {
       "titulo": "Miramar Misiones recordó el primer gol de Papelito Fernández: a Peñarol y con curiosidades",
@@ -165,9 +177,21 @@
       "fecha": "02/12/2026 11:56",
       "fecha_iso": "2026-12-02T11:56:00-03:00",
       "fecha_raw": "02/12/2026 11:56 hs",
-      "antiguedad_horas": 5.3,
+      "antiguedad_horas": 5.8,
       "timestamp": 1796223360.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Damiani sorprende con un captador y formador de juveniles para Peñarol que trabajó 10 años en Nacional",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSFhLUkUyZ3ZOQXdKTnlvZ0pzb2NpRTA5YkJZdm1MZjFpWnB3X1E5ZTVRdmFBbmNQYnVua2pCbmw3LVlHdkdta0JSeDRXSE12ZHB0UjFkekdGNDcwSWZYMHB3ODJBU3AwOXNaM0FRT1hCdXZWazE5eU11QnZvWTdlcGRvcmhyY2FlZGdJbGZKWG1KWXNJWUZQTElmU3gtSHVJRER5Nm9MTWNiWFN6QTIzbWdobVBZTzRvMmNnMGgxcnIzZkRZc3hYcWgwckJ4UmdEeHR3cVAxNmJ2MDg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 02/12/2026 a las 11:46 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "02/12/2026 11:46",
+      "fecha_iso": "2026-12-02T11:46:21-03:00",
+      "fecha_raw": "02/12/2026 11:46 hs",
+      "antiguedad_horas": 6.0,
+      "timestamp": 1796222781.0,
+      "peso": 1.25
     },
     {
       "titulo": "Andrés Matonte y Esteban Ostojich arbitrarán las finales de la Liga AUF entre Peñarol y Liverpool - DSports",
@@ -177,33 +201,9 @@
       "fecha": "02/12/2026 10:04",
       "fecha_iso": "2026-12-02T10:04:13-03:00",
       "fecha_raw": "02/12/2026 10:04 hs",
-      "antiguedad_horas": 7.2,
+      "antiguedad_horas": 7.7,
       "timestamp": 1796216653.0,
       "peso": 1.05
-    },
-    {
-      "titulo": "“Quiero toda mi vida con vos”: Leo Fernández se comprometió con Victoria Mazzoni",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUThtLTRYNzBiMDBrZVRvRjEtY19tTEZMWWY4VjcwTTk1d25PWXY0eUV4MGFiMVMybU8zQXFZM09mQmVpeXlPVlJxQmxyY0tiYkpka1dyOVNYRDZLRGltZjJXX1k2d01YNzIwN09pMHRfcVFrM0x0Nkp2b2ZXZE5jVzlHTG1rZmRWeDBBeGdha3J2T1hSemJYZEg2RFQwQWxncnZtTzBrLVJHZnM1SnhCRjZNejNybVNNWHVhSFMzV1hoVDhjVE5XOdIB7AFBVV95cUxPRVo4LXhuUWx4T3R1MHk3TWpYbEN5bmNKZlo1NzRCcUtIODNiRzljd0k5cDZrSnBVRjlWaF9YeFkxeFE3TmJOLTN0RGZER2VnbDhmd1h5bnI3ckhIdVZzTVN6Nm5GTnROYzV6aVZROVRQUVI0NDhyX3E5V0RKckYxTm55X2paTnoxdUFmM2VRTlAyUWs2VmtEWEJWLTZZX1hwT3FxTG9HQTQ2MURVQm9WTFlHeTFGaDd5aFhlcEhwUENhdktLZmt2SHR0TlZKWVZCTXpjMTFHVHptTG1WamxuYTNKM0dlSFdWSnN5bA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 09:41 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "02/12/2026 09:41",
-      "fecha_iso": "2026-12-02T09:41:00-03:00",
-      "fecha_raw": "02/12/2026 09:41 hs",
-      "antiguedad_horas": 7.6,
-      "timestamp": 1796215260.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Cuatro hinchas de Peñarol detenidos por quemar un mural de Nacional previo al clásico del Clausura",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcDZmZG1KcV9Gd1BSVDlfNW9ZVUFBZS1ZV0JZRGNnd1o5U2xpWTdyODM0clIwY1NIOU92V0x3NTRLajRrVnZqUXpkazM2dnBGVXlQT2doc1NXaEF3SXh1b0Z6amRjd2s0em1qckhLaXp4c3hlQ05Pb2lMVW1UZHE0N2Q2WE5vQWdGMS1sWDRwYWJYbWNYdFR1czhSSGk2WlNGV1ZsR285NXpCOFNEN2txYkQ0TzVSNlRZR3hPUEMta1NEVUQydzVEN0hYdkx5cmU5MkdSOHRpeHBob21UZDRSdA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 02/12/2026 a las 07:39 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "02/12/2026 07:39",
-      "fecha_iso": "2026-12-02T07:39:25-03:00",
-      "fecha_raw": "02/12/2026 07:39 hs",
-      "antiguedad_horas": 9.6,
-      "timestamp": 1796207965.0,
-      "peso": 1.25
     }
   ]
 }
