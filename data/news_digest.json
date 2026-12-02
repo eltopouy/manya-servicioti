@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 00:15",
+  "actualizado": "02/12/2026 01:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,20 +93,8 @@
       "fecha": "01/12/2026 22:27",
       "fecha_iso": "2026-12-01T22:27:27-03:00",
       "fecha_raw": "01/12/2026 22:27 hs",
-      "antiguedad_horas": 1.8,
+      "antiguedad_horas": 2.8,
       "timestamp": 1796174847.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Cuatro integrantes de la barra de Peñarol fueron imputados por violencia previo al clásico ante Nacional de agosto en el Campeón del Siglo",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZVFCY0NfeDEwekNJaGNlWlRfcVRybDFEOWFNSFBMaDJiUHNXN1ozTVlWX2NpRmM5MFZuTXVGb09pTGUza2hBM3M5WHJZbDFUNE0tbkQweF9HUW15Z0gweFVXWng5dWFjNENCRlZLMDAyMURJd3RMWGxsa1EzSVFiRjhSdmhlSXBDVHNkbll5Mzc1S2NXMVUyR1ZYQWNCdHFnSDlpREtiWnBIZ0lrOWdneXFLb3hEN2dnX3cyMU1meEVaTV9Fb3FUX2R2aGNSaExPTmMwSXRKRXNMSEh0dDhqNEtZYU1vVi1kd1NGUUlKaTNLV2ZQQzFCUdIB_gFBVV95cUxOcE9rRUROVVdHZERfTUhLRlBVcmpkSkhKVEotSGt4aU5vLTBhQV8taGI2dEhkelF2dU5Ca1pndEtOWHlGaGpNd29RRlZUWHltbjZhbC04amI5eGZOb1BTV2dqWE5fSDBtS21hQlhCckFKaUZKS3FSd2Ywcmw4d21jNlhBWVk1STEyd2JjM09QNDFhdkdSUHlXZzd6ZFYtTnNWLTI5RTE3T2MzTS01bEZKUTRvSExMNUtNdkRsZXJtOGdhbExHMlZndFhQNF92TmEwd2lhdC1GZnd2czdtUGJxNk9RUjlUX0RieXd4N25IMUx0RzVyX1BkeEthckhKUQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 01/12/2026 a las 19:57 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "01/12/2026 19:57",
-      "fecha_iso": "2026-12-01T19:57:00-03:00",
-      "fecha_raw": "01/12/2026 19:57 hs",
-      "antiguedad_horas": 4.3,
-      "timestamp": 1796165820.0,
       "peso": 1.25
     },
     {
@@ -117,7 +105,7 @@
       "fecha": "01/12/2026 17:41",
       "fecha_iso": "2026-12-01T17:41:00-03:00",
       "fecha_raw": "01/12/2026 17:41 hs",
-      "antiguedad_horas": 6.6,
+      "antiguedad_horas": 7.6,
       "timestamp": 1796157660.0,
       "peso": 1.2
     },
@@ -129,7 +117,7 @@
       "fecha": "01/12/2026 17:26",
       "fecha_iso": "2026-12-01T17:26:00-03:00",
       "fecha_raw": "01/12/2026 17:26 hs",
-      "antiguedad_horas": 6.8,
+      "antiguedad_horas": 7.8,
       "timestamp": 1796156760.0,
       "peso": 1.2
     },
@@ -141,7 +129,7 @@
       "fecha": "01/12/2026 13:13",
       "fecha_iso": "2026-12-01T13:13:00-03:00",
       "fecha_raw": "01/12/2026 13:13 hs",
-      "antiguedad_horas": 11.0,
+      "antiguedad_horas": 12.0,
       "timestamp": 1796141580.0,
       "peso": 1.2
     },
@@ -153,9 +141,33 @@
       "fecha": "01/12/2026 13:00",
       "fecha_iso": "2026-12-01T13:00:00-03:00",
       "fecha_raw": "01/12/2026 13:00 hs",
-      "antiguedad_horas": 11.3,
+      "antiguedad_horas": 12.3,
       "timestamp": 1796140800.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Elecciones en Peñarol: nueva baja en el oficialismo, ya que Jorge Nirenberg no integrará la lista",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbDhGLXctWEJPQWRYZlJZNjF6TU1DUDFBa1JUZHUtbzd2NmJmZVd5eGx1NXJuWlJ3a1ZpdUFYem5CMDlWWW5qUi1nLURBUGtxaFNhWWdMWE5iaEFpYTRVWENmU2p6Q2VJQ0NVT2N3Q2tWb0VxNjY4S3JsalVZMGZqaHVZMnVqbkRvVHhTLWJrVzVOTHd0Wjg1bXBVYXo0bXJaQ0prWVJNSHFvZnVOWnJrRHVvNEoyUmVuSF9aT3hfR3JEMVpoWVU3aWFBeHU1cjNMUnRN0gHYAUFVX3lxTFA0NVNGRmNYSDBjSG5QOFMxRVpGN1NER2tTaXJPSy1yYnRHRVZ3M1Jfd1I0NWJxNWlPbl9LdzR6ZXY2RG9lSTNUN2NnZjZZOUxzbnhRa2tpanN0Y2JLQzN3aVpUMkpxa0NXbC10cVVOVVZWTG0wQk1tLVljUWc1YUpiZWRJeFBzWUV1c29hVjVKN3RKY1J3ZlYyLW9xaG9aMFZWRlczeE5TbzNYcm1TRE1HTzQ1M0ZaQUVXajdBTlh3Rm1McVVoY0FnRWI4emk2M1JKRTVKY2hGcg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 01/12/2026 a las 12:56 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "01/12/2026 12:56",
+      "fecha_iso": "2026-12-01T12:56:00-03:00",
+      "fecha_raw": "01/12/2026 12:56 hs",
+      "antiguedad_horas": 12.3,
+      "timestamp": 1796140560.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Nahuel Herrera quiere mantenerse de titular en Peñarol: la pulseada en el fondo aurinegro antes de las finales contra Liverpool en el día que cumple 22 años",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNby1BQXFJRUIxNzRkckVibGVmTkRXcHJQcVZyWHhfY2twWmVjTEhwQ3R2Qk43NzdSZ2RJV3RScEZsTG1tUEV1SnJPX0p1cFFBZmdXbWFza0FKY1lodkFwYWhXTHpxTmhfbEpxdktvTEdqVHpEX1lxUHppNmxjYTFKdlZnUTM2ZjJLUmwyU2ViZEhhalU3dHVSYlMtcFRRelJabWFMTkU2QTlzVUFHQ3pWcWl1dXRrLTlOcFp5akN6OWplNlh3a1JNdTVVV3piX0w4OC1CSTQxMHBmOXNyLTlESVlMRVY2OGcyOURlcl96YXJweUlzdTM4d1puRnVJbThrdThMQlRwV0pWczjSAZACQVVfeXFMTjFlX2dVMl95OF83Y1V0a0xIYmhJYm52ejJpNEd1THdZOTFZb09fcDY4dGJCYTJlNTVMWWpYVjNabkhQaHg0XzVlUExCS3VyRVNNV29UYm9vTktxTkg3c0pSbGlzSGtHbXcxUlNvdmZjbnNaMmtOMnppbWt2NWx6QzdjZ1dURXQ5VHRaLXNObFpHbm10a2p5Ulp5SE43WUlKTW1RWXB1VUZpOG1BYllPRTVLZGp3ZVJuam81SnhXa1VWN0dfNUxSZW53MTd1ajBrUXBWSlNrbjVUSkJTNTFyQTZZZEk1dENVVDZtTVVsVjJrNHVtUl9yc0VabE13dXhlNzZVLTYta3VvZks0XzctVTI?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 01/12/2026 a las 12:27 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "01/12/2026 12:27",
+      "fecha_iso": "2026-12-01T12:27:00-03:00",
+      "fecha_raw": "01/12/2026 12:27 hs",
+      "antiguedad_horas": 12.8,
+      "timestamp": 1796138820.0,
+      "peso": 1.25
     },
     {
       "titulo": "Santiago Sánchez: su error en campaña, el cargo innovador que creará en Peñarol y quién será el director deportivo",
@@ -165,7 +177,7 @@
       "fecha": "01/12/2026 11:17",
       "fecha_iso": "2026-12-01T11:17:39-03:00",
       "fecha_raw": "01/12/2026 11:17 hs",
-      "antiguedad_horas": 13.0,
+      "antiguedad_horas": 14.0,
       "timestamp": 1796134659.0,
       "peso": 1.25
     },
@@ -177,33 +189,21 @@
       "fecha": "01/12/2026 10:42",
       "fecha_iso": "2026-12-01T10:42:35-03:00",
       "fecha_raw": "01/12/2026 10:42 hs",
-      "antiguedad_horas": 13.5,
+      "antiguedad_horas": 14.5,
       "timestamp": 1796132555.0,
       "peso": 1.05
     },
     {
-      "titulo": "Otra baja en el oficialismo de cara a las elecciones en Peñarol: Jorge Nirenberg no integrará la lista",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObVRINjBPRnY1NjdMRzJ4WHduYUVGUk5UUTc1S3gwYnN5ckpoOHFuaUpWQnEtUUpKX01MWnJfR3I5TDgxclRWOHZCdGZfcEVxRmtjMDYzd3dYalFJazdlaUQ1M3d5bW4yUTNVdkdmTmk4QXBDOFY2dkRLWjd5azRBclY0dm43VEFuZHFXcVZPSFhaZU0yZzB6aU8wQWVtRG5vZGFkMUpPVTltdHVKSmJOV1JDbkN0OUlob1U2a09xMmQ1RGZXYUc5UV9tUFBibUJnTVlVbTJ2dXN1QQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 01/12/2026 a las 10:03 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "01/12/2026 10:03",
-      "fecha_iso": "2026-12-01T10:03:54-03:00",
-      "fecha_raw": "01/12/2026 10:03 hs",
-      "antiguedad_horas": 14.2,
-      "timestamp": 1796130234.0,
+      "titulo": "Juan Pedro Damiani en Quedó Picando: \"Peñarol necesita un vuelco fundamental para recuperar su institucionalidad\"",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObm9ZQTUyVFBWcVVuczlUQXdYZm9EaWZ1YjcwTzlLR3JEZGRPNzF2LWNmeGVxWjdPaGZCU2FpblZKWENIOXB4ZXdSNnlKdTBLaFQyR3dHR0JSSjhkX1BJVnpnWTk2emZ6LXBMQ3otVzU4S1djaUtjbHJhMmxNcFhpZmFxNlVVdW8tNE52MTVTNjdiWE15eVJmSzd3aktvU2Q0UEJjTTJfbzVSU1ZGNWU3dmJERzBqclI5Nk5NeWFKbGM3TU5Zd1JNSTJkaWp3X2g0RVpNYVhyZlVCRndMbVRyYTJYVFjSAeoBQVVfeXFMTzNncS1UVzJvVXh5Ty0zZ21ja2xjdnBBTExMaVo4ZnZ6eG9XekV5TFFKTE9FUUh0Yi1nOHJmT3pqcGhJbFBrWDRHWTlHdnk0dlkwNFBmSE1POGhjV2dDUGkwTTFyTTlJc0NOR0xIWWpEU3pGV0xJQ0s2Z0xncHVGM3dVOVBsTGRiY2FxOWctemloT244MzU4SVI4SVZxOUFRRFpZZVFxdWMwa0xIWHVWSGFhanlRLVcydk5iaEpHb0xfN2s5RGJEMzR1SFdPVTljRlE0cXBKLU1qeEhlWFROTDVQUzlDRGVqZ1B3?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 01/12/2026 a las 10:15 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "01/12/2026 10:15",
+      "fecha_iso": "2026-12-01T10:15:00-03:00",
+      "fecha_raw": "01/12/2026 10:15 hs",
+      "antiguedad_horas": 15.0,
+      "timestamp": 1796130900.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Los jugadores de Peñarol que buscarán su revancha ante Liverpool",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTmRYaDVqaEM3YV8yMWJWaGpaTG9BeTczQV8ta2dVTHNsVnV5RFktYmtaYkRub1lXaUg4T2NIVUNsNlpMYTdJdTZRcTFFTExmMVg1VHNad3ZhWVZ3czk4bjRSYlg4emN0NWFBdkNtdUJmQlFjQkZTVzk5cndUV1FUT1ItVzJfS1RsMVdoZ1FtS21HRHRJUXBtVFNKcUN0ZzBzTzFzVUxMbjlvUGxMYVZRejlJRnZ2VmxSQ1E?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por ESPN Uruguay el 01/12/2026 a las 10:00 hs.",
-      "fuente": "ESPN Uruguay",
-      "fecha": "01/12/2026 10:00",
-      "fecha_iso": "2026-12-01T10:00:00-03:00",
-      "fecha_raw": "01/12/2026 10:00 hs",
-      "antiguedad_horas": 14.3,
-      "timestamp": 1796130000.0,
-      "peso": 1.05
     }
   ]
 }
