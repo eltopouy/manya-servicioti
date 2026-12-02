@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 09:45",
+  "actualizado": "02/12/2026 10:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,9 +93,21 @@
       "fecha": "02/12/2026 08:42",
       "fecha_iso": "2026-12-02T08:42:54-03:00",
       "fecha_raw": "02/12/2026 08:42 hs",
-      "antiguedad_horas": 1.0,
+      "antiguedad_horas": 2.0,
       "timestamp": 1796211774.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Andrés Matonte y Esteban Ostojich serán los árbitros de las finales de la Liga AUF Uruguaya entre Liverpool y Peñarol: así serán las ternas",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQekpiZDlubGlwdEtPTHB1LTdYbWNrNUJfNkotTFU5M2RnRzJKcmJlc3FjSDNCU3MyQjZrSVkyOUZZZ19lMHBFQTdwNmU1NVZyaFlYVlpFY1BjbWdpNWhTM3pPUlY4M2VlUEd0RlNlWk5OdEpPRUN1ZnF5YmJ3NzB1akUtUmRqaXRWaEhDZWVqX0tYMDFLZnpOQUxCNERsM0dKWE4xdl9NSnhtRmNsN1hRZ1dMOC0xTE8wbUJvN2dpcDJ0eC1kZW5HRDgtRjl3NWJfX1lqbFpvUXUzdEVlaG9ocERfSC1WQkJRRTZST2E3SUdMMUt5QjJFWDJfaXdTd2puVzFjV9IBigJBVV95cUxPbGJHRnBNTEtfSERQWFplckdJWFFob21qdGtPVnNqbmdHYW1rLXZSRWRCN1ZiMFFETDhFUU5RbWRlR3BMaG1JVkgzZzZobkZxT1JCTXB4YXc1QTA2U1dpUzJmdkpUTTNjZk42aUNJSUgtWXJXNkFxU0Z2RlhZMENSYnBsUzRLSkFRS18tTmFkU2xUNjA5bk05ckFDbGVEOHVDTFVIY255QXUxQ3FfaVJZcWR4MnFxbGhmZUV3VXFsaG83Nm91dGxmcXg0VXRnSnktbk9zMkdaV3pzR0ExdEFWWXVLWlhObWZsdXo5N0gwYmkxeVhSdVVCU1ZTcldqRGpscFhvVC1CR1MwQQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 02/12/2026 a las 08:06 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "02/12/2026 08:06",
+      "fecha_iso": "2026-12-02T08:06:00-03:00",
+      "fecha_raw": "02/12/2026 08:06 hs",
+      "antiguedad_horas": 2.7,
+      "timestamp": 1796209560.0,
+      "peso": 1.25
     },
     {
       "titulo": "Cuatro hinchas de Peñarol detenidos por quemar un mural de Nacional previo al clásico del Clausura",
@@ -105,7 +117,7 @@
       "fecha": "02/12/2026 07:39",
       "fecha_iso": "2026-12-02T07:39:25-03:00",
       "fecha_raw": "02/12/2026 07:39 hs",
-      "antiguedad_horas": 2.1,
+      "antiguedad_horas": 3.1,
       "timestamp": 1796207965.0,
       "peso": 1.25
     },
@@ -117,7 +129,7 @@
       "fecha": "02/12/2026 06:48",
       "fecha_iso": "2026-12-02T06:48:00-03:00",
       "fecha_raw": "02/12/2026 06:48 hs",
-      "antiguedad_horas": 3.0,
+      "antiguedad_horas": 4.0,
       "timestamp": 1796204880.0,
       "peso": 1.2
     },
@@ -129,7 +141,7 @@
       "fecha": "02/12/2026 04:03",
       "fecha_iso": "2026-12-02T04:03:31-03:00",
       "fecha_raw": "02/12/2026 04:03 hs",
-      "antiguedad_horas": 5.7,
+      "antiguedad_horas": 6.7,
       "timestamp": 1796195011.0,
       "peso": 1.25
     },
@@ -141,7 +153,7 @@
       "fecha": "01/12/2026 19:57",
       "fecha_iso": "2026-12-01T19:57:00-03:00",
       "fecha_raw": "01/12/2026 19:57 hs",
-      "antiguedad_horas": 13.8,
+      "antiguedad_horas": 14.8,
       "timestamp": 1796165820.0,
       "peso": 1.25
     },
@@ -153,7 +165,7 @@
       "fecha": "01/12/2026 17:41",
       "fecha_iso": "2026-12-01T17:41:00-03:00",
       "fecha_raw": "01/12/2026 17:41 hs",
-      "antiguedad_horas": 16.1,
+      "antiguedad_horas": 17.1,
       "timestamp": 1796157660.0,
       "peso": 1.2
     },
@@ -165,7 +177,7 @@
       "fecha": "01/12/2026 17:26",
       "fecha_iso": "2026-12-01T17:26:00-03:00",
       "fecha_raw": "01/12/2026 17:26 hs",
-      "antiguedad_horas": 16.3,
+      "antiguedad_horas": 17.3,
       "timestamp": 1796156760.0,
       "peso": 1.2
     },
@@ -177,7 +189,7 @@
       "fecha": "01/12/2026 13:00",
       "fecha_iso": "2026-12-01T13:00:00-03:00",
       "fecha_raw": "01/12/2026 13:00 hs",
-      "antiguedad_horas": 20.8,
+      "antiguedad_horas": 21.8,
       "timestamp": 1796140800.0,
       "peso": 1.2
     },
@@ -189,21 +201,9 @@
       "fecha": "01/12/2026 10:03",
       "fecha_iso": "2026-12-01T10:03:54-03:00",
       "fecha_raw": "01/12/2026 10:03 hs",
-      "antiguedad_horas": 23.7,
+      "antiguedad_horas": 24.7,
       "timestamp": 1796130234.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Los jugadores de Peñarol que buscarán su revancha ante Liverpool",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTmRYaDVqaEM3YV8yMWJWaGpaTG9BeTczQV8ta2dVTHNsVnV5RFktYmtaYkRub1lXaUg4T2NIVUNsNlpMYTdJdTZRcTFFTExmMVg1VHNad3ZhWVZ3czk4bjRSYlg4emN0NWFBdkNtdUJmQlFjQkZTVzk5cndUV1FUT1ItVzJfS1RsMVdoZ1FtS21HRHRJUXBtVFNKcUN0ZzBzTzFzVUxMbjlvUGxMYVZRejlJRnZ2VmxSQ1E?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por ESPN Uruguay el 01/12/2026 a las 10:00 hs.",
-      "fuente": "ESPN Uruguay",
-      "fecha": "01/12/2026 10:00",
-      "fecha_iso": "2026-12-01T10:00:00-03:00",
-      "fecha_raw": "01/12/2026 10:00 hs",
-      "antiguedad_horas": 23.8,
-      "timestamp": 1796130000.0,
-      "peso": 1.05
     }
   ]
 }
