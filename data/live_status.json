@@ -1,14 +1,14 @@
 {
-  "actualizado": "03/12/2026 19:15",
+  "actualizado": "03/12/2026 20:15",
   "schema_version": "11.0",
-  "fase_partido": "PREVIA",
-  "estado_ciclo_vida": "PREVIA",
+  "fase_partido": "EN_VIVO",
+  "estado_ciclo_vida": "EN_VIVO",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 336.8,
+  "horas_desde_ultimo_partido": 337.8,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
-  "alerta_banner": "🟡⚫ ¡HOY JUEGA PEÑAROL! Liverpool vs Peñarol a las 20:00 hs en Parque Alfredo Víctor Viera • VTV Plus / Disney+ Premium.",
+  "alerta_banner": "🔴 EN VIVO AHORA: Liverpool 0 - 0 Peñarol (15')",
   "resumen_temporada": {
     "penarol_anual_pts": 66,
     "penarol_anual_pos": 1,
@@ -57,13 +57,13 @@
       "winner": false,
       "shootout_score": null
     },
-    "minuto_reloj": "0'",
-    "tiempo_periodo": 0,
+    "minuto_reloj": "15'",
+    "tiempo_periodo": 1,
     "completado": false,
-    "state": "pre",
+    "state": "in",
     "tv": "VTV Plus / Disney+ Premium",
     "es_hoy": true,
-    "fase": "PREVIA",
+    "fase": "EN_VIVO",
     "detalles_avanzados": {
       "goles": [],
       "tarjetas": [],
@@ -103,10 +103,10 @@
       "winner": false,
       "shootout_score": null
     },
-    "minuto_reloj": "0'",
-    "tiempo_periodo": 0,
+    "minuto_reloj": "15'",
+    "tiempo_periodo": 1,
     "completado": false,
-    "state": "pre",
+    "state": "in",
     "tv": "VTV Plus / Disney+ Premium",
     "es_hoy": true
   },
@@ -461,10 +461,10 @@
         "winner": false,
         "shootout_score": null
       },
-      "minuto_reloj": "0'",
-      "tiempo_periodo": 0,
+      "minuto_reloj": "15'",
+      "tiempo_periodo": 1,
       "completado": false,
-      "state": "pre",
+      "state": "in",
       "tv": "VTV Plus / Disney+ Premium",
       "es_hoy": true
     }
@@ -1785,10 +1785,10 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 16.9,
-    "sensacion_c": 16.4,
-    "viento_kmh": 1.4,
-    "humedad_pct": 60,
+    "temperatura_c": 14.9,
+    "sensacion_c": 14.2,
+    "viento_kmh": 0.9,
+    "humedad_pct": 63,
     "weather_code": 1,
     "condicion": "Mayormente despejado en el Campeón del Siglo",
     "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
@@ -1806,80 +1806,17 @@
       "condicion": "Cielo despejado sobre Bañados de Carrasco",
       "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana."
     },
-    "actualizado": "03/12/2026 19:15"
+    "actualizado": "03/12/2026 20:15"
   },
   "minuto_a_minuto": [
     {
       "minuto": "1'",
       "icono": "🟢",
       "tipo": "inicio",
-      "titulo": "Comenzó el partido en Estadio Campeón del Siglo",
-      "descripcion": "Rueda la pelota para Peñarol vs Cerro Largo por Campeonato Uruguayo • Torneo Clausura • Fecha 15 (Árbitro: Gustavo Tejera)."
-    },
-    {
-      "minuto": "28'",
-      "icono": "⚽",
-      "tipo": "gol_penarol",
-      "titulo": "¡GOOOL DE PEÑAROL!",
-      "descripcion": "Nahuel Herrera (Peñarol) Gol a los 28'"
-    },
-    {
-      "minuto": "32'",
-      "icono": "⚽",
-      "tipo": "gol_penarol",
-      "titulo": "¡GOOOL DE PEÑAROL!",
-      "descripcion": "Leonel Jaime (Peñarol) Gol a los 32'"
-    },
-    {
-      "minuto": "46'",
-      "icono": "🔄",
-      "tipo": "cambio",
-      "titulo": "Variante en Peñarol",
-      "descripcion": "Ingresó Thiago Espinosa en lugar de Maximiliano Olivera."
-    },
-    {
-      "minuto": "66'",
-      "icono": "🔄",
-      "tipo": "cambio",
-      "titulo": "Variante en Peñarol",
-      "descripcion": "Ingresó Lucas Ferreira en lugar de Nahuel Herrera."
-    },
-    {
-      "minuto": "66'",
-      "icono": "🔄",
-      "tipo": "cambio",
-      "titulo": "Variante en Peñarol",
-      "descripcion": "Ingresó Nicolás Fernández en lugar de Eric Remedi."
-    },
-    {
-      "minuto": "66'",
-      "icono": "🔄",
-      "tipo": "cambio",
-      "titulo": "Variante en Peñarol",
-      "descripcion": "Ingresó Luis Angulo en lugar de Javier Cabrera."
-    },
-    {
-      "minuto": "70'",
-      "icono": "⚽",
-      "tipo": "gol_penarol",
-      "titulo": "¡GOOOL DE PEÑAROL!",
-      "descripcion": "Matías Arezo (Peñarol) Gol a los 70'"
-    },
-    {
-      "minuto": "76'",
-      "icono": "🔄",
-      "tipo": "cambio",
-      "titulo": "Variante en Peñarol",
-      "descripcion": "Ingresó Jesús Trindade en lugar de Germán Pezzella."
-    },
-    {
-      "minuto": "90'",
-      "icono": "🏁",
-      "tipo": "final",
-      "titulo": "Final del partido: Peñarol 3 - 0 Cerro Largo",
-      "descripcion": "Peñarol obtiene la anual y se clasifica a la final del Campeonato Uruguayo"
+      "titulo": "Comenzó el partido en Parque Alfredo Víctor Viera",
+      "descripcion": "Rueda la pelota para Liverpool vs Peñarol por Campeonato Uruguayo 2026."
     }
   ],
-  "minuto_a_minuto_event_id": "401934686",
+  "minuto_a_minuto_event_id": "401936535",
   "blogger_live_url": "https://www.servicioti.com.uy/p/penarol-proximo-partido-radiografia.html"
 }
