@@ -1,5 +1,5 @@
 {
-  "actualizado": "03/12/2026 10:45",
+  "actualizado": "03/12/2026 11:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -61,9 +61,33 @@
       "fecha": "03/12/2026 10:35",
       "fecha_iso": "2026-12-03T10:35:46-03:00",
       "fecha_raw": "03/12/2026 10:35 hs",
-      "antiguedad_horas": 0.2,
+      "antiguedad_horas": 0.7,
       "timestamp": 1796304946.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Liverpool y Peñarol jugarán la primera final hoy: formaciones, entradas y cómo verla",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNTdxTElIOUJxbEdObTdqLTJhNmJLRjdpQVRibExWdl9ITlFnTFhESzVDNU1tMzEyclYzZy1zVno3QXVnckNzVS1iVTJGWmhSa0hIbXdnX1lqc3dRQWVpYW1zVjRVaHh3aGE3ZUtjclpqcmU0VXl3LXYwTTRhNkktdVEzd05rWTlsY0R5b0tydURPVkV0aXgyM0NHbm9xSnVQcUV3Q1BIejlHb0tSOFFaNExjZmxsZVo3YTBQQUZmbjVMRk9TejNJcHdR0gHuAUFVX3lxTE1LaF96OTkxQnhjWXpWZkhfSE50dkpadU1DRG5NUl82ZXJwX2RGNmxUWHBQUjd1eTJTeFYxdzBNMzBfOXVHVklrSTVhcFRqOFF5WE1MUmhoUzRIZWFhWmxBT2EybWhQaEhGUjJwT1NHQ2FfWXN6SDlEeVdsbk1XN05PLWdGNk9TQk9TTXBBWW82aGU3amxnTnlacHNQeGFMa3ZSMm9UTk8xdnA3Y01IemVqTjg1dGRKcEotaG9IUUEzVW9uU0FoT0tMM1hVckg3dXVrdHhkTWZfbGE5T3IybTcwdkd0UmlPSUJOYXpzU1E?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 03/12/2026 a las 09:42 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "03/12/2026 09:42",
+      "fecha_iso": "2026-12-03T09:42:00-03:00",
+      "fecha_raw": "03/12/2026 09:42 hs",
+      "antiguedad_horas": 1.6,
+      "timestamp": 1796301720.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Liverpool vs Peñarol: el pronóstico de la IA para la primera final de la Liga AUF Uruguaya que se juega este jueves",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVm1TMkh0VWV3V2ViZzVWeEFGeGpDRThtblBWb2hnek5PVWREZmd1M3VwOU1xSGRaWHdYQUZfV0U3eThfWWlkZ0ZNd0ZKOVNtazhyNmFlNzhFbnJUblBjNkJTUUtyanFVeTA2UWtYbG5DbVgwaG1xSXR1SlFSOFFlSERPSlZTVlBFTzc2MUltY0ZRRVFhUkgwMWc2bHIzUVZkRy12V0FHRFNOZ1JITUloVUxreXU1dnJLeUN0cG1kcW1HdUVDaFVjLThHeGRkaXhEUGdNRWd4X3JSNU01NEFybUJOWnFxQdIB6wFBVV95cUxQQlMzMktaX1hjMDJfLWhyb0xhYVRfQkZWbVNnRUplZGo3VjMxMklXR0oxbDlnWV9NY056azRKZVBVM0Zyci1TQlBrQTFxTThsdlE4YmUwMk0tQjVWd0FTYnJvLVg5bmxWb04yaTNObm1ab3BsU1ViX1I2Sk9fc1VtZDBZOFl4ZDg0eTRSX2VpS3Q3VjZySHh3enNIc2h2UjhUZnZacjhqUVJQc3dqZ05JMmY2U1pKQ0NNLXA4WHVaMENISFdvb1NXNk9BODIwaTBwSzdhX1lDUHNhZlhSRlJrck1ucU5JSzhWcHFj?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 09:28 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "03/12/2026 09:28",
+      "fecha_iso": "2026-12-03T09:28:00-03:00",
+      "fecha_raw": "03/12/2026 09:28 hs",
+      "antiguedad_horas": 1.8,
+      "timestamp": 1796300880.0,
+      "peso": 1.25
     },
     {
       "titulo": "Liverpool y Peñarol comienzan a definir el campeón uruguayo",
@@ -73,21 +97,9 @@
       "fecha": "03/12/2026 08:54",
       "fecha_iso": "2026-12-03T08:54:48-03:00",
       "fecha_raw": "03/12/2026 08:54 hs",
-      "antiguedad_horas": 1.8,
+      "antiguedad_horas": 2.3,
       "timestamp": 1796298888.0,
       "peso": 1.05
-    },
-    {
-      "titulo": "Ignacio Ruglio y su deseo para Peñarol: \"Solomita liderará nuestro grupo para seguir el camino del crecimiento\"",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYlZvVWVjTHdzazJ2eTJEMWdNYmxfNE1mSEd1a0JWMWNLSGNFb01QNXBXZkh3blI3aGVnM0pDTy1NSE5zS2dpWE43b1JpVnU5WGxmbmNhdVc2b1FVaDdEeTd4X1ZaS0xaR3otek9wc3V4b0hLOGRUbDRTUEsyMDZoUWxKZ3JtbVhlTHRGbjV0ZlRnQW45RVBPSEl3dnhuQ1NwY1hzd01HZVB1MjNMczBoYlRqUGFJRGNTNUowbnhfX3R1ODI0S210SFZLcWF0bWEzZzJndmZaNG83Mlk3TzFIYXBR?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 08:35 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "03/12/2026 08:35",
-      "fecha_iso": "2026-12-03T08:35:37-03:00",
-      "fecha_raw": "03/12/2026 08:35 hs",
-      "antiguedad_horas": 2.2,
-      "timestamp": 1796297737.0,
-      "peso": 1.25
     },
     {
       "titulo": "Liverpool y Peñarol abren este jueves en Montevideo la gran final del Campeonato Uruguayo 2026 - El Eco Digital",
@@ -97,7 +109,7 @@
       "fecha": "03/12/2026 08:07",
       "fecha_iso": "2026-12-03T08:07:14-03:00",
       "fecha_raw": "03/12/2026 08:07 hs",
-      "antiguedad_horas": 2.6,
+      "antiguedad_horas": 3.1,
       "timestamp": 1796296034.0,
       "peso": 1.05
     },
@@ -109,7 +121,7 @@
       "fecha": "03/12/2026 03:31",
       "fecha_iso": "2026-12-03T03:31:20-03:00",
       "fecha_raw": "03/12/2026 03:31 hs",
-      "antiguedad_horas": 7.2,
+      "antiguedad_horas": 7.7,
       "timestamp": 1796279480.0,
       "peso": 1.25
     },
@@ -121,9 +133,21 @@
       "fecha": "02/12/2026 20:50",
       "fecha_iso": "2026-12-02T20:50:00-03:00",
       "fecha_raw": "02/12/2026 20:50 hs",
-      "antiguedad_horas": 13.9,
+      "antiguedad_horas": 14.4,
       "timestamp": 1796255400.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Liverpool y Peñarol abren en el Parque Viera la definición del Campeonato Uruguayo 2026",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRkg1MTZ0RDVzcmZrMk96cVJmaWpKWHc5TEozU1lYNEtXOHFEWThkdGcwSl93VWRPVThEd3p6WEVyb3VWYldHbUxVZTBqSGdhbzNBT2lwZEpBMVhXTjA1LWdxMVczd0k5SEduOWNRTXExOW1IaVVNSGJ1Z0F0NWthYS1TVWdNXzQ2LUhSb3ByMEloUVEtV2g5M1NRcm5tSkFsQjVtLWFSTXlrN05HNnhudHhxY1VORUthY1BnTkNWSVlHMjdUM2ZTcHR3OS13djVCOS1r0gHjAUFVX3lxTE1Jc3AyYTdJLW5uUEpxREtnVkZXcTFkM2ptMEJjN0pwSEducm5vU2RreENyeDV6Q05qYVdheDkzbDBOblZldklSSDVaNzVjQ1JUR1JTWHlpZUctRzdSQndBOHQ5eUQwNkR1ZTJldDdseWlxSjBoQkg1Q09xNjFyNGt5aHV2YmNRUEFBQ2x4WXY2ODg4TVoyNmcwV1hpa2pmVDAwOG1Xd0RheGV6MHBZN0N6Tk9fTkpiQXAzNU1ialRvTGtJYldVQ0hET3B4blhfR2NHY21ScEo0cHFpcm9aMXp0LVhn?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por La Diaria el 02/12/2026 a las 20:06 hs.",
+      "fuente": "La Diaria",
+      "fecha": "02/12/2026 20:06",
+      "fecha_iso": "2026-12-02T20:06:44-03:00",
+      "fecha_raw": "02/12/2026 20:06 hs",
+      "antiguedad_horas": 15.1,
+      "timestamp": 1796252804.0,
+      "peso": 1.05
     },
     {
       "titulo": "“Miedo”: Sofi Martínez habló de los hinchas de Peñarol y quiere visitar el Parque Central",
@@ -133,7 +157,7 @@
       "fecha": "02/12/2026 17:51",
       "fecha_iso": "2026-12-02T17:51:00-03:00",
       "fecha_raw": "02/12/2026 17:51 hs",
-      "antiguedad_horas": 16.9,
+      "antiguedad_horas": 17.4,
       "timestamp": 1796244660.0,
       "peso": 1.2
     },
@@ -145,33 +169,9 @@
       "fecha": "02/12/2026 17:30",
       "fecha_iso": "2026-12-02T17:30:00-03:00",
       "fecha_raw": "02/12/2026 17:30 hs",
-      "antiguedad_horas": 17.3,
+      "antiguedad_horas": 17.8,
       "timestamp": 1796243400.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "El gran gesto de Valverde con una uruguaya de Peñarol que fue al partido del Real Madrid",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEtIczVwWjRiRzFsTWNzdnZHMDNVVDcxN0EwVjFjRFpLWHpQOW96SFRuUnBUSU9PUy1SRnFVbWFmeTVHaGhnQ3BjUndoZm93cnl5SkZBNzRkYjNfYVhVNk9LUkxJeXVnWWFFSFZBSDI2b1lUWkhseV9ScmVqUzNaSHRLRlFZTzJacEY3NzdaTDNJdGwtTGlTNGZvbnVZNlFHbW0tVTF3dVoyS0Z2Ulg2WGl6ZkluaGRqM1ZqNzYzeVBzaW9lSy1QTjN1MTF4dnY2dFE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 17:04 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "02/12/2026 17:04",
-      "fecha_iso": "2026-12-02T17:04:00-03:00",
-      "fecha_raw": "02/12/2026 17:04 hs",
-      "antiguedad_horas": 17.7,
-      "timestamp": 1796241840.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Dos detenidos por el asesinato a tiros de un hombre en Peñarol; uno es alumno de la Escuela de Policía",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMXRDdUdCQnlGbHNmZjZmNmFjTmx1U2N1WXZ4VGdraW1tYVUta29CelhuVlVkd0FGcGtOVkVOR2pfc05QNlNLdklFcWJpUVZNaEtXeWh4WFQ3WjVvbjM5RENKcnhaN3Rzd2lRVGlicFptd3pTM3hDWTYtOUxrdFQ5R08zaVFsME45eFBHWlBlRkFhNUt2VWhidFNlY1dYRUxuOXZhRHd0d0tObll3eTlEampMY2dfQUhCLTdqU3Z30gHDAUFVX3lxTFByU1Bid2NrU2JnRGI2N0RfY3E0SjVSTU4wTF9CU2dZVUxFM0d0WlFHMWVHcUV3UjhjaFdiNEllVEJNNldRTk1QOEVkcWZwMTdxc1oxcFhvUXFma2pzZ1gtMFN0OG9aVVYzTUt1SFJxei1fZlp4YU9oeTJYcW9LLTNjMWZpSVVwV1M2OTMtODFMcU55R041Wk9zUlI3U09xRjdaVENEVDRMeDFqa1JZdk85cDlETDFKYkFfR2FHVW94Zm5QZw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 02/12/2026 a las 15:58 hs.",
-      "fuente": "Subrayado Deportes",
-      "fecha": "02/12/2026 15:58",
-      "fecha_iso": "2026-12-02T15:58:00-03:00",
-      "fecha_raw": "02/12/2026 15:58 hs",
-      "antiguedad_horas": 18.8,
-      "timestamp": 1796237880.0,
-      "peso": 1.1
     }
   ]
 }
