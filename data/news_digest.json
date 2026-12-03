@@ -1,5 +1,5 @@
 {
-  "actualizado": "03/12/2026 02:15",
+  "actualizado": "03/12/2026 02:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -54,6 +54,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Primera final: Liverpool y Peñarol comienzan a definir el título",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT01LWmFDSUwtWFFJeW0zaUFIdkR3U0JaT2NYbzI2bmRSbUp4OVByTjFSdThxM2tUS0RRZ1c5M2lFaGYwMGtKTmlWTkMwbG5sRUo2TUhWRkoxZ28yQlpqYnRnaTZUYUhBRHlsa2JaTGMzVEVxOFRBTExteUtabkZub0FkY2ZkdmVELUp6c0xmRHhKUThKVFFyQlRiWk1Ibm9BYmc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por El Telégrafo el 03/12/2026 a las 00:06 hs.",
+      "fuente": "El Telégrafo",
+      "fecha": "03/12/2026 00:06",
+      "fecha_iso": "2026-12-03T00:06:00-03:00",
+      "fecha_raw": "03/12/2026 00:06 hs",
+      "antiguedad_horas": 2.7,
+      "timestamp": 1796267160.0,
+      "peso": 1.05
+    },
+    {
       "titulo": "Peñarol y Liverpool, con equipos perfilados, jugarán la primera final del Uruguayo",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMGpfVUdOYmRZUWNTV2pYS2F0dXlFVHlwY0xHUlF4eUxrZHRocHZuMUZKeHFJSnhLNFFDbS1JWnhSWGphbEhtZTdUY3ltelFsYWZueG54eXhIRFg1aGxBZzctN2w2aEVVcXIwT196QkRaaUx0SkxSNTBwazBFNW9pWVdSLUVZeEItQXMtb0tsYnhBclBSZTNEa1JhQ2hxQUZ1ekZ3bDFZSXhhX0FnRzhHVnJ0YzlrMXB5ZG11RFgyVDNiZXFVWjFn0gHrAUFVX3lxTFA5QmdVcWZSejhueTRmczhqb3pFZEp4SmJ6Sm5BYmNTeEtWZ0NEaXVEdHc1RlZjVWRCbW9oaThoaS1uX2hCOFljZGF6djBKRVRQelZBeXItMXBNc0NNLW9haW9HOWNyLUh3aURRQi0xZjFPUU1EUHJNdks0TVl5V1F5czZ3azlSbk9SUWRCd1lWXzRHZFllVC03STRNZWlsQ05oVGpHMk8tdXBJUFlIN1R4dnlxQjY2NG1ldXBLQk1CeWlZWUdONlZYaWZrQ0lEcTA1QThMeE9NOFd1Z1EtMHU0TkdyR1dWa2tISVU?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 20:50 hs.",
@@ -61,7 +73,7 @@
       "fecha": "02/12/2026 20:50",
       "fecha_iso": "2026-12-02T20:50:00-03:00",
       "fecha_raw": "02/12/2026 20:50 hs",
-      "antiguedad_horas": 5.4,
+      "antiguedad_horas": 5.9,
       "timestamp": 1796255400.0,
       "peso": 1.2
     },
@@ -73,7 +85,7 @@
       "fecha": "02/12/2026 20:06",
       "fecha_iso": "2026-12-02T20:06:44-03:00",
       "fecha_raw": "02/12/2026 20:06 hs",
-      "antiguedad_horas": 6.1,
+      "antiguedad_horas": 6.6,
       "timestamp": 1796252804.0,
       "peso": 1.05
     },
@@ -85,7 +97,7 @@
       "fecha": "02/12/2026 17:51",
       "fecha_iso": "2026-12-02T17:51:00-03:00",
       "fecha_raw": "02/12/2026 17:51 hs",
-      "antiguedad_horas": 8.4,
+      "antiguedad_horas": 8.9,
       "timestamp": 1796244660.0,
       "peso": 1.2
     },
@@ -97,7 +109,7 @@
       "fecha": "02/12/2026 17:30",
       "fecha_iso": "2026-12-02T17:30:00-03:00",
       "fecha_raw": "02/12/2026 17:30 hs",
-      "antiguedad_horas": 8.8,
+      "antiguedad_horas": 9.3,
       "timestamp": 1796243400.0,
       "peso": 1.2
     },
@@ -109,7 +121,7 @@
       "fecha": "02/12/2026 17:04",
       "fecha_iso": "2026-12-02T17:04:00-03:00",
       "fecha_raw": "02/12/2026 17:04 hs",
-      "antiguedad_horas": 9.2,
+      "antiguedad_horas": 9.7,
       "timestamp": 1796241840.0,
       "peso": 1.2
     },
@@ -121,7 +133,7 @@
       "fecha": "02/12/2026 15:58",
       "fecha_iso": "2026-12-02T15:58:00-03:00",
       "fecha_raw": "02/12/2026 15:58 hs",
-      "antiguedad_horas": 10.3,
+      "antiguedad_horas": 10.8,
       "timestamp": 1796237880.0,
       "peso": 1.1
     },
@@ -133,7 +145,7 @@
       "fecha": "02/12/2026 15:53",
       "fecha_iso": "2026-12-02T15:53:00-03:00",
       "fecha_raw": "02/12/2026 15:53 hs",
-      "antiguedad_horas": 10.4,
+      "antiguedad_horas": 10.9,
       "timestamp": 1796237580.0,
       "peso": 1.1
     },
@@ -145,7 +157,7 @@
       "fecha": "02/12/2026 15:02",
       "fecha_iso": "2026-12-02T15:02:00-03:00",
       "fecha_raw": "02/12/2026 15:02 hs",
-      "antiguedad_horas": 11.2,
+      "antiguedad_horas": 11.7,
       "timestamp": 1796234520.0,
       "peso": 1.05
     },
@@ -157,21 +169,9 @@
       "fecha": "02/12/2026 13:32",
       "fecha_iso": "2026-12-02T13:32:00-03:00",
       "fecha_raw": "02/12/2026 13:32 hs",
-      "antiguedad_horas": 12.7,
+      "antiguedad_horas": 13.2,
       "timestamp": 1796229120.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Diego Aguirre repite una fórmula que no le funcionó y arriesga mucho en la final de la Liga AUF Uruguaya ante Liverpool",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZWV5LWRLTnc0eU9GWG0zdHRDam9hOE8zdUIxcWN5YU83bjNuc2x6RzMxQno5UDNiSGdpUXJZNlZ4eGkwd2I2R2g4OFNFZGV6VHFybEI2REVfTWlVamRTQ2dsT055dm5iN001MjlqYjF4VXhZelRCRDJYWUllU1RCWjlORXhXSkRrNG80OUhTV2FEWTBqbGtwbTQ2R2lSZmdGcE1UbEh2aWVrTXpDaklVUGdVeUNQem1KY3FKQXNyc1F3MFgwQUJVWU93ajg5dDUzNkU2QTIxLU1TTzJRZ1NjUncyQV9sdmFzZlhjWdIB8gFBVV95cUxQcWdzOTVLQnNtZkpEbDJNRUpFd3BwZ3dHOGxfd05FWnd0SWJWOWdkekRzSG0tX08xTlFfZWxoSkl1NGdTUlViUE1sejN4M0NMbGVuLWdNMGQ1NTFKWWVrTmRmaTZMdHdvVjFuMWhnZXloVXljLVFlZ05FYWkwbXkwdTNmSEp0SDdjVElwMWUtajVVb0E0OVJBYlhsZ0cxYTE0NUxDeXp5aUk0WF9XclBucjRKTVkwN1BNajdOYlNlMHdXTy1jQlF3UlZVYnpNZjZLQWt2VHBNNVJGLXVPWHNyaUlUWFRlM21aLWRWbTR5VGZidw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 02/12/2026 a las 12:50 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "02/12/2026 12:50",
-      "fecha_iso": "2026-12-02T12:50:00-03:00",
-      "fecha_raw": "02/12/2026 12:50 hs",
-      "antiguedad_horas": 13.4,
-      "timestamp": 1796226600.0,
-      "peso": 1.25
     }
   ]
 }
