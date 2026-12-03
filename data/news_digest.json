@@ -1,73 +1,37 @@
 {
-  "actualizado": "02/12/2026 23:45",
+  "actualizado": "03/12/2026 00:05",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
-  "fase_publicacion": "PREVIA",
+  "fase_publicacion": "HOY_JUEGA",
   "partido_id": "401936535",
   "penarol_anual_pts": 66,
   "partido_nombre": "Liverpool vs Peñarol",
   "blogger_post_url": "https://www.servicioti.com.uy/2026/11/penarol-en-vivo-la-previa-paciencia-de.html",
-  "titular_dia": "La Previa Aurinegra: Liverpool vs Peñarol en Parque Alfredo Víctor Viera • Camino al Título 2026",
-  "bajada_seo": "Peñarol prepara el duelo Liverpool vs Peñarol (Jueves 03/12/2026 20:00 hs) en Parque Alfredo Víctor Viera por Campeonato Uruguayo • Championship Playoff Semifinal. Tabla Anual: 66 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
-  "epigrafe_estilo": "Previa Táctica Oficial • Liverpool vs Peñarol • Tabla Anual: 66 pts",
+  "titular_dia": "En el Viera no hay margen: Peñarol sale a quebrar a Liverpool en el primer asalto del Uruguayo",
+  "bajada_seo": "Peñarol y Liverpool abren la definición del Campeonato Uruguayo en el Parque Alfredo Víctor Viera. El equipo de Diego Aguirre busca dar el golpe tras consolidar 66 puntos en la Tabla Anual.",
+  "epigrafe_estilo": "Concentración absoluta en el Prado: Peñarol va por el primer golpe de la serie definitoria.",
   "claves_60_segundos": [
-    {
-      "icono": "📅",
-      "titulo": "Fecha y Escenario",
-      "detalle": "Jueves 03/12/2026 20:00 hs en Parque Alfredo Víctor Viera."
-    },
-    {
-      "icono": "🏆",
-      "titulo": "Cima Anual (66 pts)",
-      "detalle": "Peñarol lidera la Tabla Anual (+24 DG)."
-    },
-    {
-      "icono": "♟️",
-      "titulo": "Preparación en Los Aromos",
-      "detalle": "Diego Aguirre calibra el 4-2-3-1 y pelota quieta con todo el plantel 2026."
-    },
-    {
-      "icono": "📺",
-      "titulo": "Televisación Oficial",
-      "detalle": "En vivo para todo el país por VTV Plus / Disney+ Premium."
-    }
+    "Escenario neutral: El Parque Alfredo Víctor Viera alberga los primeros 90 minutos de una definición que no admite distracciones.",
+    "El peso de la regularidad: El Carbonero respalda su favoritismo en los 66 puntos conquistados a lo largo de la Tabla Anual.",
+    "La pizarra de Aguirre: El técnico redobla la apuesta con un planteo vertical, asumiendo riesgos necesarios para liquidar la serie de arranque.",
+    "El clima previo: Las declaraciones de José Luis Palma encendieron el duelo, pero en filas mirasoles la respuesta será estrictamente dentro de la cancha."
   ],
-  "prismas_analisis": {
-    "epica_tribuna": {
-      "eje": "El Clima de Cancha",
-      "subtitulo": "Parque Alfredo Víctor Viera",
-      "texto": "Expectativa aurinegra de cara a Liverpool vs Peñarol (Jueves 03/12/2026 20:00 hs)."
-    },
-    "pizarron_tactico": {
-      "eje": "El Pizarrón de Aguirre",
-      "subtitulo": "Esquema 4-2-3-1",
-      "texto": "Presión alta, intensidad en el doble cinco y desequilibrio por las bandas con Leo Fernández, Leonel Jaime y Matías Arezo."
-    },
-    "trastienda_vestuario": {
-      "eje": "Trastienda en Los Aromos",
-      "subtitulo": "Plantel 2026",
-      "texto": "Base titular aceitada con Washington Aguerre, Ignacio Alegre, Germán Pezzella, Nahuel Herrera, Maximiliano Olivera, Eric Remedi, Eduardo Darias, Javier Cabrera, Leandro Umpiérrez, Leonel Jaime y Matías Arezo."
-    },
-    "aritmetica_campeonato": {
-      "eje": "La Matemática del Título",
-      "subtitulo": "66 puntos en la Anual",
-      "texto": "Peñarol suma 66 puntos (+24 DG) y depende de sí mismo."
-    }
-  },
+  "prismas_analisis": [
+    "Duelo táctico en la medular: Cortar el circuito de juego negriazul y ganar las segundas pelotas marcará el pulso del partido.",
+    "Efectividad en campo reducido: Las dimensiones del Viera exigen contundencia inmediata y máxima atención en el juego aéreo defensivo.",
+    "Gestión emocional: Jugar con el pulso firme y no entrar en provocaciones resultará vital para sostener el ritmo los 90 minutos.",
+    "Capacidad de recambio: La profundidad del plantel aurinegro debe ser la carta diferencial cuando el desgaste físico pase factura."
+  ],
   "articulo_principal": {
-    "titulo": "La Previa Aurinegra: Liverpool vs Peñarol en Parque Alfredo Víctor Viera • Camino al Título 2026",
-    "subtitulo": "Preparación en Los Aromos y claves tácticas para Liverpool vs Peñarol",
     "parrafos": [
-      "Respaldado por sus 66 puntos en la Tabla Anual (+24 DG), Peñarol concentra fuerzas en el Complejo Los Aromos de cara a Liverpool vs Peñarol, programado para el Jueves 03/12/2026 20:00 hs en Parque Alfredo Víctor Viera.",
-      "El cuerpo técnico encabezado por Diego Aguirre trabaja en recuperación física y pelota detenida, apuntalando una columna vertebral con Washington Aguerre, Germán Pezzella, Nahuel Herrera, Eric Remedi, Leonardo Fernández, Leonel Jaime y Matías Arezo.",
-      "El compromiso se podrá seguir en vivo por VTV Plus / Disney+ Premium y con cobertura minuto a minuto en Manya ServicioTI."
-    ],
-    "cita_destacada": "Llegamos a la etapa decisiva con el plantel unido, la ventaja deportiva de la Anual y toda la confianza para ir por el Campeonato Uruguayo.",
-    "autor_cita": "Cobertura Los Aromos • Manya ServicioTI"
+      "Llegó el momento de poner las cartas sobre la mesa. Peñarol se planta esta tarde en el Parque Alfredo Víctor Viera para disputar el primer chico de la definición del Campeonato Uruguayo ante Liverpool. La cosecha de 66 puntos en la Tabla Anual marca la pauta de un equipo que supo sostener la regularidad en el año, pero en estas instancias la chapa se revalida minuto a minuto, sin conceder ni un metro a un rival que sabe hacerse fuerte en duelos directos.",
+      "La atención está puesta en la pizarra de Diego Aguirre. El entrenador carbonero ajustó detalles en la semana y no dudó en ratificar una idea ofensiva, asumiendo los riesgos que demanda la camiseta de Peñarol. La clave radicará en ahogar la salida del rival, achicar los espacios hacia adelante y abastecer a los puntas con transiciones rápidas. No hay margen para desatenciones en el retroceso; en el Prado, el mínimo desacople defensivo se paga con la vida.",
+      "Del otro lado, las palabras de José Luis Palma intentaron marcar la cancha en la previa, pero el plantel mirasol blindó el vestuario con silencio y trabajo. El objetivo es claro: imponer condiciones desde el pitazo inicial, adueñarse del mediocampo y pegar primero para manejar los tiempos de una llave que definirá la gloria absoluta del fútbol uruguayo."
+    ]
   },
   "portada_visual": {
-    "titular_portada": "⚡ La Previa Aurinegra: Liverpool vs Peñarol en Parque Alfredo Víctor Viera • Camino al Título 2026",
-    "bajada_portada": "Peñarol prepara el duelo Liverpool vs Peñarol (Jueves 03/12/2026 20:00 hs) en Parque Alfredo Víctor Viera por Campeonato Uruguayo • Championship Playoff Semifinal. Tabla Anual: 66 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
+    "titular_portada": "⚡ ¡Hoy juega el Manya! Liverpool vs Peñarol en Parque Alfredo Víctor Viera • Camino al Título 2026",
+    "bajada_portada": "Peñarol prepara el duelo Liverpool vs Peñarol (Jueves 03/12/2026 20:00 hs) en Parque Alfredo Víctor Viera por Campeonato Uruguayo 2026. Tabla Anual: 66 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
     "cuenta": "@oficialcap",
     "ubicacion": "📍 Parque Alfredo Víctor Viera",
     "categoria": "partidos 1891",
@@ -76,12 +40,16 @@
   },
   "preguntas_frecuentes": [
     {
-      "q": "¿Cuándo y contra quién es el próximo partido de Peñarol?",
-      "a": "Liverpool vs Peñarol, Jueves 03/12/2026 20:00 hs en Parque Alfredo Víctor Viera (TV: VTV Plus / Disney+ Premium)."
+      "pregunta": "¿Dónde y bajo qué condiciones se juega la primera final?",
+      "respuesta": "El partido de ida se disputa en el Parque Alfredo Víctor Viera, fijado como escenario para este primer choque definitorio por el título."
     },
     {
-      "q": "¿Cuántos puntos tiene Peñarol en la Tabla Anual?",
-      "a": "Peñarol lidera la Tabla Anual con 66 puntos oficiales (+24 DG)."
+      "pregunta": "¿Qué respaldo numérico tiene Peñarol en esta definición?",
+      "respuesta": "El conjunto aurinegro llega tras sumar 66 unidades en la Tabla Anual, lo que ratifica su regularidad y lo posiciona con ventaja estratégica en la serie."
+    },
+    {
+      "pregunta": "¿Cuál es la premisa táctica dispuesta por Diego Aguirre?",
+      "respuesta": "Aguirre apuesta a la intensidad física, presión alta sobre la gestación de Liverpool y transiciones veloces para lastimar de entrada en el Prado."
     }
   ],
   "noticias_fuentes": [
@@ -93,7 +61,7 @@
       "fecha": "02/12/2026 20:06",
       "fecha_iso": "2026-12-02T20:06:44-03:00",
       "fecha_raw": "02/12/2026 20:06 hs",
-      "antiguedad_horas": 3.6,
+      "antiguedad_horas": 4.0,
       "timestamp": 1796252804.0,
       "peso": 1.05
     },
@@ -105,7 +73,7 @@
       "fecha": "02/12/2026 17:30",
       "fecha_iso": "2026-12-02T17:30:00-03:00",
       "fecha_raw": "02/12/2026 17:30 hs",
-      "antiguedad_horas": 6.3,
+      "antiguedad_horas": 6.6,
       "timestamp": 1796243400.0,
       "peso": 1.2
     },
@@ -117,7 +85,7 @@
       "fecha": "02/12/2026 17:04",
       "fecha_iso": "2026-12-02T17:04:00-03:00",
       "fecha_raw": "02/12/2026 17:04 hs",
-      "antiguedad_horas": 6.7,
+      "antiguedad_horas": 7.0,
       "timestamp": 1796241840.0,
       "peso": 1.2
     },
@@ -129,7 +97,7 @@
       "fecha": "02/12/2026 15:58",
       "fecha_iso": "2026-12-02T15:58:00-03:00",
       "fecha_raw": "02/12/2026 15:58 hs",
-      "antiguedad_horas": 7.8,
+      "antiguedad_horas": 8.1,
       "timestamp": 1796237880.0,
       "peso": 1.1
     },
@@ -141,7 +109,7 @@
       "fecha": "02/12/2026 15:53",
       "fecha_iso": "2026-12-02T15:53:00-03:00",
       "fecha_raw": "02/12/2026 15:53 hs",
-      "antiguedad_horas": 7.9,
+      "antiguedad_horas": 8.2,
       "timestamp": 1796237580.0,
       "peso": 1.1
     },
@@ -153,7 +121,7 @@
       "fecha": "02/12/2026 15:02",
       "fecha_iso": "2026-12-02T15:02:00-03:00",
       "fecha_raw": "02/12/2026 15:02 hs",
-      "antiguedad_horas": 8.7,
+      "antiguedad_horas": 9.1,
       "timestamp": 1796234520.0,
       "peso": 1.05
     },
@@ -165,7 +133,7 @@
       "fecha": "02/12/2026 13:32",
       "fecha_iso": "2026-12-02T13:32:00-03:00",
       "fecha_raw": "02/12/2026 13:32 hs",
-      "antiguedad_horas": 10.2,
+      "antiguedad_horas": 10.6,
       "timestamp": 1796229120.0,
       "peso": 1.2
     },
@@ -177,7 +145,7 @@
       "fecha": "02/12/2026 12:50",
       "fecha_iso": "2026-12-02T12:50:00-03:00",
       "fecha_raw": "02/12/2026 12:50 hs",
-      "antiguedad_horas": 10.9,
+      "antiguedad_horas": 11.3,
       "timestamp": 1796226600.0,
       "peso": 1.25
     },
@@ -189,7 +157,7 @@
       "fecha": "02/12/2026 12:32",
       "fecha_iso": "2026-12-02T12:32:07-03:00",
       "fecha_raw": "02/12/2026 12:32 hs",
-      "antiguedad_horas": 11.2,
+      "antiguedad_horas": 11.5,
       "timestamp": 1796225527.0,
       "peso": 1.25
     },
@@ -201,7 +169,7 @@
       "fecha": "02/12/2026 12:28",
       "fecha_iso": "2026-12-02T12:28:00-03:00",
       "fecha_raw": "02/12/2026 12:28 hs",
-      "antiguedad_horas": 11.3,
+      "antiguedad_horas": 11.6,
       "timestamp": 1796225280.0,
       "peso": 1.2
     }
