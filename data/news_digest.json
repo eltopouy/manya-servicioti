@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 20:45",
+  "actualizado": "02/12/2026 21:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,7 +93,7 @@
       "fecha": "02/12/2026 20:06",
       "fecha_iso": "2026-12-02T20:06:44-03:00",
       "fecha_raw": "02/12/2026 20:06 hs",
-      "antiguedad_horas": 0.6,
+      "antiguedad_horas": 1.1,
       "timestamp": 1796252804.0,
       "peso": 1.05
     },
@@ -105,7 +105,7 @@
       "fecha": "02/12/2026 17:30",
       "fecha_iso": "2026-12-02T17:30:00-03:00",
       "fecha_raw": "02/12/2026 17:30 hs",
-      "antiguedad_horas": 3.3,
+      "antiguedad_horas": 3.8,
       "timestamp": 1796243400.0,
       "peso": 1.2
     },
@@ -117,7 +117,7 @@
       "fecha": "02/12/2026 17:04",
       "fecha_iso": "2026-12-02T17:04:00-03:00",
       "fecha_raw": "02/12/2026 17:04 hs",
-      "antiguedad_horas": 3.7,
+      "antiguedad_horas": 4.2,
       "timestamp": 1796241840.0,
       "peso": 1.2
     },
@@ -129,7 +129,7 @@
       "fecha": "02/12/2026 15:58",
       "fecha_iso": "2026-12-02T15:58:00-03:00",
       "fecha_raw": "02/12/2026 15:58 hs",
-      "antiguedad_horas": 4.8,
+      "antiguedad_horas": 5.3,
       "timestamp": 1796237880.0,
       "peso": 1.1
     },
@@ -141,7 +141,7 @@
       "fecha": "02/12/2026 15:53",
       "fecha_iso": "2026-12-02T15:53:00-03:00",
       "fecha_raw": "02/12/2026 15:53 hs",
-      "antiguedad_horas": 4.9,
+      "antiguedad_horas": 5.4,
       "timestamp": 1796237580.0,
       "peso": 1.1
     },
@@ -153,7 +153,7 @@
       "fecha": "02/12/2026 15:02",
       "fecha_iso": "2026-12-02T15:02:00-03:00",
       "fecha_raw": "02/12/2026 15:02 hs",
-      "antiguedad_horas": 5.7,
+      "antiguedad_horas": 6.2,
       "timestamp": 1796234520.0,
       "peso": 1.05
     },
@@ -165,7 +165,7 @@
       "fecha": "02/12/2026 13:32",
       "fecha_iso": "2026-12-02T13:32:00-03:00",
       "fecha_raw": "02/12/2026 13:32 hs",
-      "antiguedad_horas": 7.2,
+      "antiguedad_horas": 7.7,
       "timestamp": 1796229120.0,
       "peso": 1.2
     },
@@ -177,7 +177,7 @@
       "fecha": "02/12/2026 12:50",
       "fecha_iso": "2026-12-02T12:50:00-03:00",
       "fecha_raw": "02/12/2026 12:50 hs",
-      "antiguedad_horas": 7.9,
+      "antiguedad_horas": 8.4,
       "timestamp": 1796226600.0,
       "peso": 1.25
     },
@@ -189,20 +189,20 @@
       "fecha": "02/12/2026 12:32",
       "fecha_iso": "2026-12-02T12:32:07-03:00",
       "fecha_raw": "02/12/2026 12:32 hs",
-      "antiguedad_horas": 8.2,
+      "antiguedad_horas": 8.7,
       "timestamp": 1796225527.0,
       "peso": 1.25
     },
     {
-      "titulo": "Miramar Misiones recordó el primer gol de Papelito Fernández: a Peñarol y con curiosidades",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWU5sdmhTRW9XRUs3Nmp5elk3RlVVYWlobWY4SzMwUzM2RTRBaXRIN09tMjFQVlhtZ3lkcGFXRXBfUld3X28xeXk1d0NZLXIwUXh5OWNQQmhVdkhRMkwwSERiN2lWZDZHN1ZEeDF6TkRqNTNTMzhla3RsSGs2UElHaFVpRXI0eUVsS1FPRU9zLVYwRUxPblY5ZEM0Vk9ueTlFd0kzYUVjUmJLNDRXU2FBbllCNDMwLVNoV2JuTnpUUmZIRVNUeUtacG11ZjZpN2Q1T1lZ0gH3AUFVX3lxTE9mNkNrakFtQ0EyXzc5U1lpU1lIYXAxX3JIdzlzXzc2WnNRWGJ5RmkxdmxjTWs4dDJoVHhGX3FNNENnaTBNZWdLamZRSWQ5cWtTRWFhV0w3WWdxWDNFakZNZEtvVHVNa3pyR3hhbnI3Y1BEMkg2TVY1SFgzWnJpVFFQNklTNGtHUHU3d3dzM2NTN05RQ21INi1Za1ZhMXE5Rk9jOHFGRE1XeEhRd2d6ZmIyUFNRbmxfMmRmdE0zM3ZNemxqXzBjekpHVHd4NDcwdlQ5RmpVWUNYdnVjOWFiUzBhZWRkdHFCSndIUTV4T3NvMGR2X1ZDdDQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 11:56 hs.",
+      "titulo": "Juan Pedro Damiani propone a Sebastián Taramasco como director de formativas de Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOVgzNUljMk82SmZ0VmVWbHo3LVplVXBIRF9lSExlVHJzdVdiXzkteVA2cUZVOUtUc3JEMkI2TUx5Y1JDdkdiT3l6YkdxaTRfSDhYbVUtbzU1NVpjWVRyODVheXhFZXNvZzcyME9DcVg3X2Z3Z2JISFhiRE1DOFNlRDhDX01hWThZWkJSVjd4cnZoOTFKTmEwNlpHRzdhR3NORkJGQUpFc3NHendHb0RrT2NuWjBpNkdyODlCdUJGUGw1dHhSbHlrcFdzOUhmZmY50gH0AUFVX3lxTE5pTnY3b3hVTno1OFFCS25IRU1UemkyWjh4Mm9uNEVESDNEM3ota2hqbHZOYWZ2UUVkN1dvLWE5Z1o0Y0V6R1J6OURZdU9DSFE4bVB6NF9vRUExcEs1UzcyczA2Z2ZaODV3SVdSczR1MElJT1JKWUJ3NXpZQXZxM19VNWx6N2c1eWJXNUhFWnRHaTFMcXMyZXpWdERxZ1JEWTQ4SGo0QTVQN2NDaWJXQ2hFYy1wQ2xjWkFTX2RueXNhdmUzMXZ5a2l5a1FicnZGNE0yZUpqUkNSNzI3dXI0TmhLcU15R0dpTVdVNmhDVGM2c1p6Wmg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 12:28 hs.",
       "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "02/12/2026 11:56",
-      "fecha_iso": "2026-12-02T11:56:00-03:00",
-      "fecha_raw": "02/12/2026 11:56 hs",
+      "fecha": "02/12/2026 12:28",
+      "fecha_iso": "2026-12-02T12:28:00-03:00",
+      "fecha_raw": "02/12/2026 12:28 hs",
       "antiguedad_horas": 8.8,
-      "timestamp": 1796223360.0,
+      "timestamp": 1796225280.0,
       "peso": 1.2
     }
   ]

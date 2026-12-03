@@ -5,92 +5,92 @@
   "total_partidos_dia": 10,
   "partidos_historicos": [
     {
-      "fecha": "2012-12-02",
-      "ano": "2012",
-      "rival": "Juventud de Las Piedras",
-      "goles_penarol": 2,
+      "fecha": "2017-12-03",
+      "ano": "2017",
+      "rival": "Racing",
+      "goles_penarol": 4,
       "goles_rival": 0,
-      "resultado": "Peñarol 2 - 0 Juventud de Las Piedras",
+      "resultado": "Peñarol 4 - 0 Racing",
+      "torneo": "Torneo Clausura",
+      "estadio": "Campeón del Siglo",
+      "goles_detalle": "Diego Rossi (P) 1', Fabián Estoyanoff (P) 10', Maximiliano Rodríguez (P) 47' y Cristian Rodríguez (P) 90'"
+    },
+    {
+      "fecha": "2011-12-03",
+      "ano": "2011",
+      "rival": "Cerrito",
+      "goles_penarol": 5,
+      "goles_rival": 0,
+      "resultado": "Peñarol 5 - 0 Cerrito",
       "torneo": "Torneo Apertura",
       "estadio": "Centenario",
-      "goles_detalle": "Braian De Barros (J e/c) 16' y Juan Manuel Olivera (P) 85'"
+      "goles_detalle": "Marcelo Zalayeta (P) 42', Santiago Silva (P) 58', Santiago Silva (P) 62', Emilio Mac Eachen (P) 71' y João Pedro (P) 86' de penal"
     },
     {
-      "fecha": "2000-12-02",
-      "ano": "2000",
-      "rival": "Huracán Buceo",
-      "goles_penarol": 2,
-      "goles_rival": 0,
-      "resultado": "Peñarol 2 - 0 Huracán Buceo",
-      "torneo": "Torneo Clausura",
-      "estadio": "Centenario",
-      "goles_detalle": "José María Franco (P) 13' y Carlos Bueno (P) 49'"
-    },
-    {
-      "fecha": "1994-12-02",
-      "ano": "1994",
-      "rival": "River Plate",
-      "goles_penarol": 4,
-      "goles_rival": 2,
-      "resultado": "Peñarol 4 - 2 River Plate",
-      "torneo": "Torneo Liguilla Pre Libertadores",
-      "estadio": "Centenario",
-      "goles_detalle": "Pablo Javier Bengoechea (P) 25' de penal, Edgardo Adinolfi (R) 55', Fernando Correa (R) 59', Carlos Aguilera (P) 67', Pablo Javier Bengoechea (P) 77' y Pablo Javier Bengoechea (P) 90'"
-    },
-    {
-      "fecha": "1982-12-02",
-      "ano": "1982",
-      "rival": "Progreso",
-      "goles_penarol": 1,
-      "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 Progreso",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Miguel Peirano 53'"
-    },
-    {
-      "fecha": "1979-12-02",
-      "ano": "1979",
-      "rival": "Huracán Buceo",
+      "fecha": "1989-12-03",
+      "ano": "1989",
+      "rival": "Danubio",
       "goles_penarol": 2,
       "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 Huracán Buceo",
+      "resultado": "Peñarol 2 - 1 Danubio",
       "torneo": "Campeonato Uruguayo",
       "estadio": "Centenario",
-      "goles_detalle": "Rubén Paz (2) 40' y 55'"
+      "goles_detalle": "Edgar Borges (D) 29', Diego Aguirre (P) 71' y Gabriel Cedrés (P) 81'"
     },
     {
-      "fecha": "1973-12-02",
-      "ano": "1973",
-      "rival": "Nacional",
-      "goles_penarol": 1,
-      "goles_rival": 1,
-      "resultado": "Peñarol 1 - 1 Nacional",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Fernando Morena 50'"
-    },
-    {
-      "fecha": "1972-12-02",
-      "ano": "1972",
-      "rival": "Bella Vista",
-      "goles_penarol": 3,
-      "goles_rival": 1,
-      "resultado": "Peñarol 3 - 1 Bella Vista",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Daniel Quevedo 10', Nilo Acuña 32' y William Noble 85'"
-    },
-    {
-      "fecha": "1971-12-02",
-      "ano": "1971",
-      "rival": "Huracán Buceo",
+      "fecha": "1985-12-03",
+      "ano": "1985",
+      "rival": "Kidderpore (Ind)",
       "goles_penarol": 5,
       "goles_rival": 1,
-      "resultado": "Peñarol 5 - 1 Huracán Buceo",
+      "resultado": "Peñarol 5 - 1 Kidderpore (Ind)",
+      "torneo": "Torneo Octogonal, Copa I.F.A. Shield",
+      "estadio": "Salt Lake Stadium de Calcuta",
+      "goles_detalle": "Ernesto Vargas (1), Luis Guelmo (1), Hebert Revetria (3)"
+    },
+    {
+      "fecha": "1983-12-03",
+      "ano": "1983",
+      "rival": "River Plate",
+      "goles_penarol": 1,
+      "goles_rival": 0,
+      "resultado": "Peñarol 1 - 0 River Plate",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Parque Federico Omar Saroldi",
+      "goles_detalle": "José Luis Zalazar 13'"
+    },
+    {
+      "fecha": "1977-12-03",
+      "ano": "1977",
+      "rival": "Bella Vista",
+      "goles_penarol": 4,
+      "goles_rival": 2,
+      "resultado": "Peñarol 4 - 2 Bella Vista",
       "torneo": "Campeonato Uruguayo",
       "estadio": "Centenario",
-      "goles_detalle": "Alfredo Lamas (2) 20' y 68', Omar Caetano 35' de penal, Roberto Matosas 53' y Luis Villalba 63'"
+      "goles_detalle": "Venancio Ramos (2) 12' y 90', Carlos Simaldone 35' y Fernando Morena 89' de penal"
+    },
+    {
+      "fecha": "1967-12-03",
+      "ano": "1967",
+      "rival": "Nacional",
+      "goles_penarol": 2,
+      "goles_rival": 0,
+      "resultado": "Peñarol 2 - 0 Nacional",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Héctor Silva 44' y Mario Omar Méndez 85' de penal"
+    },
+    {
+      "fecha": "1950-12-03",
+      "ano": "1950",
+      "rival": "Danubio",
+      "goles_penarol": 4,
+      "goles_rival": 1,
+      "resultado": "Peñarol 4 - 1 Danubio",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Ernesto Vidal 22', Juan Alberto Schiaffino 42', Óscar Míguez 49' y Washington Ortuño 53'"
     }
   ],
   "cumpleanos_glorias": [
