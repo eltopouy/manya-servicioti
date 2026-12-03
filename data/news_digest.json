@@ -1,5 +1,5 @@
 {
-  "actualizado": "03/12/2026 17:45",
+  "actualizado": "03/12/2026 18:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -54,15 +54,15 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Los convocados de Liverpool y Peñarol para la final de ida del Campeonato Uruguayo 2026 - OneFootball",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSTNXNjNNaWhmVzNVNmxmbXhNSTRQa00zRmx1ZDVLN1pLbkFpc2hvRmNmWUl5SFFQT3JFSGx3Qm9ZZHU2THpOWFJIUEg5d0x4TjBMOXFmZnNlcTNMODZpR0g3MXlNQkFyQ3lidmFrVHQ2SWM1Y29fdnlRVjJ6VU9YR0E4X1pzZDBuUk5OR1hIMFppNHBBX2VnWEhZbklCMHN0dU9DY2VVOUJyYTBlUjZlMHFBcHdQY1dIbFJsUmluRWh6Skc4UTVtV3NTYUk?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 03/12/2026 a las 16:47 hs.",
+      "titulo": "Dónde ver Liverpool vs Peñarol por la final del Campeonato Uruguayo - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqckQwS3FrLWJFTjdxRkZEM3hQT0E2VERBNlNzQTFPZlFrMzlPR0Qyd3FpVW1UUklxM1lydlNUVmFMQWJuSlVpa0tyR1VqQkVjazJR?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 03/12/2026 a las 18:03 hs.",
       "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "03/12/2026 16:47",
-      "fecha_iso": "2026-12-03T16:47:00-03:00",
-      "fecha_raw": "03/12/2026 16:47 hs",
-      "antiguedad_horas": 1.0,
-      "timestamp": 1796327220.0,
+      "fecha": "03/12/2026 18:03",
+      "fecha_iso": "2026-12-03T18:03:06-03:00",
+      "fecha_raw": "03/12/2026 18:03 hs",
+      "antiguedad_horas": 0.2,
+      "timestamp": 1796331786.0,
       "peso": 1.05
     },
     {
@@ -73,7 +73,7 @@
       "fecha": "03/12/2026 12:40",
       "fecha_iso": "2026-12-03T12:40:22-03:00",
       "fecha_raw": "03/12/2026 12:40 hs",
-      "antiguedad_horas": 5.1,
+      "antiguedad_horas": 5.6,
       "timestamp": 1796312422.0,
       "peso": 1.25
     },
@@ -85,7 +85,7 @@
       "fecha": "03/12/2026 11:28",
       "fecha_iso": "2026-12-03T11:28:40-03:00",
       "fecha_raw": "03/12/2026 11:28 hs",
-      "antiguedad_horas": 6.3,
+      "antiguedad_horas": 6.8,
       "timestamp": 1796308120.0,
       "peso": 1.05
     },
@@ -97,7 +97,7 @@
       "fecha": "03/12/2026 11:14",
       "fecha_iso": "2026-12-03T11:14:00-03:00",
       "fecha_raw": "03/12/2026 11:14 hs",
-      "antiguedad_horas": 6.5,
+      "antiguedad_horas": 7.0,
       "timestamp": 1796307240.0,
       "peso": 1.05
     },
@@ -109,7 +109,7 @@
       "fecha": "03/12/2026 11:02",
       "fecha_iso": "2026-12-03T11:02:43-03:00",
       "fecha_raw": "03/12/2026 11:02 hs",
-      "antiguedad_horas": 6.7,
+      "antiguedad_horas": 7.2,
       "timestamp": 1796306563.0,
       "peso": 1.25
     },
@@ -121,7 +121,7 @@
       "fecha": "03/12/2026 09:42",
       "fecha_iso": "2026-12-03T09:42:00-03:00",
       "fecha_raw": "03/12/2026 09:42 hs",
-      "antiguedad_horas": 8.1,
+      "antiguedad_horas": 8.6,
       "timestamp": 1796301720.0,
       "peso": 1.2
     },
@@ -133,7 +133,7 @@
       "fecha": "03/12/2026 09:28",
       "fecha_iso": "2026-12-03T09:28:00-03:00",
       "fecha_raw": "03/12/2026 09:28 hs",
-      "antiguedad_horas": 8.3,
+      "antiguedad_horas": 8.8,
       "timestamp": 1796300880.0,
       "peso": 1.25
     },
@@ -145,7 +145,7 @@
       "fecha": "03/12/2026 09:15",
       "fecha_iso": "2026-12-03T09:15:14-03:00",
       "fecha_raw": "03/12/2026 09:15 hs",
-      "antiguedad_horas": 8.5,
+      "antiguedad_horas": 9.0,
       "timestamp": 1796300114.0,
       "peso": 1.25
     },
@@ -157,21 +157,21 @@
       "fecha": "03/12/2026 08:44",
       "fecha_iso": "2026-12-03T08:44:00-03:00",
       "fecha_raw": "03/12/2026 08:44 hs",
-      "antiguedad_horas": 9.0,
+      "antiguedad_horas": 9.5,
       "timestamp": 1796298240.0,
       "peso": 1.25
     },
     {
-      "titulo": "Liverpool y Peñarol abren este jueves en Montevideo la gran final del Campeonato Uruguayo 2026 - El Eco Digital",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMFVUZVByVWxOdjd2VXF4RVF6VFZ0MG5Yc3pnRncyVzFpa1A4eHpiTHJVYnpad0dtUENTOVE2RW9LVFA0TndSQW9rS1hlWE9DOUREbUhINkxzMk5UX3NPTmptTTBfWDN4TzRObmJzOXBOMXRSSUlNZWRTMjIyTERCbC1xXzVHMHV6d0lEal9kVDlQeUZvcHJhSVZUbVNTX3ctNFF6bXRNalp6WkY2bW0xLW9STWJCaVNCa0hJV2hVdGt5SEEwdzdVZlBDMA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 03/12/2026 a las 08:07 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "03/12/2026 08:07",
-      "fecha_iso": "2026-12-03T08:07:14-03:00",
-      "fecha_raw": "03/12/2026 08:07 hs",
-      "antiguedad_horas": 9.6,
-      "timestamp": 1796296034.0,
-      "peso": 1.05
+      "titulo": "Edgardo Lasalvia: cómo frenar la violencia, el “pacto de caballerosidad” que pide en Peñarol y sus “malas decisiones”",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc0c1bWItTHE0S1Q1dWdEVUx6aDNFeFdxMU5rNDdzQXVxbi1JSV9EY3c0VkpDNWFtYWN5VlBJSDRZaXNSV2liY29OSjlnS2lvd0l4MU9uZUxMYkRPTjNzRkVWS0lsY0ZqeGlDWHI5cThrbDg0Y2dydVZiRHkyRXRvWVlwRzBvTkNDVTdPRUVFUThjYVc1VG43TFZqU3hZQ05Tc211MWlZYVlQQzhMdVV2Nlg5M0RGcWdQRElnczZmdUxTNDFTVGpuZllrQm55Q3M0bkI4MGd6U0FHUjZ0UXRod1FlWW93eWc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 03:31 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "03/12/2026 03:31",
+      "fecha_iso": "2026-12-03T03:31:20-03:00",
+      "fecha_raw": "03/12/2026 03:31 hs",
+      "antiguedad_horas": 14.7,
+      "timestamp": 1796279480.0,
+      "peso": 1.25
     }
   ]
 }
