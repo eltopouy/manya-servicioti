@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 22:45",
+  "actualizado": "02/12/2026 23:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,7 +93,7 @@
       "fecha": "02/12/2026 20:06",
       "fecha_iso": "2026-12-02T20:06:44-03:00",
       "fecha_raw": "02/12/2026 20:06 hs",
-      "antiguedad_horas": 2.6,
+      "antiguedad_horas": 3.1,
       "timestamp": 1796252804.0,
       "peso": 1.05
     },
@@ -105,7 +105,7 @@
       "fecha": "02/12/2026 17:30",
       "fecha_iso": "2026-12-02T17:30:00-03:00",
       "fecha_raw": "02/12/2026 17:30 hs",
-      "antiguedad_horas": 5.3,
+      "antiguedad_horas": 5.8,
       "timestamp": 1796243400.0,
       "peso": 1.2
     },
@@ -117,7 +117,7 @@
       "fecha": "02/12/2026 17:04",
       "fecha_iso": "2026-12-02T17:04:00-03:00",
       "fecha_raw": "02/12/2026 17:04 hs",
-      "antiguedad_horas": 5.7,
+      "antiguedad_horas": 6.2,
       "timestamp": 1796241840.0,
       "peso": 1.2
     },
@@ -129,7 +129,7 @@
       "fecha": "02/12/2026 15:58",
       "fecha_iso": "2026-12-02T15:58:00-03:00",
       "fecha_raw": "02/12/2026 15:58 hs",
-      "antiguedad_horas": 6.8,
+      "antiguedad_horas": 7.3,
       "timestamp": 1796237880.0,
       "peso": 1.1
     },
@@ -141,7 +141,7 @@
       "fecha": "02/12/2026 15:53",
       "fecha_iso": "2026-12-02T15:53:00-03:00",
       "fecha_raw": "02/12/2026 15:53 hs",
-      "antiguedad_horas": 6.9,
+      "antiguedad_horas": 7.4,
       "timestamp": 1796237580.0,
       "peso": 1.1
     },
@@ -153,7 +153,7 @@
       "fecha": "02/12/2026 15:02",
       "fecha_iso": "2026-12-02T15:02:00-03:00",
       "fecha_raw": "02/12/2026 15:02 hs",
-      "antiguedad_horas": 7.7,
+      "antiguedad_horas": 8.2,
       "timestamp": 1796234520.0,
       "peso": 1.05
     },
@@ -165,21 +165,9 @@
       "fecha": "02/12/2026 13:32",
       "fecha_iso": "2026-12-02T13:32:00-03:00",
       "fecha_raw": "02/12/2026 13:32 hs",
-      "antiguedad_horas": 9.2,
+      "antiguedad_horas": 9.7,
       "timestamp": 1796229120.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Diego Aguirre repite una fórmula que no le funcionó y arriesga mucho en la final de la Liga AUF Uruguaya ante Liverpool",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZWV5LWRLTnc0eU9GWG0zdHRDam9hOE8zdUIxcWN5YU83bjNuc2x6RzMxQno5UDNiSGdpUXJZNlZ4eGkwd2I2R2g4OFNFZGV6VHFybEI2REVfTWlVamRTQ2dsT055dm5iN001MjlqYjF4VXhZelRCRDJYWUllU1RCWjlORXhXSkRrNG80OUhTV2FEWTBqbGtwbTQ2R2lSZmdGcE1UbEh2aWVrTXpDaklVUGdVeUNQem1KY3FKQXNyc1F3MFgwQUJVWU93ajg5dDUzNkU2QTIxLU1TTzJRZ1NjUncyQV9sdmFzZlhjWdIB8gFBVV95cUxQcWdzOTVLQnNtZkpEbDJNRUpFd3BwZ3dHOGxfd05FWnd0SWJWOWdkekRzSG0tX08xTlFfZWxoSkl1NGdTUlViUE1sejN4M0NMbGVuLWdNMGQ1NTFKWWVrTmRmaTZMdHdvVjFuMWhnZXloVXljLVFlZ05FYWkwbXkwdTNmSEp0SDdjVElwMWUtajVVb0E0OVJBYlhsZ0cxYTE0NUxDeXp5aUk0WF9XclBucjRKTVkwN1BNajdOYlNlMHdXTy1jQlF3UlZVYnpNZjZLQWt2VHBNNVJGLXVPWHNyaUlUWFRlM21aLWRWbTR5VGZidw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 02/12/2026 a las 12:50 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "02/12/2026 12:50",
-      "fecha_iso": "2026-12-02T12:50:00-03:00",
-      "fecha_raw": "02/12/2026 12:50 hs",
-      "antiguedad_horas": 9.9,
-      "timestamp": 1796226600.0,
-      "peso": 1.25
     },
     {
       "titulo": "Los jugadores de Peñarol y Liverpool que se perderán la segunda final de Liga AUF si son amonestados en el Viera",
@@ -189,7 +177,7 @@
       "fecha": "02/12/2026 12:32",
       "fecha_iso": "2026-12-02T12:32:07-03:00",
       "fecha_raw": "02/12/2026 12:32 hs",
-      "antiguedad_horas": 10.2,
+      "antiguedad_horas": 10.7,
       "timestamp": 1796225527.0,
       "peso": 1.25
     },
@@ -201,8 +189,20 @@
       "fecha": "02/12/2026 12:28",
       "fecha_iso": "2026-12-02T12:28:00-03:00",
       "fecha_raw": "02/12/2026 12:28 hs",
-      "antiguedad_horas": 10.3,
+      "antiguedad_horas": 10.8,
       "timestamp": 1796225280.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Miramar Misiones recordó el primer gol de Papelito Fernández: a Peñarol y con curiosidades",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWU5sdmhTRW9XRUs3Nmp5elk3RlVVYWlobWY4SzMwUzM2RTRBaXRIN09tMjFQVlhtZ3lkcGFXRXBfUld3X28xeXk1d0NZLXIwUXh5OWNQQmhVdkhRMkwwSERiN2lWZDZHN1ZEeDF6TkRqNTNTMzhla3RsSGs2UElHaFVpRXI0eUVsS1FPRU9zLVYwRUxPblY5ZEM0Vk9ueTlFd0kzYUVjUmJLNDRXU2FBbllCNDMwLVNoV2JuTnpUUmZIRVNUeUtacG11ZjZpN2Q1T1lZ0gH3AUFVX3lxTE9mNkNrakFtQ0EyXzc5U1lpU1lIYXAxX3JIdzlzXzc2WnNRWGJ5RmkxdmxjTWs4dDJoVHhGX3FNNENnaTBNZWdLamZRSWQ5cWtTRWFhV0w3WWdxWDNFakZNZEtvVHVNa3pyR3hhbnI3Y1BEMkg2TVY1SFgzWnJpVFFQNklTNGtHUHU3d3dzM2NTN05RQ21INi1Za1ZhMXE5Rk9jOHFGRE1XeEhRd2d6ZmIyUFNRbmxfMmRmdE0zM3ZNemxqXzBjekpHVHd4NDcwdlQ5RmpVWUNYdnVjOWFiUzBhZWRkdHFCSndIUTV4T3NvMGR2X1ZDdDQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 11:56 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "02/12/2026 11:56",
+      "fecha_iso": "2026-12-02T11:56:00-03:00",
+      "fecha_raw": "02/12/2026 11:56 hs",
+      "antiguedad_horas": 11.3,
+      "timestamp": 1796223360.0,
       "peso": 1.2
     }
   ]
