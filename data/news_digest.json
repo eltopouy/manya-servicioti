@@ -1,5 +1,5 @@
 {
-  "actualizado": "03/12/2026 20:15",
+  "actualizado": "03/12/2026 20:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -61,7 +61,7 @@
       "fecha": "03/12/2026 19:01",
       "fecha_iso": "2026-12-03T19:01:00-03:00",
       "fecha_raw": "03/12/2026 19:01 hs",
-      "antiguedad_horas": 1.2,
+      "antiguedad_horas": 1.7,
       "timestamp": 1796335260.0,
       "peso": 1.1
     },
@@ -73,7 +73,7 @@
       "fecha": "03/12/2026 18:03",
       "fecha_iso": "2026-12-03T18:03:06-03:00",
       "fecha_raw": "03/12/2026 18:03 hs",
-      "antiguedad_horas": 2.2,
+      "antiguedad_horas": 2.7,
       "timestamp": 1796331786.0,
       "peso": 1.05
     },
@@ -85,21 +85,9 @@
       "fecha": "03/12/2026 12:40",
       "fecha_iso": "2026-12-03T12:40:22-03:00",
       "fecha_raw": "03/12/2026 12:40 hs",
-      "antiguedad_horas": 7.6,
+      "antiguedad_horas": 8.1,
       "timestamp": 1796312422.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "SE VIENEN LAS FINALES DEL CAMPEONATO URUGUAYO ENTRE PEÑAROL Y LIVERPOOL - La oral deportiva",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGlnSVNaTklBMmFYZkFac2tkOUFob2dRejNhR1g3UVBtZzUweTlmekNYRk55NzVSRTBHS0hGcmVIRFRpU1ljTkhrdUZLX3NYMmlTbHgzMkJGYTlmUk96WW0yZG9jdDNQU0lpQkcyQW5sQ0IyMmNnTlZxcDBlVmZIcEthdWJNOXpxR1JQVXhUYlA0cXhEZ3U4UzNQT2R4eVNHZWk3V3NPb25GczRZNGNxOFlfbG8?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 03/12/2026 a las 11:28 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "03/12/2026 11:28",
-      "fecha_iso": "2026-12-03T11:28:40-03:00",
-      "fecha_raw": "03/12/2026 11:28 hs",
-      "antiguedad_horas": 8.8,
-      "timestamp": 1796308120.0,
-      "peso": 1.05
     },
     {
       "titulo": "Las campañas de Liverpool y Peñarol para llegar a la final de la Liga AUF Uruguaya: una Tabla Anual costosa para el carbonero y el gran Clausura del negriazul",
@@ -109,7 +97,7 @@
       "fecha": "03/12/2026 11:14",
       "fecha_iso": "2026-12-03T11:14:00-03:00",
       "fecha_raw": "03/12/2026 11:14 hs",
-      "antiguedad_horas": 9.0,
+      "antiguedad_horas": 9.5,
       "timestamp": 1796307240.0,
       "peso": 1.05
     },
@@ -121,7 +109,7 @@
       "fecha": "03/12/2026 11:02",
       "fecha_iso": "2026-12-03T11:02:43-03:00",
       "fecha_raw": "03/12/2026 11:02 hs",
-      "antiguedad_horas": 9.2,
+      "antiguedad_horas": 9.7,
       "timestamp": 1796306563.0,
       "peso": 1.25
     },
@@ -133,7 +121,7 @@
       "fecha": "03/12/2026 09:42",
       "fecha_iso": "2026-12-03T09:42:00-03:00",
       "fecha_raw": "03/12/2026 09:42 hs",
-      "antiguedad_horas": 10.6,
+      "antiguedad_horas": 11.1,
       "timestamp": 1796301720.0,
       "peso": 1.2
     },
@@ -145,7 +133,7 @@
       "fecha": "03/12/2026 09:28",
       "fecha_iso": "2026-12-03T09:28:00-03:00",
       "fecha_raw": "03/12/2026 09:28 hs",
-      "antiguedad_horas": 10.8,
+      "antiguedad_horas": 11.3,
       "timestamp": 1796300880.0,
       "peso": 1.25
     },
@@ -157,7 +145,7 @@
       "fecha": "03/12/2026 09:15",
       "fecha_iso": "2026-12-03T09:15:14-03:00",
       "fecha_raw": "03/12/2026 09:15 hs",
-      "antiguedad_horas": 11.0,
+      "antiguedad_horas": 11.5,
       "timestamp": 1796300114.0,
       "peso": 1.25
     },
@@ -169,8 +157,20 @@
       "fecha": "03/12/2026 08:44",
       "fecha_iso": "2026-12-03T08:44:00-03:00",
       "fecha_raw": "03/12/2026 08:44 hs",
-      "antiguedad_horas": 11.5,
+      "antiguedad_horas": 12.0,
       "timestamp": 1796298240.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Edgardo Lasalvia: cómo frenar la violencia, el “pacto de caballerosidad” que pide en Peñarol y sus “malas decisiones”",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc0c1bWItTHE0S1Q1dWdEVUx6aDNFeFdxMU5rNDdzQXVxbi1JSV9EY3c0VkpDNWFtYWN5VlBJSDRZaXNSV2liY29OSjlnS2lvd0l4MU9uZUxMYkRPTjNzRkVWS0lsY0ZqeGlDWHI5cThrbDg0Y2dydVZiRHkyRXRvWVlwRzBvTkNDVTdPRUVFUThjYVc1VG43TFZqU3hZQ05Tc211MWlZYVlQQzhMdVV2Nlg5M0RGcWdQRElnczZmdUxTNDFTVGpuZllrQm55Q3M0bkI4MGd6U0FHUjZ0UXRod1FlWW93eWc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 03:31 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "03/12/2026 03:31",
+      "fecha_iso": "2026-12-03T03:31:20-03:00",
+      "fecha_raw": "03/12/2026 03:31 hs",
+      "antiguedad_horas": 17.2,
+      "timestamp": 1796279480.0,
       "peso": 1.25
     }
   ]
