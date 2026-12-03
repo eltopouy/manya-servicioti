@@ -1,5 +1,5 @@
 {
-  "actualizado": "03/12/2026 07:15",
+  "actualizado": "03/12/2026 07:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -61,7 +61,7 @@
       "fecha": "03/12/2026 00:06",
       "fecha_iso": "2026-12-03T00:06:00-03:00",
       "fecha_raw": "03/12/2026 00:06 hs",
-      "antiguedad_horas": 7.2,
+      "antiguedad_horas": 7.7,
       "timestamp": 1796267160.0,
       "peso": 1.05
     },
@@ -73,7 +73,7 @@
       "fecha": "02/12/2026 20:50",
       "fecha_iso": "2026-12-02T20:50:00-03:00",
       "fecha_raw": "02/12/2026 20:50 hs",
-      "antiguedad_horas": 10.4,
+      "antiguedad_horas": 10.9,
       "timestamp": 1796255400.0,
       "peso": 1.2
     },
@@ -85,7 +85,7 @@
       "fecha": "02/12/2026 17:51",
       "fecha_iso": "2026-12-02T17:51:00-03:00",
       "fecha_raw": "02/12/2026 17:51 hs",
-      "antiguedad_horas": 13.4,
+      "antiguedad_horas": 13.9,
       "timestamp": 1796244660.0,
       "peso": 1.2
     },
@@ -97,7 +97,7 @@
       "fecha": "02/12/2026 17:30",
       "fecha_iso": "2026-12-02T17:30:00-03:00",
       "fecha_raw": "02/12/2026 17:30 hs",
-      "antiguedad_horas": 13.8,
+      "antiguedad_horas": 14.3,
       "timestamp": 1796243400.0,
       "peso": 1.2
     },
@@ -109,7 +109,7 @@
       "fecha": "02/12/2026 17:04",
       "fecha_iso": "2026-12-02T17:04:00-03:00",
       "fecha_raw": "02/12/2026 17:04 hs",
-      "antiguedad_horas": 14.2,
+      "antiguedad_horas": 14.7,
       "timestamp": 1796241840.0,
       "peso": 1.2
     },
@@ -121,7 +121,7 @@
       "fecha": "02/12/2026 15:58",
       "fecha_iso": "2026-12-02T15:58:00-03:00",
       "fecha_raw": "02/12/2026 15:58 hs",
-      "antiguedad_horas": 15.3,
+      "antiguedad_horas": 15.8,
       "timestamp": 1796237880.0,
       "peso": 1.1
     },
@@ -133,7 +133,7 @@
       "fecha": "02/12/2026 15:53",
       "fecha_iso": "2026-12-02T15:53:00-03:00",
       "fecha_raw": "02/12/2026 15:53 hs",
-      "antiguedad_horas": 15.4,
+      "antiguedad_horas": 15.9,
       "timestamp": 1796237580.0,
       "peso": 1.1
     },
@@ -145,20 +145,8 @@
       "fecha": "02/12/2026 15:02",
       "fecha_iso": "2026-12-02T15:02:00-03:00",
       "fecha_raw": "02/12/2026 15:02 hs",
-      "antiguedad_horas": 16.2,
+      "antiguedad_horas": 16.7,
       "timestamp": 1796234520.0,
-      "peso": 1.05
-    },
-    {
-      "titulo": "Andrés Matonte dirigirá la primera final entre Liverpool y Peñarol: ¿Cuáles son sus antecedentes?",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ0wzS2VBaHZnS2FaN2JqcWNUSmlGaksxRGpMck9VREliZEtOR093WFNOb1pKWUc1cEZCS1R2a0dwbTJCQ3ZiRzhyb3pRZmVHTG1nWld4NmhITmhOQ1R2Szc5VC1YdTdnbFFRNDNUZ2g5VnpRcjF4VlJrbHVyeWhweW9KbEZrb1hjamQ4cEo5cHFSeTNpUjloNVU0dW1oSEQ0MXpwa1ZWbW5PcDZoT1cxUzJpSHdWc3ZEN05LLUQ3SlN0Tjc3Mk9wTWZtUGJjTFBiVUF6UdIB2gFBVV95cUxQX3VtM2N0bmZjX2dWMEd3MmRJdkx1YmhJLXRGN0tnUjB5VTJybHk3VmMyZnhRVW15eE16ZEExaXZRaGZub1ppeEtvSHVmVjh2Y05MSWZ1Q2xtQlM0SzdTNXY5RHcxRWoxc2Q4ekliNkJWQ2VtRkNNeTAzVW1sN3hkZ2ZxSkJIVjBxb3lLNHU3bVM4Q2RaMGo3WkhBZmpDOWVGenNKanNGNVpsMW1HLTJ4cVYyNkF1b2ZNQjFLZXZPVHQxU2FHTElkY09RcnFjR0R6RVctTl9uTG93dw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Caras y Caretas el 02/12/2026 a las 14:15 hs.",
-      "fuente": "Caras y Caretas",
-      "fecha": "02/12/2026 14:15",
-      "fecha_iso": "2026-12-02T14:15:00-03:00",
-      "fecha_raw": "02/12/2026 14:15 hs",
-      "antiguedad_horas": 17.0,
-      "timestamp": 1796231700.0,
       "peso": 1.05
     },
     {
@@ -169,8 +157,20 @@
       "fecha": "02/12/2026 13:32",
       "fecha_iso": "2026-12-02T13:32:00-03:00",
       "fecha_raw": "02/12/2026 13:32 hs",
-      "antiguedad_horas": 17.7,
+      "antiguedad_horas": 18.2,
       "timestamp": 1796229120.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Miramar Misiones recordó el primer gol de Papelito Fernández: a Peñarol y con curiosidades",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWU5sdmhTRW9XRUs3Nmp5elk3RlVVYWlobWY4SzMwUzM2RTRBaXRIN09tMjFQVlhtZ3lkcGFXRXBfUld3X28xeXk1d0NZLXIwUXh5OWNQQmhVdkhRMkwwSERiN2lWZDZHN1ZEeDF6TkRqNTNTMzhla3RsSGs2UElHaFVpRXI0eUVsS1FPRU9zLVYwRUxPblY5ZEM0Vk9ueTlFd0kzYUVjUmJLNDRXU2FBbllCNDMwLVNoV2JuTnpUUmZIRVNUeUtacG11ZjZpN2Q1T1lZ0gH3AUFVX3lxTE9mNkNrakFtQ0EyXzc5U1lpU1lIYXAxX3JIdzlzXzc2WnNRWGJ5RmkxdmxjTWs4dDJoVHhGX3FNNENnaTBNZWdLamZRSWQ5cWtTRWFhV0w3WWdxWDNFakZNZEtvVHVNa3pyR3hhbnI3Y1BEMkg2TVY1SFgzWnJpVFFQNklTNGtHUHU3d3dzM2NTN05RQ21INi1Za1ZhMXE5Rk9jOHFGRE1XeEhRd2d6ZmIyUFNRbmxfMmRmdE0zM3ZNemxqXzBjekpHVHd4NDcwdlQ5RmpVWUNYdnVjOWFiUzBhZWRkdHFCSndIUTV4T3NvMGR2X1ZDdDQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 11:56 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "02/12/2026 11:56",
+      "fecha_iso": "2026-12-02T11:56:00-03:00",
+      "fecha_raw": "02/12/2026 11:56 hs",
+      "antiguedad_horas": 19.8,
+      "timestamp": 1796223360.0,
       "peso": 1.2
     }
   ]
