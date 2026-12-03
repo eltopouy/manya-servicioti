@@ -1,5 +1,5 @@
 {
-  "actualizado": "03/12/2026 11:15",
+  "actualizado": "03/12/2026 11:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -61,7 +61,7 @@
       "fecha": "03/12/2026 10:35",
       "fecha_iso": "2026-12-03T10:35:46-03:00",
       "fecha_raw": "03/12/2026 10:35 hs",
-      "antiguedad_horas": 0.7,
+      "antiguedad_horas": 1.2,
       "timestamp": 1796304946.0,
       "peso": 1.05
     },
@@ -73,7 +73,7 @@
       "fecha": "03/12/2026 09:42",
       "fecha_iso": "2026-12-03T09:42:00-03:00",
       "fecha_raw": "03/12/2026 09:42 hs",
-      "antiguedad_horas": 1.6,
+      "antiguedad_horas": 2.1,
       "timestamp": 1796301720.0,
       "peso": 1.2
     },
@@ -85,7 +85,7 @@
       "fecha": "03/12/2026 09:28",
       "fecha_iso": "2026-12-03T09:28:00-03:00",
       "fecha_raw": "03/12/2026 09:28 hs",
-      "antiguedad_horas": 1.8,
+      "antiguedad_horas": 2.3,
       "timestamp": 1796300880.0,
       "peso": 1.25
     },
@@ -97,7 +97,7 @@
       "fecha": "03/12/2026 08:54",
       "fecha_iso": "2026-12-03T08:54:48-03:00",
       "fecha_raw": "03/12/2026 08:54 hs",
-      "antiguedad_horas": 2.3,
+      "antiguedad_horas": 2.8,
       "timestamp": 1796298888.0,
       "peso": 1.05
     },
@@ -109,21 +109,9 @@
       "fecha": "03/12/2026 08:07",
       "fecha_iso": "2026-12-03T08:07:14-03:00",
       "fecha_raw": "03/12/2026 08:07 hs",
-      "antiguedad_horas": 3.1,
+      "antiguedad_horas": 3.6,
       "timestamp": 1796296034.0,
       "peso": 1.05
-    },
-    {
-      "titulo": "Edgardo Lasalvia: cómo frenar la violencia, el “pacto de caballerosidad” que pide en Peñarol y sus “malas decisiones”",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc0c1bWItTHE0S1Q1dWdEVUx6aDNFeFdxMU5rNDdzQXVxbi1JSV9EY3c0VkpDNWFtYWN5VlBJSDRZaXNSV2liY29OSjlnS2lvd0l4MU9uZUxMYkRPTjNzRkVWS0lsY0ZqeGlDWHI5cThrbDg0Y2dydVZiRHkyRXRvWVlwRzBvTkNDVTdPRUVFUThjYVc1VG43TFZqU3hZQ05Tc211MWlZYVlQQzhMdVV2Nlg5M0RGcWdQRElnczZmdUxTNDFTVGpuZllrQm55Q3M0bkI4MGd6U0FHUjZ0UXRod1FlWW93eWc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 03:31 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "03/12/2026 03:31",
-      "fecha_iso": "2026-12-03T03:31:20-03:00",
-      "fecha_raw": "03/12/2026 03:31 hs",
-      "antiguedad_horas": 7.7,
-      "timestamp": 1796279480.0,
-      "peso": 1.25
     },
     {
       "titulo": "Peñarol y Liverpool, con equipos perfilados, jugarán la primera final del Uruguayo",
@@ -133,7 +121,7 @@
       "fecha": "02/12/2026 20:50",
       "fecha_iso": "2026-12-02T20:50:00-03:00",
       "fecha_raw": "02/12/2026 20:50 hs",
-      "antiguedad_horas": 14.4,
+      "antiguedad_horas": 14.9,
       "timestamp": 1796255400.0,
       "peso": 1.2
     },
@@ -145,7 +133,7 @@
       "fecha": "02/12/2026 20:06",
       "fecha_iso": "2026-12-02T20:06:44-03:00",
       "fecha_raw": "02/12/2026 20:06 hs",
-      "antiguedad_horas": 15.1,
+      "antiguedad_horas": 15.6,
       "timestamp": 1796252804.0,
       "peso": 1.05
     },
@@ -157,7 +145,7 @@
       "fecha": "02/12/2026 17:51",
       "fecha_iso": "2026-12-02T17:51:00-03:00",
       "fecha_raw": "02/12/2026 17:51 hs",
-      "antiguedad_horas": 17.4,
+      "antiguedad_horas": 17.9,
       "timestamp": 1796244660.0,
       "peso": 1.2
     },
@@ -169,8 +157,20 @@
       "fecha": "02/12/2026 17:30",
       "fecha_iso": "2026-12-02T17:30:00-03:00",
       "fecha_raw": "02/12/2026 17:30 hs",
-      "antiguedad_horas": 17.8,
+      "antiguedad_horas": 18.3,
       "timestamp": 1796243400.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "El gran gesto de Valverde con una uruguaya de Peñarol que fue al partido del Real Madrid",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEtIczVwWjRiRzFsTWNzdnZHMDNVVDcxN0EwVjFjRFpLWHpQOW96SFRuUnBUSU9PUy1SRnFVbWFmeTVHaGhnQ3BjUndoZm93cnl5SkZBNzRkYjNfYVhVNk9LUkxJeXVnWWFFSFZBSDI2b1lUWkhseV9ScmVqUzNaSHRLRlFZTzJacEY3NzdaTDNJdGwtTGlTNGZvbnVZNlFHbW0tVTF3dVoyS0Z2Ulg2WGl6ZkluaGRqM1ZqNzYzeVBzaW9lSy1QTjN1MTF4dnY2dFE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 17:04 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "02/12/2026 17:04",
+      "fecha_iso": "2026-12-02T17:04:00-03:00",
+      "fecha_raw": "02/12/2026 17:04 hs",
+      "antiguedad_horas": 18.7,
+      "timestamp": 1796241840.0,
       "peso": 1.2
     }
   ]
