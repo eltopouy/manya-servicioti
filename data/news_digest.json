@@ -1,5 +1,5 @@
 {
-  "actualizado": "03/12/2026 09:45",
+  "actualizado": "03/12/2026 10:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -54,6 +54,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Liverpool vs. Peñarol hoy, por la final de la Liga AUF Uruguaya: todo lo que tenés que saber - DSports",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWEFyQXFkRE96dzZoNFFXX2JIczVtdHpvR2l6UFhFc1pGWkUwUURQbEZCcFl4bW5KVzN1UkR6NFp2a3YzUlJLZTBfbDFRd012UjlYQnF0XzJRdmhWTVpxd0xoZUFBRC03UFgyMi1yckxaMGloT09wNGNJUmx3cEFTSWZEWFRVekh2TXI2UHJYQVVmVkZaYmNIa0ItR09tWHplWUlQZ0kwSFE3VXFlMTVvR1pPZVhrbkVaZWl5MmdDc2ZWV0hhWGxWQ0xnUmY0OG1UUmJnZ05uOEEzMHotbng40gHkAUFVX3lxTE51cVR4ZS1GQ1gyLVk1dWk1Y0RhY19GdHduUXNtb1EyNVhGQ3JxYlo1RG94TExoT1RlVlZBY05rQzJXRzRCNE8wczFsdXc3YlZob2hscm9aM1VfYkJlWmF5X29vQ2NwSkdzQ0dneUxGV2U2RExSQWc0Yk45OTdsUkl5OHo4TE82OWRLTWd0T2hZZ2lpaFZmOHVDZGZad1VlanIzRW5zM2VfdGgwbUJwOFNNRFQtWnlKYUJyckJQV1NNdi01R1lJNGRWdFVzdVg3MWtFazQ1SzQydk15Q19KblRnVkRFSg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 03/12/2026 a las 10:35 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "03/12/2026 10:35",
+      "fecha_iso": "2026-12-03T10:35:46-03:00",
+      "fecha_raw": "03/12/2026 10:35 hs",
+      "antiguedad_horas": 0.2,
+      "timestamp": 1796304946.0,
+      "peso": 1.05
+    },
+    {
       "titulo": "Liverpool y Peñarol comienzan a definir el campeón uruguayo",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSEdtZDhoMTBFSC1TMU85Z1RFOEJtS0RhVEtBZFhwVS1VT2V4V3pTaGFQWGNyM3JhalZicFFXSUVYSm9saHFfbnc0QnM3SU5fekRWSlJFNWcxNUlwbnBFX0s1X1hWUTZpOTlUbHpXbHZjUktwMXZ3RnNaNXVXdHQ2azBNZDZOeGhxLXlnV01xbw?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Medios Públicos el 03/12/2026 a las 08:54 hs.",
@@ -61,9 +73,21 @@
       "fecha": "03/12/2026 08:54",
       "fecha_iso": "2026-12-03T08:54:48-03:00",
       "fecha_raw": "03/12/2026 08:54 hs",
-      "antiguedad_horas": 0.8,
+      "antiguedad_horas": 1.8,
       "timestamp": 1796298888.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Ignacio Ruglio y su deseo para Peñarol: \"Solomita liderará nuestro grupo para seguir el camino del crecimiento\"",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYlZvVWVjTHdzazJ2eTJEMWdNYmxfNE1mSEd1a0JWMWNLSGNFb01QNXBXZkh3blI3aGVnM0pDTy1NSE5zS2dpWE43b1JpVnU5WGxmbmNhdVc2b1FVaDdEeTd4X1ZaS0xaR3otek9wc3V4b0hLOGRUbDRTUEsyMDZoUWxKZ3JtbVhlTHRGbjV0ZlRnQW45RVBPSEl3dnhuQ1NwY1hzd01HZVB1MjNMczBoYlRqUGFJRGNTNUowbnhfX3R1ODI0S210SFZLcWF0bWEzZzJndmZaNG83Mlk3TzFIYXBR?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 08:35 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "03/12/2026 08:35",
+      "fecha_iso": "2026-12-03T08:35:37-03:00",
+      "fecha_raw": "03/12/2026 08:35 hs",
+      "antiguedad_horas": 2.2,
+      "timestamp": 1796297737.0,
+      "peso": 1.25
     },
     {
       "titulo": "Liverpool y Peñarol abren este jueves en Montevideo la gran final del Campeonato Uruguayo 2026 - El Eco Digital",
@@ -73,7 +97,7 @@
       "fecha": "03/12/2026 08:07",
       "fecha_iso": "2026-12-03T08:07:14-03:00",
       "fecha_raw": "03/12/2026 08:07 hs",
-      "antiguedad_horas": 1.6,
+      "antiguedad_horas": 2.6,
       "timestamp": 1796296034.0,
       "peso": 1.05
     },
@@ -85,7 +109,7 @@
       "fecha": "03/12/2026 03:31",
       "fecha_iso": "2026-12-03T03:31:20-03:00",
       "fecha_raw": "03/12/2026 03:31 hs",
-      "antiguedad_horas": 6.2,
+      "antiguedad_horas": 7.2,
       "timestamp": 1796279480.0,
       "peso": 1.25
     },
@@ -97,7 +121,7 @@
       "fecha": "02/12/2026 20:50",
       "fecha_iso": "2026-12-02T20:50:00-03:00",
       "fecha_raw": "02/12/2026 20:50 hs",
-      "antiguedad_horas": 12.9,
+      "antiguedad_horas": 13.9,
       "timestamp": 1796255400.0,
       "peso": 1.2
     },
@@ -109,7 +133,7 @@
       "fecha": "02/12/2026 17:51",
       "fecha_iso": "2026-12-02T17:51:00-03:00",
       "fecha_raw": "02/12/2026 17:51 hs",
-      "antiguedad_horas": 15.9,
+      "antiguedad_horas": 16.9,
       "timestamp": 1796244660.0,
       "peso": 1.2
     },
@@ -121,7 +145,7 @@
       "fecha": "02/12/2026 17:30",
       "fecha_iso": "2026-12-02T17:30:00-03:00",
       "fecha_raw": "02/12/2026 17:30 hs",
-      "antiguedad_horas": 16.3,
+      "antiguedad_horas": 17.3,
       "timestamp": 1796243400.0,
       "peso": 1.2
     },
@@ -133,7 +157,7 @@
       "fecha": "02/12/2026 17:04",
       "fecha_iso": "2026-12-02T17:04:00-03:00",
       "fecha_raw": "02/12/2026 17:04 hs",
-      "antiguedad_horas": 16.7,
+      "antiguedad_horas": 17.7,
       "timestamp": 1796241840.0,
       "peso": 1.2
     },
@@ -145,33 +169,9 @@
       "fecha": "02/12/2026 15:58",
       "fecha_iso": "2026-12-02T15:58:00-03:00",
       "fecha_raw": "02/12/2026 15:58 hs",
-      "antiguedad_horas": 17.8,
+      "antiguedad_horas": 18.8,
       "timestamp": 1796237880.0,
       "peso": 1.1
-    },
-    {
-      "titulo": "Cuatro hinchas de Peñarol imputados por incendiar un mural de Nacional en La Blanqueada antes del último clásico",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdktWeGVObDgtUWFnWUxQSUdrUWpCbldhN2MzN3NhQ2IzS2hBT1hWVUcxMnJOZ1ZDMzdoZ1ZJUmUwUkJvaHFtYUYzdDJxZU5kSFRlZmlIYVZpY0wwUWJpcHdic2hFSE10MG9WWUpzYXVLc2s2YXZIbFZCSWFKb294c1dIMjVBZzJJclB0dXBwOG5tQzBpcXBGR0txay1JZHRENXBnNDhyeTVWcWdnekFGOEE3eUpwS0VueVNwSW9xc2xzNFR6MFgyeHYwT0x1a01qeGVj0gHYAUFVX3lxTE1yVzN3SDNHRk5hTE9mN29IRkZVczFUamVHdE1ZNVpsWEpiZXJfRVJhd0xOaXFCUG1CdU9UbEZjcjlHc2t6QkctUGpDdzBhVWFudll5ZHg1SG1WQXhrV3RfbkhCMUVjNHdaOHdLWFRRcGtnUzBiUXIzNndJWlN5S2hvWXNRc1hhMk13TUpTanNNZ1UxckZwOUFkUHZ2Z3pwS1E0eWM2Tzljajk1SkNZV1dYRnpfMWxxaGFadmc5T1hCUUlra09zTlB0UEJlcFZaUXJGX2lVU1E1WQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 02/12/2026 a las 15:53 hs.",
-      "fuente": "Subrayado Deportes",
-      "fecha": "02/12/2026 15:53",
-      "fecha_iso": "2026-12-02T15:53:00-03:00",
-      "fecha_raw": "02/12/2026 15:53 hs",
-      "antiguedad_horas": 17.9,
-      "timestamp": 1796237580.0,
-      "peso": 1.1
-    },
-    {
-      "titulo": "Los antecedentes entre Liverpool y Peñarol y el recuerdo de las históricas finales de 2023",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOFh4VG96dV85bXpzZldsbFIzcm50ZUdwVjc5SjFtWXBfSU5lOTFreUkyVXc0RUF6LXNxNE83YzltTnk1a2RuZGIzRnhaWlhiekZ4M2NDanN5Slp2cXVmX3ZiV0kxaXh4dWlXMU1Jdkg0RGtxV2F5X0Y4NHpENm1raWw2VWl6dFdoOHRYa3NQTXBDZmlMaFJZclNueENYLVhmbmxWRE5sdnRucFdYMkh6UFdkT09ROUp1cDN5TEI3M21tdVlvUm56NUFSUGduZ0YzMks1RdIB-AFBVV95cUxQOHVUeG16NVNaZGRoTW16TEZtNEpNcGFnUmV5RW9DempjREhmRWRpckZSYTZPZXo5YzVxVmFRT0RieFlQNU01Y0RJQ21DQzlXS0Z2SHExTy01UG8xRTVlQ3FHbGFQeEQtcnowOGhtZVhuWEs2X0I2aUVKSnhRNzRtaVhWS01pQ19HWVBWM0tPaE1DdE1NS0JvQ2RVUlE2X2hVeEo3MmwyT25ZemJSbUtKREstWm9Wal93dnhPclBvdl9MYkh1Um5jTTNSUk80bEhCNGRlZjE1eWkxbEY5WU5zZ2d5Z0wwNHB0blFPbmllUGY1R1VzOGpMcg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 13:32 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "02/12/2026 13:32",
-      "fecha_iso": "2026-12-02T13:32:00-03:00",
-      "fecha_raw": "02/12/2026 13:32 hs",
-      "antiguedad_horas": 20.2,
-      "timestamp": 1796229120.0,
-      "peso": 1.2
     }
   ]
 }
