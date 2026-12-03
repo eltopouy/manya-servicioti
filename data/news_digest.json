@@ -1,5 +1,5 @@
 {
-  "actualizado": "03/12/2026 18:15",
+  "actualizado": "03/12/2026 19:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -54,6 +54,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Primera final: Liverpool recibe a Peñarol desde las 20.00 en el Parque Viera",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbmdCRWs3Sld2RnZoM1FPSVhaSEoyS2JnMnVxRVI3WlpxSnY4T0hvNzlEZ0N4VUJOMV9SaDIzZ3RJQzlQTjgwZkp1aXBWc1RyOFVfMXA2LUtYazJrUzgwQzVXcGlXbm5LMUhUNzVGWnlyUmN6aXQ2eE9GTXpDaEoyWUhROE9Lc2praXQ4ZGwwQ0F3V1pFUkdBRWFoWmRQQlo3TnpV0gGoAUFVX3lxTE1icExNV25CMUVqcHJINWNwOWxHeU1QM19zRnMtcm9kTzF0WXdFdFp4c09qcXFBaVA2c0dELWFiRmJNd0hSQzVfNFFQQ2Q5Ymdad0NGVTcxOEI4MGhWOFkyMXRTN3lDNkRKOGxyZk1qV0g0OXJwUndpWFd4c2tzQUU3SjcyR2tMZXVUX29QSWRBazdIOHdKWWR2UjcwcFhCaXpBcmZCMmlKVw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 03/12/2026 a las 19:01 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "03/12/2026 19:01",
+      "fecha_iso": "2026-12-03T19:01:00-03:00",
+      "fecha_raw": "03/12/2026 19:01 hs",
+      "antiguedad_horas": 0.2,
+      "timestamp": 1796335260.0,
+      "peso": 1.1
+    },
+    {
       "titulo": "Dónde ver Liverpool vs Peñarol por la final del Campeonato Uruguayo - شبكة تواصل الإخبارية",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqckQwS3FrLWJFTjdxRkZEM3hQT0E2VERBNlNzQTFPZlFrMzlPR0Qyd3FpVW1UUklxM1lydlNUVmFMQWJuSlVpa0tyR1VqQkVjazJR?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 03/12/2026 a las 18:03 hs.",
@@ -61,7 +73,7 @@
       "fecha": "03/12/2026 18:03",
       "fecha_iso": "2026-12-03T18:03:06-03:00",
       "fecha_raw": "03/12/2026 18:03 hs",
-      "antiguedad_horas": 0.2,
+      "antiguedad_horas": 1.2,
       "timestamp": 1796331786.0,
       "peso": 1.05
     },
@@ -73,7 +85,7 @@
       "fecha": "03/12/2026 12:40",
       "fecha_iso": "2026-12-03T12:40:22-03:00",
       "fecha_raw": "03/12/2026 12:40 hs",
-      "antiguedad_horas": 5.6,
+      "antiguedad_horas": 6.6,
       "timestamp": 1796312422.0,
       "peso": 1.25
     },
@@ -85,7 +97,7 @@
       "fecha": "03/12/2026 11:28",
       "fecha_iso": "2026-12-03T11:28:40-03:00",
       "fecha_raw": "03/12/2026 11:28 hs",
-      "antiguedad_horas": 6.8,
+      "antiguedad_horas": 7.8,
       "timestamp": 1796308120.0,
       "peso": 1.05
     },
@@ -97,7 +109,7 @@
       "fecha": "03/12/2026 11:14",
       "fecha_iso": "2026-12-03T11:14:00-03:00",
       "fecha_raw": "03/12/2026 11:14 hs",
-      "antiguedad_horas": 7.0,
+      "antiguedad_horas": 8.0,
       "timestamp": 1796307240.0,
       "peso": 1.05
     },
@@ -109,7 +121,7 @@
       "fecha": "03/12/2026 11:02",
       "fecha_iso": "2026-12-03T11:02:43-03:00",
       "fecha_raw": "03/12/2026 11:02 hs",
-      "antiguedad_horas": 7.2,
+      "antiguedad_horas": 8.2,
       "timestamp": 1796306563.0,
       "peso": 1.25
     },
@@ -121,7 +133,7 @@
       "fecha": "03/12/2026 09:42",
       "fecha_iso": "2026-12-03T09:42:00-03:00",
       "fecha_raw": "03/12/2026 09:42 hs",
-      "antiguedad_horas": 8.6,
+      "antiguedad_horas": 9.6,
       "timestamp": 1796301720.0,
       "peso": 1.2
     },
@@ -133,7 +145,7 @@
       "fecha": "03/12/2026 09:28",
       "fecha_iso": "2026-12-03T09:28:00-03:00",
       "fecha_raw": "03/12/2026 09:28 hs",
-      "antiguedad_horas": 8.8,
+      "antiguedad_horas": 9.8,
       "timestamp": 1796300880.0,
       "peso": 1.25
     },
@@ -145,7 +157,7 @@
       "fecha": "03/12/2026 09:15",
       "fecha_iso": "2026-12-03T09:15:14-03:00",
       "fecha_raw": "03/12/2026 09:15 hs",
-      "antiguedad_horas": 9.0,
+      "antiguedad_horas": 10.0,
       "timestamp": 1796300114.0,
       "peso": 1.25
     },
@@ -157,20 +169,8 @@
       "fecha": "03/12/2026 08:44",
       "fecha_iso": "2026-12-03T08:44:00-03:00",
       "fecha_raw": "03/12/2026 08:44 hs",
-      "antiguedad_horas": 9.5,
+      "antiguedad_horas": 10.5,
       "timestamp": 1796298240.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Edgardo Lasalvia: cómo frenar la violencia, el “pacto de caballerosidad” que pide en Peñarol y sus “malas decisiones”",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc0c1bWItTHE0S1Q1dWdEVUx6aDNFeFdxMU5rNDdzQXVxbi1JSV9EY3c0VkpDNWFtYWN5VlBJSDRZaXNSV2liY29OSjlnS2lvd0l4MU9uZUxMYkRPTjNzRkVWS0lsY0ZqeGlDWHI5cThrbDg0Y2dydVZiRHkyRXRvWVlwRzBvTkNDVTdPRUVFUThjYVc1VG43TFZqU3hZQ05Tc211MWlZYVlQQzhMdVV2Nlg5M0RGcWdQRElnczZmdUxTNDFTVGpuZllrQm55Q3M0bkI4MGd6U0FHUjZ0UXRod1FlWW93eWc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 03:31 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "03/12/2026 03:31",
-      "fecha_iso": "2026-12-03T03:31:20-03:00",
-      "fecha_raw": "03/12/2026 03:31 hs",
-      "antiguedad_horas": 14.7,
-      "timestamp": 1796279480.0,
       "peso": 1.25
     }
   ]
