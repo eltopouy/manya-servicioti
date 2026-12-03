@@ -1,5 +1,5 @@
 {
-  "actualizado": "03/12/2026 13:15",
+  "actualizado": "03/12/2026 13:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -54,6 +54,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Una a una: todas las listas de las elecciones en Peñarol que se llevarán a cabo el sábado 12 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY3FWYkktbjBVdjQ0cDdvdENFcEJjNlRBOXRVaEdIRmE1WF9BMUNMbUVEMkpKbEdSdVBibmNSY2ZHNGtVdG9EeVRQUlNUcFBFSDZVZWRaRU1sWE5pdFdnV2o1TlpscGdjeTE0VkxmZzNJNy1QRzZPMmRJY1N1VmtZRG9DSklKekN6Wkk5ZUhLSE9XWEtXa1lvS014MVUzU0NsNklDUXFITi1mQzZIcGx1eE5pZ3lobHM3eDRiU3Q0akpibWRyUkphME9DVEgtWGtqLTJRRXdPRWhTaUZQYXc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 12:40 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "03/12/2026 12:40",
+      "fecha_iso": "2026-12-03T12:40:22-03:00",
+      "fecha_raw": "03/12/2026 12:40 hs",
+      "antiguedad_horas": 1.1,
+      "timestamp": 1796312422.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Las campañas de Liverpool y Peñarol para llegar a la final de la Liga AUF Uruguaya: una Tabla Anual costosa para el carbonero y el gran Clausura del negriazul",
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPWnc4TE5sVzAtQmdRSGFndjRLRDVwRVVBQXNUMWc3RFE1VGIzeFE2MExHQm5iOHdIRFl0V2FuYlZIckJzU212aUo4LWRXMWhtNHJzN0UzaVJsWmMxTDNWNndsQ3dDUXB3MTZtTnlDeV9Ba0xXSkxEbHlvaVRjU05nU1pUQlhtREdzVDhFVVRZazE4aUFTSllxZjQ3UWktUnBMVHpTN3haSm5kOG9jaGNNSVJ1U2pxZGFXYjNDOUxqYmJ6RTJIOEw4dTBoRzBYdnNCQXFCYXFndVpDc0Q4aXQ5N0hrXzNIT0QyM1hIbDk5b21XZkh0SDZpZFA0RjBVekRhQ3BrSDhEMFZIczQxRVRRS2VVRHE1d9IBmwJBVV95cUxOallsYXMzWk1ULTBPSHR2Zl9sY1FROEVTRkdtdWZZQXpJUjZwSDYzVndmWTF5aWtLSEwwazZRclpMYnBMdldhMVBiQjhIaWNpVFAxZy1xZExzYkJteGZlOVhzZGtxYmNvRFZLZzVLQjlJb0FmT2JFRTcxaGRYWTlCSGhzd0I3aU9zNjlQRURqcGVpTUJCMS0xN00xQlhXQ1RMVEtSTnZHMkFwYU5zSFQwN3RyS2VubGJ5S1dncXBrTzlUb0RIZUVQVmdNMTlwZ05VWlJrYWlRajVGUGtSVGJRS1BZR2I0OG5WdUI2cldJTXZaMGViN2ZOTlB3WTZ5V1NCSzVLMlY0a1VvbGpucnI5YzJhTVIwbjZfRkM4?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 11:14 hs.",
@@ -61,7 +73,7 @@
       "fecha": "03/12/2026 11:14",
       "fecha_iso": "2026-12-03T11:14:00-03:00",
       "fecha_raw": "03/12/2026 11:14 hs",
-      "antiguedad_horas": 2.0,
+      "antiguedad_horas": 2.5,
       "timestamp": 1796307240.0,
       "peso": 1.05
     },
@@ -73,7 +85,7 @@
       "fecha": "03/12/2026 11:02",
       "fecha_iso": "2026-12-03T11:02:43-03:00",
       "fecha_raw": "03/12/2026 11:02 hs",
-      "antiguedad_horas": 2.2,
+      "antiguedad_horas": 2.7,
       "timestamp": 1796306563.0,
       "peso": 1.25
     },
@@ -85,7 +97,7 @@
       "fecha": "03/12/2026 10:35",
       "fecha_iso": "2026-12-03T10:35:46-03:00",
       "fecha_raw": "03/12/2026 10:35 hs",
-      "antiguedad_horas": 2.7,
+      "antiguedad_horas": 3.2,
       "timestamp": 1796304946.0,
       "peso": 1.05
     },
@@ -97,9 +109,21 @@
       "fecha": "03/12/2026 09:42",
       "fecha_iso": "2026-12-03T09:42:00-03:00",
       "fecha_raw": "03/12/2026 09:42 hs",
-      "antiguedad_horas": 3.6,
+      "antiguedad_horas": 4.1,
       "timestamp": 1796301720.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Liverpool vs Peñarol: el pronóstico de la IA para la primera final de la Liga AUF Uruguaya que se juega este jueves",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVm1TMkh0VWV3V2ViZzVWeEFGeGpDRThtblBWb2hnek5PVWREZmd1M3VwOU1xSGRaWHdYQUZfV0U3eThfWWlkZ0ZNd0ZKOVNtazhyNmFlNzhFbnJUblBjNkJTUUtyanFVeTA2UWtYbG5DbVgwaG1xSXR1SlFSOFFlSERPSlZTVlBFTzc2MUltY0ZRRVFhUkgwMWc2bHIzUVZkRy12V0FHRFNOZ1JITUloVUxreXU1dnJLeUN0cG1kcW1HdUVDaFVjLThHeGRkaXhEUGdNRWd4X3JSNU01NEFybUJOWnFxQdIB6wFBVV95cUxQQlMzMktaX1hjMDJfLWhyb0xhYVRfQkZWbVNnRUplZGo3VjMxMklXR0oxbDlnWV9NY056azRKZVBVM0Zyci1TQlBrQTFxTThsdlE4YmUwMk0tQjVWd0FTYnJvLVg5bmxWb04yaTNObm1ab3BsU1ViX1I2Sk9fc1VtZDBZOFl4ZDg0eTRSX2VpS3Q3VjZySHh3enNIc2h2UjhUZnZacjhqUVJQc3dqZ05JMmY2U1pKQ0NNLXA4WHVaMENISFdvb1NXNk9BODIwaTBwSzdhX1lDUHNhZlhSRlJrck1ucU5JSzhWcHFj?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 09:28 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "03/12/2026 09:28",
+      "fecha_iso": "2026-12-03T09:28:00-03:00",
+      "fecha_raw": "03/12/2026 09:28 hs",
+      "antiguedad_horas": 4.3,
+      "timestamp": 1796300880.0,
+      "peso": 1.25
     },
     {
       "titulo": "El ex Peñarol Emanuel Gularte anotó su primer gol en Europa, en la victoria del Sporting de Gijón contra el Sadabell por la Copa del Rey de España",
@@ -109,7 +133,7 @@
       "fecha": "03/12/2026 08:44",
       "fecha_iso": "2026-12-03T08:44:00-03:00",
       "fecha_raw": "03/12/2026 08:44 hs",
-      "antiguedad_horas": 4.5,
+      "antiguedad_horas": 5.0,
       "timestamp": 1796298240.0,
       "peso": 1.25
     },
@@ -121,7 +145,7 @@
       "fecha": "03/12/2026 08:07",
       "fecha_iso": "2026-12-03T08:07:14-03:00",
       "fecha_raw": "03/12/2026 08:07 hs",
-      "antiguedad_horas": 5.1,
+      "antiguedad_horas": 5.6,
       "timestamp": 1796296034.0,
       "peso": 1.05
     },
@@ -133,7 +157,7 @@
       "fecha": "03/12/2026 03:31",
       "fecha_iso": "2026-12-03T03:31:20-03:00",
       "fecha_raw": "03/12/2026 03:31 hs",
-      "antiguedad_horas": 9.7,
+      "antiguedad_horas": 10.2,
       "timestamp": 1796279480.0,
       "peso": 1.25
     },
@@ -145,32 +169,8 @@
       "fecha": "03/12/2026 00:06",
       "fecha_iso": "2026-12-03T00:06:00-03:00",
       "fecha_raw": "03/12/2026 00:06 hs",
-      "antiguedad_horas": 13.2,
+      "antiguedad_horas": 13.7,
       "timestamp": 1796267160.0,
-      "peso": 1.05
-    },
-    {
-      "titulo": "Peñarol y Liverpool, con equipos perfilados, jugarán la primera final del Uruguayo",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMGpfVUdOYmRZUWNTV2pYS2F0dXlFVHlwY0xHUlF4eUxrZHRocHZuMUZKeHFJSnhLNFFDbS1JWnhSWGphbEhtZTdUY3ltelFsYWZueG54eXhIRFg1aGxBZzctN2w2aEVVcXIwT196QkRaaUx0SkxSNTBwazBFNW9pWVdSLUVZeEItQXMtb0tsYnhBclBSZTNEa1JhQ2hxQUZ1ekZ3bDFZSXhhX0FnRzhHVnJ0YzlrMXB5ZG11RFgyVDNiZXFVWjFn0gHrAUFVX3lxTFA5QmdVcWZSejhueTRmczhqb3pFZEp4SmJ6Sm5BYmNTeEtWZ0NEaXVEdHc1RlZjVWRCbW9oaThoaS1uX2hCOFljZGF6djBKRVRQelZBeXItMXBNc0NNLW9haW9HOWNyLUh3aURRQi0xZjFPUU1EUHJNdks0TVl5V1F5czZ3azlSbk9SUWRCd1lWXzRHZFllVC03STRNZWlsQ05oVGpHMk8tdXBJUFlIN1R4dnlxQjY2NG1ldXBLQk1CeWlZWUdONlZYaWZrQ0lEcTA1QThMeE9NOFd1Z1EtMHU0TkdyR1dWa2tISVU?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 02/12/2026 a las 20:50 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "02/12/2026 20:50",
-      "fecha_iso": "2026-12-02T20:50:00-03:00",
-      "fecha_raw": "02/12/2026 20:50 hs",
-      "antiguedad_horas": 16.4,
-      "timestamp": 1796255400.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Liverpool y Peñarol abren en el Parque Viera la definición del Campeonato Uruguayo 2026",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRkg1MTZ0RDVzcmZrMk96cVJmaWpKWHc5TEozU1lYNEtXOHFEWThkdGcwSl93VWRPVThEd3p6WEVyb3VWYldHbUxVZTBqSGdhbzNBT2lwZEpBMVhXTjA1LWdxMVczd0k5SEduOWNRTXExOW1IaVVNSGJ1Z0F0NWthYS1TVWdNXzQ2LUhSb3ByMEloUVEtV2g5M1NRcm5tSkFsQjVtLWFSTXlrN05HNnhudHhxY1VORUthY1BnTkNWSVlHMjdUM2ZTcHR3OS13djVCOS1r0gHjAUFVX3lxTE1Jc3AyYTdJLW5uUEpxREtnVkZXcTFkM2ptMEJjN0pwSEducm5vU2RreENyeDV6Q05qYVdheDkzbDBOblZldklSSDVaNzVjQ1JUR1JTWHlpZUctRzdSQndBOHQ5eUQwNkR1ZTJldDdseWlxSjBoQkg1Q09xNjFyNGt5aHV2YmNRUEFBQ2x4WXY2ODg4TVoyNmcwV1hpa2pmVDAwOG1Xd0RheGV6MHBZN0N6Tk9fTkpiQXAzNU1ialRvTGtJYldVQ0hET3B4blhfR2NHY21ScEo0cHFpcm9aMXp0LVhn?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por La Diaria el 02/12/2026 a las 20:06 hs.",
-      "fuente": "La Diaria",
-      "fecha": "02/12/2026 20:06",
-      "fecha_iso": "2026-12-02T20:06:44-03:00",
-      "fecha_raw": "02/12/2026 20:06 hs",
-      "antiguedad_horas": 17.1,
-      "timestamp": 1796252804.0,
       "peso": 1.05
     }
   ]
