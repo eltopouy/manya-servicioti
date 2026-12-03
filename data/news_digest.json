@@ -1,5 +1,5 @@
 {
-  "actualizado": "03/12/2026 16:45",
+  "actualizado": "03/12/2026 17:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -54,6 +54,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Los convocados de Liverpool y Peñarol para la final de ida del Campeonato Uruguayo 2026 - OneFootball",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSTNXNjNNaWhmVzNVNmxmbXhNSTRQa00zRmx1ZDVLN1pLbkFpc2hvRmNmWUl5SFFQT3JFSGx3Qm9ZZHU2THpOWFJIUEg5d0x4TjBMOXFmZnNlcTNMODZpR0g3MXlNQkFyQ3lidmFrVHQ2SWM1Y29fdnlRVjJ6VU9YR0E4X1pzZDBuUk5OR1hIMFppNHBBX2VnWEhZbklCMHN0dU9DY2VVOUJyYTBlUjZlMHFBcHdQY1dIbFJsUmluRWh6Skc4UTVtV3NTYUk?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 03/12/2026 a las 16:47 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "03/12/2026 16:47",
+      "fecha_iso": "2026-12-03T16:47:00-03:00",
+      "fecha_raw": "03/12/2026 16:47 hs",
+      "antiguedad_horas": 0.5,
+      "timestamp": 1796327220.0,
+      "peso": 1.05
+    },
+    {
       "titulo": "Una a una: todas las listas de las elecciones en Peñarol que se llevarán a cabo el sábado 12 de diciembre",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY3FWYkktbjBVdjQ0cDdvdENFcEJjNlRBOXRVaEdIRmE1WF9BMUNMbUVEMkpKbEdSdVBibmNSY2ZHNGtVdG9EeVRQUlNUcFBFSDZVZWRaRU1sWE5pdFdnV2o1TlpscGdjeTE0VkxmZzNJNy1QRzZPMmRJY1N1VmtZRG9DSklKekN6Wkk5ZUhLSE9XWEtXa1lvS014MVUzU0NsNklDUXFITi1mQzZIcGx1eE5pZ3lobHM3eDRiU3Q0akpibWRyUkphME9DVEgtWGtqLTJRRXdPRWhTaUZQYXc?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 12:40 hs.",
@@ -61,7 +73,7 @@
       "fecha": "03/12/2026 12:40",
       "fecha_iso": "2026-12-03T12:40:22-03:00",
       "fecha_raw": "03/12/2026 12:40 hs",
-      "antiguedad_horas": 4.1,
+      "antiguedad_horas": 4.6,
       "timestamp": 1796312422.0,
       "peso": 1.25
     },
@@ -73,7 +85,7 @@
       "fecha": "03/12/2026 11:14",
       "fecha_iso": "2026-12-03T11:14:00-03:00",
       "fecha_raw": "03/12/2026 11:14 hs",
-      "antiguedad_horas": 5.5,
+      "antiguedad_horas": 6.0,
       "timestamp": 1796307240.0,
       "peso": 1.05
     },
@@ -85,21 +97,9 @@
       "fecha": "03/12/2026 11:02",
       "fecha_iso": "2026-12-03T11:02:43-03:00",
       "fecha_raw": "03/12/2026 11:02 hs",
-      "antiguedad_horas": 5.7,
+      "antiguedad_horas": 6.2,
       "timestamp": 1796306563.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Liverpool vs. Peñarol hoy, por la final de la Liga AUF Uruguaya: todo lo que tenés que saber - DSports",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWEFyQXFkRE96dzZoNFFXX2JIczVtdHpvR2l6UFhFc1pGWkUwUURQbEZCcFl4bW5KVzN1UkR6NFp2a3YzUlJLZTBfbDFRd012UjlYQnF0XzJRdmhWTVpxd0xoZUFBRC03UFgyMi1yckxaMGloT09wNGNJUmx3cEFTSWZEWFRVekh2TXI2UHJYQVVmVkZaYmNIa0ItR09tWHplWUlQZ0kwSFE3VXFlMTVvR1pPZVhrbkVaZWl5MmdDc2ZWV0hhWGxWQ0xnUmY0OG1UUmJnZ05uOEEzMHotbng40gHkAUFVX3lxTE51cVR4ZS1GQ1gyLVk1dWk1Y0RhY19GdHduUXNtb1EyNVhGQ3JxYlo1RG94TExoT1RlVlZBY05rQzJXRzRCNE8wczFsdXc3YlZob2hscm9aM1VfYkJlWmF5X29vQ2NwSkdzQ0dneUxGV2U2RExSQWc0Yk45OTdsUkl5OHo4TE82OWRLTWd0T2hZZ2lpaFZmOHVDZGZad1VlanIzRW5zM2VfdGgwbUJwOFNNRFQtWnlKYUJyckJQV1NNdi01R1lJNGRWdFVzdVg3MWtFazQ1SzQydk15Q19KblRnVkRFSg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 03/12/2026 a las 10:35 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "03/12/2026 10:35",
-      "fecha_iso": "2026-12-03T10:35:46-03:00",
-      "fecha_raw": "03/12/2026 10:35 hs",
-      "antiguedad_horas": 6.2,
-      "timestamp": 1796304946.0,
-      "peso": 1.05
     },
     {
       "titulo": "Liverpool y Peñarol jugarán la primera final hoy: los convocados, entradas y cómo verla",
@@ -109,7 +109,7 @@
       "fecha": "03/12/2026 09:42",
       "fecha_iso": "2026-12-03T09:42:00-03:00",
       "fecha_raw": "03/12/2026 09:42 hs",
-      "antiguedad_horas": 7.1,
+      "antiguedad_horas": 7.6,
       "timestamp": 1796301720.0,
       "peso": 1.2
     },
@@ -121,7 +121,7 @@
       "fecha": "03/12/2026 09:28",
       "fecha_iso": "2026-12-03T09:28:00-03:00",
       "fecha_raw": "03/12/2026 09:28 hs",
-      "antiguedad_horas": 7.3,
+      "antiguedad_horas": 7.8,
       "timestamp": 1796300880.0,
       "peso": 1.25
     },
@@ -133,7 +133,7 @@
       "fecha": "03/12/2026 09:15",
       "fecha_iso": "2026-12-03T09:15:14-03:00",
       "fecha_raw": "03/12/2026 09:15 hs",
-      "antiguedad_horas": 7.5,
+      "antiguedad_horas": 8.0,
       "timestamp": 1796300114.0,
       "peso": 1.25
     },
@@ -145,7 +145,7 @@
       "fecha": "03/12/2026 08:44",
       "fecha_iso": "2026-12-03T08:44:00-03:00",
       "fecha_raw": "03/12/2026 08:44 hs",
-      "antiguedad_horas": 8.0,
+      "antiguedad_horas": 8.5,
       "timestamp": 1796298240.0,
       "peso": 1.25
     },
@@ -157,7 +157,7 @@
       "fecha": "03/12/2026 08:07",
       "fecha_iso": "2026-12-03T08:07:14-03:00",
       "fecha_raw": "03/12/2026 08:07 hs",
-      "antiguedad_horas": 8.6,
+      "antiguedad_horas": 9.1,
       "timestamp": 1796296034.0,
       "peso": 1.05
     },
@@ -169,7 +169,7 @@
       "fecha": "03/12/2026 03:31",
       "fecha_iso": "2026-12-03T03:31:20-03:00",
       "fecha_raw": "03/12/2026 03:31 hs",
-      "antiguedad_horas": 13.2,
+      "antiguedad_horas": 13.7,
       "timestamp": 1796279480.0,
       "peso": 1.25
     }
