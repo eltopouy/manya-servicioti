@@ -1,5 +1,5 @@
 {
-  "actualizado": "03/12/2026 13:45",
+  "actualizado": "03/12/2026 14:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -61,7 +61,7 @@
       "fecha": "03/12/2026 12:40",
       "fecha_iso": "2026-12-03T12:40:22-03:00",
       "fecha_raw": "03/12/2026 12:40 hs",
-      "antiguedad_horas": 1.1,
+      "antiguedad_horas": 1.6,
       "timestamp": 1796312422.0,
       "peso": 1.25
     },
@@ -73,7 +73,7 @@
       "fecha": "03/12/2026 11:14",
       "fecha_iso": "2026-12-03T11:14:00-03:00",
       "fecha_raw": "03/12/2026 11:14 hs",
-      "antiguedad_horas": 2.5,
+      "antiguedad_horas": 3.0,
       "timestamp": 1796307240.0,
       "peso": 1.05
     },
@@ -85,7 +85,7 @@
       "fecha": "03/12/2026 11:02",
       "fecha_iso": "2026-12-03T11:02:43-03:00",
       "fecha_raw": "03/12/2026 11:02 hs",
-      "antiguedad_horas": 2.7,
+      "antiguedad_horas": 3.2,
       "timestamp": 1796306563.0,
       "peso": 1.25
     },
@@ -97,9 +97,21 @@
       "fecha": "03/12/2026 10:35",
       "fecha_iso": "2026-12-03T10:35:46-03:00",
       "fecha_raw": "03/12/2026 10:35 hs",
-      "antiguedad_horas": 3.2,
+      "antiguedad_horas": 3.7,
       "timestamp": 1796304946.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Dónde ver Liverpool vs. Peñarol en vivo hoy jueves 3 de diciembre por la primera final de la Liga AUF Uruguaya",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZkdXcjlZd2lvLWx0TnlmdVlFZ0R4STF5RUpORmhOU242bFVvaHJJSVlIcV9RMHFYbU9ORnRWeGlTNV82QTIxckFHOW9TMFNGVm02ZXQ1eThnOTRPMFFoWGgtYkFWRkJMTVB4OF9YRVREQXRrZzNWeUF6YTMtaTV1WDhNM2VZVVpZOVIzQTlTcFdfeERFR1VIOHlIcWNmWXpRX0ZjT011SEtrWXNuWFVWczdOWTVBa2hqZWxUWXJwQ1ZjdG96OEFQRHZqak5qaGcyMjgzcDkyQ1JmcGZ4US1EN050ZlQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 10:27 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "03/12/2026 10:27",
+      "fecha_iso": "2026-12-03T10:27:09-03:00",
+      "fecha_raw": "03/12/2026 10:27 hs",
+      "antiguedad_horas": 3.8,
+      "timestamp": 1796304429.0,
+      "peso": 1.25
     },
     {
       "titulo": "Liverpool y Peñarol jugarán la primera final hoy: formaciones, entradas y cómo verla",
@@ -109,21 +121,9 @@
       "fecha": "03/12/2026 09:42",
       "fecha_iso": "2026-12-03T09:42:00-03:00",
       "fecha_raw": "03/12/2026 09:42 hs",
-      "antiguedad_horas": 4.1,
+      "antiguedad_horas": 4.6,
       "timestamp": 1796301720.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Liverpool vs Peñarol: el pronóstico de la IA para la primera final de la Liga AUF Uruguaya que se juega este jueves",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVm1TMkh0VWV3V2ViZzVWeEFGeGpDRThtblBWb2hnek5PVWREZmd1M3VwOU1xSGRaWHdYQUZfV0U3eThfWWlkZ0ZNd0ZKOVNtazhyNmFlNzhFbnJUblBjNkJTUUtyanFVeTA2UWtYbG5DbVgwaG1xSXR1SlFSOFFlSERPSlZTVlBFTzc2MUltY0ZRRVFhUkgwMWc2bHIzUVZkRy12V0FHRFNOZ1JITUloVUxreXU1dnJLeUN0cG1kcW1HdUVDaFVjLThHeGRkaXhEUGdNRWd4X3JSNU01NEFybUJOWnFxQdIB6wFBVV95cUxQQlMzMktaX1hjMDJfLWhyb0xhYVRfQkZWbVNnRUplZGo3VjMxMklXR0oxbDlnWV9NY056azRKZVBVM0Zyci1TQlBrQTFxTThsdlE4YmUwMk0tQjVWd0FTYnJvLVg5bmxWb04yaTNObm1ab3BsU1ViX1I2Sk9fc1VtZDBZOFl4ZDg0eTRSX2VpS3Q3VjZySHh3enNIc2h2UjhUZnZacjhqUVJQc3dqZ05JMmY2U1pKQ0NNLXA4WHVaMENISFdvb1NXNk9BODIwaTBwSzdhX1lDUHNhZlhSRlJrck1ucU5JSzhWcHFj?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 09:28 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "03/12/2026 09:28",
-      "fecha_iso": "2026-12-03T09:28:00-03:00",
-      "fecha_raw": "03/12/2026 09:28 hs",
-      "antiguedad_horas": 4.3,
-      "timestamp": 1796300880.0,
-      "peso": 1.25
     },
     {
       "titulo": "El ex Peñarol Emanuel Gularte anotó su primer gol en Europa, en la victoria del Sporting de Gijón contra el Sadabell por la Copa del Rey de España",
@@ -133,7 +133,7 @@
       "fecha": "03/12/2026 08:44",
       "fecha_iso": "2026-12-03T08:44:00-03:00",
       "fecha_raw": "03/12/2026 08:44 hs",
-      "antiguedad_horas": 5.0,
+      "antiguedad_horas": 5.5,
       "timestamp": 1796298240.0,
       "peso": 1.25
     },
@@ -145,7 +145,7 @@
       "fecha": "03/12/2026 08:07",
       "fecha_iso": "2026-12-03T08:07:14-03:00",
       "fecha_raw": "03/12/2026 08:07 hs",
-      "antiguedad_horas": 5.6,
+      "antiguedad_horas": 6.1,
       "timestamp": 1796296034.0,
       "peso": 1.05
     },
@@ -157,7 +157,7 @@
       "fecha": "03/12/2026 03:31",
       "fecha_iso": "2026-12-03T03:31:20-03:00",
       "fecha_raw": "03/12/2026 03:31 hs",
-      "antiguedad_horas": 10.2,
+      "antiguedad_horas": 10.7,
       "timestamp": 1796279480.0,
       "peso": 1.25
     },
@@ -169,7 +169,7 @@
       "fecha": "03/12/2026 00:06",
       "fecha_iso": "2026-12-03T00:06:00-03:00",
       "fecha_raw": "03/12/2026 00:06 hs",
-      "antiguedad_horas": 13.7,
+      "antiguedad_horas": 14.2,
       "timestamp": 1796267160.0,
       "peso": 1.05
     }
