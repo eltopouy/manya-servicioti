@@ -1,14 +1,14 @@
 {
-  "actualizado": "03/12/2026 21:15",
+  "actualizado": "03/12/2026 21:45",
   "schema_version": "11.0",
   "fase_partido": "EN_VIVO",
   "estado_ciclo_vida": "EN_VIVO",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 338.8,
+  "horas_desde_ultimo_partido": 339.3,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
-  "alerta_banner": "🔴 EN VIVO AHORA: Liverpool 1 - 1 Peñarol (57')",
+  "alerta_banner": "🔴 EN VIVO AHORA: Liverpool 1 - 1 Peñarol (87')",
   "resumen_temporada": {
     "penarol_anual_pts": 66,
     "penarol_anual_pos": 1,
@@ -57,7 +57,7 @@
       "winner": false,
       "shootout_score": null
     },
-    "minuto_reloj": "57'",
+    "minuto_reloj": "87'",
     "tiempo_periodo": 2,
     "completado": false,
     "state": "in",
@@ -114,7 +114,7 @@
       "winner": false,
       "shootout_score": null
     },
-    "minuto_reloj": "57'",
+    "minuto_reloj": "87'",
     "tiempo_periodo": 2,
     "completado": false,
     "state": "in",
@@ -472,7 +472,7 @@
         "winner": false,
         "shootout_score": null
       },
-      "minuto_reloj": "57'",
+      "minuto_reloj": "87'",
       "tiempo_periodo": 2,
       "completado": false,
       "state": "in",
@@ -1796,10 +1796,10 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 13.4,
-    "sensacion_c": 12.0,
-    "viento_kmh": 4.6,
-    "humedad_pct": 67,
+    "temperatura_c": 12.9,
+    "sensacion_c": 11.4,
+    "viento_kmh": 5.6,
+    "humedad_pct": 69,
     "weather_code": 1,
     "condicion": "Mayormente despejado en el Campeón del Siglo",
     "recomendacion_hincha": "Jornada fresca en el Campeón del Siglo: ir bien abrigado con campera y bufanda aurinegra.",
@@ -1809,15 +1809,15 @@
       "estadio": "Parque Alfredo Víctor Viera",
       "hora_objetivo": "2026-12-03T20:00",
       "fecha_legible": "Jueves 03/12/2026 20:00 hs",
-      "temperatura_c": 15.3,
-      "sensacion_c": 14.7,
+      "temperatura_c": 15.0,
+      "sensacion_c": 14.5,
       "prob_lluvia_pct": 0,
       "viento_kmh": 0.8,
       "weather_code": 0,
       "condicion": "Cielo despejado sobre Bañados de Carrasco",
       "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana."
     },
-    "actualizado": "03/12/2026 21:15"
+    "actualizado": "03/12/2026 21:45"
   },
   "minuto_a_minuto": [
     {
