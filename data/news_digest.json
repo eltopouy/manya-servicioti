@@ -1,5 +1,5 @@
 {
-  "actualizado": "03/12/2026 23:15",
+  "actualizado": "03/12/2026 23:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "03/12/2026 22:06",
       "fecha_iso": "2026-12-03T22:06:00-03:00",
       "fecha_raw": "03/12/2026 22:06 hs",
-      "antiguedad_horas": 1.2,
+      "antiguedad_horas": 1.7,
       "timestamp": 1796346360.0,
       "peso": 1.2
     },
@@ -73,7 +73,7 @@
       "fecha": "03/12/2026 22:00",
       "fecha_iso": "2026-12-03T22:00:32-03:00",
       "fecha_raw": "03/12/2026 22:00 hs",
-      "antiguedad_horas": 1.2,
+      "antiguedad_horas": 1.7,
       "timestamp": 1796346032.0,
       "peso": 1.25
     },
@@ -85,7 +85,7 @@
       "fecha": "03/12/2026 21:09",
       "fecha_iso": "2026-12-03T21:09:30-03:00",
       "fecha_raw": "03/12/2026 21:09 hs",
-      "antiguedad_horas": 2.1,
+      "antiguedad_horas": 2.6,
       "timestamp": 1796342970.0,
       "peso": 1.25
     },
@@ -97,7 +97,7 @@
       "fecha": "03/12/2026 21:07",
       "fecha_iso": "2026-12-03T21:07:16-03:00",
       "fecha_raw": "03/12/2026 21:07 hs",
-      "antiguedad_horas": 2.1,
+      "antiguedad_horas": 2.6,
       "timestamp": 1796342836.0,
       "peso": 1.1
     },
@@ -109,7 +109,7 @@
       "fecha": "03/12/2026 20:00",
       "fecha_iso": "2026-12-03T20:00:00-03:00",
       "fecha_raw": "03/12/2026 20:00 hs",
-      "antiguedad_horas": 3.3,
+      "antiguedad_horas": 3.8,
       "timestamp": 1796338800.0,
       "peso": 1.05
     },
@@ -121,7 +121,7 @@
       "fecha": "03/12/2026 17:13",
       "fecha_iso": "2026-12-03T17:13:00-03:00",
       "fecha_raw": "03/12/2026 17:13 hs",
-      "antiguedad_horas": 6.0,
+      "antiguedad_horas": 6.5,
       "timestamp": 1796328780.0,
       "peso": 1.2
     },
@@ -133,21 +133,9 @@
       "fecha": "03/12/2026 12:40",
       "fecha_iso": "2026-12-03T12:40:22-03:00",
       "fecha_raw": "03/12/2026 12:40 hs",
-      "antiguedad_horas": 10.6,
+      "antiguedad_horas": 11.1,
       "timestamp": 1796312422.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Las campañas de Liverpool y Peñarol para llegar a la final de la Liga AUF Uruguaya: una Tabla Anual costosa para el carbonero y el gran Clausura del negriazul",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPWnc4TE5sVzAtQmdRSGFndjRLRDVwRVVBQXNUMWc3RFE1VGIzeFE2MExHQm5iOHdIRFl0V2FuYlZIckJzU212aUo4LWRXMWhtNHJzN0UzaVJsWmMxTDNWNndsQ3dDUXB3MTZtTnlDeV9Ba0xXSkxEbHlvaVRjU05nU1pUQlhtREdzVDhFVVRZazE4aUFTSllxZjQ3UWktUnBMVHpTN3haSm5kOG9jaGNNSVJ1U2pxZGFXYjNDOUxqYmJ6RTJIOEw4dTBoRzBYdnNCQXFCYXFndVpDc0Q4aXQ5N0hrXzNIT0QyM1hIbDk5b21XZkh0SDZpZFA0RjBVekRhQ3BrSDhEMFZIczQxRVRRS2VVRHE1d9IBmwJBVV95cUxOallsYXMzWk1ULTBPSHR2Zl9sY1FROEVTRkdtdWZZQXpJUjZwSDYzVndmWTF5aWtLSEwwazZRclpMYnBMdldhMVBiQjhIaWNpVFAxZy1xZExzYkJteGZlOVhzZGtxYmNvRFZLZzVLQjlJb0FmT2JFRTcxaGRYWTlCSGhzd0I3aU9zNjlQRURqcGVpTUJCMS0xN00xQlhXQ1RMVEtSTnZHMkFwYU5zSFQwN3RyS2VubGJ5S1dncXBrTzlUb0RIZUVQVmdNMTlwZ05VWlJrYWlRajVGUGtSVGJRS1BZR2I0OG5WdUI2cldJTXZaMGViN2ZOTlB3WTZ5V1NCSzVLMlY0a1VvbGpucnI5YzJhTVIwbjZfRkM4?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 11:14 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "03/12/2026 11:14",
-      "fecha_iso": "2026-12-03T11:14:00-03:00",
-      "fecha_raw": "03/12/2026 11:14 hs",
-      "antiguedad_horas": 12.0,
-      "timestamp": 1796307240.0,
-      "peso": 1.05
     },
     {
       "titulo": "Mundial de Clubes 2029: el ranking tras la Libertadores de Palmeiras y en qué puesto están Peñarol y Nacional",
@@ -157,7 +145,7 @@
       "fecha": "03/12/2026 11:02",
       "fecha_iso": "2026-12-03T11:02:43-03:00",
       "fecha_raw": "03/12/2026 11:02 hs",
-      "antiguedad_horas": 12.2,
+      "antiguedad_horas": 12.7,
       "timestamp": 1796306563.0,
       "peso": 1.25
     },
@@ -169,9 +157,21 @@
       "fecha": "03/12/2026 09:42",
       "fecha_iso": "2026-12-03T09:42:00-03:00",
       "fecha_raw": "03/12/2026 09:42 hs",
-      "antiguedad_horas": 13.6,
+      "antiguedad_horas": 14.1,
       "timestamp": 1796301720.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Liverpool vs Peñarol: el pronóstico de la IA para la primera final de la Liga AUF Uruguaya que se juega este jueves",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVm1TMkh0VWV3V2ViZzVWeEFGeGpDRThtblBWb2hnek5PVWREZmd1M3VwOU1xSGRaWHdYQUZfV0U3eThfWWlkZ0ZNd0ZKOVNtazhyNmFlNzhFbnJUblBjNkJTUUtyanFVeTA2UWtYbG5DbVgwaG1xSXR1SlFSOFFlSERPSlZTVlBFTzc2MUltY0ZRRVFhUkgwMWc2bHIzUVZkRy12V0FHRFNOZ1JITUloVUxreXU1dnJLeUN0cG1kcW1HdUVDaFVjLThHeGRkaXhEUGdNRWd4X3JSNU01NEFybUJOWnFxQdIB6wFBVV95cUxQQlMzMktaX1hjMDJfLWhyb0xhYVRfQkZWbVNnRUplZGo3VjMxMklXR0oxbDlnWV9NY056azRKZVBVM0Zyci1TQlBrQTFxTThsdlE4YmUwMk0tQjVWd0FTYnJvLVg5bmxWb04yaTNObm1ab3BsU1ViX1I2Sk9fc1VtZDBZOFl4ZDg0eTRSX2VpS3Q3VjZySHh3enNIc2h2UjhUZnZacjhqUVJQc3dqZ05JMmY2U1pKQ0NNLXA4WHVaMENISFdvb1NXNk9BODIwaTBwSzdhX1lDUHNhZlhSRlJrck1ucU5JSzhWcHFj?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 09:28 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "03/12/2026 09:28",
+      "fecha_iso": "2026-12-03T09:28:00-03:00",
+      "fecha_raw": "03/12/2026 09:28 hs",
+      "antiguedad_horas": 14.3,
+      "timestamp": 1796300880.0,
+      "peso": 1.25
     }
   ]
 }
