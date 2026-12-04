@@ -1,5 +1,5 @@
 {
-  "actualizado": "04/12/2026 06:45",
+  "actualizado": "04/12/2026 07:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "03/12/2026 22:53",
       "fecha_iso": "2026-12-03T22:53:00-03:00",
       "fecha_raw": "03/12/2026 22:53 hs",
-      "antiguedad_horas": 7.9,
+      "antiguedad_horas": 8.4,
       "timestamp": 1796349180.0,
       "peso": 1.2
     },
@@ -73,21 +73,9 @@
       "fecha": "03/12/2026 22:28",
       "fecha_iso": "2026-12-03T22:28:00-03:00",
       "fecha_raw": "03/12/2026 22:28 hs",
-      "antiguedad_horas": 8.3,
+      "antiguedad_horas": 8.8,
       "timestamp": 1796347680.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Liverpool y Peñarol empataron en la final ida del Campeonato Uruguayo - PrensaFútbol",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kckNXY0RpNDhUT2RGS25xc2lKMmowc1FPTk5BdkNsOElPeE9ZazhWU1N0NHhXMDIwRkFNZjdxbXFnNFB6RHhZN0lDOF85b3pOMHhvZThOcEtINDBZMXh3NC1qcHhzTjZoTnNlcGE1YndfSzk5TVdHZm9fb21sNUk?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 03/12/2026 a las 22:12 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "03/12/2026 22:12",
-      "fecha_iso": "2026-12-03T22:12:51-03:00",
-      "fecha_raw": "03/12/2026 22:12 hs",
-      "antiguedad_horas": 8.5,
-      "timestamp": 1796346771.0,
-      "peso": 1.05
     },
     {
       "titulo": "Los mejores y los que quedaron en deuda de la primera final entre Liverpool y Peñarol",
@@ -97,7 +85,7 @@
       "fecha": "03/12/2026 22:06",
       "fecha_iso": "2026-12-03T22:06:00-03:00",
       "fecha_raw": "03/12/2026 22:06 hs",
-      "antiguedad_horas": 8.7,
+      "antiguedad_horas": 9.2,
       "timestamp": 1796346360.0,
       "peso": 1.2
     },
@@ -109,7 +97,7 @@
       "fecha": "03/12/2026 21:58",
       "fecha_iso": "2026-12-03T21:58:12-03:00",
       "fecha_raw": "03/12/2026 21:58 hs",
-      "antiguedad_horas": 8.8,
+      "antiguedad_horas": 9.3,
       "timestamp": 1796345892.0,
       "peso": 1.2
     },
@@ -121,7 +109,7 @@
       "fecha": "03/12/2026 21:41",
       "fecha_iso": "2026-12-03T21:41:40-03:00",
       "fecha_raw": "03/12/2026 21:41 hs",
-      "antiguedad_horas": 9.1,
+      "antiguedad_horas": 9.6,
       "timestamp": 1796344900.0,
       "peso": 1.25
     },
@@ -133,20 +121,32 @@
       "fecha": "03/12/2026 21:09",
       "fecha_iso": "2026-12-03T21:09:30-03:00",
       "fecha_raw": "03/12/2026 21:09 hs",
-      "antiguedad_horas": 9.6,
+      "antiguedad_horas": 10.1,
       "timestamp": 1796342970.0,
       "peso": 1.25
     },
     {
-      "titulo": "Primera final: Con gol de Bentancourt, Liverpool vence a Peñarol en el Parque Viera",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFJsTThwNFlrWnZDdU94bGVkUGtxMlJWMWtZMWo5UUFyeHotaHJ3VHhSMThITEJURGxUVHpvamJrbWJ3ejU2T3RMc0dvTjluN2VxWWE2OEktemdoaGxZUFgwNnhMVml1Z0R3Skc1WnN5blRNY3pXdXkyanI5Zy1rVlN5bGNRUzBTdTlUNnZlcWRsUWEtUVo1ekQwVl84MmRDWGQwNUp2QkVGcjTSAbABQVVfeXFMUGJldjRUZXVOcDh5eEE1NW9oWFhJWFAxT2xXUEVTUlo3Q2hmekphVnZuNUo0RTlYdHlESEFoTVlockxpNzZGbkYyNDkxaXVzVUpyeTVFazFMVVJicG8zOEJNXzYzVU03MDNpbG5tUkFDU3BrT01xZHZfWHVUWXJucV9pcTFUcjZCU05RbjBUXzA4ZC15U2VlLXM5Q01YaTk3V3FiQkdiOVJfMVZIRjZEa3o?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 03/12/2026 a las 21:07 hs.",
+      "titulo": "Los convocados de Liverpool y Peñarol para la final de ida del Campeonato Uruguayo 2026 - OneFootball",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSTNXNjNNaWhmVzNVNmxmbXhNSTRQa00zRmx1ZDVLN1pLbkFpc2hvRmNmWUl5SFFQT3JFSGx3Qm9ZZHU2THpOWFJIUEg5d0x4TjBMOXFmZnNlcTNMODZpR0g3MXlNQkFyQ3lidmFrVHQ2SWM1Y29fdnlRVjJ6VU9YR0E4X1pzZDBuUk5OR1hIMFppNHBBX2VnWEhZbklCMHN0dU9DY2VVOUJyYTBlUjZlMHFBcHdQY1dIbFJsUmluRWh6Skc4UTVtV3NTYUk?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 03/12/2026 a las 20:00 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "03/12/2026 20:00",
+      "fecha_iso": "2026-12-03T20:00:00-03:00",
+      "fecha_raw": "03/12/2026 20:00 hs",
+      "antiguedad_horas": 11.3,
+      "timestamp": 1796338800.0,
+      "peso": 1.05
+    },
+    {
+      "titulo": "Primera final: Liverpool recibe a Peñarol desde las 20.00 en el Parque Viera",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbmdCRWs3Sld2RnZoM1FPSVhaSEoyS2JnMnVxRVI3WlpxSnY4T0hvNzlEZ0N4VUJOMV9SaDIzZ3RJQzlQTjgwZkp1aXBWc1RyOFVfMXA2LUtYazJrUzgwQzVXcGlXbm5LMUhUNzVGWnlyUmN6aXQ2eE9GTXpDaEoyWUhROE9Lc2praXQ4ZGwwQ0F3V1pFUkdBRWFoWmRQQlo3TnpV0gGoAUFVX3lxTE1icExNV25CMUVqcHJINWNwOWxHeU1QM19zRnMtcm9kTzF0WXdFdFp4c09qcXFBaVA2c0dELWFiRmJNd0hSQzVfNFFQQ2Q5Ymdad0NGVTcxOEI4MGhWOFkyMXRTN3lDNkRKOGxyZk1qV0g0OXJwUndpWFd4c2tzQUU3SjcyR2tMZXVUX29QSWRBazdIOHdKWWR2UjcwcFhCaXpBcmZCMmlKVw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 03/12/2026 a las 19:01 hs.",
       "fuente": "Subrayado Deportes",
-      "fecha": "03/12/2026 21:07",
-      "fecha_iso": "2026-12-03T21:07:16-03:00",
-      "fecha_raw": "03/12/2026 21:07 hs",
-      "antiguedad_horas": 9.6,
-      "timestamp": 1796342836.0,
+      "fecha": "03/12/2026 19:01",
+      "fecha_iso": "2026-12-03T19:01:00-03:00",
+      "fecha_raw": "03/12/2026 19:01 hs",
+      "antiguedad_horas": 12.2,
+      "timestamp": 1796335260.0,
       "peso": 1.1
     },
     {
@@ -157,7 +157,7 @@
       "fecha": "03/12/2026 17:13",
       "fecha_iso": "2026-12-03T17:13:00-03:00",
       "fecha_raw": "03/12/2026 17:13 hs",
-      "antiguedad_horas": 13.5,
+      "antiguedad_horas": 14.0,
       "timestamp": 1796328780.0,
       "peso": 1.2
     },
@@ -169,7 +169,7 @@
       "fecha": "03/12/2026 12:40",
       "fecha_iso": "2026-12-03T12:40:22-03:00",
       "fecha_raw": "03/12/2026 12:40 hs",
-      "antiguedad_horas": 18.1,
+      "antiguedad_horas": 18.6,
       "timestamp": 1796312422.0,
       "peso": 1.25
     }
