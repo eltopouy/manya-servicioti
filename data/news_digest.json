@@ -1,5 +1,5 @@
 {
-  "actualizado": "04/12/2026 10:15",
+  "actualizado": "04/12/2026 10:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "04/12/2026 09:11",
       "fecha_iso": "2026-12-04T09:11:00-03:00",
       "fecha_raw": "04/12/2026 09:11 hs",
-      "antiguedad_horas": 1.1,
+      "antiguedad_horas": 1.6,
       "timestamp": 1796386260.0,
       "peso": 1.25
     },
@@ -73,8 +73,20 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 1.1,
+      "antiguedad_horas": 1.6,
       "timestamp": 1796386214.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "El gran apoyo familiar que tuvo Leonel Jaime en el Parque Viera en la primera final de la Liga AUF Uruguaya entre Peñarol y Liverpool",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSW1kNlhnOVVYX01OcVlGdk9INHFkdVdrSy1EZWd6X1Jsc1AwUHF5OE1SR3EzS1Q2UVFlTFV6Z3VJQ2VVSnZxSkpKUkMzXzNtb0lOeFlBWW11eU4zaVBrMW1WdHYzdjB2RUJrdEo2U2pZS09JdjM3SXBqUjQ0cWZVYjB1TmFtdUFGelFfUEE1a1l5NzhJVFpkMFI5SVlFeVhVOTlXeE9VVmNxYXJQeEtLUU1XazZKNzgxdlY0ekFfajl4NVFuNi04OFRlWTUtUDg5cTBrWTBRQ25kUzVSY3V3WlA2REg5LVNOV3B3OGFGRHNZQjltMERPSVF30gH_AUFVX3lxTE1Eam1Wd2pvUkxDeVVZN3pmb3RLbmNCOHNYNTExWEdMT240LWl4TkhzMGZQZXJKTWk0cDRXeFRNbW5Pd0RTdDJ2MUNoYXNSQkRtUE9SUEtQTWg5blkxQ3piWDFodjJERzBDVXRxbVRpazNfaGQwWU5aQ0JpS2RPLURBcmtpZ1ZKUkRmZTJ2b0pGekVwdy0wbEJQdlhUTEFmNlY1RGxBSVhPaDMyQktscVBWa1d6enFGM1RVYXZHTHZtTjZmQllnbENZZldXc01YcElyRmRfT0tvdWsxRC1xcWs4dmpON0Vfb0xwUnZFaTdBOVBTRnliMHVHN0tlYkxGYw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 04/12/2026 a las 08:40 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "04/12/2026 08:40",
+      "fecha_iso": "2026-12-04T08:40:00-03:00",
+      "fecha_raw": "04/12/2026 08:40 hs",
+      "antiguedad_horas": 2.1,
+      "timestamp": 1796384400.0,
       "peso": 1.25
     },
     {
@@ -85,21 +97,9 @@
       "fecha": "03/12/2026 22:53",
       "fecha_iso": "2026-12-03T22:53:00-03:00",
       "fecha_raw": "03/12/2026 22:53 hs",
-      "antiguedad_horas": 11.4,
+      "antiguedad_horas": 11.9,
       "timestamp": 1796349180.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Empate 1-1 en la primera final entre Liverpool y Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZVFnV2hJS2VUMkVTd0t6LWVMRDBKekFoeTZNQmhaZmFNeGIzamc3X2VTS1JzWDVONkN5V0RFNW0yekFDRGNtWnJfOFpWZ3gzYzNQdnkwUDB3OXR5SHJTVUoxTmFpUDdvTS1lOE9OZFhPLTJ1cURWa2RPcE1jbUxCSkZJZDZCMW1jVXY5dTM2WFFscTBTWFJfUEhDdU5hcFhkeHdwUlRhcHViUQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por La Diaria el 03/12/2026 a las 22:39 hs.",
-      "fuente": "La Diaria",
-      "fecha": "03/12/2026 22:39",
-      "fecha_iso": "2026-12-03T22:39:32-03:00",
-      "fecha_raw": "03/12/2026 22:39 hs",
-      "antiguedad_horas": 11.6,
-      "timestamp": 1796348372.0,
-      "peso": 1.05
     },
     {
       "titulo": "“Jugamos bien”: Diego Aguirre tras el 1-1 de Peñarol con Liverpool que “no es negativo”",
@@ -109,9 +109,57 @@
       "fecha": "03/12/2026 22:28",
       "fecha_iso": "2026-12-03T22:28:00-03:00",
       "fecha_raw": "03/12/2026 22:28 hs",
-      "antiguedad_horas": 11.8,
+      "antiguedad_horas": 12.3,
       "timestamp": 1796347680.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Los mejores y los que quedaron en deuda de la primera final entre Liverpool y Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS1RIdkotNE84bGdNV3N2U3N3WUc4TlRIMklPVVNzLXJEdHBpdnJ4Qno4VmZfcDQzRkItTDBsRklTVnFseFl0ZWt5cGJ1THdsbFhlb3YzUmRXVTJYZlBacXREVXpoUm1JY1E1NnBsN3Rhenkxbk16bFp0Ulltc0JPZmJQZ20yWUo0LTFQTExKcGkydUNXcUplSGxBbThXUkFsU0lTT3hDU0ZHTldOYXcxZFFjYVgwblBPdG9DMGFtaTZKUDZjYk1zQXBYY01Rd9IB8gFBVV95cUxOT1k1YWxGbTlMajZNVHd5U0RxTllCbFVDUzhXSkxPOS1MWmFaa1VGT19LWUdUajRYNjRPTFNhZGF6REM2VG1vSGF0Y01aUmhSVmg5bmZLUEx4YjdFRTZWRWlqUjdkaWVnLVJ5VmluTTRoX0FjSEdRRk1JYWlLS2w5a3VKVnVQX2haQnpELXZyZkJMeXpMRnRUR0swWGdBUm5Ma19WTWMycUtmaDFEcnotNjlJTFpQUDNDYzRFU0ppVkNoV1lsS0Z4TmRadXBqTjFGcXhfZmpMemdFM2JhQkRuVnhfQlRZYjNIQk5UcVRHTzlHdw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 03/12/2026 a las 22:06 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "03/12/2026 22:06",
+      "fecha_iso": "2026-12-03T22:06:00-03:00",
+      "fecha_raw": "03/12/2026 22:06 hs",
+      "antiguedad_horas": 12.7,
+      "timestamp": 1796346360.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Los goles de la primera final de la Liga AUF Uruguaya entre Liverpool y Peñarol: el verdugo Ruben Bentancourt y la potencia de Matías Arezo",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUVMzNFEzTGJUS1RndzA4ZGVhS1JNbHk3Nk1aamt0Rk13cmFSS0dJMXR4SEhhVkk0c3RFZ1lCanBZMldKM2RIeGZuNHBnUXZVTVcxQUJsUndMWUJEVFBSbzNxS01mYlZWZFFuOWswcU1nQzNwUk5ZYmNaLXpsVldRU2RLU05UUThUWEx0WVhJZFBwWXJQcGhxT0JoOUUzZlFTY0NOUlh5WWpHbDRJYUFlUFhvSGlsUdIBuwFBVV95cUxNNXlhNy1lMkJjWkNVZkh3Qjk5RjItclNnVlA3Y0RucGlNNFVZSFVoVmJsU21PODlpYlFBRkVCMkNPWEp0ZUt4RmZOa2lMVDBza0pWc3pRNnJLM0V1eFFMUTZSSnJhcmo5VWVZejNERXZBdTZKM09oWV9EaGw4Ym0wcERKcTR2Qnl2aFE2aFo5N3Q5U2pIYkh5TzBnczVIOVBrai1TVFlRemhlbExhOWpzcmxRSk9KQU1vakNv?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 21:41 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "03/12/2026 21:41",
+      "fecha_iso": "2026-12-03T21:41:40-03:00",
+      "fecha_raw": "03/12/2026 21:41 hs",
+      "antiguedad_horas": 13.1,
+      "timestamp": 1796344900.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Ruben Bentancourt, el más silbado por hinchas de Peñarol, volvió a marcarle al Carbonero",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNVhkRUVoRWJjd0RhMEx2SVAxYnBBcjdBRUpDenZPRm1FTTJMbGxMdW9UbjQ0X0oxZW0xNmxVU3JGVXVGSUZHQklNalc3TUh2RklqLXNydlZlVmZSeFpZTTIxaGR0MGE1U2RLbGFoOE5JNElpUGxhRjlzbGUzb1BIVUdfTkJ6WklKdDk0RXN5Z0VYbUlYQ1B1WG1hb19NaENkdkNsSEw3WkFQSlA2QnBhT3VBRi1kNW1CazVJNlpBQjhMNEdwbTdjMGhHOVZqNG8?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 03/12/2026 a las 21:26 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "03/12/2026 21:26",
+      "fecha_iso": "2026-12-03T21:26:00-03:00",
+      "fecha_raw": "03/12/2026 21:26 hs",
+      "antiguedad_horas": 13.3,
+      "timestamp": 1796343960.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "El 1x1 de Liverpool ante Peñarol en la primera final: del gol de Bentancourt al liderazgo de Federico Martínez",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSEZJWUJTSXNyNEtoZWw4UFZ4WTE4TEhKQmtfamVENlAtVTBSV3RPZnp1ZjQ2VVNRYmxyZGJidm4zNUdoYVRuX3dDNGdfSFV2Z0xzcWhBdzFvZWMxY2lrUjRTSnBoMkZfakN0eDJScUx3TmFSVE1rM09jUndCLXFTcGVBN1RHdWVEWlVITDNtUHN2TTJXZjJCR2hxYnBQOHU4amJrRHpGWnhUVklVZ0FaV2pKSjNTVF9CV0N1Y3lZVW0yaEtkakhGOG10c1lsM0dyYS1Yb1VmZlZSLVFtcjhN?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 20:46 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "03/12/2026 20:46",
+      "fecha_iso": "2026-12-03T20:46:43-03:00",
+      "fecha_raw": "03/12/2026 20:46 hs",
+      "antiguedad_horas": 14.0,
+      "timestamp": 1796341603.0,
+      "peso": 1.25
     },
     {
       "titulo": "Los convocados de Liverpool y Peñarol para la final de ida del Campeonato Uruguayo 2026 - OneFootball",
@@ -121,57 +169,9 @@
       "fecha": "03/12/2026 20:00",
       "fecha_iso": "2026-12-03T20:00:00-03:00",
       "fecha_raw": "03/12/2026 20:00 hs",
-      "antiguedad_horas": 14.3,
+      "antiguedad_horas": 14.8,
       "timestamp": 1796338800.0,
       "peso": 1.05
-    },
-    {
-      "titulo": "Liga AUF Uruguaya: Liverpool está derrotando 1-0 a Peñarol en el Parque Viera",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVVlzTzZzOC1BRlhENmQwTk1VTzJnX2ZDcWtKY1FSOGRqbm1EUklmVjhMVmxNT0IySlpMLTR4M2hmOXBXdTFEOEc3Zy05SmtkUjBVc1BzODR6NWNJeHMwNGQ1aEF0M0NZb29GandjZ3hsQ3Y2d2o1OG4zY0xLakpuaXBIUGFqSG1oLVJjakxUSGxVY2lPazBKTGpuRFA3clJ3RmtCcTlHbURkVWRtMU45TWluM2dJQ0p4Z0dzY2M2ZGZOZw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 03/12/2026 a las 17:13 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "03/12/2026 17:13",
-      "fecha_iso": "2026-12-03T17:13:00-03:00",
-      "fecha_raw": "03/12/2026 17:13 hs",
-      "antiguedad_horas": 17.0,
-      "timestamp": 1796328780.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Liverpool vs Peñarol por la final de la Liga AUF Uruguaya: a qué hora juegan hoy y por dónde verlo",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcnR3Ri1aMEpfZFY5aS1fM2J3SGZpek9FYlU4WEtWRnAwNmJkam1WN0k5UmZyVlFCM3pZeGZ0YVZ2b2x0REZXSjVWUEhkWTJ4ZF94R09QREUyY2Z4Y1FlZkVmYV9BLWhHSXRmX1E1SDU4N3h1dUxSQWVEb28tZFBUSWlCWnZLUHNnZW5FckMycGFvMjc4aV9Na2s0Y2tQVkxINkQyQzJfMExtVWxqVERndm9Ic0RXbUVEY1hIMGc1S1ppSExoTjVSR2UwMzF6QlRQVnR0M2djUHnSAd4BQVVfeXFMTlNfWVBVclhDUjRQSl9DVHJJS0N6VURCeVcyRkRUNEEwcEdCV1VTN0Vjd2Y5Y1lyb1RtX3lVSVUydHJXMVhqZlFWeXZrNnJIS3N5d2REa2JrRVlLbnlLSEJRUEowUU93ZWtyUlBCZ3dFaGFQMUJtSEhOZHl4YUZqUVZUeWNueHNYZldUNmo3TjlCc2JlVFk5VE85enV3U1BKbjVUUHBEYllsNkJWMjdOZG5rZV9fdFJHX2hRMXlJb0h4c3FhSWxWTG5Bc180ck9IRkk1VWRUMzd5WGxFby1R?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 16:59 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "03/12/2026 16:59",
-      "fecha_iso": "2026-12-03T16:59:00-03:00",
-      "fecha_raw": "03/12/2026 16:59 hs",
-      "antiguedad_horas": 17.3,
-      "timestamp": 1796327940.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Una a una: todas las listas de las elecciones en Peñarol que se llevarán a cabo el sábado 12 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY3FWYkktbjBVdjQ0cDdvdENFcEJjNlRBOXRVaEdIRmE1WF9BMUNMbUVEMkpKbEdSdVBibmNSY2ZHNGtVdG9EeVRQUlNUcFBFSDZVZWRaRU1sWE5pdFdnV2o1TlpscGdjeTE0VkxmZzNJNy1QRzZPMmRJY1N1VmtZRG9DSklKekN6Wkk5ZUhLSE9XWEtXa1lvS014MVUzU0NsNklDUXFITi1mQzZIcGx1eE5pZ3lobHM3eDRiU3Q0akpibWRyUkphME9DVEgtWGtqLTJRRXdPRWhTaUZQYXc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 12:40 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "03/12/2026 12:40",
-      "fecha_iso": "2026-12-03T12:40:22-03:00",
-      "fecha_raw": "03/12/2026 12:40 hs",
-      "antiguedad_horas": 21.6,
-      "timestamp": 1796312422.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Mundial de Clubes 2029: el ranking tras la Libertadores de Palmeiras y en qué puesto están Peñarol y Nacional",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZTBWTDU2VVphQ001WDRXbmg0czZCZmYzTkI5azV6bnYwanJCbm85X1RpeEF2Z1loX3pETDMzRE10c3V0bU9Gd0xCMWs4WGl6SWpqQUFYemVPdV9FM1loYUZDeGZ5VksyWGJDM3A1RnVEYTdZSE9xVWZNWGxqSmwzWkpyVXpycTRCNEgyTUNGSHlTMUFJRmtCckdLbGEyVjgwcmF1V0pMUzE0MFJ6VU5jczNLa0ZoZElRM18xZUJ3b2ZLeXFfMEZ2T2VmYnZ3LWJTcWV5TmpPWGMxYmZoRXNOREV0SQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 11:02 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "03/12/2026 11:02",
-      "fecha_iso": "2026-12-03T11:02:43-03:00",
-      "fecha_raw": "03/12/2026 11:02 hs",
-      "antiguedad_horas": 23.2,
-      "timestamp": 1796306563.0,
-      "peso": 1.25
     }
   ]
 }
