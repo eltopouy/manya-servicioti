@@ -11,28 +11,6 @@
     "imagen_jpg": "assets/gallery/1891_cerro_largo_32174_02.jpg"
   },
   {
-    "id": "1891_cerro_largo_32174_03",
-    "titulo": "Peñarol 3 - 0 Cerro Largo (19/11/2026) — Postales del plantel y festejo aurinegro",
-    "caption": "Peñarol 3 - 0 Cerro Largo en Campeón del Siglo (Torneo Clausura • Fecha 15). Goles: Nahuel Herrera (P) 27', Leonel Jaime (P) 31' y Matías Arezo (P) 69'.",
-    "cuenta": "1891.uy",
-    "categoria": "partidos 1891",
-    "fecha": "19/11/2026",
-    "url_post": "https://1891.uy/partidos/32174",
-    "imagen_webp": "assets/gallery/1891_cerro_largo_32174_03.webp",
-    "imagen_jpg": "assets/gallery/1891_cerro_largo_32174_03.jpg"
-  },
-  {
-    "id": "1891_cerro_largo_32174_04",
-    "titulo": "Peñarol 3 - 0 Cerro Largo (19/11/2026) — Secuencia de juego en tiempo reglamentario",
-    "caption": "Peñarol 3 - 0 Cerro Largo en Campeón del Siglo (Torneo Clausura • Fecha 15). Goles: Nahuel Herrera (P) 27', Leonel Jaime (P) 31' y Matías Arezo (P) 69'.",
-    "cuenta": "1891.uy",
-    "categoria": "partidos 1891",
-    "fecha": "19/11/2026",
-    "url_post": "https://1891.uy/partidos/32174",
-    "imagen_webp": "assets/gallery/1891_cerro_largo_32174_04.webp",
-    "imagen_jpg": "assets/gallery/1891_cerro_largo_32174_04.jpg"
-  },
-  {
     "id": "1891_defensor_sporting_32173_01",
     "titulo": "Defensor Sporting 1 - 1 Peñarol (15/11/2026)",
     "caption": "Defensor Sporting 1 - 1 Peñarol en Luis Franzini (Torneo Clausura • Fecha 14). Goles: Roberto Fernández (P) 72' y Xavier Biscayzacú (D) 90+4'.",
@@ -55,17 +33,6 @@
     "imagen_jpg": "assets/gallery/1891_montevideo_wanderers_32172_02.jpg"
   },
   {
-    "id": "1891_montevideo_city_torque_48192_02",
-    "titulo": "Montevideo City Torque 2 - 0 Peñarol (27/10/2026)",
-    "caption": "Montevideo City Torque 2 - 0 Peñarol en Campeón del Siglo (Copa AUF Uruguay • Fase 2). Goles: Nahuel Da Silva (T) 53' de penal y Nahuel Da Silva (T) 72'.",
-    "cuenta": "1891.uy",
-    "categoria": "partidos 1891",
-    "fecha": "27/10/2026",
-    "url_post": "https://1891.uy/partidos/48192",
-    "imagen_webp": "assets/gallery/1891_montevideo_city_torque_48192_02.webp",
-    "imagen_jpg": "assets/gallery/1891_montevideo_city_torque_48192_02.jpg"
-  },
-  {
     "id": "galeria_actualidad_aguirre",
     "titulo": "Diego Aguirre: Liderazgo, mística y conquista de la Tabla Anual 2026",
     "caption": "La Fiera guió a Peñarol al primer puesto acumulado de la temporada (67 pts) y a la Gran Final del Uruguayo.",
@@ -86,5 +53,38 @@
     "url_post": "https://www.instagram.com/oficialcap/",
     "imagen_webp": "assets/gallery/galeria_noticias_9.webp",
     "imagen_jpg": "assets/gallery/galeria_noticias_9.jpg"
+  },
+  {
+    "id": "galeria_los_aromos_entrenamiento",
+    "titulo": "Intensidad táctica en Los Aromos: Peñarol ya palpita la Gran Final",
+    "caption": "Trabajos de presión alta, definición y pelota parada en el Complejo Washington Cataldi.",
+    "cuenta": "@oficialcap",
+    "categoria": "los-aromos",
+    "fecha": "04/12/2026",
+    "url_post": "https://www.instagram.com/oficialcap/",
+    "imagen_webp": "assets/gallery/galeria_noticias_8.webp",
+    "imagen_jpg": "assets/gallery/galeria_noticias_8.jpg"
+  },
+  {
+    "id": "galeria_hinchada_fiesta",
+    "titulo": "La Fiesta Aurinegra en el Campeón del Siglo: Aliento que empuja al título",
+    "caption": "Humo amarillo y negro, tribunas colmadas y recibimiento histórico en Ruta 102.",
+    "cuenta": "@padreydecanocom",
+    "categoria": "hinchada",
+    "fecha": "04/12/2026",
+    "url_post": "https://www.instagram.com/padreydecanocom/",
+    "imagen_webp": "assets/ig/manya_hinchada_fiesta_aurinegra.webp",
+    "imagen_jpg": "assets/ig/manya_hinchada_fiesta_aurinegra.jpg"
+  },
+  {
+    "id": "galeria_los_aromos_britos",
+    "titulo": "Seguridad en el arco carbonero: Preparación de arqueros en Los Aromos",
+    "caption": "Washington Aguerre y Sebastián Britos intensifican trabajos específicos para las finales.",
+    "cuenta": "@padreydecanocom",
+    "categoria": "los-aromos",
+    "fecha": "04/12/2026",
+    "url_post": "https://www.instagram.com/padreydecanocom/",
+    "imagen_webp": "assets/gallery/galeria_los-aromos_britos.webp",
+    "imagen_jpg": "assets/gallery/galeria_los-aromos_britos.jpg"
   }
 ]

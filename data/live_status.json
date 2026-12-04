@@ -1,14 +1,14 @@
 {
-  "actualizado": "04/12/2026 09:45",
+  "actualizado": "04/12/2026 10:15",
   "schema_version": "11.0",
   "fase_partido": "POST_PARTIDO",
   "estado_ciclo_vida": "POST_48H",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 11.8,
+  "horas_desde_ultimo_partido": 12.3,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
-  "alerta_banner": "🏁 FINALIZADO: Liverpool 1 - 1 Peñarol (67 pts)",
+  "alerta_banner": "🏁 FINALIZADO: Liverpool 1 - 1 Peñarol (67 pts) • ⚽ Rubén Bentancourt 44' y Matías Arezo 52'",
   "resumen_temporada": {
     "penarol_anual_pts": 67,
     "penarol_anual_pos": 1,
@@ -63,6 +63,54 @@
     "state": "post",
     "tv": "VTV Plus / Disney+ Premium",
     "es_hoy": false,
+    "id_1891": 54195,
+    "fase_1891": "Final",
+    "juez": "Andrés Matonte",
+    "goles_texto": "Rubén Bentancourt 44' y Matías Arezo 52'",
+    "observacion_oficial": "",
+    "dt_rival": "Jorge Fossati",
+    "video_youtube_id": "EOh5YmG_68A",
+    "video_youtube_url": "https://www.youtube.com/watch?v=EOh5YmG_68A",
+    "alineacion_1891": [
+      "Washington Aguerre",
+      "Ignacio Alegre",
+      "Nahuel Herrera",
+      "Germán Pezzella",
+      "Maximiliano Olivera",
+      "Eric Remedi",
+      "Nicolás Fernández",
+      "Eduardo Darias",
+      "Leonel Jaime",
+      "Leandro Umpiérrez",
+      "Matías Arezo"
+    ],
+    "cambios_1891": [
+      {
+        "minuto": "46'",
+        "entra": "Thiago Espinosa",
+        "sale": "Ignacio Alegre"
+      },
+      {
+        "minuto": "46'",
+        "entra": "Lucas Ferreira",
+        "sale": "Nahuel Herrera"
+      },
+      {
+        "minuto": "74'",
+        "entra": "Luis Angulo",
+        "sale": "Maximiliano Olivera"
+      },
+      {
+        "minuto": "74'",
+        "entra": "Franco González",
+        "sale": "Leonel Jaime"
+      },
+      {
+        "minuto": "80'",
+        "entra": "Abel Hernández",
+        "sale": "Matías Arezo"
+      }
+    ],
     "fase": "POST_PARTIDO",
     "detalles_avanzados": {
       "goles": [
@@ -223,7 +271,55 @@
     "completado": true,
     "state": "post",
     "tv": "VTV Plus / Disney+ Premium",
-    "es_hoy": false
+    "es_hoy": false,
+    "id_1891": 54195,
+    "fase_1891": "Final",
+    "juez": "Andrés Matonte",
+    "goles_texto": "Rubén Bentancourt 44' y Matías Arezo 52'",
+    "observacion_oficial": "",
+    "dt_rival": "Jorge Fossati",
+    "video_youtube_id": "EOh5YmG_68A",
+    "video_youtube_url": "https://www.youtube.com/watch?v=EOh5YmG_68A",
+    "alineacion_1891": [
+      "Washington Aguerre",
+      "Ignacio Alegre",
+      "Nahuel Herrera",
+      "Germán Pezzella",
+      "Maximiliano Olivera",
+      "Eric Remedi",
+      "Nicolás Fernández",
+      "Eduardo Darias",
+      "Leonel Jaime",
+      "Leandro Umpiérrez",
+      "Matías Arezo"
+    ],
+    "cambios_1891": [
+      {
+        "minuto": "46'",
+        "entra": "Thiago Espinosa",
+        "sale": "Ignacio Alegre"
+      },
+      {
+        "minuto": "46'",
+        "entra": "Lucas Ferreira",
+        "sale": "Nahuel Herrera"
+      },
+      {
+        "minuto": "74'",
+        "entra": "Luis Angulo",
+        "sale": "Maximiliano Olivera"
+      },
+      {
+        "minuto": "74'",
+        "entra": "Franco González",
+        "sale": "Leonel Jaime"
+      },
+      {
+        "minuto": "80'",
+        "entra": "Abel Hernández",
+        "sale": "Matías Arezo"
+      }
+    ]
   },
   "ultimos_resultados": [
     {
@@ -261,7 +357,55 @@
       "completado": true,
       "state": "post",
       "tv": "VTV Plus / Disney+ Premium",
-      "es_hoy": false
+      "es_hoy": false,
+      "id_1891": 54195,
+      "fase_1891": "Final",
+      "juez": "Andrés Matonte",
+      "goles_texto": "Rubén Bentancourt 44' y Matías Arezo 52'",
+      "observacion_oficial": "",
+      "dt_rival": "Jorge Fossati",
+      "video_youtube_id": "EOh5YmG_68A",
+      "video_youtube_url": "https://www.youtube.com/watch?v=EOh5YmG_68A",
+      "alineacion_1891": [
+        "Washington Aguerre",
+        "Ignacio Alegre",
+        "Nahuel Herrera",
+        "Germán Pezzella",
+        "Maximiliano Olivera",
+        "Eric Remedi",
+        "Nicolás Fernández",
+        "Eduardo Darias",
+        "Leonel Jaime",
+        "Leandro Umpiérrez",
+        "Matías Arezo"
+      ],
+      "cambios_1891": [
+        {
+          "minuto": "46'",
+          "entra": "Thiago Espinosa",
+          "sale": "Ignacio Alegre"
+        },
+        {
+          "minuto": "46'",
+          "entra": "Lucas Ferreira",
+          "sale": "Nahuel Herrera"
+        },
+        {
+          "minuto": "74'",
+          "entra": "Luis Angulo",
+          "sale": "Maximiliano Olivera"
+        },
+        {
+          "minuto": "74'",
+          "entra": "Franco González",
+          "sale": "Leonel Jaime"
+        },
+        {
+          "minuto": "80'",
+          "entra": "Abel Hernández",
+          "sale": "Matías Arezo"
+        }
+      ]
     },
     {
       "event_id": "401934686",
@@ -1768,10 +1912,10 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 22.2,
-    "sensacion_c": 20.5,
-    "viento_kmh": 16.9,
-    "humedad_pct": 39,
+    "temperatura_c": 22.6,
+    "sensacion_c": 21.0,
+    "viento_kmh": 17.4,
+    "humedad_pct": 36,
     "weather_code": 1,
     "condicion": "Mayormente despejado en el Campeón del Siglo",
     "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
@@ -1781,15 +1925,15 @@
       "estadio": "Estadio Campeón del Siglo",
       "hora_objetivo": "2026-12-06T19:00",
       "fecha_legible": "Domingo 06/12/2026 19:00 hs",
-      "temperatura_c": 22.5,
-      "sensacion_c": 23.9,
+      "temperatura_c": 23.7,
+      "sensacion_c": 26.4,
       "prob_lluvia_pct": 4,
-      "viento_kmh": 4.9,
-      "weather_code": 0,
-      "condicion": "Cielo despejado sobre Bañados de Carrasco",
-      "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana."
+      "viento_kmh": 3.3,
+      "weather_code": 51,
+      "condicion": "Garúa leve en el Campeón del Siglo",
+      "recomendacion_hincha": "Posible llovizna en Bañados de Carrasco: llevar rompevientos impermeable."
     },
-    "actualizado": "04/12/2026 09:45"
+    "actualizado": "04/12/2026 10:15"
   },
   "minuto_a_minuto": [
     {
@@ -1797,7 +1941,7 @@
       "icono": "🟢",
       "tipo": "inicio",
       "titulo": "Comenzó el partido en Parque Alfredo Víctor Viera",
-      "descripcion": "Rueda la pelota para Liverpool vs Peñarol por Campeonato Uruguayo • Championship Playoff Finals."
+      "descripcion": "Rueda la pelota para Liverpool vs Peñarol por Campeonato Uruguayo • Championship Playoff Finals (Árbitro: Andrés Matonte)."
     },
     {
       "minuto": "44'",
@@ -1807,11 +1951,46 @@
       "descripcion": "Rubén Betancourt (Liverpool) Gol a los 44'"
     },
     {
+      "minuto": "46'",
+      "icono": "🔄",
+      "tipo": "cambio",
+      "titulo": "Variante en Peñarol",
+      "descripcion": "Ingresó Thiago Espinosa en lugar de Ignacio Alegre."
+    },
+    {
+      "minuto": "46'",
+      "icono": "🔄",
+      "tipo": "cambio",
+      "titulo": "Variante en Peñarol",
+      "descripcion": "Ingresó Lucas Ferreira en lugar de Nahuel Herrera."
+    },
+    {
       "minuto": "53'",
       "icono": "⚽",
       "tipo": "gol_penarol",
       "titulo": "¡GOOOL DE PEÑAROL!",
       "descripcion": "Matías Arezo (Peñarol) Gol a los 53'"
+    },
+    {
+      "minuto": "74'",
+      "icono": "🔄",
+      "tipo": "cambio",
+      "titulo": "Variante en Peñarol",
+      "descripcion": "Ingresó Luis Angulo en lugar de Maximiliano Olivera."
+    },
+    {
+      "minuto": "74'",
+      "icono": "🔄",
+      "tipo": "cambio",
+      "titulo": "Variante en Peñarol",
+      "descripcion": "Ingresó Franco González en lugar de Leonel Jaime."
+    },
+    {
+      "minuto": "80'",
+      "icono": "🔄",
+      "tipo": "cambio",
+      "titulo": "Variante en Peñarol",
+      "descripcion": "Ingresó Abel Hernández en lugar de Matías Arezo."
     },
     {
       "minuto": "90'",
