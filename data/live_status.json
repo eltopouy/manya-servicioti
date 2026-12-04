@@ -1,10 +1,10 @@
 {
-  "actualizado": "03/12/2026 23:45",
+  "actualizado": "04/12/2026 00:05",
   "schema_version": "11.0",
   "fase_partido": "POST_PARTIDO",
   "estado_ciclo_vida": "POST_48H",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 1.8,
+  "horas_desde_ultimo_partido": 2.1,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
@@ -24,7 +24,7 @@
       "fecha_semifinal": "Domingo 29/11/2026",
       "semifinal_espn_event_id": "",
       "ganador_semifinal": "Liverpool",
-      "finales": "Peñarol (Campeón Tabla Anual) vs Liverpool — Ida: Jueves 3/12 • Vuelta: Domingo 6/12"
+      "finales": "Peñarol vs Liverpool • Domingo 06/12/2026 19:00 hs"
     }
   },
   "partido_activo": {
@@ -151,48 +151,42 @@
     }
   },
   "proximo_partido": {
-    "event_id": "uf2026_final_ida",
-    "es_partido_oficial_espn": false,
-    "es_definicion_final": true,
+    "event_id": "401936534",
+    "es_partido_oficial_espn": true,
     "nombre": "Peñarol vs Liverpool",
-    "fecha_iso": "2026-12-03T20:00:00-03:00",
-    "fecha_legible": "Jueves 03/12/2026 • Horario a confirmar AUF",
-    "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
-    "estadio": "Estadio Campeón del Siglo / Sede a sortear",
+    "fecha_iso": "2026-12-06T19:00:00-03:00",
+    "fecha_legible": "Domingo 06/12/2026 19:00 hs",
+    "torneo": "Campeonato Uruguayo • Championship Playoff Semifinal",
+    "estadio": "Estadio Campeón del Siglo",
     "local": {
       "id": "2683",
       "nombre": "Peñarol",
-      "abreviatura": "CAP",
+      "abreviatura": "PEN",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
       "goles": "-",
-      "es_penarol": true
+      "es_penarol": true,
+      "winner": false,
+      "shootout_score": null
     },
     "visitante": {
-      "id": "tbd",
+      "id": "5492",
       "nombre": "Liverpool",
       "abreviatura": "LIV",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
       "escudo": "assets/img/escudos/escudo_liverpool.webp",
       "goles": "-",
-      "es_penarol": false
+      "es_penarol": false,
+      "winner": false,
+      "shootout_score": null
     },
-    "tv": "VTV Plus / Disney+ Premium",
+    "minuto_reloj": "0'",
+    "tiempo_periodo": 0,
     "completado": false,
     "state": "pre",
-    "es_hoy": true,
-    "nota_definicion": "Peñarol conquistó la Tabla Anual con 67 puntos, aseguró fase de grupos de Copa Libertadores 2027 y disputará la Gran Final del Uruguayo frente a Liverpool.",
-    "semifinal": {
-      "detectada_espn": false,
-      "event_id": "",
-      "equipos": "Racing vs Liverpool",
-      "fecha_tentativa": "Domingo 29/11/2026",
-      "fecha_iso": "",
-      "estadio": "Estadio Centenario (a confirmar AUF)",
-      "state": "pre",
-      "completado": false,
-      "marcador": "",
-      "ganador": "Liverpool",
-      "contexto": "Campeón Apertura (Racing) vs Campeón Clausura (Liverpool)"
-    }
+    "tv": "VTV Plus / Disney+ Premium",
+    "es_hoy": false,
+    "es_definicion_final": true
   },
   "ultimo_partido": {
     "event_id": "401936535",
@@ -229,7 +223,7 @@
     "completado": true,
     "state": "post",
     "tv": "VTV Plus / Disney+ Premium",
-    "es_hoy": true
+    "es_hoy": false
   },
   "ultimos_resultados": [
     {
@@ -267,7 +261,7 @@
       "completado": true,
       "state": "post",
       "tv": "VTV Plus / Disney+ Premium",
-      "es_hoy": true
+      "es_hoy": false
     },
     {
       "event_id": "401934686",
@@ -420,48 +414,42 @@
   ],
   "proximos_partidos": [
     {
-      "event_id": "uf2026_final_ida",
-      "es_partido_oficial_espn": false,
-      "es_definicion_final": true,
+      "event_id": "401936534",
+      "es_partido_oficial_espn": true,
       "nombre": "Peñarol vs Liverpool",
-      "fecha_iso": "2026-12-03T20:00:00-03:00",
-      "fecha_legible": "Jueves 03/12/2026 • Horario a confirmar AUF",
-      "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
-      "estadio": "Estadio Campeón del Siglo / Sede a sortear",
+      "fecha_iso": "2026-12-06T19:00:00-03:00",
+      "fecha_legible": "Domingo 06/12/2026 19:00 hs",
+      "torneo": "Campeonato Uruguayo • Championship Playoff Semifinal",
+      "estadio": "Estadio Campeón del Siglo",
       "local": {
         "id": "2683",
         "nombre": "Peñarol",
-        "abreviatura": "CAP",
+        "abreviatura": "PEN",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
         "escudo": "assets/img/escudos/escudo_penarol.webp",
         "goles": "-",
-        "es_penarol": true
+        "es_penarol": true,
+        "winner": false,
+        "shootout_score": null
       },
       "visitante": {
-        "id": "tbd",
+        "id": "5492",
         "nombre": "Liverpool",
         "abreviatura": "LIV",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
         "escudo": "assets/img/escudos/escudo_liverpool.webp",
         "goles": "-",
-        "es_penarol": false
+        "es_penarol": false,
+        "winner": false,
+        "shootout_score": null
       },
-      "tv": "VTV Plus / Disney+ Premium",
+      "minuto_reloj": "0'",
+      "tiempo_periodo": 0,
       "completado": false,
       "state": "pre",
-      "es_hoy": true,
-      "nota_definicion": "Peñarol conquistó la Tabla Anual con 67 puntos, aseguró fase de grupos de Copa Libertadores 2027 y disputará la Gran Final del Uruguayo frente a Liverpool.",
-      "semifinal": {
-        "detectada_espn": false,
-        "event_id": "",
-        "equipos": "Racing vs Liverpool",
-        "fecha_tentativa": "Domingo 29/11/2026",
-        "fecha_iso": "",
-        "estadio": "Estadio Centenario (a confirmar AUF)",
-        "state": "pre",
-        "completado": false,
-        "marcador": "",
-        "ganador": "Liverpool",
-        "contexto": "Campeón Apertura (Racing) vs Campeón Clausura (Liverpool)"
-      }
+      "tv": "VTV Plus / Disney+ Premium",
+      "es_hoy": false,
+      "es_definicion_final": true
     }
   ],
   "torneo_activo_id": "anual",
@@ -1780,17 +1768,28 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 12.7,
-    "sensacion_c": 10.0,
-    "viento_kmh": 10.5,
-    "humedad_pct": 59,
+    "temperatura_c": 12.8,
+    "sensacion_c": 9.9,
+    "viento_kmh": 10.9,
+    "humedad_pct": 58,
     "weather_code": 1,
     "condicion": "Mayormente despejado en el Campeón del Siglo",
     "recomendacion_hincha": "Jornada fresca en el Campeón del Siglo: ir bien abrigado con campera y bufanda aurinegra.",
     "pronostico_partido": {
-      "disponible": false
+      "disponible": true,
+      "partido": "Peñarol vs Liverpool",
+      "estadio": "Estadio Campeón del Siglo",
+      "hora_objetivo": "2026-12-06T19:00",
+      "fecha_legible": "Domingo 06/12/2026 19:00 hs",
+      "temperatura_c": 24.8,
+      "sensacion_c": 27.4,
+      "prob_lluvia_pct": 14,
+      "viento_kmh": 1.5,
+      "weather_code": 0,
+      "condicion": "Cielo despejado sobre Bañados de Carrasco",
+      "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana."
     },
-    "actualizado": "03/12/2026 23:45"
+    "actualizado": "04/12/2026 00:05"
   },
   "minuto_a_minuto": [
     {
