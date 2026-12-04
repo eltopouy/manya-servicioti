@@ -1,69 +1,81 @@
 {
-  "actualizado": "03/12/2026 21:45",
+  "actualizado": "03/12/2026 22:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
-  "fase_publicacion": "HOY_JUEGA",
+  "fase_publicacion": "CRONICA_POST_PARTIDO",
   "partido_id": "401936535",
-  "penarol_anual_pts": 66,
+  "penarol_anual_pts": 67,
   "partido_nombre": "Liverpool vs Peñarol",
   "blogger_post_url": "https://www.servicioti.com.uy/2026/11/penarol-en-vivo-la-previa-paciencia-de.html",
-  "titular_dia": "En el Viera no hay margen: Peñarol sale a quebrar a Liverpool en el primer asalto del Uruguayo",
-  "bajada_seo": "Peñarol y Liverpool abren la definición del Campeonato Uruguayo en el Parque Alfredo Víctor Viera. El equipo de Diego Aguirre busca dar el golpe tras consolidar 66 puntos en la Tabla Anual.",
-  "epigrafe_estilo": "Concentración absoluta en el Prado: Peñarol va por el primer golpe de la serie definitoria.",
+  "titular_dia": "Arezo estampó el empate en el Viera y Peñarol dejó la final del Uruguayo al rojo vivo",
+  "bajada_seo": "Peñarol igualó 1-1 frente a Liverpool en el Parque Viera por la primera final del Campeonato Uruguayo con gol de Matías Arezo.",
+  "epigrafe_estilo": "El grito furioso de Matías Arezo en el Parque Viera para decretar la igualdad aurinegra.",
   "claves_60_segundos": [
-    "Escenario neutral: El Parque Alfredo Víctor Viera alberga los primeros 90 minutos de una definición que no admite distracciones.",
-    "El peso de la regularidad: El Carbonero respalda su favoritismo en los 66 puntos conquistados a lo largo de la Tabla Anual.",
-    "La pizarra de Aguirre: El técnico redobla la apuesta con un planteo vertical, asumiendo riesgos necesarios para liquidar la serie de arranque.",
-    "El clima previo: Las declaraciones de José Luis Palma encendieron el duelo, pero en filas mirasoles la respuesta será estrictamente dentro de la cancha."
+    "Rubén Bentancourt abrió el marcador para Liverpool en un primer tiempo áspero y cortado en el Prado.",
+    "Matías Arezo respondió en el complemento con su jerarquía habitual para sellar el 1-1 definitivo.",
+    "El elenco aurinegro corrigió la presión en la mitad de la cancha tras el descanso y emparejó el trámite territorial.",
+    "La definición del Campeonato Uruguayo quedó abierta de cara al desquite que coronará la temporada."
   ],
   "prismas_analisis": [
-    "Duelo táctico en la medular: Cortar el circuito de juego negriazul y ganar las segundas pelotas marcará el pulso del partido.",
-    "Efectividad en campo reducido: Las dimensiones del Viera exigen contundencia inmediata y máxima atención en el juego aéreo defensivo.",
-    "Gestión emocional: Jugar con el pulso firme y no entrar en provocaciones resultará vital para sostener el ritmo los 90 minutos.",
-    "Capacidad de recambio: La profundidad del plantel aurinegro debe ser la carta diferencial cuando el desgaste físico pase factura."
+    "Reacción de carácter: El equipo no se desmoronó tras quedar en desventaja y sacó a relucir temperamento en una cancha complicada.",
+    "Eficacia en el área: En una final cerrada con escasos espacios, la contundencia de Matías Arezo fue el factor diferencial para rescatar el resultado.",
+    "Ajuste en la medular: El retroceso ordenado y el anticipo en las segundas pelotas durante el segundo tiempo le negaron transiciones limpias al negriazul.",
+    "Panorama hacia la revancha: Con la serie igualada, Peñarol mantiene intactas sus aspiraciones y trasladará la presión al siguiente choque decisivo."
   ],
   "articulo_principal": {
     "parrafos": [
-      "Llegó el momento de poner las cartas sobre la mesa. Peñarol se planta esta tarde en el Parque Alfredo Víctor Viera para disputar el primer chico de la definición del Campeonato Uruguayo ante Liverpool. La cosecha de 66 puntos en la Tabla Anual marca la pauta de un equipo que supo sostener la regularidad en el año, pero en estas instancias la chapa se revalida minuto a minuto, sin conceder ni un metro a un rival que sabe hacerse fuerte en duelos directos.",
-      "La atención está puesta en la pizarra de Diego Aguirre. El entrenador carbonero ajustó detalles en la semana y no dudó en ratificar una idea ofensiva, asumiendo los riesgos que demanda la camiseta de Peñarol. La clave radicará en ahogar la salida del rival, achicar los espacios hacia adelante y abastecer a los puntas con transiciones rápidas. No hay margen para desatenciones en el retroceso; en el Prado, el mínimo desacople defensivo se paga con la vida.",
-      "Del otro lado, las palabras de José Luis Palma intentaron marcar la cancha en la previa, pero el plantel mirasol blindó el vestuario con silencio y trabajo. El objetivo es claro: imponer condiciones desde el pitazo inicial, adueñarse del mediocampo y pegar primero para manejar los tiempos de una llave que definirá la gloria absoluta del fútbol uruguayo."
+      "El primer asalto de la definición del Campeonato Uruguayo se disputó con el rigor y la fricción propios de una final. En el Parque Alfredo Víctor Viera, Peñarol tuvo que batallar contra un Liverpool que aprovechó una desatención en la primera etapa para ponerse en ventaja mediante Rubén Bentancourt. Al Carbonero le costó hacer pie en los compases iniciales, sintiendo el rigor físico del rival y la falta de claridad en los últimos metros para abastecer a sus atacantes.",
+      "Sin embargo, el entretiempo sirvió para reordenar la pizarra y salir con otra postura anímica al complemento. Peñarol copó el mediocampo, ajustó las marcas sobre las bandas y empezó a empujar al negriazul contra su propio arco. El premio a la insistencia llegó con el sello del goleador: Matías Arezo capturó una pelota suelta en el corazón del área y no perdonó, decretando el 1-1 que desató el desahogo aurinegro y devolvió la justicia al trámite.",
+      "Con la paridad sellada, los minutos finales se jugaron con dientes apretados y calculadora en mano. Peñarol cerró filas con firmeza para evitar sobresaltos y sostuvo un resultado que deja la serie absolutamente abierta. Respaldado por los 67 puntos cosechados en la Tabla Anual a lo largo del año, el Decano saldrá a la revancha con la convicción de que el título está al alcance de la mano si impone su peso histórico."
     ]
   },
   "portada_visual": {
-    "titular_portada": "⚡ ¡Hoy juega el Manya! Liverpool vs Peñarol en Parque Alfredo Víctor Viera • Camino al Título 2026",
-    "bajada_portada": "Peñarol prepara el duelo Liverpool vs Peñarol (Jueves 03/12/2026 20:00 hs) en Parque Alfredo Víctor Viera por Campeonato Uruguayo 2026. Tabla Anual: 66 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
+    "titular_portada": "🏆 LIVERPOOL 1 - 1 PEÑAROL • PEÑAROL (67 PTS)",
+    "bajada_portada": "Peñarol igualó 1 - 1 ante Liverpool en Parque Alfredo Víctor Viera. Tabla Anual: 67 pts (+24 DG).",
     "cuenta": "@oficialcap",
-    "ubicacion": "📍 Parque Alfredo Víctor Viera",
+    "ubicacion": "📍 Parque Alfredo Víctor Viera • Montevideo",
     "categoria": "partidos 1891",
     "imagen_webp": "assets/gallery/1891_cerro_largo_32174_02.webp",
     "imagen_jpg": "assets/gallery/1891_cerro_largo_32174_02.jpg"
   },
   "preguntas_frecuentes": [
     {
-      "pregunta": "¿Dónde y bajo qué condiciones se juega la primera final?",
-      "respuesta": "El partido de ida se disputa en el Parque Alfredo Víctor Viera, fijado como escenario para este primer choque definitorio por el título."
+      "pregunta": "¿Cómo salió la primera final entre Liverpool y Peñarol?",
+      "respuesta": "El encuentro finalizó empatado 1-1 en el Parque Viera, con tantos de Rubén Bentancourt para Liverpool y Matías Arezo para Peñarol."
     },
     {
-      "pregunta": "¿Qué respaldo numérico tiene Peñarol en esta definición?",
-      "respuesta": "El conjunto aurinegro llega tras sumar 66 unidades en la Tabla Anual, lo que ratifica su regularidad y lo posiciona con ventaja estratégica en la serie."
+      "pregunta": "¿Cómo se define el Campeonato Uruguayo tras este resultado?",
+      "respuesta": "Al haber empatado el primer cruce, la serie definitoria queda completamente abierta y el título se resolverá en el siguiente encuentro de la llave."
     },
     {
-      "pregunta": "¿Cuál es la premisa táctica dispuesta por Diego Aguirre?",
-      "respuesta": "Aguirre apuesta a la intensidad física, presión alta sobre la gestación de Liverpool y transiciones veloces para lastimar de entrada en el Prado."
+      "pregunta": "¿Qué jugadores anotaron los goles en el Parque Viera?",
+      "respuesta": "Rubén Bentancourt marcó para el conjunto negriazul en el primer tiempo, mientras que Matías Arezo igualó las acciones para el elenco carbonero en el complemento."
     }
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Primera final: Con gol de Bentancourt, Liverpool vence a Peñarol en el Parque Viera",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFJsTThwNFlrWnZDdU94bGVkUGtxMlJWMWtZMWo5UUFyeHotaHJ3VHhSMThITEJURGxUVHpvamJrbWJ3ejU2T3RMc0dvTjluN2VxWWE2OEktemdoaGxZUFgwNnhMVml1Z0R3Skc1WnN5blRNY3pXdXkyanI5Zy1rVlN5bGNRUzBTdTlUNnZlcWRsUWEtUVo1ekQwVl84MmRDWGQwNUp2QkVGcjTSAbABQVVfeXFMUGJldjRUZXVOcDh5eEE1NW9oWFhJWFAxT2xXUEVTUlo3Q2hmekphVnZuNUo0RTlYdHlESEFoTVlockxpNzZGbkYyNDkxaXVzVUpyeTVFazFMVVJicG8zOEJNXzYzVU03MDNpbG5tUkFDU3BrT01xZHZfWHVUWXJucV9pcTFUcjZCU05RbjBUXzA4ZC15U2VlLXM5Q01YaTk3V3FiQkdiOVJfMVZIRjZEa3o?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 03/12/2026 a las 21:07 hs.",
+      "titulo": "Primera final: con goles de Bentancourt y Arezo, Liverpool y Peñarol empataron en el Parque Viera",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUzJfS0d2c2JGczdoX0NQWTh0dk5fU2lkMGM2c0pXdXh3SnJERDlFaVJnRGhCcllnU2lhemp2dTZDREhQTFRzZlFjTUh2Rl9INXZjU2xVTnNLNHVEVDc3alBWa0d5SmVKaGN6Uy1TQmZNeGExUXowMkNyaFBrRHJYMXM0RlFRdzRvdjBOb01sdlk5bmRjajRzbVVSeVRhcTVueWJ6RkhaWlVNbEdjM2VsVmRsQ3Z3d2toM2RJbEl4VnbSAcYBQVVfeXFMTW8yQzQ0U00wRzNQb0dHUGxkekFBMXVSUjZxcDhBNW9lekhGdmJndEJGeXZmWWJROFQ0UFpTcGF3TUtzMlhIaU9UcHhhcE5oTlJyblVMcWV5TXE5NTV5d25LZC1CYnVlNHBZdnowMnFSM1JJaThoUHdnbVoxWGRzNGhRdVctY3ZFdzZvczhYOVpQM2FvbmJhVHdHakZrS2FRQmkwTm5CX01GVnNVRHJRa3BOX3JOT2IwQUszTEZtTFlfSjd0ZVZB?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 03/12/2026 a las 22:01 hs.",
       "fuente": "Subrayado Deportes",
-      "fecha": "03/12/2026 21:07",
-      "fecha_iso": "2026-12-03T21:07:16-03:00",
-      "fecha_raw": "03/12/2026 21:07 hs",
-      "antiguedad_horas": 0.6,
-      "timestamp": 1796342836.0,
+      "fecha": "03/12/2026 22:01",
+      "fecha_iso": "2026-12-03T22:01:13-03:00",
+      "fecha_raw": "03/12/2026 22:01 hs",
+      "antiguedad_horas": 0.2,
+      "timestamp": 1796346073.0,
       "peso": 1.1
+    },
+    {
+      "titulo": "El 1x1 de Liverpool ante Peñarol tras el primer tiempo: del gol de Bentancourt a las atajadas de Bernatene",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSEZJWUJTSXNyNEtoZWw4UFZ4WTE4TEhKQmtfamVENlAtVTBSV3RPZnp1ZjQ2VVNRYmxyZGJidm4zNUdoYVRuX3dDNGdfSFV2Z0xzcWhBdzFvZWMxY2lrUjRTSnBoMkZfakN0eDJScUx3TmFSVE1rM09jUndCLXFTcGVBN1RHdWVEWlVITDNtUHN2TTJXZjJCR2hxYnBQOHU4amJrRHpGWnhUVklVZ0FaV2pKSjNTVF9CV0N1Y3lZVW0yaEtkakhGOG10c1lsM0dyYS1Yb1VmZlZSLVFtcjhN?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 20:46 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "03/12/2026 20:46",
+      "fecha_iso": "2026-12-03T20:46:43-03:00",
+      "fecha_raw": "03/12/2026 20:46 hs",
+      "antiguedad_horas": 1.5,
+      "timestamp": 1796341603.0,
+      "peso": 1.25
     },
     {
       "titulo": "Dónde ver Liverpool vs Peñarol por la final del Campeonato Uruguayo - شبكة تواصل الإخبارية",
@@ -73,7 +85,7 @@
       "fecha": "03/12/2026 18:03",
       "fecha_iso": "2026-12-03T18:03:06-03:00",
       "fecha_raw": "03/12/2026 18:03 hs",
-      "antiguedad_horas": 3.7,
+      "antiguedad_horas": 4.2,
       "timestamp": 1796331786.0,
       "peso": 1.05
     },
@@ -85,7 +97,7 @@
       "fecha": "03/12/2026 17:13",
       "fecha_iso": "2026-12-03T17:13:00-03:00",
       "fecha_raw": "03/12/2026 17:13 hs",
-      "antiguedad_horas": 4.5,
+      "antiguedad_horas": 5.0,
       "timestamp": 1796328780.0,
       "peso": 1.2
     },
@@ -97,7 +109,7 @@
       "fecha": "03/12/2026 12:40",
       "fecha_iso": "2026-12-03T12:40:22-03:00",
       "fecha_raw": "03/12/2026 12:40 hs",
-      "antiguedad_horas": 9.1,
+      "antiguedad_horas": 9.6,
       "timestamp": 1796312422.0,
       "peso": 1.25
     },
@@ -109,7 +121,7 @@
       "fecha": "03/12/2026 11:14",
       "fecha_iso": "2026-12-03T11:14:00-03:00",
       "fecha_raw": "03/12/2026 11:14 hs",
-      "antiguedad_horas": 10.5,
+      "antiguedad_horas": 11.0,
       "timestamp": 1796307240.0,
       "peso": 1.05
     },
@@ -121,7 +133,7 @@
       "fecha": "03/12/2026 11:02",
       "fecha_iso": "2026-12-03T11:02:43-03:00",
       "fecha_raw": "03/12/2026 11:02 hs",
-      "antiguedad_horas": 10.7,
+      "antiguedad_horas": 11.2,
       "timestamp": 1796306563.0,
       "peso": 1.25
     },
@@ -133,7 +145,7 @@
       "fecha": "03/12/2026 09:42",
       "fecha_iso": "2026-12-03T09:42:00-03:00",
       "fecha_raw": "03/12/2026 09:42 hs",
-      "antiguedad_horas": 12.1,
+      "antiguedad_horas": 12.6,
       "timestamp": 1796301720.0,
       "peso": 1.2
     },
@@ -145,7 +157,7 @@
       "fecha": "03/12/2026 09:28",
       "fecha_iso": "2026-12-03T09:28:00-03:00",
       "fecha_raw": "03/12/2026 09:28 hs",
-      "antiguedad_horas": 12.3,
+      "antiguedad_horas": 12.8,
       "timestamp": 1796300880.0,
       "peso": 1.25
     },
@@ -157,20 +169,8 @@
       "fecha": "03/12/2026 09:15",
       "fecha_iso": "2026-12-03T09:15:14-03:00",
       "fecha_raw": "03/12/2026 09:15 hs",
-      "antiguedad_horas": 12.5,
-      "timestamp": 1796300114.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "El ex Peñarol Emanuel Gularte anotó su primer gol en Europa, en la victoria del Sporting de Gijón contra el Sadabell por la Copa del Rey de España",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPNXdMSWktU2NfWFNTVFVLLUhXaGdpa2NkaEZNdHZBUjdjSm1YWHRMU0RLVm9lc2tZUmstMEdDWVpoSlZTd1pVd0ZHU2ZUME84NWw1QUFVQ2ROOVlvTmw5UU1xVy1MenRfZnRMc2I4UVpmaHVIU01jVk1IdVNOOFhZd3dheWhkUXRad2kyaFpsWVN3SVk1RnhVMTRfX3lhMFJzWXdJZzFnamtTaFhCY2NsOU1wdlB2YTNTNTRfUkJzRF84QVVGQ1lwcFFTdGRUWmZoQVVmUTNGaE9Wa09nUmFYNVhmMGlMazJPNFMyMWRtWXZzRUJoZU1sdlVEQUJYMlJ6OUhiZnV3SENJNUFWNS1zZ0xkbWJfTmZXcWpr0gGgAkFVX3lxTE5mc0tYYVpib3RZMEFNczlxTzdVd0VQZzlqR2tIQzJ0SjA1elExV2pTelNNQk1EXzR3MXlnZExlNnM5NEdLeExlaE5RckZJYnNEMVlDWDljSGR4OWlMOU9jUE1hd3l0UTMyN1dPcUFURXF2TDJBTFgxVWswNHpmRGRfeHZKS3A4REEwUzVMQVpDSDF6V05GejB1WV9LOF83RTdtbzhCVnVWdDJ1aXNJeHR2aU4teWllcjVtYWlDWGtrVTRXT3FmQVZjYVFFYkVLZjVkaWdIc2RrSmhwWXZUMWR3SS1hWTNDYkprNy1TR1hnb0RrV2RYcndzSzBJNzdZNG90Z0ZKMldjTTNYVkszaFZWcXZ6RXBGWWd1ZlFVZUI0bQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 08:44 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "03/12/2026 08:44",
-      "fecha_iso": "2026-12-03T08:44:00-03:00",
-      "fecha_raw": "03/12/2026 08:44 hs",
       "antiguedad_horas": 13.0,
-      "timestamp": 1796298240.0,
+      "timestamp": 1796300114.0,
       "peso": 1.25
     }
   ]
