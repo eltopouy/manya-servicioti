@@ -1,5 +1,5 @@
 {
-  "actualizado": "04/12/2026 13:15",
+  "actualizado": "04/12/2026 13:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -54,6 +54,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Peñarol: la impresionante cantidad de familiares de Jaime que viajaron a ver las finales",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVVpmWS1vSWkzOElvTGMzdjhZQ0VsSTBMSEZkbmxBV1R2Y1NJMmhNcW1KMUFZQ1NMd181VVdYdVlvNkxJdVFNT041cmtLdngtS1U2dXlyQ0tIbGE0d29GaDBpT2ZLcVBONHdjQTF5MGRnNEFfN3l4YVNSWndPVGMxUjVyQ0gySlcwMWdtSHU0NXp0NWM5OGxIMHdfLWxKMHBWVmlnSlBsU0xReHd4aXRfMXVsbmxqOE04MXd2eVpyMUNSWkxxNWZHMW1ocG42Tm1P0gH0AUFVX3lxTE9KYTRwOUVvSk9BTTNCeTFhZ2d2YUJyek5XNWltMEFMX3lxeldNTTRpbFdPYVhQN29TSmNpOUI0d0JHTjUwY0JGbmo1NHktYXpIQ2Z3Rk9NWUZDbnFhMFNmN3FiQU1ma0l4bk5GYUZyV2gzODdSWUlPdlk4Y2pmSUFDYjlEZTNvdjQ3Z3lJU3ktc1ZOZ1dPNDVmMktRRTRCZk9KTmxJQm9EUFFZTmZ3bDFTb2l3dnp5aTVhOHNCLUZ2Ty1UXzdfWkJoWkVVelVYTzZEc2s2M1lYNTRhUUIwQ21DZjhFQzA1b052V3lJcEtya3hDN3I?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 10:00 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "04/12/2026 10:00",
+      "fecha_iso": "2026-12-04T10:00:00-03:00",
+      "fecha_raw": "04/12/2026 10:00 hs",
+      "antiguedad_horas": 3.8,
+      "timestamp": 1796389200.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "Se agotaron las entradas para la segunda final de la Liga AUF Uruguaya 2026 entre Peñarol y Liverpool",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS0t1ZThfUGZXeGlyX0NvTkFtb0Jva095dXVleVRNZHRMOG8wQnBxRTZGTmhfcEZZcEhaM0xXSWRGRHh1UVU3Vk9OX0tfWGxYV0tieVBLLWRicWV0QW96Y3ZxOU0xRnJrMU9nV3ZkbEFWMWRjQ2tsTS02MVdkYmM0WHRZd3Vqcjh5RE5BODF2SUtHNEFRSVluZ1VUUGEwY3RMTWxoMjIzWGw1S2g0VU8tSFdhazdBT3NoNVBNTXdpNDFLYV9xb3JUUGRDdVF2TVVYOEIzZUNxRWJNdw?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 09:10 hs.",
@@ -61,7 +73,7 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 4.1,
+      "antiguedad_horas": 4.6,
       "timestamp": 1796386214.0,
       "peso": 1.25
     },
@@ -73,7 +85,7 @@
       "fecha": "04/12/2026 09:08",
       "fecha_iso": "2026-12-04T09:08:00-03:00",
       "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 4.1,
+      "antiguedad_horas": 4.6,
       "timestamp": 1796386080.0,
       "peso": 1.2
     },
@@ -85,7 +97,7 @@
       "fecha": "04/12/2026 08:40",
       "fecha_iso": "2026-12-04T08:40:00-03:00",
       "fecha_raw": "04/12/2026 08:40 hs",
-      "antiguedad_horas": 4.6,
+      "antiguedad_horas": 5.1,
       "timestamp": 1796384400.0,
       "peso": 1.25
     },
@@ -97,7 +109,7 @@
       "fecha": "03/12/2026 23:04",
       "fecha_iso": "2026-12-03T23:04:48-03:00",
       "fecha_raw": "03/12/2026 23:04 hs",
-      "antiguedad_horas": 14.2,
+      "antiguedad_horas": 14.7,
       "timestamp": 1796349888.0,
       "peso": 1.25
     },
@@ -109,7 +121,7 @@
       "fecha": "03/12/2026 22:28",
       "fecha_iso": "2026-12-03T22:28:00-03:00",
       "fecha_raw": "03/12/2026 22:28 hs",
-      "antiguedad_horas": 14.8,
+      "antiguedad_horas": 15.3,
       "timestamp": 1796347680.0,
       "peso": 1.2
     },
@@ -121,7 +133,7 @@
       "fecha": "03/12/2026 22:06",
       "fecha_iso": "2026-12-03T22:06:00-03:00",
       "fecha_raw": "03/12/2026 22:06 hs",
-      "antiguedad_horas": 15.2,
+      "antiguedad_horas": 15.7,
       "timestamp": 1796346360.0,
       "peso": 1.2
     },
@@ -133,7 +145,7 @@
       "fecha": "03/12/2026 21:58",
       "fecha_iso": "2026-12-03T21:58:12-03:00",
       "fecha_raw": "03/12/2026 21:58 hs",
-      "antiguedad_horas": 15.3,
+      "antiguedad_horas": 15.8,
       "timestamp": 1796345892.0,
       "peso": 1.2
     },
@@ -145,21 +157,9 @@
       "fecha": "03/12/2026 21:41",
       "fecha_iso": "2026-12-03T21:41:40-03:00",
       "fecha_raw": "03/12/2026 21:41 hs",
-      "antiguedad_horas": 15.6,
+      "antiguedad_horas": 16.1,
       "timestamp": 1796344900.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Ruben Bentancourt, el más silbado por hinchas de Peñarol, volvió a marcarle al Carbonero",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNVhkRUVoRWJjd0RhMEx2SVAxYnBBcjdBRUpDenZPRm1FTTJMbGxMdW9UbjQ0X0oxZW0xNmxVU3JGVXVGSUZHQklNalc3TUh2RklqLXNydlZlVmZSeFpZTTIxaGR0MGE1U2RLbGFoOE5JNElpUGxhRjlzbGUzb1BIVUdfTkJ6WklKdDk0RXN5Z0VYbUlYQ1B1WG1hb19NaENkdkNsSEw3WkFQSlA2QnBhT3VBRi1kNW1CazVJNlpBQjhMNEdwbTdjMGhHOVZqNG8?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 03/12/2026 a las 21:26 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "03/12/2026 21:26",
-      "fecha_iso": "2026-12-03T21:26:00-03:00",
-      "fecha_raw": "03/12/2026 21:26 hs",
-      "antiguedad_horas": 15.8,
-      "timestamp": 1796343960.0,
-      "peso": 1.2
     },
     {
       "titulo": "El 1x1 de Peñarol ante Liverpool por la final de Liga Uruguaya: Aguerre fue clave y Arezo aprovechó la que tuvo",
@@ -169,7 +169,7 @@
       "fecha": "03/12/2026 20:45",
       "fecha_iso": "2026-12-03T20:45:58-03:00",
       "fecha_raw": "03/12/2026 20:45 hs",
-      "antiguedad_horas": 16.5,
+      "antiguedad_horas": 17.0,
       "timestamp": 1796341558.0,
       "peso": 1.25
     }
