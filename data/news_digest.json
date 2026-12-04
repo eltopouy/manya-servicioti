@@ -1,5 +1,5 @@
 {
-  "actualizado": "04/12/2026 08:45",
+  "actualizado": "04/12/2026 09:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "03/12/2026 22:53",
       "fecha_iso": "2026-12-03T22:53:00-03:00",
       "fecha_raw": "03/12/2026 22:53 hs",
-      "antiguedad_horas": 9.9,
+      "antiguedad_horas": 10.4,
       "timestamp": 1796349180.0,
       "peso": 1.2
     },
@@ -73,7 +73,7 @@
       "fecha": "03/12/2026 22:28",
       "fecha_iso": "2026-12-03T22:28:00-03:00",
       "fecha_raw": "03/12/2026 22:28 hs",
-      "antiguedad_horas": 10.3,
+      "antiguedad_horas": 10.8,
       "timestamp": 1796347680.0,
       "peso": 1.2
     },
@@ -85,7 +85,7 @@
       "fecha": "03/12/2026 22:12",
       "fecha_iso": "2026-12-03T22:12:51-03:00",
       "fecha_raw": "03/12/2026 22:12 hs",
-      "antiguedad_horas": 10.5,
+      "antiguedad_horas": 11.0,
       "timestamp": 1796346771.0,
       "peso": 1.05
     },
@@ -97,20 +97,8 @@
       "fecha": "03/12/2026 22:06",
       "fecha_iso": "2026-12-03T22:06:00-03:00",
       "fecha_raw": "03/12/2026 22:06 hs",
-      "antiguedad_horas": 10.7,
+      "antiguedad_horas": 11.2,
       "timestamp": 1796346360.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Liga AUF Uruguaya: Liverpool y Peñarol empataron 1-1 Viera y todo se define en el CDS",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGZKWDdsSHp3YlZ6Q2EyM0RGOEVIV3ZFTEM0TUl5dTUyYTUzTmtfZjZFT1ZybENSN2RveDFlMzdGRGNFbUkyUGRNZVAxaWdLLUlRMW5pblgzR3pVS3gtajQ0ZXBZSlVQQzB0eml4TWJDTjdIcVM0bUZDb2FjUFNtSDZKTXpCbWI3RU9GZUM0bkJISko4a1ROeUp2LXFFR3pMZE5GQ0J5ZTg3WVFSTW9xSTdLRjVia0pxR0lQUDZPbXZhLTNCcXVRLXBDNUc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 03/12/2026 a las 21:58 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "03/12/2026 21:58",
-      "fecha_iso": "2026-12-03T21:58:12-03:00",
-      "fecha_raw": "03/12/2026 21:58 hs",
-      "antiguedad_horas": 10.8,
-      "timestamp": 1796345892.0,
       "peso": 1.2
     },
     {
@@ -121,7 +109,7 @@
       "fecha": "03/12/2026 21:41",
       "fecha_iso": "2026-12-03T21:41:40-03:00",
       "fecha_raw": "03/12/2026 21:41 hs",
-      "antiguedad_horas": 11.1,
+      "antiguedad_horas": 11.6,
       "timestamp": 1796344900.0,
       "peso": 1.25
     },
@@ -133,7 +121,7 @@
       "fecha": "03/12/2026 20:46",
       "fecha_iso": "2026-12-03T20:46:43-03:00",
       "fecha_raw": "03/12/2026 20:46 hs",
-      "antiguedad_horas": 12.0,
+      "antiguedad_horas": 12.5,
       "timestamp": 1796341603.0,
       "peso": 1.25
     },
@@ -145,7 +133,7 @@
       "fecha": "03/12/2026 19:01",
       "fecha_iso": "2026-12-03T19:01:00-03:00",
       "fecha_raw": "03/12/2026 19:01 hs",
-      "antiguedad_horas": 13.7,
+      "antiguedad_horas": 14.2,
       "timestamp": 1796335260.0,
       "peso": 1.1
     },
@@ -157,9 +145,21 @@
       "fecha": "03/12/2026 17:13",
       "fecha_iso": "2026-12-03T17:13:00-03:00",
       "fecha_raw": "03/12/2026 17:13 hs",
-      "antiguedad_horas": 15.5,
+      "antiguedad_horas": 16.0,
       "timestamp": 1796328780.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Liverpool vs Peñarol por la final de la Liga AUF Uruguaya: a qué hora juegan hoy y por dónde verlo",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcnR3Ri1aMEpfZFY5aS1fM2J3SGZpek9FYlU4WEtWRnAwNmJkam1WN0k5UmZyVlFCM3pZeGZ0YVZ2b2x0REZXSjVWUEhkWTJ4ZF94R09QREUyY2Z4Y1FlZkVmYV9BLWhHSXRmX1E1SDU4N3h1dUxSQWVEb28tZFBUSWlCWnZLUHNnZW5FckMycGFvMjc4aV9Na2s0Y2tQVkxINkQyQzJfMExtVWxqVERndm9Ic0RXbUVEY1hIMGc1S1ppSExoTjVSR2UwMzF6QlRQVnR0M2djUHnSAd4BQVVfeXFMTlNfWVBVclhDUjRQSl9DVHJJS0N6VURCeVcyRkRUNEEwcEdCV1VTN0Vjd2Y5Y1lyb1RtX3lVSVUydHJXMVhqZlFWeXZrNnJIS3N5d2REa2JrRVlLbnlLSEJRUEowUU93ZWtyUlBCZ3dFaGFQMUJtSEhOZHl4YUZqUVZUeWNueHNYZldUNmo3TjlCc2JlVFk5VE85enV3U1BKbjVUUHBEYllsNkJWMjdOZG5rZV9fdFJHX2hRMXlJb0h4c3FhSWxWTG5Bc180ck9IRkk1VWRUMzd5WGxFby1R?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 16:59 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "03/12/2026 16:59",
+      "fecha_iso": "2026-12-03T16:59:00-03:00",
+      "fecha_raw": "03/12/2026 16:59 hs",
+      "antiguedad_horas": 16.3,
+      "timestamp": 1796327940.0,
+      "peso": 1.25
     },
     {
       "titulo": "Una a una: todas las listas de las elecciones en Peñarol que se llevarán a cabo el sábado 12 de diciembre",
@@ -169,7 +169,7 @@
       "fecha": "03/12/2026 12:40",
       "fecha_iso": "2026-12-03T12:40:22-03:00",
       "fecha_raw": "03/12/2026 12:40 hs",
-      "antiguedad_horas": 20.1,
+      "antiguedad_horas": 20.6,
       "timestamp": 1796312422.0,
       "peso": 1.25
     }
