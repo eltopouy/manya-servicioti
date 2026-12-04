@@ -1,5 +1,5 @@
 {
-  "actualizado": "04/12/2026 05:15",
+  "actualizado": "04/12/2026 05:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "03/12/2026 23:04",
       "fecha_iso": "2026-12-03T23:04:48-03:00",
       "fecha_raw": "03/12/2026 23:04 hs",
-      "antiguedad_horas": 6.2,
+      "antiguedad_horas": 6.7,
       "timestamp": 1796349888.0,
       "peso": 1.25
     },
@@ -73,7 +73,7 @@
       "fecha": "03/12/2026 22:28",
       "fecha_iso": "2026-12-03T22:28:00-03:00",
       "fecha_raw": "03/12/2026 22:28 hs",
-      "antiguedad_horas": 6.8,
+      "antiguedad_horas": 7.3,
       "timestamp": 1796347680.0,
       "peso": 1.2
     },
@@ -85,7 +85,7 @@
       "fecha": "03/12/2026 22:06",
       "fecha_iso": "2026-12-03T22:06:00-03:00",
       "fecha_raw": "03/12/2026 22:06 hs",
-      "antiguedad_horas": 7.2,
+      "antiguedad_horas": 7.7,
       "timestamp": 1796346360.0,
       "peso": 1.2
     },
@@ -97,7 +97,7 @@
       "fecha": "03/12/2026 21:58",
       "fecha_iso": "2026-12-03T21:58:12-03:00",
       "fecha_raw": "03/12/2026 21:58 hs",
-      "antiguedad_horas": 7.3,
+      "antiguedad_horas": 7.8,
       "timestamp": 1796345892.0,
       "peso": 1.2
     },
@@ -109,7 +109,7 @@
       "fecha": "03/12/2026 21:41",
       "fecha_iso": "2026-12-03T21:41:40-03:00",
       "fecha_raw": "03/12/2026 21:41 hs",
-      "antiguedad_horas": 7.6,
+      "antiguedad_horas": 8.1,
       "timestamp": 1796344900.0,
       "peso": 1.25
     },
@@ -121,21 +121,9 @@
       "fecha": "03/12/2026 21:09",
       "fecha_iso": "2026-12-03T21:09:30-03:00",
       "fecha_raw": "03/12/2026 21:09 hs",
-      "antiguedad_horas": 8.1,
+      "antiguedad_horas": 8.6,
       "timestamp": 1796342970.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Primera final: Con gol de Bentancourt, Liverpool vence a Peñarol en el Parque Viera",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFJsTThwNFlrWnZDdU94bGVkUGtxMlJWMWtZMWo5UUFyeHotaHJ3VHhSMThITEJURGxUVHpvamJrbWJ3ejU2T3RMc0dvTjluN2VxWWE2OEktemdoaGxZUFgwNnhMVml1Z0R3Skc1WnN5blRNY3pXdXkyanI5Zy1rVlN5bGNRUzBTdTlUNnZlcWRsUWEtUVo1ekQwVl84MmRDWGQwNUp2QkVGcjTSAbABQVVfeXFMUGJldjRUZXVOcDh5eEE1NW9oWFhJWFAxT2xXUEVTUlo3Q2hmekphVnZuNUo0RTlYdHlESEFoTVlockxpNzZGbkYyNDkxaXVzVUpyeTVFazFMVVJicG8zOEJNXzYzVU03MDNpbG5tUkFDU3BrT01xZHZfWHVUWXJucV9pcTFUcjZCU05RbjBUXzA4ZC15U2VlLXM5Q01YaTk3V3FiQkdiOVJfMVZIRjZEa3o?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 03/12/2026 a las 21:07 hs.",
-      "fuente": "Subrayado Deportes",
-      "fecha": "03/12/2026 21:07",
-      "fecha_iso": "2026-12-03T21:07:16-03:00",
-      "fecha_raw": "03/12/2026 21:07 hs",
-      "antiguedad_horas": 8.1,
-      "timestamp": 1796342836.0,
-      "peso": 1.1
     },
     {
       "titulo": "Los convocados de Liverpool y Peñarol para la final de ida del Campeonato Uruguayo 2026 - OneFootball",
@@ -145,9 +133,21 @@
       "fecha": "03/12/2026 20:00",
       "fecha_iso": "2026-12-03T20:00:00-03:00",
       "fecha_raw": "03/12/2026 20:00 hs",
-      "antiguedad_horas": 9.3,
+      "antiguedad_horas": 9.8,
       "timestamp": 1796338800.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Primera final: Liverpool recibe a Peñarol desde las 20.00 en el Parque Viera",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbmdCRWs3Sld2RnZoM1FPSVhaSEoyS2JnMnVxRVI3WlpxSnY4T0hvNzlEZ0N4VUJOMV9SaDIzZ3RJQzlQTjgwZkp1aXBWc1RyOFVfMXA2LUtYazJrUzgwQzVXcGlXbm5LMUhUNzVGWnlyUmN6aXQ2eE9GTXpDaEoyWUhROE9Lc2praXQ4ZGwwQ0F3V1pFUkdBRWFoWmRQQlo3TnpV0gGoAUFVX3lxTE1icExNV25CMUVqcHJINWNwOWxHeU1QM19zRnMtcm9kTzF0WXdFdFp4c09qcXFBaVA2c0dELWFiRmJNd0hSQzVfNFFQQ2Q5Ymdad0NGVTcxOEI4MGhWOFkyMXRTN3lDNkRKOGxyZk1qV0g0OXJwUndpWFd4c2tzQUU3SjcyR2tMZXVUX29QSWRBazdIOHdKWWR2UjcwcFhCaXpBcmZCMmlKVw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 03/12/2026 a las 19:01 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "03/12/2026 19:01",
+      "fecha_iso": "2026-12-03T19:01:00-03:00",
+      "fecha_raw": "03/12/2026 19:01 hs",
+      "antiguedad_horas": 10.7,
+      "timestamp": 1796335260.0,
+      "peso": 1.1
     },
     {
       "titulo": "Liga AUF Uruguaya: Liverpool está derrotando 1-0 a Peñarol en el Parque Viera",
@@ -157,7 +157,7 @@
       "fecha": "03/12/2026 17:13",
       "fecha_iso": "2026-12-03T17:13:00-03:00",
       "fecha_raw": "03/12/2026 17:13 hs",
-      "antiguedad_horas": 12.0,
+      "antiguedad_horas": 12.5,
       "timestamp": 1796328780.0,
       "peso": 1.2
     },
@@ -169,7 +169,7 @@
       "fecha": "03/12/2026 12:40",
       "fecha_iso": "2026-12-03T12:40:22-03:00",
       "fecha_raw": "03/12/2026 12:40 hs",
-      "antiguedad_horas": 16.6,
+      "antiguedad_horas": 17.1,
       "timestamp": 1796312422.0,
       "peso": 1.25
     }
