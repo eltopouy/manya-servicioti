@@ -1,10 +1,10 @@
 {
-  "actualizado": "04/12/2026 00:05",
+  "actualizado": "04/12/2026 00:15",
   "schema_version": "11.0",
   "fase_partido": "POST_PARTIDO",
   "estado_ciclo_vida": "POST_48H",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 2.1,
+  "horas_desde_ultimo_partido": 2.3,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
@@ -1769,9 +1769,9 @@
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
     "temperatura_c": 12.8,
-    "sensacion_c": 9.9,
-    "viento_kmh": 10.9,
-    "humedad_pct": 58,
+    "sensacion_c": 9.8,
+    "viento_kmh": 11.4,
+    "humedad_pct": 57,
     "weather_code": 1,
     "condicion": "Mayormente despejado en el Campeón del Siglo",
     "recomendacion_hincha": "Jornada fresca en el Campeón del Siglo: ir bien abrigado con campera y bufanda aurinegra.",
@@ -1789,7 +1789,7 @@
       "condicion": "Cielo despejado sobre Bañados de Carrasco",
       "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana."
     },
-    "actualizado": "04/12/2026 00:05"
+    "actualizado": "04/12/2026 00:15"
   },
   "minuto_a_minuto": [
     {

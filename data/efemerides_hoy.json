@@ -2,7 +2,132 @@
   "fecha_consulta": "04/12/2026",
   "dia_mes": "4 de Diciembre",
   "fuente": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
-  "total_partidos_dia": 0,
-  "partidos_historicos": [],
-  "cumpleanos_glorias": []
+  "total_partidos_dia": 10,
+  "partidos_historicos": [
+    {
+      "fecha": "2021-12-04",
+      "ano": "2021",
+      "rival": "Sud América",
+      "goles_penarol": 3,
+      "goles_rival": 1,
+      "resultado": "Peñarol 3 - 1 Sud América",
+      "torneo": "Torneo Clausura",
+      "estadio": "Campeón del Siglo",
+      "goles_detalle": ", Agustín Canobbio (P) 57', Tomás Andrade (S) 70', Jesús Trindade (P) 90+4' y Jesús Trindade (P) 90+7'"
+    },
+    {
+      "fecha": "2003-12-04",
+      "ano": "2003",
+      "rival": "Nacional",
+      "goles_penarol": 1,
+      "goles_rival": 0,
+      "resultado": "Peñarol 1 - 0 Nacional",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Joe Emerson Bizera (P) 45+3'"
+    },
+    {
+      "fecha": "1994-12-04",
+      "ano": "1994",
+      "rival": "Cerro",
+      "goles_penarol": 4,
+      "goles_rival": 0,
+      "resultado": "Peñarol 4 - 0 Cerro",
+      "torneo": "Torneo Liguilla Pre Libertadores",
+      "estadio": "Centenario",
+      "goles_detalle": "Antonio Pacheco (P) 50', Carlos Aguilera (P) 71', Pablo Javier Bengoechea (P) 78' de penal y Carlos Aguilera (P) 81'"
+    },
+    {
+      "fecha": "1988-12-04",
+      "ano": "1988",
+      "rival": "Montevideo Wanderers",
+      "goles_penarol": 1,
+      "goles_rival": 0,
+      "resultado": "Peñarol 1 - 0 Montevideo Wanderers",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Parque Alfredo Víctor Viera",
+      "goles_detalle": "Adolfo Barán (P) 22'"
+    },
+    {
+      "fecha": "1982-12-04",
+      "ano": "1982",
+      "rival": "Cerro",
+      "goles_penarol": 2,
+      "goles_rival": 1,
+      "resultado": "Peñarol 2 - 1 Cerro",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Luis Alberto Tróccoli",
+      "goles_detalle": "José Luis Zalazar 25' de penal y Daniel Rodríguez 88'"
+    },
+    {
+      "fecha": "1978-12-04",
+      "ano": "1978",
+      "rival": "Defensor",
+      "goles_penarol": 4,
+      "goles_rival": 1,
+      "resultado": "Peñarol 4 - 1 Defensor",
+      "torneo": "Torneo Liguilla Pre Libertadores",
+      "estadio": "Centenario",
+      "goles_detalle": "Juan Vicente Morales 10', Venancio Ramos 22' y 33' y Fernando Morena 82'"
+    },
+    {
+      "fecha": "1956-12-04",
+      "ano": "1956",
+      "rival": "Montevideo Wanderers",
+      "goles_penarol": 1,
+      "goles_rival": 0,
+      "resultado": "Peñarol 1 - 0 Montevideo Wanderers",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Óscar Míguez (P) 36'"
+    },
+    {
+      "fecha": "1955-12-04",
+      "ano": "1955",
+      "rival": "Internacional (Bra)",
+      "goles_penarol": 2,
+      "goles_rival": 0,
+      "resultado": "Peñarol 2 - 0 Internacional (Bra)",
+      "torneo": "Amistoso (internacional)",
+      "estadio": "Dos Eucaliptus de Porto Alegre",
+      "goles_detalle": "Carlos Borges 34' y Daniel Melgarejo 47'"
+    }
+  ],
+  "cumpleanos_glorias": [
+    {
+      "nombre": "Óscar Míguez",
+      "fecha_nacimiento": "1927-12-05T00:00:00.000Z",
+      "partidos": null,
+      "goles": null,
+      "titulos": 0
+    },
+    {
+      "nombre": "Marcelo Zalayeta",
+      "fecha_nacimiento": "1978-12-05T00:00:00.000Z",
+      "partidos": null,
+      "goles": null,
+      "titulos": 0
+    },
+    {
+      "nombre": "Alberto Spencer",
+      "fecha_nacimiento": "1937-12-06T00:00:00.000Z",
+      "partidos": null,
+      "goles": null,
+      "titulos": 0
+    },
+    {
+      "nombre": "Walkir Silva",
+      "fecha_nacimiento": "1959-12-06T00:00:00.000Z",
+      "partidos": null,
+      "goles": null,
+      "titulos": 0
+    },
+    {
+      "nombre": "Raúl Schiaffino",
+      "fecha_nacimiento": "1923-12-07T00:00:00.000Z",
+      "partidos": null,
+      "goles": null,
+      "titulos": 0
+    }
+  ]
 }
