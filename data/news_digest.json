@@ -1,5 +1,5 @@
 {
-  "actualizado": "03/12/2026 22:15",
+  "actualizado": "03/12/2026 22:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -54,6 +54,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Los mejores y los que quedaron en deuda de la primera final entre Liverpool y Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS1RIdkotNE84bGdNV3N2U3N3WUc4TlRIMklPVVNzLXJEdHBpdnJ4Qno4VmZfcDQzRkItTDBsRklTVnFseFl0ZWt5cGJ1THdsbFhlb3YzUmRXVTJYZlBacXREVXpoUm1JY1E1NnBsN3Rhenkxbk16bFp0Ulltc0JPZmJQZ20yWUo0LTFQTExKcGkydUNXcUplSGxBbThXUkFsU0lTT3hDU0ZHTldOYXcxZFFjYVgwblBPdG9DMGFtaTZKUDZjYk1zQXBYY01Rd9IB8gFBVV95cUxOT1k1YWxGbTlMajZNVHd5U0RxTllCbFVDUzhXSkxPOS1MWmFaa1VGT19LWUdUajRYNjRPTFNhZGF6REM2VG1vSGF0Y01aUmhSVmg5bmZLUEx4YjdFRTZWRWlqUjdkaWVnLVJ5VmluTTRoX0FjSEdRRk1JYWlLS2w5a3VKVnVQX2haQnpELXZyZkJMeXpMRnRUR0swWGdBUm5Ma19WTWMycUtmaDFEcnotNjlJTFpQUDNDYzRFU0ppVkNoV1lsS0Z4TmRadXBqTjFGcXhfZmpMemdFM2JhQkRuVnhfQlRZYjNIQk5UcVRHTzlHdw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 03/12/2026 a las 22:06 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "03/12/2026 22:06",
+      "fecha_iso": "2026-12-03T22:06:00-03:00",
+      "fecha_raw": "03/12/2026 22:06 hs",
+      "antiguedad_horas": 0.7,
+      "timestamp": 1796346360.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "Primera final: con goles de Bentancourt y Arezo, Liverpool y Peñarol empataron en el Parque Viera",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUzJfS0d2c2JGczdoX0NQWTh0dk5fU2lkMGM2c0pXdXh3SnJERDlFaVJnRGhCcllnU2lhemp2dTZDREhQTFRzZlFjTUh2Rl9INXZjU2xVTnNLNHVEVDc3alBWa0d5SmVKaGN6Uy1TQmZNeGExUXowMkNyaFBrRHJYMXM0RlFRdzRvdjBOb01sdlk5bmRjajRzbVVSeVRhcTVueWJ6RkhaWlVNbEdjM2VsVmRsQ3Z3d2toM2RJbEl4VnbSAcYBQVVfeXFMTW8yQzQ0U00wRzNQb0dHUGxkekFBMXVSUjZxcDhBNW9lekhGdmJndEJGeXZmWWJROFQ0UFpTcGF3TUtzMlhIaU9UcHhhcE5oTlJyblVMcWV5TXE5NTV5d25LZC1CYnVlNHBZdnowMnFSM1JJaThoUHdnbVoxWGRzNGhRdVctY3ZFdzZvczhYOVpQM2FvbmJhVHdHakZrS2FRQmkwTm5CX01GVnNVRHJRa3BOX3JOT2IwQUszTEZtTFlfSjd0ZVZB?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 03/12/2026 a las 22:01 hs.",
@@ -61,20 +73,32 @@
       "fecha": "03/12/2026 22:01",
       "fecha_iso": "2026-12-03T22:01:13-03:00",
       "fecha_raw": "03/12/2026 22:01 hs",
-      "antiguedad_horas": 0.2,
+      "antiguedad_horas": 0.7,
       "timestamp": 1796346073.0,
       "peso": 1.1
     },
     {
-      "titulo": "El 1x1 de Liverpool ante Peñarol tras el primer tiempo: del gol de Bentancourt a las atajadas de Bernatene",
+      "titulo": "El 1x1 de Liverpool ante Peñarol en la primera final: del gol de Bentancourt al liderazgo de Federico Martínez",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSEZJWUJTSXNyNEtoZWw4UFZ4WTE4TEhKQmtfamVENlAtVTBSV3RPZnp1ZjQ2VVNRYmxyZGJidm4zNUdoYVRuX3dDNGdfSFV2Z0xzcWhBdzFvZWMxY2lrUjRTSnBoMkZfakN0eDJScUx3TmFSVE1rM09jUndCLXFTcGVBN1RHdWVEWlVITDNtUHN2TTJXZjJCR2hxYnBQOHU4amJrRHpGWnhUVklVZ0FaV2pKSjNTVF9CV0N1Y3lZVW0yaEtkakhGOG10c1lsM0dyYS1Yb1VmZlZSLVFtcjhN?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 20:46 hs.",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 22:00 hs.",
       "fuente": "Ovación Digital (El País)",
-      "fecha": "03/12/2026 20:46",
-      "fecha_iso": "2026-12-03T20:46:43-03:00",
-      "fecha_raw": "03/12/2026 20:46 hs",
-      "antiguedad_horas": 1.5,
-      "timestamp": 1796341603.0,
+      "fecha": "03/12/2026 22:00",
+      "fecha_iso": "2026-12-03T22:00:32-03:00",
+      "fecha_raw": "03/12/2026 22:00 hs",
+      "antiguedad_horas": 0.7,
+      "timestamp": 1796346032.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Rubén Bentancourt le hizo otro gol a Peñarol y reafirmó su condición de verdugo aurinegro: cuántos lleva",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWEY1RDkxMVlLamtOOGFFTW9tNG5JSVJZeFJ0bHpZVkVoQ0ZHNmswRklMc215Qmx5VjA0c2d3M2RZNGtZSHdXWW94OUpSRUs2YndUMjd6WmJJM2ZqRUlaMVB4M2Z3aTY3VmlMWUVtcnpTNVRZWVlsZFh1MXdFeXBsMlhiQWZRTE82T1pLbi1fSEcteHNJd3pZUG1jbFJlS2htUEtObDNaV2hWYVlQOC1aZDZhZ1RRR1BGVnphMS1xaVJPYVJiZjhNVkh5VllTV0VHaHRmY0xFeXhKT1V5?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 21:09 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "03/12/2026 21:09",
+      "fecha_iso": "2026-12-03T21:09:30-03:00",
+      "fecha_raw": "03/12/2026 21:09 hs",
+      "antiguedad_horas": 1.6,
+      "timestamp": 1796342970.0,
       "peso": 1.25
     },
     {
@@ -85,7 +109,7 @@
       "fecha": "03/12/2026 18:03",
       "fecha_iso": "2026-12-03T18:03:06-03:00",
       "fecha_raw": "03/12/2026 18:03 hs",
-      "antiguedad_horas": 4.2,
+      "antiguedad_horas": 4.7,
       "timestamp": 1796331786.0,
       "peso": 1.05
     },
@@ -97,7 +121,7 @@
       "fecha": "03/12/2026 17:13",
       "fecha_iso": "2026-12-03T17:13:00-03:00",
       "fecha_raw": "03/12/2026 17:13 hs",
-      "antiguedad_horas": 5.0,
+      "antiguedad_horas": 5.5,
       "timestamp": 1796328780.0,
       "peso": 1.2
     },
@@ -109,7 +133,7 @@
       "fecha": "03/12/2026 12:40",
       "fecha_iso": "2026-12-03T12:40:22-03:00",
       "fecha_raw": "03/12/2026 12:40 hs",
-      "antiguedad_horas": 9.6,
+      "antiguedad_horas": 10.1,
       "timestamp": 1796312422.0,
       "peso": 1.25
     },
@@ -121,7 +145,7 @@
       "fecha": "03/12/2026 11:14",
       "fecha_iso": "2026-12-03T11:14:00-03:00",
       "fecha_raw": "03/12/2026 11:14 hs",
-      "antiguedad_horas": 11.0,
+      "antiguedad_horas": 11.5,
       "timestamp": 1796307240.0,
       "peso": 1.05
     },
@@ -133,7 +157,7 @@
       "fecha": "03/12/2026 11:02",
       "fecha_iso": "2026-12-03T11:02:43-03:00",
       "fecha_raw": "03/12/2026 11:02 hs",
-      "antiguedad_horas": 11.2,
+      "antiguedad_horas": 11.7,
       "timestamp": 1796306563.0,
       "peso": 1.25
     },
@@ -145,33 +169,9 @@
       "fecha": "03/12/2026 09:42",
       "fecha_iso": "2026-12-03T09:42:00-03:00",
       "fecha_raw": "03/12/2026 09:42 hs",
-      "antiguedad_horas": 12.6,
+      "antiguedad_horas": 13.1,
       "timestamp": 1796301720.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Liverpool vs Peñarol: el pronóstico de la IA para la primera final de la Liga AUF Uruguaya que se juega este jueves",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVm1TMkh0VWV3V2ViZzVWeEFGeGpDRThtblBWb2hnek5PVWREZmd1M3VwOU1xSGRaWHdYQUZfV0U3eThfWWlkZ0ZNd0ZKOVNtazhyNmFlNzhFbnJUblBjNkJTUUtyanFVeTA2UWtYbG5DbVgwaG1xSXR1SlFSOFFlSERPSlZTVlBFTzc2MUltY0ZRRVFhUkgwMWc2bHIzUVZkRy12V0FHRFNOZ1JITUloVUxreXU1dnJLeUN0cG1kcW1HdUVDaFVjLThHeGRkaXhEUGdNRWd4X3JSNU01NEFybUJOWnFxQdIB6wFBVV95cUxQQlMzMktaX1hjMDJfLWhyb0xhYVRfQkZWbVNnRUplZGo3VjMxMklXR0oxbDlnWV9NY056azRKZVBVM0Zyci1TQlBrQTFxTThsdlE4YmUwMk0tQjVWd0FTYnJvLVg5bmxWb04yaTNObm1ab3BsU1ViX1I2Sk9fc1VtZDBZOFl4ZDg0eTRSX2VpS3Q3VjZySHh3enNIc2h2UjhUZnZacjhqUVJQc3dqZ05JMmY2U1pKQ0NNLXA4WHVaMENISFdvb1NXNk9BODIwaTBwSzdhX1lDUHNhZlhSRlJrck1ucU5JSzhWcHFj?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 09:28 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "03/12/2026 09:28",
-      "fecha_iso": "2026-12-03T09:28:00-03:00",
-      "fecha_raw": "03/12/2026 09:28 hs",
-      "antiguedad_horas": 12.8,
-      "timestamp": 1796300880.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Javier Cabrera afuera del equipo titular de Peñarol para enfrentar a Liverpool en la primera final de la Liga AUF",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYVgxTGtLQmJ2VHRPV0ZGYUVYQnNFVXQ3SEZnei1jRU9lSURlWDl2b1Q1YjJ2MEVsSE5FU2o0S2p2LWQ0QjRiMEU2bUlGNTByLTluaU42bTBmMVN1S1k2QmNZNDNEVEpLVFBjYzdZWDg5VXFPWUdCZ1hfN2JFZmJITnhGUkNXbEN1bDB3b0FoQWFyVUNCSS03b3FMQ0Z6Qzd2UWJTM2xRZ0QydmgxMzNWM2lIVERkdUVZdWhSalZaSlBfRXJBWjFLT1lFSTM5M2Q5X0tUandUY0RrZ2hqcmM4ZlZfLTY?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 09:15 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "03/12/2026 09:15",
-      "fecha_iso": "2026-12-03T09:15:14-03:00",
-      "fecha_raw": "03/12/2026 09:15 hs",
-      "antiguedad_horas": 13.0,
-      "timestamp": 1796300114.0,
-      "peso": 1.25
     }
   ]
 }
