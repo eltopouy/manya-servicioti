@@ -5,109 +5,95 @@
   "total_partidos_dia": 10,
   "partidos_historicos": [
     {
-      "fecha": "2017-12-03",
-      "ano": "2017",
-      "rival": "Racing",
-      "goles_penarol": 4,
-      "goles_rival": 0,
-      "resultado": "Peñarol 4 - 0 Racing",
+      "fecha": "2021-12-04",
+      "ano": "2021",
+      "rival": "Sud América",
+      "goles_penarol": 3,
+      "goles_rival": 1,
+      "resultado": "Peñarol 3 - 1 Sud América",
       "torneo": "Torneo Clausura",
       "estadio": "Campeón del Siglo",
-      "goles_detalle": "Diego Rossi (P) 1', Fabián Estoyanoff (P) 10', Maximiliano Rodríguez (P) 47' y Cristian Rodríguez (P) 90'"
+      "goles_detalle": ", Agustín Canobbio (P) 57', Tomás Andrade (S) 70', Jesús Trindade (P) 90+4' y Jesús Trindade (P) 90+7'"
     },
     {
-      "fecha": "2011-12-03",
-      "ano": "2011",
-      "rival": "Cerrito",
-      "goles_penarol": 5,
-      "goles_rival": 0,
-      "resultado": "Peñarol 5 - 0 Cerrito",
-      "torneo": "Torneo Apertura",
-      "estadio": "Centenario",
-      "goles_detalle": "Marcelo Zalayeta (P) 42', Santiago Silva (P) 58', Santiago Silva (P) 62', Emilio Mac Eachen (P) 71' y João Pedro (P) 86' de penal"
-    },
-    {
-      "fecha": "1989-12-03",
-      "ano": "1989",
-      "rival": "Danubio",
-      "goles_penarol": 2,
-      "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 Danubio",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Edgar Borges (D) 29', Diego Aguirre (P) 71' y Gabriel Cedrés (P) 81'"
-    },
-    {
-      "fecha": "1985-12-03",
-      "ano": "1985",
-      "rival": "Kidderpore (Ind)",
-      "goles_penarol": 5,
-      "goles_rival": 1,
-      "resultado": "Peñarol 5 - 1 Kidderpore (Ind)",
-      "torneo": "Torneo Octogonal, Copa I.F.A. Shield",
-      "estadio": "Salt Lake Stadium de Calcuta",
-      "goles_detalle": "Ernesto Vargas (1), Luis Guelmo (1), Hebert Revetria (3)"
-    },
-    {
-      "fecha": "1983-12-03",
-      "ano": "1983",
-      "rival": "River Plate",
+      "fecha": "2003-12-04",
+      "ano": "2003",
+      "rival": "Nacional",
       "goles_penarol": 1,
       "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 River Plate",
+      "resultado": "Peñarol 1 - 0 Nacional",
       "torneo": "Campeonato Uruguayo",
-      "estadio": "Parque Federico Omar Saroldi",
-      "goles_detalle": "José Luis Zalazar 13'"
+      "estadio": "Centenario",
+      "goles_detalle": "Joe Emerson Bizera (P) 45+3'"
     },
     {
-      "fecha": "1977-12-03",
-      "ano": "1977",
-      "rival": "Bella Vista",
+      "fecha": "1994-12-04",
+      "ano": "1994",
+      "rival": "Cerro",
       "goles_penarol": 4,
-      "goles_rival": 2,
-      "resultado": "Peñarol 4 - 2 Bella Vista",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Venancio Ramos (2) 12' y 90', Carlos Simaldone 35' y Fernando Morena 89' de penal"
-    },
-    {
-      "fecha": "1967-12-03",
-      "ano": "1967",
-      "rival": "Nacional",
-      "goles_penarol": 2,
       "goles_rival": 0,
-      "resultado": "Peñarol 2 - 0 Nacional",
-      "torneo": "Campeonato Uruguayo",
+      "resultado": "Peñarol 4 - 0 Cerro",
+      "torneo": "Torneo Liguilla Pre Libertadores",
       "estadio": "Centenario",
-      "goles_detalle": "Héctor Silva 44' y Mario Omar Méndez 85' de penal"
+      "goles_detalle": "Antonio Pacheco (P) 50', Carlos Aguilera (P) 71', Pablo Javier Bengoechea (P) 78' de penal y Carlos Aguilera (P) 81'"
     },
     {
-      "fecha": "1950-12-03",
-      "ano": "1950",
-      "rival": "Danubio",
+      "fecha": "1988-12-04",
+      "ano": "1988",
+      "rival": "Montevideo Wanderers",
+      "goles_penarol": 1,
+      "goles_rival": 0,
+      "resultado": "Peñarol 1 - 0 Montevideo Wanderers",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Parque Alfredo Víctor Viera",
+      "goles_detalle": "Adolfo Barán (P) 22'"
+    },
+    {
+      "fecha": "1982-12-04",
+      "ano": "1982",
+      "rival": "Cerro",
+      "goles_penarol": 2,
+      "goles_rival": 1,
+      "resultado": "Peñarol 2 - 1 Cerro",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Luis Alberto Tróccoli",
+      "goles_detalle": "José Luis Zalazar 25' de penal y Daniel Rodríguez 88'"
+    },
+    {
+      "fecha": "1978-12-04",
+      "ano": "1978",
+      "rival": "Defensor",
       "goles_penarol": 4,
       "goles_rival": 1,
-      "resultado": "Peñarol 4 - 1 Danubio",
+      "resultado": "Peñarol 4 - 1 Defensor",
+      "torneo": "Torneo Liguilla Pre Libertadores",
+      "estadio": "Centenario",
+      "goles_detalle": "Juan Vicente Morales 10', Venancio Ramos 22' y 33' y Fernando Morena 82'"
+    },
+    {
+      "fecha": "1956-12-04",
+      "ano": "1956",
+      "rival": "Montevideo Wanderers",
+      "goles_penarol": 1,
+      "goles_rival": 0,
+      "resultado": "Peñarol 1 - 0 Montevideo Wanderers",
       "torneo": "Campeonato Uruguayo",
       "estadio": "Centenario",
-      "goles_detalle": "Ernesto Vidal 22', Juan Alberto Schiaffino 42', Óscar Míguez 49' y Washington Ortuño 53'"
+      "goles_detalle": "Óscar Míguez (P) 36'"
+    },
+    {
+      "fecha": "1955-12-04",
+      "ano": "1955",
+      "rival": "Internacional (Bra)",
+      "goles_penarol": 2,
+      "goles_rival": 0,
+      "resultado": "Peñarol 2 - 0 Internacional (Bra)",
+      "torneo": "Amistoso (internacional)",
+      "estadio": "Dos Eucaliptus de Porto Alegre",
+      "goles_detalle": "Carlos Borges 34' y Daniel Melgarejo 47'"
     }
   ],
   "cumpleanos_glorias": [
-    {
-      "nombre": "Pedro Rocha",
-      "fecha_nacimiento": "1942-12-03T00:00:00.000Z",
-      "partidos": null,
-      "goles": null,
-      "titulos": 0
-    },
-    {
-      "nombre": "Luis Garisto",
-      "fecha_nacimiento": "1945-12-03T00:00:00.000Z",
-      "partidos": null,
-      "goles": null,
-      "titulos": 0
-    },
     {
       "nombre": "Óscar Míguez",
       "fecha_nacimiento": "1927-12-05T00:00:00.000Z",
@@ -132,6 +118,13 @@
     {
       "nombre": "Walkir Silva",
       "fecha_nacimiento": "1959-12-06T00:00:00.000Z",
+      "partidos": null,
+      "goles": null,
+      "titulos": 0
+    },
+    {
+      "nombre": "Raúl Schiaffino",
+      "fecha_nacimiento": "1923-12-07T00:00:00.000Z",
       "partidos": null,
       "goles": null,
       "titulos": 0

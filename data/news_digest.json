@@ -1,5 +1,5 @@
 {
-  "actualizado": "03/12/2026 20:45",
+  "actualizado": "03/12/2026 21:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -54,15 +54,15 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Primera final: Liverpool recibe a Peñarol desde las 20.00 en el Parque Viera",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbmdCRWs3Sld2RnZoM1FPSVhaSEoyS2JnMnVxRVI3WlpxSnY4T0hvNzlEZ0N4VUJOMV9SaDIzZ3RJQzlQTjgwZkp1aXBWc1RyOFVfMXA2LUtYazJrUzgwQzVXcGlXbm5LMUhUNzVGWnlyUmN6aXQ2eE9GTXpDaEoyWUhROE9Lc2praXQ4ZGwwQ0F3V1pFUkdBRWFoWmRQQlo3TnpV0gGoAUFVX3lxTE1icExNV25CMUVqcHJINWNwOWxHeU1QM19zRnMtcm9kTzF0WXdFdFp4c09qcXFBaVA2c0dELWFiRmJNd0hSQzVfNFFQQ2Q5Ymdad0NGVTcxOEI4MGhWOFkyMXRTN3lDNkRKOGxyZk1qV0g0OXJwUndpWFd4c2tzQUU3SjcyR2tMZXVUX29QSWRBazdIOHdKWWR2UjcwcFhCaXpBcmZCMmlKVw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 03/12/2026 a las 19:01 hs.",
+      "titulo": "Primera final: Con gol de Bentancourt, Liverpool vence a Peñarol en el Parque Viera",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFJsTThwNFlrWnZDdU94bGVkUGtxMlJWMWtZMWo5UUFyeHotaHJ3VHhSMThITEJURGxUVHpvamJrbWJ3ejU2T3RMc0dvTjluN2VxWWE2OEktemdoaGxZUFgwNnhMVml1Z0R3Skc1WnN5blRNY3pXdXkyanI5Zy1rVlN5bGNRUzBTdTlUNnZlcWRsUWEtUVo1ekQwVl84MmRDWGQwNUp2QkVGcjTSAbABQVVfeXFMUGJldjRUZXVOcDh5eEE1NW9oWFhJWFAxT2xXUEVTUlo3Q2hmekphVnZuNUo0RTlYdHlESEFoTVlockxpNzZGbkYyNDkxaXVzVUpyeTVFazFMVVJicG8zOEJNXzYzVU03MDNpbG5tUkFDU3BrT01xZHZfWHVUWXJucV9pcTFUcjZCU05RbjBUXzA4ZC15U2VlLXM5Q01YaTk3V3FiQkdiOVJfMVZIRjZEa3o?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 03/12/2026 a las 21:07 hs.",
       "fuente": "Subrayado Deportes",
-      "fecha": "03/12/2026 19:01",
-      "fecha_iso": "2026-12-03T19:01:00-03:00",
-      "fecha_raw": "03/12/2026 19:01 hs",
-      "antiguedad_horas": 1.7,
-      "timestamp": 1796335260.0,
+      "fecha": "03/12/2026 21:07",
+      "fecha_iso": "2026-12-03T21:07:16-03:00",
+      "fecha_raw": "03/12/2026 21:07 hs",
+      "antiguedad_horas": 0.1,
+      "timestamp": 1796342836.0,
       "peso": 1.1
     },
     {
@@ -73,9 +73,21 @@
       "fecha": "03/12/2026 18:03",
       "fecha_iso": "2026-12-03T18:03:06-03:00",
       "fecha_raw": "03/12/2026 18:03 hs",
-      "antiguedad_horas": 2.7,
+      "antiguedad_horas": 3.2,
       "timestamp": 1796331786.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Liga AUF Uruguaya: Liverpool está derrotando 1-0 a Peñarol en el Parque Viera",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVVlzTzZzOC1BRlhENmQwTk1VTzJnX2ZDcWtKY1FSOGRqbm1EUklmVjhMVmxNT0IySlpMLTR4M2hmOXBXdTFEOEc3Zy05SmtkUjBVc1BzODR6NWNJeHMwNGQ1aEF0M0NZb29GandjZ3hsQ3Y2d2o1OG4zY0xLakpuaXBIUGFqSG1oLVJjakxUSGxVY2lPazBKTGpuRFA3clJ3RmtCcTlHbURkVWRtMU45TWluM2dJQ0p4Z0dzY2M2ZGZOZw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 03/12/2026 a las 17:13 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "03/12/2026 17:13",
+      "fecha_iso": "2026-12-03T17:13:00-03:00",
+      "fecha_raw": "03/12/2026 17:13 hs",
+      "antiguedad_horas": 4.0,
+      "timestamp": 1796328780.0,
+      "peso": 1.2
     },
     {
       "titulo": "Una a una: todas las listas de las elecciones en Peñarol que se llevarán a cabo el sábado 12 de diciembre",
@@ -85,7 +97,7 @@
       "fecha": "03/12/2026 12:40",
       "fecha_iso": "2026-12-03T12:40:22-03:00",
       "fecha_raw": "03/12/2026 12:40 hs",
-      "antiguedad_horas": 8.1,
+      "antiguedad_horas": 8.6,
       "timestamp": 1796312422.0,
       "peso": 1.25
     },
@@ -97,7 +109,7 @@
       "fecha": "03/12/2026 11:14",
       "fecha_iso": "2026-12-03T11:14:00-03:00",
       "fecha_raw": "03/12/2026 11:14 hs",
-      "antiguedad_horas": 9.5,
+      "antiguedad_horas": 10.0,
       "timestamp": 1796307240.0,
       "peso": 1.05
     },
@@ -109,7 +121,7 @@
       "fecha": "03/12/2026 11:02",
       "fecha_iso": "2026-12-03T11:02:43-03:00",
       "fecha_raw": "03/12/2026 11:02 hs",
-      "antiguedad_horas": 9.7,
+      "antiguedad_horas": 10.2,
       "timestamp": 1796306563.0,
       "peso": 1.25
     },
@@ -121,7 +133,7 @@
       "fecha": "03/12/2026 09:42",
       "fecha_iso": "2026-12-03T09:42:00-03:00",
       "fecha_raw": "03/12/2026 09:42 hs",
-      "antiguedad_horas": 11.1,
+      "antiguedad_horas": 11.6,
       "timestamp": 1796301720.0,
       "peso": 1.2
     },
@@ -133,7 +145,7 @@
       "fecha": "03/12/2026 09:28",
       "fecha_iso": "2026-12-03T09:28:00-03:00",
       "fecha_raw": "03/12/2026 09:28 hs",
-      "antiguedad_horas": 11.3,
+      "antiguedad_horas": 11.8,
       "timestamp": 1796300880.0,
       "peso": 1.25
     },
@@ -145,7 +157,7 @@
       "fecha": "03/12/2026 09:15",
       "fecha_iso": "2026-12-03T09:15:14-03:00",
       "fecha_raw": "03/12/2026 09:15 hs",
-      "antiguedad_horas": 11.5,
+      "antiguedad_horas": 12.0,
       "timestamp": 1796300114.0,
       "peso": 1.25
     },
@@ -157,20 +169,8 @@
       "fecha": "03/12/2026 08:44",
       "fecha_iso": "2026-12-03T08:44:00-03:00",
       "fecha_raw": "03/12/2026 08:44 hs",
-      "antiguedad_horas": 12.0,
+      "antiguedad_horas": 12.5,
       "timestamp": 1796298240.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Edgardo Lasalvia: cómo frenar la violencia, el “pacto de caballerosidad” que pide en Peñarol y sus “malas decisiones”",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc0c1bWItTHE0S1Q1dWdEVUx6aDNFeFdxMU5rNDdzQXVxbi1JSV9EY3c0VkpDNWFtYWN5VlBJSDRZaXNSV2liY29OSjlnS2lvd0l4MU9uZUxMYkRPTjNzRkVWS0lsY0ZqeGlDWHI5cThrbDg0Y2dydVZiRHkyRXRvWVlwRzBvTkNDVTdPRUVFUThjYVc1VG43TFZqU3hZQ05Tc211MWlZYVlQQzhMdVV2Nlg5M0RGcWdQRElnczZmdUxTNDFTVGpuZllrQm55Q3M0bkI4MGd6U0FHUjZ0UXRod1FlWW93eWc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 03:31 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "03/12/2026 03:31",
-      "fecha_iso": "2026-12-03T03:31:20-03:00",
-      "fecha_raw": "03/12/2026 03:31 hs",
-      "antiguedad_horas": 17.2,
-      "timestamp": 1796279480.0,
       "peso": 1.25
     }
   ]

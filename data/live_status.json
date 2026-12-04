@@ -1,14 +1,14 @@
 {
-  "actualizado": "03/12/2026 20:45",
+  "actualizado": "03/12/2026 21:15",
   "schema_version": "11.0",
   "fase_partido": "EN_VIVO",
   "estado_ciclo_vida": "EN_VIVO",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 338.3,
+  "horas_desde_ultimo_partido": 338.8,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
-  "alerta_banner": "🔴 EN VIVO AHORA: Liverpool 1 - 0 Peñarol (45')",
+  "alerta_banner": "🔴 EN VIVO AHORA: Liverpool 1 - 1 Peñarol (57')",
   "resumen_temporada": {
     "penarol_anual_pts": 66,
     "penarol_anual_pos": 1,
@@ -52,20 +52,31 @@
       "abreviatura": "PEN",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
-      "goles": "0",
+      "goles": "1",
       "es_penarol": true,
       "winner": false,
       "shootout_score": null
     },
-    "minuto_reloj": "45'",
-    "tiempo_periodo": 1,
+    "minuto_reloj": "57'",
+    "tiempo_periodo": 2,
     "completado": false,
     "state": "in",
     "tv": "VTV Plus / Disney+ Premium",
     "es_hoy": true,
     "fase": "EN_VIVO",
     "detalles_avanzados": {
-      "goles": [],
+      "goles": [
+        {
+          "minuto": "45'",
+          "texto": "Rubén Betancourt (Liverpool) Gol a los 45'",
+          "equipo": "Liverpool"
+        },
+        {
+          "minuto": "53'",
+          "texto": "Matías Arezo (Peñarol) Gol a los 53'",
+          "equipo": "Peñarol"
+        }
+      ],
       "tarjetas": [],
       "estadisticas": {},
       "titulares_penarol": [],
@@ -98,13 +109,13 @@
       "abreviatura": "PEN",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
-      "goles": "0",
+      "goles": "1",
       "es_penarol": true,
       "winner": false,
       "shootout_score": null
     },
-    "minuto_reloj": "45'",
-    "tiempo_periodo": 1,
+    "minuto_reloj": "57'",
+    "tiempo_periodo": 2,
     "completado": false,
     "state": "in",
     "tv": "VTV Plus / Disney+ Premium",
@@ -456,13 +467,13 @@
         "abreviatura": "PEN",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
         "escudo": "assets/img/escudos/escudo_penarol.webp",
-        "goles": "0",
+        "goles": "1",
         "es_penarol": true,
         "winner": false,
         "shootout_score": null
       },
-      "minuto_reloj": "45'",
-      "tiempo_periodo": 1,
+      "minuto_reloj": "57'",
+      "tiempo_periodo": 2,
       "completado": false,
       "state": "in",
       "tv": "VTV Plus / Disney+ Premium",
@@ -1785,13 +1796,13 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 14.1,
-    "sensacion_c": 13.1,
-    "viento_kmh": 2.5,
-    "humedad_pct": 65,
+    "temperatura_c": 13.4,
+    "sensacion_c": 12.0,
+    "viento_kmh": 4.6,
+    "humedad_pct": 67,
     "weather_code": 1,
     "condicion": "Mayormente despejado en el Campeón del Siglo",
-    "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
+    "recomendacion_hincha": "Jornada fresca en el Campeón del Siglo: ir bien abrigado con campera y bufanda aurinegra.",
     "pronostico_partido": {
       "disponible": true,
       "partido": "Liverpool vs Peñarol",
@@ -1799,14 +1810,14 @@
       "hora_objetivo": "2026-12-03T20:00",
       "fecha_legible": "Jueves 03/12/2026 20:00 hs",
       "temperatura_c": 15.3,
-      "sensacion_c": 14.8,
+      "sensacion_c": 14.7,
       "prob_lluvia_pct": 0,
-      "viento_kmh": 0.2,
+      "viento_kmh": 0.8,
       "weather_code": 0,
       "condicion": "Cielo despejado sobre Bañados de Carrasco",
       "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana."
     },
-    "actualizado": "03/12/2026 20:45"
+    "actualizado": "03/12/2026 21:15"
   },
   "minuto_a_minuto": [
     {
@@ -1815,6 +1826,20 @@
       "tipo": "inicio",
       "titulo": "Comenzó el partido en Parque Alfredo Víctor Viera",
       "descripcion": "Rueda la pelota para Liverpool vs Peñarol por Campeonato Uruguayo 2026."
+    },
+    {
+      "minuto": "45'",
+      "icono": "⚽",
+      "tipo": "gol_rival",
+      "titulo": "Gol de Liverpool",
+      "descripcion": "Rubén Betancourt (Liverpool) Gol a los 45'"
+    },
+    {
+      "minuto": "53'",
+      "icono": "⚽",
+      "tipo": "gol_penarol",
+      "titulo": "¡GOOOL DE PEÑAROL!",
+      "descripcion": "Matías Arezo (Peñarol) Gol a los 53'"
     }
   ],
   "minuto_a_minuto_event_id": "401936535",
