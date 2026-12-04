@@ -1,5 +1,5 @@
 {
-  "actualizado": "04/12/2026 17:45",
+  "actualizado": "04/12/2026 18:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -54,6 +54,30 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Freddy García anunció preacuerdo por el naming del Campeón del Siglo: \"Ya negociamos el monto de la inversión\"",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTTR3aVRpWHdiVE9GRVMxQjVsY242N25UaUx5S3V2MW12bGg3UUJ3M0VrbE1vcGNfbTZWN0JUSEJEQlJxUDZOeTlxWGVKdFVMWHFjRUVnZWJSNjZSdWJjYW1pYlNqTFphNFVTeFRFNmVlOXdJX3hMYjFiNGZxMEtEQzJxc3lzSk9jZGpKNkJtd0p5NUl6NkhsZnhOdWtPN0o1SjZ1N01RejVuUEFiQWxQOXFBTnpndHo5M1hteEdpOWd1SmRxczZSRE50TmhfYXVWSUFnZGw3RlBfUkd5V1hxd0Jn?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 17:15 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "04/12/2026 17:15",
+      "fecha_iso": "2026-12-04T17:15:05-03:00",
+      "fecha_raw": "04/12/2026 17:15 hs",
+      "antiguedad_horas": 1.0,
+      "timestamp": 1796415305.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "“Quiere ir a buscarlo”: la reacción de Ruglio a cambios de Aguirre, que “ama los 0-0”",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUl9LUnVvQ1Z4aENoaEpjV2ZOZ3BIMnNlR2daR0VfUXd5VnVIRDRQdDI5V2FpUktVcGpyN3FfTWVDTHNQV2cycUwzTlh2TVduX0tMTHdaVkFlM0lHTVpaWGFfdTVLeXFHOE9pTEVpSE5FbDRLMlBSVUEwR0pZaVRwZEpLT09yTzdVb1BCSnZTY1dURURVVFk2OVRMWWZsMEJhNmdSc0lIQkNxMkYwd0laRUhBU1lOVTFxaWRqbjlONUU0OEhjUmVWRGln0gHuAUFVX3lxTE1tamhRQlpBV1Flc1lwNzhqU1llTVVRd192dUpUNW55NTZ2WkQ1OUtvU25PS1ZsWGt6NkJUNEFwXzZLb2JhRnZidFlIaFVBWnNqZmo5ZmVLNlNxcUtMS3VURThmbjJGYXk3bVA1R3J4YnJ6Z3hBUC1VZ2Q2SE5MLXF2UXdiTmF2SEhSdjRFdHhpd2xsdXRzdmNibmxXbHJ1NU9xbW14RzRTY0RDXzVmd2dibjVaS2xIamRCWVNEMnotTDB4bkF3bEZDZEVUeWFhWGxkWmxqSWJwZ0VTeUZQS3h5S01QeWtmcjZWbHFVQ2c?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 14:26 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "04/12/2026 14:26",
+      "fecha_iso": "2026-12-04T14:26:00-03:00",
+      "fecha_raw": "04/12/2026 14:26 hs",
+      "antiguedad_horas": 3.8,
+      "timestamp": 1796405160.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "Peñarol: la impresionante cantidad de familiares de Jaime que viajaron a ver las finales",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVVpmWS1vSWkzOElvTGMzdjhZQ0VsSTBMSEZkbmxBV1R2Y1NJMmhNcW1KMUFZQ1NMd181VVdYdVlvNkxJdVFNT041cmtLdngtS1U2dXlyQ0tIbGE0d29GaDBpT2ZLcVBONHdjQTF5MGRnNEFfN3l4YVNSWndPVGMxUjVyQ0gySlcwMWdtSHU0NXp0NWM5OGxIMHdfLWxKMHBWVmlnSlBsU0xReHd4aXRfMXVsbmxqOE04MXd2eVpyMUNSWkxxNWZHMW1ocG42Tm1P0gH0AUFVX3lxTE9KYTRwOUVvSk9BTTNCeTFhZ2d2YUJyek5XNWltMEFMX3lxeldNTTRpbFdPYVhQN29TSmNpOUI0d0JHTjUwY0JGbmo1NHktYXpIQ2Z3Rk9NWUZDbnFhMFNmN3FiQU1ma0l4bk5GYUZyV2gzODdSWUlPdlk4Y2pmSUFDYjlEZTNvdjQ3Z3lJU3ktc1ZOZ1dPNDVmMktRRTRCZk9KTmxJQm9EUFFZTmZ3bDFTb2l3dnp5aTVhOHNCLUZ2Ty1UXzdfWkJoWkVVelVYTzZEc2s2M1lYNTRhUUIwQ21DZjhFQzA1b052V3lJcEtya3hDN3I?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 10:00 hs.",
@@ -61,7 +85,7 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 7.8,
+      "antiguedad_horas": 8.3,
       "timestamp": 1796389200.0,
       "peso": 1.2
     },
@@ -73,7 +97,7 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 8.6,
+      "antiguedad_horas": 9.1,
       "timestamp": 1796386214.0,
       "peso": 1.25
     },
@@ -85,7 +109,7 @@
       "fecha": "04/12/2026 09:08",
       "fecha_iso": "2026-12-04T09:08:00-03:00",
       "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 8.6,
+      "antiguedad_horas": 9.1,
       "timestamp": 1796386080.0,
       "peso": 1.2
     },
@@ -97,7 +121,7 @@
       "fecha": "04/12/2026 08:40",
       "fecha_iso": "2026-12-04T08:40:00-03:00",
       "fecha_raw": "04/12/2026 08:40 hs",
-      "antiguedad_horas": 9.1,
+      "antiguedad_horas": 9.6,
       "timestamp": 1796384400.0,
       "peso": 1.25
     },
@@ -109,7 +133,7 @@
       "fecha": "03/12/2026 23:04",
       "fecha_iso": "2026-12-03T23:04:48-03:00",
       "fecha_raw": "03/12/2026 23:04 hs",
-      "antiguedad_horas": 18.7,
+      "antiguedad_horas": 19.2,
       "timestamp": 1796349888.0,
       "peso": 1.25
     },
@@ -121,7 +145,7 @@
       "fecha": "03/12/2026 22:28",
       "fecha_iso": "2026-12-03T22:28:00-03:00",
       "fecha_raw": "03/12/2026 22:28 hs",
-      "antiguedad_horas": 19.3,
+      "antiguedad_horas": 19.8,
       "timestamp": 1796347680.0,
       "peso": 1.2
     },
@@ -133,7 +157,7 @@
       "fecha": "03/12/2026 22:06",
       "fecha_iso": "2026-12-03T22:06:00-03:00",
       "fecha_raw": "03/12/2026 22:06 hs",
-      "antiguedad_horas": 19.7,
+      "antiguedad_horas": 20.2,
       "timestamp": 1796346360.0,
       "peso": 1.2
     },
@@ -145,33 +169,9 @@
       "fecha": "03/12/2026 21:58",
       "fecha_iso": "2026-12-03T21:58:12-03:00",
       "fecha_raw": "03/12/2026 21:58 hs",
-      "antiguedad_horas": 19.8,
+      "antiguedad_horas": 20.3,
       "timestamp": 1796345892.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Los goles de la primera final de la Liga AUF Uruguaya entre Liverpool y Peñarol: el verdugo Ruben Bentancourt y la potencia de Matías Arezo",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUVMzNFEzTGJUS1RndzA4ZGVhS1JNbHk3Nk1aamt0Rk13cmFSS0dJMXR4SEhhVkk0c3RFZ1lCanBZMldKM2RIeGZuNHBnUXZVTVcxQUJsUndMWUJEVFBSbzNxS01mYlZWZFFuOWswcU1nQzNwUk5ZYmNaLXpsVldRU2RLU05UUThUWEx0WVhJZFBwWXJQcGhxT0JoOUUzZlFTY0NOUlh5WWpHbDRJYUFlUFhvSGlsUdIBuwFBVV95cUxNNXlhNy1lMkJjWkNVZkh3Qjk5RjItclNnVlA3Y0RucGlNNFVZSFVoVmJsU21PODlpYlFBRkVCMkNPWEp0ZUt4RmZOa2lMVDBza0pWc3pRNnJLM0V1eFFMUTZSSnJhcmo5VWVZejNERXZBdTZKM09oWV9EaGw4Ym0wcERKcTR2Qnl2aFE2aFo5N3Q5U2pIYkh5TzBnczVIOVBrai1TVFlRemhlbExhOWpzcmxRSk9KQU1vakNv?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 21:41 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "03/12/2026 21:41",
-      "fecha_iso": "2026-12-03T21:41:40-03:00",
-      "fecha_raw": "03/12/2026 21:41 hs",
-      "antiguedad_horas": 20.1,
-      "timestamp": 1796344900.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "El 1x1 de Liverpool ante Peñarol en la primera final: del gol de Bentancourt al liderazgo de Federico Martínez",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSEZJWUJTSXNyNEtoZWw4UFZ4WTE4TEhKQmtfamVENlAtVTBSV3RPZnp1ZjQ2VVNRYmxyZGJidm4zNUdoYVRuX3dDNGdfSFV2Z0xzcWhBdzFvZWMxY2lrUjRTSnBoMkZfakN0eDJScUx3TmFSVE1rM09jUndCLXFTcGVBN1RHdWVEWlVITDNtUHN2TTJXZjJCR2hxYnBQOHU4amJrRHpGWnhUVklVZ0FaV2pKSjNTVF9CV0N1Y3lZVW0yaEtkakhGOG10c1lsM0dyYS1Yb1VmZlZSLVFtcjhN?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 20:46 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "03/12/2026 20:46",
-      "fecha_iso": "2026-12-03T20:46:43-03:00",
-      "fecha_raw": "03/12/2026 20:46 hs",
-      "antiguedad_horas": 21.0,
-      "timestamp": 1796341603.0,
-      "peso": 1.25
     }
   ]
 }
