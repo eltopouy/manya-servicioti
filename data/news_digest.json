@@ -1,5 +1,5 @@
 {
-  "actualizado": "04/12/2026 10:45",
+  "actualizado": "04/12/2026 11:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "04/12/2026 09:11",
       "fecha_iso": "2026-12-04T09:11:00-03:00",
       "fecha_raw": "04/12/2026 09:11 hs",
-      "antiguedad_horas": 1.6,
+      "antiguedad_horas": 2.1,
       "timestamp": 1796386260.0,
       "peso": 1.25
     },
@@ -73,7 +73,7 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 1.6,
+      "antiguedad_horas": 2.1,
       "timestamp": 1796386214.0,
       "peso": 1.25
     },
@@ -85,7 +85,7 @@
       "fecha": "04/12/2026 08:40",
       "fecha_iso": "2026-12-04T08:40:00-03:00",
       "fecha_raw": "04/12/2026 08:40 hs",
-      "antiguedad_horas": 2.1,
+      "antiguedad_horas": 2.6,
       "timestamp": 1796384400.0,
       "peso": 1.25
     },
@@ -97,7 +97,7 @@
       "fecha": "03/12/2026 22:53",
       "fecha_iso": "2026-12-03T22:53:00-03:00",
       "fecha_raw": "03/12/2026 22:53 hs",
-      "antiguedad_horas": 11.9,
+      "antiguedad_horas": 12.4,
       "timestamp": 1796349180.0,
       "peso": 1.2
     },
@@ -109,8 +109,20 @@
       "fecha": "03/12/2026 22:28",
       "fecha_iso": "2026-12-03T22:28:00-03:00",
       "fecha_raw": "03/12/2026 22:28 hs",
-      "antiguedad_horas": 12.3,
+      "antiguedad_horas": 12.8,
       "timestamp": 1796347680.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Arezo y Aguerre valoraron el empate de Peñarol ante Liverpool: “Lo definiremos en casa”",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUjBBalJBTkkyeFdzNEJhLWdmUHZOY2NEUWdpN2ZMN0kzZ0lWcXVVNWkyUDAxb1g0NzA5bEg1eFVPdk42ZmNzOFEzTXlBck0wdHVZRHFMUnBOWlZHMi00eFplSl8ySEJ4eW5BQ3FkdWlTYnNZWVVqZERlbTBYSFpEZnM2ZGFXS3E2Y3Azb3E0ODdKS1BuckQzdDlQajYyN1duNTVVLXVfVl9uLWZ4RnJXSlpUOTFFYzdIakFXV2hBdGdZWTFlX3BPQ2xRX0IzblXSAfMBQVVfeXFMT0lHSTB3dkx4ck1JX1I5M2tmSWhqSlkzdVUtMElCMHZqQlRsZ04tRnBqX3FjMUFqb1lDRWxINTFrNGxxdnF2cm1SMVlmdm1PRU5OR1lTMjJ4TndWVlVPOW5ZWWUyVkJBWHFrT0FaR0dQbHByTHpvXzBBVUFWUk1jVTRYZnFWM0ktQ0sxb09GQ2RlZXByek1EXy1oUDl0VGJpTEpuOFpJaTV6TTdrc2lmR09nZFhhLUUtU1RfR2RMeDY0dUd1ZEFGN2VCRnN6enM1UVczb1A0TVFIZGFOdkJrdUJWdHVzY2dXUXhfa3NDZUNnMk5z?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 03/12/2026 a las 22:20 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "03/12/2026 22:20",
+      "fecha_iso": "2026-12-03T22:20:00-03:00",
+      "fecha_raw": "03/12/2026 22:20 hs",
+      "antiguedad_horas": 12.9,
+      "timestamp": 1796347200.0,
       "peso": 1.2
     },
     {
@@ -121,7 +133,7 @@
       "fecha": "03/12/2026 22:06",
       "fecha_iso": "2026-12-03T22:06:00-03:00",
       "fecha_raw": "03/12/2026 22:06 hs",
-      "antiguedad_horas": 12.7,
+      "antiguedad_horas": 13.2,
       "timestamp": 1796346360.0,
       "peso": 1.2
     },
@@ -133,21 +145,9 @@
       "fecha": "03/12/2026 21:41",
       "fecha_iso": "2026-12-03T21:41:40-03:00",
       "fecha_raw": "03/12/2026 21:41 hs",
-      "antiguedad_horas": 13.1,
+      "antiguedad_horas": 13.6,
       "timestamp": 1796344900.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Ruben Bentancourt, el más silbado por hinchas de Peñarol, volvió a marcarle al Carbonero",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNVhkRUVoRWJjd0RhMEx2SVAxYnBBcjdBRUpDenZPRm1FTTJMbGxMdW9UbjQ0X0oxZW0xNmxVU3JGVXVGSUZHQklNalc3TUh2RklqLXNydlZlVmZSeFpZTTIxaGR0MGE1U2RLbGFoOE5JNElpUGxhRjlzbGUzb1BIVUdfTkJ6WklKdDk0RXN5Z0VYbUlYQ1B1WG1hb19NaENkdkNsSEw3WkFQSlA2QnBhT3VBRi1kNW1CazVJNlpBQjhMNEdwbTdjMGhHOVZqNG8?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 03/12/2026 a las 21:26 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "03/12/2026 21:26",
-      "fecha_iso": "2026-12-03T21:26:00-03:00",
-      "fecha_raw": "03/12/2026 21:26 hs",
-      "antiguedad_horas": 13.3,
-      "timestamp": 1796343960.0,
-      "peso": 1.2
     },
     {
       "titulo": "El 1x1 de Liverpool ante Peñarol en la primera final: del gol de Bentancourt al liderazgo de Federico Martínez",
@@ -157,7 +157,7 @@
       "fecha": "03/12/2026 20:46",
       "fecha_iso": "2026-12-03T20:46:43-03:00",
       "fecha_raw": "03/12/2026 20:46 hs",
-      "antiguedad_horas": 14.0,
+      "antiguedad_horas": 14.5,
       "timestamp": 1796341603.0,
       "peso": 1.25
     },
@@ -169,7 +169,7 @@
       "fecha": "03/12/2026 20:00",
       "fecha_iso": "2026-12-03T20:00:00-03:00",
       "fecha_raw": "03/12/2026 20:00 hs",
-      "antiguedad_horas": 14.8,
+      "antiguedad_horas": 15.3,
       "timestamp": 1796338800.0,
       "peso": 1.05
     }
