@@ -1,10 +1,10 @@
 {
-  "actualizado": "04/12/2026 12:15",
+  "actualizado": "04/12/2026 12:45",
   "schema_version": "11.0",
   "fase_partido": "POST_PARTIDO",
   "estado_ciclo_vida": "POST_48H",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 14.3,
+  "horas_desde_ultimo_partido": 14.8,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
@@ -1912,10 +1912,10 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 24.8,
-    "sensacion_c": 24.4,
-    "viento_kmh": 16.4,
-    "humedad_pct": 32,
+    "temperatura_c": 25.2,
+    "sensacion_c": 24.9,
+    "viento_kmh": 15.7,
+    "humedad_pct": 31,
     "weather_code": 1,
     "condicion": "Mayormente despejado en el Campeón del Siglo",
     "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
@@ -1927,13 +1927,13 @@
       "fecha_legible": "Domingo 06/12/2026 19:00 hs",
       "temperatura_c": 23.7,
       "sensacion_c": 26.4,
-      "prob_lluvia_pct": 4,
+      "prob_lluvia_pct": 10,
       "viento_kmh": 3.3,
       "weather_code": 51,
       "condicion": "Garúa leve en el Campeón del Siglo",
       "recomendacion_hincha": "Posible llovizna en Bañados de Carrasco: llevar rompevientos impermeable."
     },
-    "actualizado": "04/12/2026 12:15"
+    "actualizado": "04/12/2026 12:45"
   },
   "minuto_a_minuto": [
     {
