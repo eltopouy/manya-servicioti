@@ -1,5 +1,5 @@
 {
-  "actualizado": "04/12/2026 15:45",
+  "actualizado": "04/12/2026 16:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -54,30 +54,6 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Lo que no se vio del empate entre Liverpool y Peñarol por la primera final de la Liga AUF Uruguaya: los enojos de Fossati, la calma de Aguirre y la frustración del final",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNMjk0OWpBdGpJUGJ2OEUyVno4dzhyaUlwWEdEbWpQLXdHTkxGeVNuS0NiV3ZhOFptclYyeUVFOWtJdTFUWlM1VzdSck1NTTRmdjh5OUhfTDJvUmI5OFE2d0hHVWI4WVlvSXFuNVI0S1AyUkpoSEY4WXgxM2lnVUtCcVRkUWxhV0tYOElMeEt1eHJ6akhlX004OGw1RGVuTF9jRktScmlDNWNmdGNnNXZEWXFmV20wMWxHRGNMSVlZSWxOWHFmSFV0b3hDN2NOMjhXV1didlBnMG14RTZJVlFHemJmSXhMQ0x0QzBGS0FfMlVMTUNFNkVnZHc0X0xIMFBsU2JtLWFlbWFnUERZUm5FSTBvY0dtTjhvYzU4dkFhZjdCZ9IBpwJBVV95cUxOaTI4dlRyeVJhbENvaEhjS3djRTFuLTBUMGlJRk9xSVNkMlk2bWx5Sk5HYnZsSFNOemowQ1lkQzBXbThBMzdOeXVwZXRDZkdfNmZRYW5NNkFwRENoZXU5Q2hqVWNhLUNOYjdpZjJYZ28tUUJJdDlJZERsOXFyQ29VWjlhTUVBeEFkYW5UaXFXZ3ZOczUtNklmRnVuem1hLXNvRmI3QVllWDF1UGRJZUZxUkRGUDNqTm5UWmU2aWFUVHNVbHBGUW9HNW1wcjY1N0VmX1RQMlpoTWNXLXhLR1hkUTJ4amJOV2VwbFotMEMwVkFJWkJXTFlNZURBb2NEN2VrR29faFdhWlU0alMwMW5CVHRvWWRvcnEwTC1Zc0hrUTFYVW8wWk44?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 04/12/2026 a las 12:31 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "04/12/2026 12:31",
-      "fecha_iso": "2026-12-04T12:31:00-03:00",
-      "fecha_raw": "04/12/2026 12:31 hs",
-      "antiguedad_horas": 3.2,
-      "timestamp": 1796398260.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Ruben Bentancourt volvió a convertirle a Peñarol, su rival favorito: le anotó con cuatro rivales distintos y en tres finales con Liverpool",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYjNXZnlmdFVRV2pleWRZRlppQ1BXcy1odGZRUXpPSWpkcnBPdEdHYjlGZDg3ckV4Ymx6QW1weXdTX0JoSm5pNTV0UlJFYkhCWi11dFlTTHF0cGFkMEVMY012UjVYT01QQnlmM0hkNXNoTWt0MGwwV013Ql9YcGFSaFFmLWFobGgtRTl3aGNxQldLcXU5eUYtQ1lianBnb3lMZzNZVjVSMWN4UkxyYTd3X2hTaDAtWFNQbkJKYng5dC0tR3FsMXpwcXlMWUd0Y3FibzZGaW4wTTZkNkVZUEY0eThWdjMydktiNUVIU2tjcDF5SDV2U2xTbzM5Q255d9IBgwJBVV95cUxPV2M0Wmd3TnVsT0dUcHJmNTVTOHU3WHZMOTFEYkZMZ2lQbHUyLW55S2FPT2VOQVdtOW1FSmZmcUlNcWstZ0ppcnRkTndiT0c3dnFOeUVGNUg4NG1PdEF1OHh0a3VSZ2Jab2dmVlhGbVUybnR1MDJLMnpYcHRMY1dPNDQ0dlg4Q0NvZENFbVBldkJvRXNMUGd4N0E4czJfQWFwOE05Z2dHX2pFWDFMVldXVVU0bXEtdWVGbEQxekFWajJNRWtPTmhBVDVmcWZSNXI2dWtlMlBjRWJ0YkNJWk94VFR0c2pnWHRBSi1XLXg2TzExSnRIaHo2RVMwendIeGFXMzdV?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 04/12/2026 a las 10:09 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "04/12/2026 10:09",
-      "fecha_iso": "2026-12-04T10:09:00-03:00",
-      "fecha_raw": "04/12/2026 10:09 hs",
-      "antiguedad_horas": 5.6,
-      "timestamp": 1796389740.0,
-      "peso": 1.25
-    },
-    {
       "titulo": "Peñarol: la impresionante cantidad de familiares de Jaime que viajaron a ver las finales",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVVpmWS1vSWkzOElvTGMzdjhZQ0VsSTBMSEZkbmxBV1R2Y1NJMmhNcW1KMUFZQ1NMd181VVdYdVlvNkxJdVFNT041cmtLdngtS1U2dXlyQ0tIbGE0d29GaDBpT2ZLcVBONHdjQTF5MGRnNEFfN3l4YVNSWndPVGMxUjVyQ0gySlcwMWdtSHU0NXp0NWM5OGxIMHdfLWxKMHBWVmlnSlBsU0xReHd4aXRfMXVsbmxqOE04MXd2eVpyMUNSWkxxNWZHMW1ocG42Tm1P0gH0AUFVX3lxTE9KYTRwOUVvSk9BTTNCeTFhZ2d2YUJyek5XNWltMEFMX3lxeldNTTRpbFdPYVhQN29TSmNpOUI0d0JHTjUwY0JGbmo1NHktYXpIQ2Z3Rk9NWUZDbnFhMFNmN3FiQU1ma0l4bk5GYUZyV2gzODdSWUlPdlk4Y2pmSUFDYjlEZTNvdjQ3Z3lJU3ktc1ZOZ1dPNDVmMktRRTRCZk9KTmxJQm9EUFFZTmZ3bDFTb2l3dnp5aTVhOHNCLUZ2Ty1UXzdfWkJoWkVVelVYTzZEc2s2M1lYNTRhUUIwQ21DZjhFQzA1b052V3lJcEtya3hDN3I?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 10:00 hs.",
@@ -85,9 +61,21 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 5.8,
+      "antiguedad_horas": 6.3,
       "timestamp": 1796389200.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Matías Arezo cortó una larga racha contra uno de sus grandes rivales: le anotó un gol a Liverpool por primera vez en su carrera, con dos finales perdidas en la espalda",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOdktCdHNPd040WElkUnh4Nl9qOHozRDk0RlcwRGxDR2Iyc3VYNzlSX291eHdzQUdUS1JUZVJGeHh3SW1ZbDFTa1h4Y01FRWt2Z2Rxd1RnM3Rwd0lCVkxyVS1tX3FtRXpHelNHbkdRekZOUjk0M2Rvc3BxUzE5ZWJkeDNFUzRKdUFZWkZMa0tXSlRuTHViN1BZMGlkcXpURlo2eGZuRXJyMFdIcktoU2hKQl80Ni00a1l6MzNwVGl5LVU1cHlIMjFXNXJYUXdmOUhrdTJsZ2FzUjZHSEFmMkdlTHpXNmdYdDVNSnRaWDA1ZElvZDY0RWZtX21VU3R5Yy1TeWotbGtON25IZWczMGF0RlRRZ1RuVzVlMEM0WHlIb9IBpAJBVV95cUxPcmVMZFVlSVFaekxsaVl3aUIySjdFYV9rTl82N3daMjBDYmJudGkxTWZwMm1NbXhoSTZMdDgyS3I5aTBma2pQZlB6dWo3TDFDelRqZ2ttUUhTOGFsam5QbHF3S0RDbjFQQ25TN2xpd2paUDRvdmJvZk1ZeC0yWllEQUlQZExKX3drMzJsU1VQWENUYkJQNklqcmQ5dzJHam9USUszY3Q3X0hQSkZpMVJZQVB0WTh2bHE1cXBuYWlrYkZpLVc4QjF5UXJrdXF4M0xwSnktVGpia2NqUS14dUtYcDhFTnE3R1I4aDlIS2hZZ2hQUkpDVkFIYmU5amgwdGVWTVVBMkJWc08yWUQ3YlNrZkdMOVNkNXN6dW9qZGJxVzRmalZa?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 04/12/2026 a las 09:11 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "04/12/2026 09:11",
+      "fecha_iso": "2026-12-04T09:11:00-03:00",
+      "fecha_raw": "04/12/2026 09:11 hs",
+      "antiguedad_horas": 7.1,
+      "timestamp": 1796386260.0,
+      "peso": 1.25
     },
     {
       "titulo": "Se agotaron las entradas para la segunda final de la Liga AUF Uruguaya 2026 entre Peñarol y Liverpool",
@@ -97,33 +85,21 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 6.6,
+      "antiguedad_horas": 7.1,
       "timestamp": 1796386214.0,
       "peso": 1.25
     },
     {
-      "titulo": "“Sabor amargo”: jugadores de Liverpool, que vaticinan “final feliz”, tras 1-1 con Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQVA2NEYyRzVGRUk4TWpIV0JScjFIQzMzNi1nRkFHMHdIQjZ1anJGUDBFcGJVSThiQ1E1UFdrU0tpcG1mSkRrTE5fNElTOW1YS0dmb3FkVnBXR0EwZ1ItV3UyX3F5TUNqd05SZmYzaHllcjFHN28yRjNSV0VYX3dqc1hBZGVEZnRpbHU3XzNIRGg1VllhTDdmazY2U1d2NldxSHRvNlFmV1MwYVI0ZHpSQVZlTDQ1akp6dGlYRDV5cHZBTjdiMDdnVWlYempOQdIB8gFBVV95cUxQQnR4el9pdWNzOEtlTUo4Mng0bmluaFRSbTFiSEVFQkc5b3Z1YWZkQU02X0N1X3ZBc0RPNDR6bWZ6enpodTYwMnBEbzRGMGdVczlZbXo4VmtCeTByQ0oyamxqWDNPaldKeHpxVXFmekVoYTNVckNzeGo5Umlkc2tXclVaR05wbGhEMlE2RTVZelhsdllCN01DS0N6c2JhQWlwRlVGS0o3djlOc2JXRElkNnk0ZVlNZTFYOWlBUUNnVUVmVUlMaDJxV3c4bjlPWG9DUU9iRmZuY2Z4czJENXRSQ2lNekw1RkhLNlcybmhhcktvZw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 09:08 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "04/12/2026 09:08",
-      "fecha_iso": "2026-12-04T09:08:00-03:00",
-      "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 6.6,
-      "timestamp": 1796386080.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Liverpool y Peñarol abren la final del Campeonato Uruguayo en el Parque Viera - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tbDdWVmNKalRuVXE3OU44Ml9jcGdzRGUzbkhoNnFQZ1BrV1FDMFE1TE5hLS0tWDQ3Rk8waU5hM2JYbDJaV0F1cE1wY3kxTEE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 03/12/2026 a las 23:01 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "03/12/2026 23:01",
-      "fecha_iso": "2026-12-03T23:01:10-03:00",
-      "fecha_raw": "03/12/2026 23:01 hs",
-      "antiguedad_horas": 16.7,
-      "timestamp": 1796349670.0,
-      "peso": 1.05
+      "titulo": "El gran apoyo familiar que tuvo Leonel Jaime en el Parque Viera en la primera final de la Liga AUF Uruguaya entre Peñarol y Liverpool",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSW1kNlhnOVVYX01OcVlGdk9INHFkdVdrSy1EZWd6X1Jsc1AwUHF5OE1SR3EzS1Q2UVFlTFV6Z3VJQ2VVSnZxSkpKUkMzXzNtb0lOeFlBWW11eU4zaVBrMW1WdHYzdjB2RUJrdEo2U2pZS09JdjM3SXBqUjQ0cWZVYjB1TmFtdUFGelFfUEE1a1l5NzhJVFpkMFI5SVlFeVhVOTlXeE9VVmNxYXJQeEtLUU1XazZKNzgxdlY0ekFfajl4NVFuNi04OFRlWTUtUDg5cTBrWTBRQ25kUzVSY3V3WlA2REg5LVNOV3B3OGFGRHNZQjltMERPSVF30gH_AUFVX3lxTE1Eam1Wd2pvUkxDeVVZN3pmb3RLbmNCOHNYNTExWEdMT240LWl4TkhzMGZQZXJKTWk0cDRXeFRNbW5Pd0RTdDJ2MUNoYXNSQkRtUE9SUEtQTWg5blkxQ3piWDFodjJERzBDVXRxbVRpazNfaGQwWU5aQ0JpS2RPLURBcmtpZ1ZKUkRmZTJ2b0pGekVwdy0wbEJQdlhUTEFmNlY1RGxBSVhPaDMyQktscVBWa1d6enFGM1RVYXZHTHZtTjZmQllnbENZZldXc01YcElyRmRfT0tvdWsxRC1xcWs4dmpON0Vfb0xwUnZFaTdBOVBTRnliMHVHN0tlYkxGYw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 04/12/2026 a las 08:40 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "04/12/2026 08:40",
+      "fecha_iso": "2026-12-04T08:40:00-03:00",
+      "fecha_raw": "04/12/2026 08:40 hs",
+      "antiguedad_horas": 7.6,
+      "timestamp": 1796384400.0,
+      "peso": 1.25
     },
     {
       "titulo": "“Hicimos algún mérito más”: Fossati sobre el 1-1 de Liverpool y Peñarol y habló de Matonte",
@@ -133,7 +109,7 @@
       "fecha": "03/12/2026 22:53",
       "fecha_iso": "2026-12-03T22:53:00-03:00",
       "fecha_raw": "03/12/2026 22:53 hs",
-      "antiguedad_horas": 16.9,
+      "antiguedad_horas": 17.4,
       "timestamp": 1796349180.0,
       "peso": 1.2
     },
@@ -145,7 +121,7 @@
       "fecha": "03/12/2026 22:28",
       "fecha_iso": "2026-12-03T22:28:00-03:00",
       "fecha_raw": "03/12/2026 22:28 hs",
-      "antiguedad_horas": 17.3,
+      "antiguedad_horas": 17.8,
       "timestamp": 1796347680.0,
       "peso": 1.2
     },
@@ -157,7 +133,7 @@
       "fecha": "03/12/2026 22:06",
       "fecha_iso": "2026-12-03T22:06:00-03:00",
       "fecha_raw": "03/12/2026 22:06 hs",
-      "antiguedad_horas": 17.7,
+      "antiguedad_horas": 18.2,
       "timestamp": 1796346360.0,
       "peso": 1.2
     },
@@ -169,9 +145,33 @@
       "fecha": "03/12/2026 21:58",
       "fecha_iso": "2026-12-03T21:58:12-03:00",
       "fecha_raw": "03/12/2026 21:58 hs",
-      "antiguedad_horas": 17.8,
+      "antiguedad_horas": 18.3,
       "timestamp": 1796345892.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Los goles de la primera final de la Liga AUF Uruguaya entre Liverpool y Peñarol: el verdugo Ruben Bentancourt y la potencia de Matías Arezo",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUVMzNFEzTGJUS1RndzA4ZGVhS1JNbHk3Nk1aamt0Rk13cmFSS0dJMXR4SEhhVkk0c3RFZ1lCanBZMldKM2RIeGZuNHBnUXZVTVcxQUJsUndMWUJEVFBSbzNxS01mYlZWZFFuOWswcU1nQzNwUk5ZYmNaLXpsVldRU2RLU05UUThUWEx0WVhJZFBwWXJQcGhxT0JoOUUzZlFTY0NOUlh5WWpHbDRJYUFlUFhvSGlsUdIBuwFBVV95cUxNNXlhNy1lMkJjWkNVZkh3Qjk5RjItclNnVlA3Y0RucGlNNFVZSFVoVmJsU21PODlpYlFBRkVCMkNPWEp0ZUt4RmZOa2lMVDBza0pWc3pRNnJLM0V1eFFMUTZSSnJhcmo5VWVZejNERXZBdTZKM09oWV9EaGw4Ym0wcERKcTR2Qnl2aFE2aFo5N3Q5U2pIYkh5TzBnczVIOVBrai1TVFlRemhlbExhOWpzcmxRSk9KQU1vakNv?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 21:41 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "03/12/2026 21:41",
+      "fecha_iso": "2026-12-03T21:41:40-03:00",
+      "fecha_raw": "03/12/2026 21:41 hs",
+      "antiguedad_horas": 18.6,
+      "timestamp": 1796344900.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "El 1x1 de Liverpool ante Peñarol en la primera final: del gol de Bentancourt al liderazgo de Federico Martínez",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSEZJWUJTSXNyNEtoZWw4UFZ4WTE4TEhKQmtfamVENlAtVTBSV3RPZnp1ZjQ2VVNRYmxyZGJidm4zNUdoYVRuX3dDNGdfSFV2Z0xzcWhBdzFvZWMxY2lrUjRTSnBoMkZfakN0eDJScUx3TmFSVE1rM09jUndCLXFTcGVBN1RHdWVEWlVITDNtUHN2TTJXZjJCR2hxYnBQOHU4amJrRHpGWnhUVklVZ0FaV2pKSjNTVF9CV0N1Y3lZVW0yaEtkakhGOG10c1lsM0dyYS1Yb1VmZlZSLVFtcjhN?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 20:46 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "03/12/2026 20:46",
+      "fecha_iso": "2026-12-03T20:46:43-03:00",
+      "fecha_raw": "03/12/2026 20:46 hs",
+      "antiguedad_horas": 19.5,
+      "timestamp": 1796341603.0,
+      "peso": 1.25
     }
   ]
 }
