@@ -1,5 +1,5 @@
 {
-  "actualizado": "04/12/2026 14:15",
+  "actualizado": "04/12/2026 14:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,21 +61,9 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 4.3,
+      "antiguedad_horas": 4.8,
       "timestamp": 1796389200.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Matías Arezo cortó una larga racha contra uno de sus grandes rivales: le anotó un gol a Liverpool por primera vez en su carrera, con dos finales perdidas en la espalda",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOdktCdHNPd040WElkUnh4Nl9qOHozRDk0RlcwRGxDR2Iyc3VYNzlSX291eHdzQUdUS1JUZVJGeHh3SW1ZbDFTa1h4Y01FRWt2Z2Rxd1RnM3Rwd0lCVkxyVS1tX3FtRXpHelNHbkdRekZOUjk0M2Rvc3BxUzE5ZWJkeDNFUzRKdUFZWkZMa0tXSlRuTHViN1BZMGlkcXpURlo2eGZuRXJyMFdIcktoU2hKQl80Ni00a1l6MzNwVGl5LVU1cHlIMjFXNXJYUXdmOUhrdTJsZ2FzUjZHSEFmMkdlTHpXNmdYdDVNSnRaWDA1ZElvZDY0RWZtX21VU3R5Yy1TeWotbGtON25IZWczMGF0RlRRZ1RuVzVlMEM0WHlIb9IBpAJBVV95cUxPcmVMZFVlSVFaekxsaVl3aUIySjdFYV9rTl82N3daMjBDYmJudGkxTWZwMm1NbXhoSTZMdDgyS3I5aTBma2pQZlB6dWo3TDFDelRqZ2ttUUhTOGFsam5QbHF3S0RDbjFQQ25TN2xpd2paUDRvdmJvZk1ZeC0yWllEQUlQZExKX3drMzJsU1VQWENUYkJQNklqcmQ5dzJHam9USUszY3Q3X0hQSkZpMVJZQVB0WTh2bHE1cXBuYWlrYkZpLVc4QjF5UXJrdXF4M0xwSnktVGpia2NqUS14dUtYcDhFTnE3R1I4aDlIS2hZZ2hQUkpDVkFIYmU5amgwdGVWTVVBMkJWc08yWUQ3YlNrZkdMOVNkNXN6dW9qZGJxVzRmalZa?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 04/12/2026 a las 09:11 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "04/12/2026 09:11",
-      "fecha_iso": "2026-12-04T09:11:00-03:00",
-      "fecha_raw": "04/12/2026 09:11 hs",
-      "antiguedad_horas": 5.1,
-      "timestamp": 1796386260.0,
-      "peso": 1.25
     },
     {
       "titulo": "Se agotaron las entradas para la segunda final de la Liga AUF Uruguaya 2026 entre Peñarol y Liverpool",
@@ -85,7 +73,7 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 5.1,
+      "antiguedad_horas": 5.6,
       "timestamp": 1796386214.0,
       "peso": 1.25
     },
@@ -97,7 +85,7 @@
       "fecha": "04/12/2026 09:08",
       "fecha_iso": "2026-12-04T09:08:00-03:00",
       "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 5.1,
+      "antiguedad_horas": 5.6,
       "timestamp": 1796386080.0,
       "peso": 1.2
     },
@@ -109,21 +97,21 @@
       "fecha": "04/12/2026 08:40",
       "fecha_iso": "2026-12-04T08:40:00-03:00",
       "fecha_raw": "04/12/2026 08:40 hs",
-      "antiguedad_horas": 5.6,
+      "antiguedad_horas": 6.1,
       "timestamp": 1796384400.0,
       "peso": 1.25
     },
     {
-      "titulo": "“Hicimos algún mérito más”: Fossati sobre el 1-1 de Liverpool y Peñarol y habló de Matonte",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeWlmVXQzcG1JWEUxNHJldHE1SG9FN0pNU3FpbkFfZzhkNkt0RTFaOWVydWwyVldqeVBNamZHNlBwVXRQTndwR09SMUZrV2RVVnd4SVlLYnR4NkRQcHg2SVExRFRWM2psY252X21INnM3UUVYS3BoZi1TZ0pJZTZSVlZGNFVEbW5TYjJkNmdvZHExTTgweklTNng1ZjRzalBmVXRCQnhQX2htOXh1NGNONlRQVnBuWmpXVlNyd2VZczJzZXlZVXZiNzEyZ2s3M3RobUM00gH3AUFVX3lxTFBOZ0oycWxXNDVjQzdhcllPYWtfOGNDVjBwdnpKSi1DeHk1Q09VZzBLbzZKc1Q5ZVRaWUwxMjdZeUlDZHNtdVN2X09MOHV0M3QzeVZDc1NxWFBLLW1FT05XWktENVFIRUhFVzdIR2k0RnNjb0tSV25lZGEyOEtDbmp4WHdTb1BCZjVZbHVVclVZR1l1WVN4enJ4Rm43d21KamRzdEE2ai1PY2VQUGJRNGRqUDdqMnpTVndBMzhzQlFMYzNGN183WDVkZ25YV29xcmhGTHk2a2J3YkptTHN6aVFycV85Y2VCX3UwcWhPbExQRDRKcDVLUUE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 03/12/2026 a las 22:53 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "03/12/2026 22:53",
-      "fecha_iso": "2026-12-03T22:53:00-03:00",
-      "fecha_raw": "03/12/2026 22:53 hs",
-      "antiguedad_horas": 15.4,
-      "timestamp": 1796349180.0,
-      "peso": 1.2
+      "titulo": "Jorge Fossati tras el empate de Liverpool con Peñarol en la final de ida de la Liga AUF Uruguaya: \"En el segundo tiempo hicimos algún mérito más\"",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTGVHU1lUNmQ3SkNIc0JlVFNTSE95Z0dWNktWRW1jdGZFTFhtZU81THIxSHpiallQYlNqM2xZMFlETGJjQlZtTElHclhNY0laQXdXVGJFU1hRSVN4WEFFOUd6cTlGcXUtekUzTzRoRVdBUkVoVXl2bWx3bEtoRmZobzVUajZhNENyYzJwVmZCQ0JWS0c2Q3lRaENKenBxYXI0R2gtR1R3VkVTWFlsblYzR016YjVId0V2Si1ZT3lGSk0yeDVSd1M2VTREYTVJZHl0SzVFQ0tpM0M3MjZKRzBhVUZKb2VjUFpzd2RCRkNSNWpwTTNHUHEyRWVPcDlFUdIBgwJBVV95cUxOcHYtYXMyTUl0Ymp5akpjdWZ6c0dpN0NNUFN2ZDlmejZ4MWdMX1pva3VvajdoXy1TQ25SRThfMDEtZHdrNGVFa2szUF9INkI3ZTQyMXBYTHRCRWItRUh5cjgwdUhvaDNvOGJ2QjU4dUJPVDBmMFFKUERjUEtoempLdW45M04zdmF6RWZ0MjFVTG9mZnFudmh5QnJub1dvNjNmRFJkVkVKVl9rOXVyd3QxMXFwb2R6WmVNZUFFMjFpOXctUzZubTNmSFdnazZnV2R3S2tMZjNTOElUUEJNWGduRGhxWFNraUJyVzM4amlNZW9WOGhDMHNXNmppLUNaVWQ3Qlc4?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 23:04 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "03/12/2026 23:04",
+      "fecha_iso": "2026-12-03T23:04:48-03:00",
+      "fecha_raw": "03/12/2026 23:04 hs",
+      "antiguedad_horas": 15.7,
+      "timestamp": 1796349888.0,
+      "peso": 1.25
     },
     {
       "titulo": "“Jugamos bien”: Diego Aguirre tras el 1-1 de Peñarol con Liverpool que “no es negativo”",
@@ -133,7 +121,7 @@
       "fecha": "03/12/2026 22:28",
       "fecha_iso": "2026-12-03T22:28:00-03:00",
       "fecha_raw": "03/12/2026 22:28 hs",
-      "antiguedad_horas": 15.8,
+      "antiguedad_horas": 16.3,
       "timestamp": 1796347680.0,
       "peso": 1.2
     },
@@ -145,7 +133,7 @@
       "fecha": "03/12/2026 22:06",
       "fecha_iso": "2026-12-03T22:06:00-03:00",
       "fecha_raw": "03/12/2026 22:06 hs",
-      "antiguedad_horas": 16.2,
+      "antiguedad_horas": 16.7,
       "timestamp": 1796346360.0,
       "peso": 1.2
     },
@@ -157,7 +145,7 @@
       "fecha": "03/12/2026 21:58",
       "fecha_iso": "2026-12-03T21:58:12-03:00",
       "fecha_raw": "03/12/2026 21:58 hs",
-      "antiguedad_horas": 16.3,
+      "antiguedad_horas": 16.8,
       "timestamp": 1796345892.0,
       "peso": 1.2
     },
@@ -169,8 +157,20 @@
       "fecha": "03/12/2026 21:41",
       "fecha_iso": "2026-12-03T21:41:40-03:00",
       "fecha_raw": "03/12/2026 21:41 hs",
-      "antiguedad_horas": 16.6,
+      "antiguedad_horas": 17.1,
       "timestamp": 1796344900.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "El 1x1 de Liverpool ante Peñarol en la primera final: del gol de Bentancourt al liderazgo de Federico Martínez",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSEZJWUJTSXNyNEtoZWw4UFZ4WTE4TEhKQmtfamVENlAtVTBSV3RPZnp1ZjQ2VVNRYmxyZGJidm4zNUdoYVRuX3dDNGdfSFV2Z0xzcWhBdzFvZWMxY2lrUjRTSnBoMkZfakN0eDJScUx3TmFSVE1rM09jUndCLXFTcGVBN1RHdWVEWlVITDNtUHN2TTJXZjJCR2hxYnBQOHU4amJrRHpGWnhUVklVZ0FaV2pKSjNTVF9CV0N1Y3lZVW0yaEtkakhGOG10c1lsM0dyYS1Yb1VmZlZSLVFtcjhN?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 03/12/2026 a las 20:46 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "03/12/2026 20:46",
+      "fecha_iso": "2026-12-03T20:46:43-03:00",
+      "fecha_raw": "03/12/2026 20:46 hs",
+      "antiguedad_horas": 18.0,
+      "timestamp": 1796341603.0,
       "peso": 1.25
     }
   ]
