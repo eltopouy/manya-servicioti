@@ -1,10 +1,10 @@
 {
-  "actualizado": "05/12/2026 07:45",
+  "actualizado": "05/12/2026 08:15",
   "schema_version": "11.0",
   "fase_partido": "POST_PARTIDO",
   "estado_ciclo_vida": "POST_48H",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 33.8,
+  "horas_desde_ultimo_partido": 34.3,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
@@ -1912,10 +1912,10 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 20.2,
-    "sensacion_c": 19.1,
-    "viento_kmh": 8.8,
-    "humedad_pct": 55,
+    "temperatura_c": 21.8,
+    "sensacion_c": 21.1,
+    "viento_kmh": 8.1,
+    "humedad_pct": 52,
     "weather_code": 3,
     "condicion": "Cielo cubierto sobre la Catedral Aurinegra",
     "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
@@ -1927,13 +1927,13 @@
       "fecha_legible": "Domingo 06/12/2026 19:00 hs",
       "temperatura_c": 24.6,
       "sensacion_c": 26.0,
-      "prob_lluvia_pct": 17,
+      "prob_lluvia_pct": 7,
       "viento_kmh": 4.8,
       "weather_code": 2,
       "condicion": "Parcialmente nublado en Ruta 102",
       "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana."
     },
-    "actualizado": "05/12/2026 07:45"
+    "actualizado": "05/12/2026 08:15"
   },
   "minuto_a_minuto": [
     {
