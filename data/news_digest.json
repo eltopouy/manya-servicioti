@@ -1,5 +1,5 @@
 {
-  "actualizado": "05/12/2026 03:15",
+  "actualizado": "05/12/2026 03:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "04/12/2026 17:15",
       "fecha_iso": "2026-12-04T17:15:05-03:00",
       "fecha_raw": "04/12/2026 17:15 hs",
-      "antiguedad_horas": 10.0,
+      "antiguedad_horas": 10.5,
       "timestamp": 1796415305.0,
       "peso": 1.25
     },
@@ -73,7 +73,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 11.1,
+      "antiguedad_horas": 11.6,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -85,7 +85,7 @@
       "fecha": "04/12/2026 14:26",
       "fecha_iso": "2026-12-04T14:26:00-03:00",
       "fecha_raw": "04/12/2026 14:26 hs",
-      "antiguedad_horas": 12.8,
+      "antiguedad_horas": 13.3,
       "timestamp": 1796405160.0,
       "peso": 1.2
     },
@@ -97,7 +97,7 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 17.3,
+      "antiguedad_horas": 17.8,
       "timestamp": 1796389200.0,
       "peso": 1.2
     },
@@ -109,7 +109,7 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 18.1,
+      "antiguedad_horas": 18.6,
       "timestamp": 1796386214.0,
       "peso": 1.25
     },
@@ -121,21 +121,9 @@
       "fecha": "04/12/2026 09:08",
       "fecha_iso": "2026-12-04T09:08:00-03:00",
       "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 18.1,
+      "antiguedad_horas": 18.6,
       "timestamp": 1796386080.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Liverpool, Peñarol y un justo empate: de las atajadas de Aguerre a un final incierto y una llave abierta",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOTZpcXpWa3VzX3pKbm9nYWRaa3VoSjNRS0ZPdC1rbDNXS1VEWkJ5Vy1jOHlwMl82UWxsdklQRXBNSE53YWdWMllKTHBSdklsV2hXOGhMYnpQeFJZNkZ4QjRuS28xVDM5a04tVmZGamIxR2FQRzNpQncyTnNoS0IwZGNuWjNGZlZWQWFrQTBLMTNzbDJXM2JYSVZDck16bERrUzROVzFadnNwZlBpbXFrdk9ZNFQwazBCNk5LX2x4NFRVQ09EZkFkd0JjeG0xQWNaX2xOYjVZQnV1SGc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 03:20 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "04/12/2026 03:20",
-      "fecha_iso": "2026-12-04T03:20:46-03:00",
-      "fecha_raw": "04/12/2026 03:20 hs",
-      "antiguedad_horas": 23.9,
-      "timestamp": 1796365246.0,
-      "peso": 1.25
     },
     {
       "titulo": "Jorge Fossati tras el empate de Liverpool con Peñarol en la final de ida de la Liga AUF Uruguaya: \"En el segundo tiempo hicimos algún mérito más\"",
@@ -145,7 +133,7 @@
       "fecha": "03/12/2026 23:04",
       "fecha_iso": "2026-12-03T23:04:48-03:00",
       "fecha_raw": "03/12/2026 23:04 hs",
-      "antiguedad_horas": 28.2,
+      "antiguedad_horas": 28.7,
       "timestamp": 1796349888.0,
       "peso": 1.25
     },
@@ -157,9 +145,21 @@
       "fecha": "03/12/2026 23:01",
       "fecha_iso": "2026-12-03T23:01:10-03:00",
       "fecha_raw": "03/12/2026 23:01 hs",
-      "antiguedad_horas": 28.2,
+      "antiguedad_horas": 28.7,
       "timestamp": 1796349670.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Arezo y Aguerre valoraron el empate de Peñarol ante Liverpool: “Lo definiremos en casa”",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUjBBalJBTkkyeFdzNEJhLWdmUHZOY2NEUWdpN2ZMN0kzZ0lWcXVVNWkyUDAxb1g0NzA5bEg1eFVPdk42ZmNzOFEzTXlBck0wdHVZRHFMUnBOWlZHMi00eFplSl8ySEJ4eW5BQ3FkdWlTYnNZWVVqZERlbTBYSFpEZnM2ZGFXS3E2Y3Azb3E0ODdKS1BuckQzdDlQajYyN1duNTVVLXVfVl9uLWZ4RnJXSlpUOTFFYzdIakFXV2hBdGdZWTFlX3BPQ2xRX0IzblXSAfMBQVVfeXFMT0lHSTB3dkx4ck1JX1I5M2tmSWhqSlkzdVUtMElCMHZqQlRsZ04tRnBqX3FjMUFqb1lDRWxINTFrNGxxdnF2cm1SMVlmdm1PRU5OR1lTMjJ4TndWVlVPOW5ZWWUyVkJBWHFrT0FaR0dQbHByTHpvXzBBVUFWUk1jVTRYZnFWM0ktQ0sxb09GQ2RlZXByek1EXy1oUDl0VGJpTEpuOFpJaTV6TTdrc2lmR09nZFhhLUUtU1RfR2RMeDY0dUd1ZEFGN2VCRnN6enM1UVczb1A0TVFIZGFOdkJrdUJWdHVzY2dXUXhfa3NDZUNnMk5z?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 03/12/2026 a las 22:20 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "03/12/2026 22:20",
+      "fecha_iso": "2026-12-03T22:20:00-03:00",
+      "fecha_raw": "03/12/2026 22:20 hs",
+      "antiguedad_horas": 29.4,
+      "timestamp": 1796347200.0,
+      "peso": 1.2
     },
     {
       "titulo": "Los mejores y los que quedaron en deuda de la primera final entre Liverpool y Peñarol",
@@ -169,7 +169,7 @@
       "fecha": "03/12/2026 22:06",
       "fecha_iso": "2026-12-03T22:06:00-03:00",
       "fecha_raw": "03/12/2026 22:06 hs",
-      "antiguedad_horas": 29.2,
+      "antiguedad_horas": 29.7,
       "timestamp": 1796346360.0,
       "peso": 1.2
     }
