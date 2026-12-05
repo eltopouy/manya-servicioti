@@ -1,5 +1,5 @@
 {
-  "actualizado": "05/12/2026 11:45",
+  "actualizado": "05/12/2026 12:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "05/12/2026 09:11",
       "fecha_iso": "2026-12-05T09:11:56-03:00",
       "fecha_raw": "05/12/2026 09:11 hs",
-      "antiguedad_horas": 2.6,
+      "antiguedad_horas": 3.1,
       "timestamp": 1796472716.0,
       "peso": 1.25
     },
@@ -73,9 +73,33 @@
       "fecha": "05/12/2026 08:44",
       "fecha_iso": "2026-12-05T08:44:41-03:00",
       "fecha_raw": "05/12/2026 08:44 hs",
-      "antiguedad_horas": 3.0,
+      "antiguedad_horas": 3.5,
       "timestamp": 1796471081.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol vs Liverpool: día, hora y dónde ver la finalísima de la Liga AUF Uruguaya 2026",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSnNpeHgxaTNxMTl1RXNMVU1CLVE1b3VIMkJySU5lOXctTWpzVklCS3BJQng4d2pycWhqWWtXNUFSX3hNTHFtNmlNRnpldUhfXzRqdzFrWnB2SmJ0Z3lrX2dzbl90WE9XSDVjemRNb0ladHFlSTJ0cWZkM0xiWW0zR1M4SmpwdWRiaHp5MXRPbVJvRi1wSXF3V3lqNUR4WGV4cllfZ09QeHBnVVpBdFZsOHlyYUotTl9xTkNJcjJSRGdrb3FFRGdmRtIBzgFBVV95cUxPQ0ZKWXVPNGkxQTNZejB2NzQ1QUpZVm9JcjZIMkVjeWJCQ3d2anFtOEJNMmxYTWctc3NRa19HSVNuUDNFWDdaTHBRQVd2QTVieVZNYTl0aUtpb1hONmJ0NUlDdHNKUmFnNkxTODZjN1otb0w5NUZ3T0VQY3hzcnJpc0pDanlEV1ZUUW03MDFyUDFjX3BXRzg1N2xLMVRnS0tGSURVampGOVQwc0hVWXZyLXcwM0JsUFMxNmxodkdKRUZkVnpjWUNDand4MHJEUQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 05:00 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "05/12/2026 05:00",
+      "fecha_iso": "2026-12-05T05:00:00-03:00",
+      "fecha_raw": "05/12/2026 05:00 hs",
+      "antiguedad_horas": 7.3,
+      "timestamp": 1796457600.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Se fue la primera final por el Torneo Uruguayo entre Liverpool y Peñarol, pero quedaron las polémicas",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMkxfaEwzaUQ2SjlGQlp0NFBTZVlYSDU1d3JSQXA0M2hVQ2ZQc1YzZWJ5ZU1pN2N4QjJfV1g0aUdpM25rNWhrMXdKSmlPQWhFS2FEMFRtbHZxWlBIS2xUT2dYdGIyc3JuY3kxV3RDT2xmZEttVGVGOUJuYVBCOXlOV01kWHQ5UTRIMUhmYndLdUdPX3p3TUpVei1MNVRnUENURmdwYno0YzlOQUoxT05Lck1WenY1MzNNUFZ2bWliYnFJZWJwOHVUQ1loaWcwX080UGk00gHYAUFVX3lxTE9iTmZXcG5NbTRMZFlDQ3lJQ0VXSlpEWnlFdjlpMHA2YWNvYklwQkZKZ3RIdFZzR1JmdC1YRnBkNTVscUJ2alhEd3plSHJ6ZzFVLTVEZmxweGQxd2JEQmtXNzNRZmZibmFwNTBhaHB1ckQwYkVmOHpQbktDOUxMVWF4YmJldmhEOWl6ZkFSc2xHMHdYUUFPbm5WSHYtYmtMLUQwanBXSGdfcWNEVTM1djNDRWlCTVB3ZlFxRUV0QzFmenZMU2dyX0lNN29WZFdIQzBCTGluQVF5OQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Telenoche el 04/12/2026 a las 19:48 hs.",
+      "fuente": "Telenoche",
+      "fecha": "04/12/2026 19:48",
+      "fecha_iso": "2026-12-04T19:48:00-03:00",
+      "fecha_raw": "04/12/2026 19:48 hs",
+      "antiguedad_horas": 16.5,
+      "timestamp": 1796424480.0,
+      "peso": 1.05
     },
     {
       "titulo": "“Hay que rematar todo en casa”: Angulo valoró el empate de Peñarol y sueña con el título",
@@ -85,7 +109,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 19.6,
+      "antiguedad_horas": 20.1,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -97,7 +121,7 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 25.8,
+      "antiguedad_horas": 26.3,
       "timestamp": 1796389200.0,
       "peso": 1.2
     },
@@ -109,7 +133,7 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 26.6,
+      "antiguedad_horas": 27.1,
       "timestamp": 1796386214.0,
       "peso": 1.25
     },
@@ -121,7 +145,7 @@
       "fecha": "04/12/2026 09:08",
       "fecha_iso": "2026-12-04T09:08:00-03:00",
       "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 26.6,
+      "antiguedad_horas": 27.1,
       "timestamp": 1796386080.0,
       "peso": 1.2
     },
@@ -133,7 +157,7 @@
       "fecha": "03/12/2026 23:04",
       "fecha_iso": "2026-12-03T23:04:48-03:00",
       "fecha_raw": "03/12/2026 23:04 hs",
-      "antiguedad_horas": 36.7,
+      "antiguedad_horas": 37.2,
       "timestamp": 1796349888.0,
       "peso": 1.25
     },
@@ -145,33 +169,9 @@
       "fecha": "03/12/2026 23:01",
       "fecha_iso": "2026-12-03T23:01:10-03:00",
       "fecha_raw": "03/12/2026 23:01 hs",
-      "antiguedad_horas": 36.7,
+      "antiguedad_horas": 37.2,
       "timestamp": 1796349670.0,
       "peso": 1.05
-    },
-    {
-      "titulo": "“Jugamos bien”: Diego Aguirre tras el 1-1 de Peñarol con Liverpool que “no es negativo”",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOUl2b2ExSHg3UlkwaG9udjZNenl1Z2IzbUo4RTFDc3Y2Y2lHUVdxLUJUZENjMktCMUlXdTNkYkVhU1NoSmFRWVUwTUlqWEJIQkJESUdvTjNUUFA2WC1zWDlIUFVfZ2g0NXlqTVZrQ3FSSW9IRk9WNzA0TGF4UV9UMHUwU1VsUXlWc1lEVFhCd1NHLXNqNS1JcmxiT1ZFRDhCV0FxdnVyZWJyWnlSZkVDbW5oRjdURklPb3Q1MGx0czFqcmZ2dUVnUkUzWVpxUdIB8gFBVV95cUxQUlJDYUNYNHVjeDhTTDFqcjBvNHVUYUg3TDhlc2c1aFdQcWJaR25NV3hvbDlfbkUwWlBnM0tEOWJPNG5LWTBOa0dJUzNZZzN6UUgtNFQyZUh2dHMzQXlILUlLcTBuc28yQ3B5ZE1ncXJ0V0VuVjNRVS12SmpaaDhtYmIxZW1rODBtenQ0Wk44TVZxaTRNVkVQOXFDR0FyTldHaWpRWjR5eS11YnowUVNzZjRWaEJtNWVEZElzQXAwaTNpNTBiVHc1TFlSTmdIWTZLaUVKU01NOHJhQ2hLWlFBU2g3ZXRaemFya251dEN4MTBJQQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 03/12/2026 a las 22:28 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "03/12/2026 22:28",
-      "fecha_iso": "2026-12-03T22:28:00-03:00",
-      "fecha_raw": "03/12/2026 22:28 hs",
-      "antiguedad_horas": 37.3,
-      "timestamp": 1796347680.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Arezo y Aguerre valoraron el empate de Peñarol ante Liverpool: “Lo definiremos en casa”",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUjBBalJBTkkyeFdzNEJhLWdmUHZOY2NEUWdpN2ZMN0kzZ0lWcXVVNWkyUDAxb1g0NzA5bEg1eFVPdk42ZmNzOFEzTXlBck0wdHVZRHFMUnBOWlZHMi00eFplSl8ySEJ4eW5BQ3FkdWlTYnNZWVVqZERlbTBYSFpEZnM2ZGFXS3E2Y3Azb3E0ODdKS1BuckQzdDlQajYyN1duNTVVLXVfVl9uLWZ4RnJXSlpUOTFFYzdIakFXV2hBdGdZWTFlX3BPQ2xRX0IzblXSAfMBQVVfeXFMT0lHSTB3dkx4ck1JX1I5M2tmSWhqSlkzdVUtMElCMHZqQlRsZ04tRnBqX3FjMUFqb1lDRWxINTFrNGxxdnF2cm1SMVlmdm1PRU5OR1lTMjJ4TndWVlVPOW5ZWWUyVkJBWHFrT0FaR0dQbHByTHpvXzBBVUFWUk1jVTRYZnFWM0ktQ0sxb09GQ2RlZXByek1EXy1oUDl0VGJpTEpuOFpJaTV6TTdrc2lmR09nZFhhLUUtU1RfR2RMeDY0dUd1ZEFGN2VCRnN6enM1UVczb1A0TVFIZGFOdkJrdUJWdHVzY2dXUXhfa3NDZUNnMk5z?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 03/12/2026 a las 22:20 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "03/12/2026 22:20",
-      "fecha_iso": "2026-12-03T22:20:00-03:00",
-      "fecha_raw": "03/12/2026 22:20 hs",
-      "antiguedad_horas": 37.4,
-      "timestamp": 1796347200.0,
-      "peso": 1.2
     }
   ]
 }
