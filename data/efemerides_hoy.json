@@ -5,92 +5,92 @@
   "total_partidos_dia": 10,
   "partidos_historicos": [
     {
-      "fecha": "2021-12-04",
-      "ano": "2021",
-      "rival": "Sud América",
-      "goles_penarol": 3,
+      "fecha": "2019-12-05",
+      "ano": "2019",
+      "rival": "Cerro Largo",
+      "goles_penarol": 2,
       "goles_rival": 1,
-      "resultado": "Peñarol 3 - 1 Sud América",
+      "resultado": "Peñarol 2 - 1 Cerro Largo",
       "torneo": "Torneo Clausura",
       "estadio": "Campeón del Siglo",
-      "goles_detalle": ", Agustín Canobbio (P) 57', Tomás Andrade (S) 70', Jesús Trindade (P) 90+4' y Jesús Trindade (P) 90+7'"
+      "goles_detalle": "Luis Acevedo (P) 6', Hugo Dorrego (C) 53' y Ignacio Lores (P) 90+5'"
     },
     {
-      "fecha": "2003-12-04",
-      "ano": "2003",
+      "fecha": "2006-12-05",
+      "ano": "2006",
+      "rival": "Tacuarembó",
+      "goles_penarol": 1,
+      "goles_rival": 0,
+      "resultado": "Peñarol 1 - 0 Tacuarembó",
+      "torneo": "Torneo Apertura",
+      "estadio": "Centenario",
+      "goles_detalle": "Adrián Apellaniz (P) 83'"
+    },
+    {
+      "fecha": "1997-12-05",
+      "ano": "1997",
       "rival": "Nacional",
-      "goles_penarol": 1,
-      "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 Nacional",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Joe Emerson Bizera (P) 45+3'"
-    },
-    {
-      "fecha": "1994-12-04",
-      "ano": "1994",
-      "rival": "Cerro",
-      "goles_penarol": 4,
-      "goles_rival": 0,
-      "resultado": "Peñarol 4 - 0 Cerro",
+      "goles_penarol": 3,
+      "goles_rival": 1,
+      "resultado": "Peñarol 3 - 1 Nacional",
       "torneo": "Torneo Liguilla Pre Libertadores",
       "estadio": "Centenario",
-      "goles_detalle": "Antonio Pacheco (P) 50', Carlos Aguilera (P) 71', Pablo Javier Bengoechea (P) 78' de penal y Carlos Aguilera (P) 81'"
+      "goles_detalle": "Marcelo Zalayeta (P) 1', Luis Romero (P) 32', Ruben Sosa (N) 42' y Marcelo Zalayeta (P) 83'"
     },
     {
-      "fecha": "1988-12-04",
-      "ano": "1988",
-      "rival": "Montevideo Wanderers",
-      "goles_penarol": 1,
-      "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 Montevideo Wanderers",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Parque Alfredo Víctor Viera",
-      "goles_detalle": "Adolfo Barán (P) 22'"
-    },
-    {
-      "fecha": "1982-12-04",
-      "ano": "1982",
+      "fecha": "1993-12-05",
+      "ano": "1993",
       "rival": "Cerro",
-      "goles_penarol": 2,
+      "goles_penarol": 1,
       "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 Cerro",
+      "resultado": "Peñarol 1 - 1 Cerro",
       "torneo": "Campeonato Uruguayo",
-      "estadio": "Luis Alberto Tróccoli",
-      "goles_detalle": "José Luis Zalazar 25' de penal y Daniel Rodríguez 88'"
+      "estadio": "Centenario",
+      "goles_detalle": "Diego Dorta (P) 49' y Héctor Correa (C) 88' de penal"
     },
     {
-      "fecha": "1978-12-04",
-      "ano": "1978",
+      "fecha": "1992-12-05",
+      "ano": "1992",
+      "rival": "Rentistas",
+      "goles_penarol": 4,
+      "goles_rival": 3,
+      "resultado": "Peñarol 4 - 3 Rentistas",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "César Silvera (P) 24', Diego Aguirre (P) 32', Néstor Saavedra (R) 37', Gustavo Dalto (P) 66', Pablo Correa (R) 75', Diego Aguirre (P) 77' y Pablo Correa (R) 89' ambos de penal"
+    },
+    {
+      "fecha": "1964-12-05",
+      "ano": "1964",
       "rival": "Defensor",
-      "goles_penarol": 4,
+      "goles_penarol": 3,
       "goles_rival": 1,
-      "resultado": "Peñarol 4 - 1 Defensor",
-      "torneo": "Torneo Liguilla Pre Libertadores",
-      "estadio": "Centenario",
-      "goles_detalle": "Juan Vicente Morales 10', Venancio Ramos 22' y 33' y Fernando Morena 82'"
-    },
-    {
-      "fecha": "1956-12-04",
-      "ano": "1956",
-      "rival": "Montevideo Wanderers",
-      "goles_penarol": 1,
-      "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 Montevideo Wanderers",
+      "resultado": "Peñarol 3 - 1 Defensor",
       "torneo": "Campeonato Uruguayo",
       "estadio": "Centenario",
-      "goles_detalle": "Óscar Míguez (P) 36'"
+      "goles_detalle": "José Sasía 38', Juan Joya 47' y Pedro Rocha 79'"
     },
     {
-      "fecha": "1955-12-04",
-      "ano": "1955",
-      "rival": "Internacional",
-      "goles_penarol": 2,
+      "fecha": "1954-12-05",
+      "ano": "1954",
+      "rival": "Danubio",
+      "goles_penarol": 1,
       "goles_rival": 0,
-      "resultado": "Peñarol 2 - 0 Internacional",
-      "torneo": "Amistoso (internacional)",
-      "estadio": "Dos Eucaliptus de Porto Alegre",
-      "goles_detalle": "Carlos Borges 34' y Daniel Melgarejo 47'"
+      "resultado": "Peñarol 1 - 0 Danubio",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Carlos Borges 4'"
+    },
+    {
+      "fecha": "1953-12-05",
+      "ano": "1953",
+      "rival": "Central F.C.",
+      "goles_penarol": 4,
+      "goles_rival": 0,
+      "resultado": "Peñarol 4 - 0 Central F.C.",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Julio César Abbadie 61', Francisco Vanoli 78' y Juan Eduardo Hohberg (2) 80' y 82'"
     }
   ],
   "cumpleanos_glorias": [
