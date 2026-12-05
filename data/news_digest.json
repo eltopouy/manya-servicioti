@@ -1,5 +1,5 @@
 {
-  "actualizado": "05/12/2026 00:05",
+  "actualizado": "05/12/2026 00:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 7.9,
+      "antiguedad_horas": 8.1,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -73,7 +73,7 @@
       "fecha": "04/12/2026 14:26",
       "fecha_iso": "2026-12-04T14:26:00-03:00",
       "fecha_raw": "04/12/2026 14:26 hs",
-      "antiguedad_horas": 9.7,
+      "antiguedad_horas": 9.8,
       "timestamp": 1796405160.0,
       "peso": 1.2
     },
@@ -85,7 +85,7 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 14.1,
+      "antiguedad_horas": 14.3,
       "timestamp": 1796389200.0,
       "peso": 1.2
     },
@@ -97,7 +97,7 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 14.9,
+      "antiguedad_horas": 15.1,
       "timestamp": 1796386214.0,
       "peso": 1.25
     },
@@ -109,9 +109,21 @@
       "fecha": "04/12/2026 09:08",
       "fecha_iso": "2026-12-04T09:08:00-03:00",
       "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 15.0,
+      "antiguedad_horas": 15.1,
       "timestamp": 1796386080.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "El gran apoyo familiar que tuvo Leonel Jaime en el Parque Viera en la primera final de la Liga AUF Uruguaya entre Peñarol y Liverpool",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSW1kNlhnOVVYX01OcVlGdk9INHFkdVdrSy1EZWd6X1Jsc1AwUHF5OE1SR3EzS1Q2UVFlTFV6Z3VJQ2VVSnZxSkpKUkMzXzNtb0lOeFlBWW11eU4zaVBrMW1WdHYzdjB2RUJrdEo2U2pZS09JdjM3SXBqUjQ0cWZVYjB1TmFtdUFGelFfUEE1a1l5NzhJVFpkMFI5SVlFeVhVOTlXeE9VVmNxYXJQeEtLUU1XazZKNzgxdlY0ekFfajl4NVFuNi04OFRlWTUtUDg5cTBrWTBRQ25kUzVSY3V3WlA2REg5LVNOV3B3OGFGRHNZQjltMERPSVF30gH_AUFVX3lxTE1Eam1Wd2pvUkxDeVVZN3pmb3RLbmNCOHNYNTExWEdMT240LWl4TkhzMGZQZXJKTWk0cDRXeFRNbW5Pd0RTdDJ2MUNoYXNSQkRtUE9SUEtQTWg5blkxQ3piWDFodjJERzBDVXRxbVRpazNfaGQwWU5aQ0JpS2RPLURBcmtpZ1ZKUkRmZTJ2b0pGekVwdy0wbEJQdlhUTEFmNlY1RGxBSVhPaDMyQktscVBWa1d6enFGM1RVYXZHTHZtTjZmQllnbENZZldXc01YcElyRmRfT0tvdWsxRC1xcWs4dmpON0Vfb0xwUnZFaTdBOVBTRnliMHVHN0tlYkxGYw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 04/12/2026 a las 08:40 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "04/12/2026 08:40",
+      "fecha_iso": "2026-12-04T08:40:00-03:00",
+      "fecha_raw": "04/12/2026 08:40 hs",
+      "antiguedad_horas": 15.6,
+      "timestamp": 1796384400.0,
+      "peso": 1.25
     },
     {
       "titulo": "Jorge Fossati tras el empate de Liverpool con Peñarol en la final de ida de la Liga AUF Uruguaya: \"En el segundo tiempo hicimos algún mérito más\"",
@@ -121,21 +133,9 @@
       "fecha": "03/12/2026 23:04",
       "fecha_iso": "2026-12-03T23:04:48-03:00",
       "fecha_raw": "03/12/2026 23:04 hs",
-      "antiguedad_horas": 25.0,
+      "antiguedad_horas": 25.2,
       "timestamp": 1796349888.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Liverpool y Peñarol abren la final del Campeonato Uruguayo en el Parque Viera - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tbDdWVmNKalRuVXE3OU44Ml9jcGdzRGUzbkhoNnFQZ1BrV1FDMFE1TE5hLS0tWDQ3Rk8waU5hM2JYbDJaV0F1cE1wY3kxTEE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 03/12/2026 a las 23:01 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "03/12/2026 23:01",
-      "fecha_iso": "2026-12-03T23:01:10-03:00",
-      "fecha_raw": "03/12/2026 23:01 hs",
-      "antiguedad_horas": 25.1,
-      "timestamp": 1796349670.0,
-      "peso": 1.05
     },
     {
       "titulo": "“Jugamos bien”: Diego Aguirre tras el 1-1 de Peñarol con Liverpool que “no es negativo”",
@@ -145,7 +145,7 @@
       "fecha": "03/12/2026 22:28",
       "fecha_iso": "2026-12-03T22:28:00-03:00",
       "fecha_raw": "03/12/2026 22:28 hs",
-      "antiguedad_horas": 25.6,
+      "antiguedad_horas": 25.8,
       "timestamp": 1796347680.0,
       "peso": 1.2
     },
@@ -157,7 +157,7 @@
       "fecha": "03/12/2026 22:06",
       "fecha_iso": "2026-12-03T22:06:00-03:00",
       "fecha_raw": "03/12/2026 22:06 hs",
-      "antiguedad_horas": 26.0,
+      "antiguedad_horas": 26.2,
       "timestamp": 1796346360.0,
       "peso": 1.2
     },
@@ -169,7 +169,7 @@
       "fecha": "03/12/2026 21:58",
       "fecha_iso": "2026-12-03T21:58:12-03:00",
       "fecha_raw": "03/12/2026 21:58 hs",
-      "antiguedad_horas": 26.1,
+      "antiguedad_horas": 26.3,
       "timestamp": 1796345892.0,
       "peso": 1.2
     }
