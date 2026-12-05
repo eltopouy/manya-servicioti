@@ -1,10 +1,10 @@
 {
-  "actualizado": "05/12/2026 09:45",
+  "actualizado": "05/12/2026 10:15",
   "schema_version": "11.0",
   "fase_partido": "POST_PARTIDO",
   "estado_ciclo_vida": "POST_48H",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 35.8,
+  "horas_desde_ultimo_partido": 36.3,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
@@ -1912,13 +1912,13 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 25.8,
-    "sensacion_c": 26.1,
-    "viento_kmh": 11.0,
-    "humedad_pct": 40,
+    "temperatura_c": 26.9,
+    "sensacion_c": 27.1,
+    "viento_kmh": 12.0,
+    "humedad_pct": 36,
     "weather_code": 2,
     "condicion": "Parcialmente nublado en Ruta 102",
-    "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
+    "recomendacion_hincha": "Clima caluroso: ir liviano con la camiseta aurinegra e hidratarse bien antes de ingresar.",
     "pronostico_partido": {
       "disponible": true,
       "partido": "Peñarol vs Liverpool",
@@ -1933,7 +1933,7 @@
       "condicion": "Cielo cubierto sobre la Catedral Aurinegra",
       "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana."
     },
-    "actualizado": "05/12/2026 09:45"
+    "actualizado": "05/12/2026 10:15"
   },
   "minuto_a_minuto": [
     {
