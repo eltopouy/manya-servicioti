@@ -1,5 +1,5 @@
 {
-  "actualizado": "05/12/2026 12:15",
+  "actualizado": "05/12/2026 12:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -54,6 +54,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Piden que los campeones de la Copa Sudamericana clasifiquen al Mundial de Clubes: así están Peñarol y Nacional en el ranking Conmebol",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObEFhRUxUZlNQT0E0ZkpBdGkwUXQyaGpPV0FQeEN5QWRWTTRpSUVtejhrcUtQUElLZHh3UkxERkEtLVEyeVIzdGxRVFB1M2NJcFRuN2tjWEFuZVdTQnQ2eVZsY3ZKYWpyRTJIVzktYXFkTUZ6dG85ZDJPMkNULXFoY2NsVFJWUS1peFJ1d3lJNlZZTjBUZ0hhUG14Y0szbTg5TnRFVF9jV0VyMkc2aXI4cUsxQ2hWbkdPR3Jic0hlazlVbDBzQl9EX0lPWXdlOUJyOWhWZEUxSGFUZ0JJWnNZUmg4ckJUNHAtOTFlOHhubERXTDNBdWk4UjM1SXVWWmFQdG1JUTlSZC1BalYzeW02WEtBONIBmAJBVV95cUxQdmFZa19heXF2LVItWEZWMV9LYVZuY3B4WU15cGNpSGVyeHVaM1NxTFFyLURhSkZfME1pM0hLN20zcGtzQXFzODlIcnpZYmp1S3ZXbXdzQUNyRXNZWFBmcHFqek45eUdqUXNCV3hlMS0zYzFySXF1OHhiUVhOTGwyM0NFLUg5X0ozM0dCT3laMTROWkpEQXd4bTlteWV0UzhvbldzY1FIdXhnUkIzck1UNmJmZmVyWmNvVEpFQkRGNWp1VVpITGZOT0JKS0lkeVpRZlRrY1pDSGZvcl9vS2NGVm5hMTJoMmJNQ184Ynltclh0M1FkX3dldVJZMEtDakdmaVhRRjlGaWdHdjk0TEg2bFZhRzhnSkNG?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 09:52 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "05/12/2026 09:52",
+      "fecha_iso": "2026-12-05T09:52:00-03:00",
+      "fecha_raw": "05/12/2026 09:52 hs",
+      "antiguedad_horas": 2.9,
+      "timestamp": 1796475120.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Marcos Acle: por qué apoya a Damiani, el rol que quiere cumplir en Peñarol y el mensaje al socio aurinegro",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbEpsaXpUeXBrd3NPbDhrVDR6Tm5kaTdsSTZLSjRHNFBxZEp3VlkwNTh1OURScWt5cU1CUGx0Qm1nS0EzQzNHeEM2RV83WVc2cG9rMG5Xd0hhNXRSOS05YmhGbFRGeXB3RzdsQUh3V1NONG5XaU1PanZyaUw4WjVJOXdGS2VPb3pNNnk3MDNUNk1Wb1VHTll3VXVuQTNadFB6dHZncDJDbHA5eTMxeXBmSDlFeEFjNDNwckV4eHZlS0RjQUZyWkJPRm01N1FYNG9OdWxPNTFKa2RfVGlPX2c?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 05/12/2026 a las 09:11 hs.",
@@ -61,20 +73,8 @@
       "fecha": "05/12/2026 09:11",
       "fecha_iso": "2026-12-05T09:11:56-03:00",
       "fecha_raw": "05/12/2026 09:11 hs",
-      "antiguedad_horas": 3.1,
+      "antiguedad_horas": 3.6,
       "timestamp": 1796472716.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Freddy García, candidato a presidente de Peñarol, anunció un preacuerdo para el naming del Campeon del Siglo",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ0dlWWt2Y1VTX3k0eFk2MmhrSjI5cU85dEZZVkRLZkFHOGktU0ZQTTlTWDNOa2ZOOTlCLUg3XzVwRmVCQWpXVUNUQVAxVGQ3cEsyTnFCQmhrNmoyVXQwWGpNbTBORlJYbEJLMEsxUWYyZE1wZWYtdXJFTkYxcC1rWHJSbi1OcENIUzM3eGZrTmE0a1cyYVBNUTlHR3JEZzZWcjgxMDZ3aVNNOXM3MmIwZnFRVFRhYnpFQWx3UGd2YThkd0hORWFTaEZnUXU5V2NEOTVoTVd0Rk4wdkQx0gHiAUFVX3lxTE00U0RSZVRmNlkxZGFNcnlYOG9xa0N1Y1ExV1hWZEp1enFJbTk1bkdpSE55aEx4RUtFS1JUNE9KOUxOV0VMT0ZNOVR4cG45RFRLbGxWMWJkcEY5NDRHVUpmNWtCWXAtRk9HdmhxYkpJMkNtLTdLVGw2OENGVW5hYnJaSjc5cUJVQ1dBNUYtS05TZDhIcHk5WW5sZm9DR1NaYWFGN21HZXg0aUh6TVNtQWVYM1ZfUjZKdHRkbzlUUWtRX2hOaWstSkNQb3NpT2RERGxnX1lwc1VFbE9vdm5rZVBrLWc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 08:44 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "05/12/2026 08:44",
-      "fecha_iso": "2026-12-05T08:44:41-03:00",
-      "fecha_raw": "05/12/2026 08:44 hs",
-      "antiguedad_horas": 3.5,
-      "timestamp": 1796471081.0,
       "peso": 1.25
     },
     {
@@ -85,7 +85,7 @@
       "fecha": "05/12/2026 05:00",
       "fecha_iso": "2026-12-05T05:00:00-03:00",
       "fecha_raw": "05/12/2026 05:00 hs",
-      "antiguedad_horas": 7.3,
+      "antiguedad_horas": 7.8,
       "timestamp": 1796457600.0,
       "peso": 1.25
     },
@@ -97,9 +97,21 @@
       "fecha": "04/12/2026 19:48",
       "fecha_iso": "2026-12-04T19:48:00-03:00",
       "fecha_raw": "04/12/2026 19:48 hs",
-      "antiguedad_horas": 16.5,
+      "antiguedad_horas": 17.0,
       "timestamp": 1796424480.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Freddy García anunció preacuerdo por el naming del Campeón del Siglo: \"Ya negociamos el monto de la inversión\"",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTTR3aVRpWHdiVE9GRVMxQjVsY242N25UaUx5S3V2MW12bGg3UUJ3M0VrbE1vcGNfbTZWN0JUSEJEQlJxUDZOeTlxWGVKdFVMWHFjRUVnZWJSNjZSdWJjYW1pYlNqTFphNFVTeFRFNmVlOXdJX3hMYjFiNGZxMEtEQzJxc3lzSk9jZGpKNkJtd0p5NUl6NkhsZnhOdWtPN0o1SjZ1N01RejVuUEFiQWxQOXFBTnpndHo5M1hteEdpOWd1SmRxczZSRE50TmhfYXVWSUFnZGw3RlBfUkd5V1hxd0Jn?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 17:15 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "04/12/2026 17:15",
+      "fecha_iso": "2026-12-04T17:15:05-03:00",
+      "fecha_raw": "04/12/2026 17:15 hs",
+      "antiguedad_horas": 19.5,
+      "timestamp": 1796415305.0,
+      "peso": 1.25
     },
     {
       "titulo": "“Hay que rematar todo en casa”: Angulo valoró el empate de Peñarol y sueña con el título",
@@ -109,7 +121,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 20.1,
+      "antiguedad_horas": 20.6,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -121,7 +133,7 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 26.3,
+      "antiguedad_horas": 26.8,
       "timestamp": 1796389200.0,
       "peso": 1.2
     },
@@ -133,7 +145,7 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 27.1,
+      "antiguedad_horas": 27.6,
       "timestamp": 1796386214.0,
       "peso": 1.25
     },
@@ -145,33 +157,21 @@
       "fecha": "04/12/2026 09:08",
       "fecha_iso": "2026-12-04T09:08:00-03:00",
       "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 27.1,
+      "antiguedad_horas": 27.6,
       "timestamp": 1796386080.0,
       "peso": 1.2
     },
     {
-      "titulo": "Jorge Fossati tras el empate de Liverpool con Peñarol en la final de ida de la Liga AUF Uruguaya: \"En el segundo tiempo hicimos algún mérito más\"",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTGVHU1lUNmQ3SkNIc0JlVFNTSE95Z0dWNktWRW1jdGZFTFhtZU81THIxSHpiallQYlNqM2xZMFlETGJjQlZtTElHclhNY0laQXdXVGJFU1hRSVN4WEFFOUd6cTlGcXUtekUzTzRoRVdBUkVoVXl2bWx3bEtoRmZobzVUajZhNENyYzJwVmZCQ0JWS0c2Q3lRaENKenBxYXI0R2gtR1R3VkVTWFlsblYzR016YjVId0V2Si1ZT3lGSk0yeDVSd1M2VTREYTVJZHl0SzVFQ0tpM0M3MjZKRzBhVUZKb2VjUFpzd2RCRkNSNWpwTTNHUHEyRWVPcDlFUdIBgwJBVV95cUxOcHYtYXMyTUl0Ymp5akpjdWZ6c0dpN0NNUFN2ZDlmejZ4MWdMX1pva3VvajdoXy1TQ25SRThfMDEtZHdrNGVFa2szUF9INkI3ZTQyMXBYTHRCRWItRUh5cjgwdUhvaDNvOGJ2QjU4dUJPVDBmMFFKUERjUEtoempLdW45M04zdmF6RWZ0MjFVTG9mZnFudmh5QnJub1dvNjNmRFJkVkVKVl9rOXVyd3QxMXFwb2R6WmVNZUFFMjFpOXctUzZubTNmSFdnazZnV2R3S2tMZjNTOElUUEJNWGduRGhxWFNraUJyVzM4amlNZW9WOGhDMHNXNmppLUNaVWQ3Qlc4?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 23:04 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "03/12/2026 23:04",
-      "fecha_iso": "2026-12-03T23:04:48-03:00",
-      "fecha_raw": "03/12/2026 23:04 hs",
-      "antiguedad_horas": 37.2,
-      "timestamp": 1796349888.0,
+      "titulo": "Liverpool, Peñarol y un justo empate: de las atajadas de Aguerre a un final incierto y una llave abierta",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOTZpcXpWa3VzX3pKbm9nYWRaa3VoSjNRS0ZPdC1rbDNXS1VEWkJ5Vy1jOHlwMl82UWxsdklQRXBNSE53YWdWMllKTHBSdklsV2hXOGhMYnpQeFJZNkZ4QjRuS28xVDM5a04tVmZGamIxR2FQRzNpQncyTnNoS0IwZGNuWjNGZlZWQWFrQTBLMTNzbDJXM2JYSVZDck16bERrUzROVzFadnNwZlBpbXFrdk9ZNFQwazBCNk5LX2x4NFRVQ09EZkFkd0JjeG0xQWNaX2xOYjVZQnV1SGc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 03:20 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "04/12/2026 03:20",
+      "fecha_iso": "2026-12-04T03:20:46-03:00",
+      "fecha_raw": "04/12/2026 03:20 hs",
+      "antiguedad_horas": 33.4,
+      "timestamp": 1796365246.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Liverpool y Peñarol abren la final del Campeonato Uruguayo en el Parque Viera - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tbDdWVmNKalRuVXE3OU44Ml9jcGdzRGUzbkhoNnFQZ1BrV1FDMFE1TE5hLS0tWDQ3Rk8waU5hM2JYbDJaV0F1cE1wY3kxTEE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 03/12/2026 a las 23:01 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "03/12/2026 23:01",
-      "fecha_iso": "2026-12-03T23:01:10-03:00",
-      "fecha_raw": "03/12/2026 23:01 hs",
-      "antiguedad_horas": 37.2,
-      "timestamp": 1796349670.0,
-      "peso": 1.05
     }
   ]
 }
