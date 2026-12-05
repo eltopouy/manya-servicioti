@@ -1,5 +1,5 @@
 {
-  "actualizado": "05/12/2026 15:45",
+  "actualizado": "05/12/2026 16:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,8 +61,20 @@
       "fecha": "05/12/2026 09:52",
       "fecha_iso": "2026-12-05T09:52:00-03:00",
       "fecha_raw": "05/12/2026 09:52 hs",
-      "antiguedad_horas": 5.9,
+      "antiguedad_horas": 6.4,
       "timestamp": 1796475120.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Freddy García, candidato a presidente de Peñarol, anunció un preacuerdo para el naming del Campeon del Siglo",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ0dlWWt2Y1VTX3k0eFk2MmhrSjI5cU85dEZZVkRLZkFHOGktU0ZQTTlTWDNOa2ZOOTlCLUg3XzVwRmVCQWpXVUNUQVAxVGQ3cEsyTnFCQmhrNmoyVXQwWGpNbTBORlJYbEJLMEsxUWYyZE1wZWYtdXJFTkYxcC1rWHJSbi1OcENIUzM3eGZrTmE0a1cyYVBNUTlHR3JEZzZWcjgxMDZ3aVNNOXM3MmIwZnFRVFRhYnpFQWx3UGd2YThkd0hORWFTaEZnUXU5V2NEOTVoTVd0Rk4wdkQx0gHiAUFVX3lxTE00U0RSZVRmNlkxZGFNcnlYOG9xa0N1Y1ExV1hWZEp1enFJbTk1bkdpSE55aEx4RUtFS1JUNE9KOUxOV0VMT0ZNOVR4cG45RFRLbGxWMWJkcEY5NDRHVUpmNWtCWXAtRk9HdmhxYkpJMkNtLTdLVGw2OENGVW5hYnJaSjc5cUJVQ1dBNUYtS05TZDhIcHk5WW5sZm9DR1NaYWFGN21HZXg0aUh6TVNtQWVYM1ZfUjZKdHRkbzlUUWtRX2hOaWstSkNQb3NpT2RERGxnX1lwc1VFbE9vdm5rZVBrLWc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 08:44 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "05/12/2026 08:44",
+      "fecha_iso": "2026-12-05T08:44:41-03:00",
+      "fecha_raw": "05/12/2026 08:44 hs",
+      "antiguedad_horas": 7.5,
+      "timestamp": 1796471081.0,
       "peso": 1.25
     },
     {
@@ -73,7 +85,7 @@
       "fecha": "05/12/2026 05:00",
       "fecha_iso": "2026-12-05T05:00:00-03:00",
       "fecha_raw": "05/12/2026 05:00 hs",
-      "antiguedad_horas": 10.8,
+      "antiguedad_horas": 11.3,
       "timestamp": 1796457600.0,
       "peso": 1.25
     },
@@ -85,21 +97,9 @@
       "fecha": "04/12/2026 19:48",
       "fecha_iso": "2026-12-04T19:48:00-03:00",
       "fecha_raw": "04/12/2026 19:48 hs",
-      "antiguedad_horas": 20.0,
+      "antiguedad_horas": 20.5,
       "timestamp": 1796424480.0,
       "peso": 1.05
-    },
-    {
-      "titulo": "Freddy García anunció preacuerdo por el naming del Campeón del Siglo: \"Ya negociamos el monto de la inversión\"",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTTR3aVRpWHdiVE9GRVMxQjVsY242N25UaUx5S3V2MW12bGg3UUJ3M0VrbE1vcGNfbTZWN0JUSEJEQlJxUDZOeTlxWGVKdFVMWHFjRUVnZWJSNjZSdWJjYW1pYlNqTFphNFVTeFRFNmVlOXdJX3hMYjFiNGZxMEtEQzJxc3lzSk9jZGpKNkJtd0p5NUl6NkhsZnhOdWtPN0o1SjZ1N01RejVuUEFiQWxQOXFBTnpndHo5M1hteEdpOWd1SmRxczZSRE50TmhfYXVWSUFnZGw3RlBfUkd5V1hxd0Jn?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 17:15 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "04/12/2026 17:15",
-      "fecha_iso": "2026-12-04T17:15:05-03:00",
-      "fecha_raw": "04/12/2026 17:15 hs",
-      "antiguedad_horas": 22.5,
-      "timestamp": 1796415305.0,
-      "peso": 1.25
     },
     {
       "titulo": "“Hay que rematar todo en casa”: Angulo valoró el empate de Peñarol y sueña con el título",
@@ -109,7 +109,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 23.6,
+      "antiguedad_horas": 24.1,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -121,7 +121,7 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 29.8,
+      "antiguedad_horas": 30.3,
       "timestamp": 1796389200.0,
       "peso": 1.2
     },
@@ -133,7 +133,7 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 30.6,
+      "antiguedad_horas": 31.1,
       "timestamp": 1796386214.0,
       "peso": 1.25
     },
@@ -145,7 +145,7 @@
       "fecha": "04/12/2026 09:08",
       "fecha_iso": "2026-12-04T09:08:00-03:00",
       "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 30.6,
+      "antiguedad_horas": 31.1,
       "timestamp": 1796386080.0,
       "peso": 1.2
     },
@@ -157,7 +157,7 @@
       "fecha": "04/12/2026 03:20",
       "fecha_iso": "2026-12-04T03:20:46-03:00",
       "fecha_raw": "04/12/2026 03:20 hs",
-      "antiguedad_horas": 36.4,
+      "antiguedad_horas": 36.9,
       "timestamp": 1796365246.0,
       "peso": 1.25
     },
@@ -169,7 +169,7 @@
       "fecha": "03/12/2026 23:04",
       "fecha_iso": "2026-12-03T23:04:48-03:00",
       "fecha_raw": "03/12/2026 23:04 hs",
-      "antiguedad_horas": 40.7,
+      "antiguedad_horas": 41.2,
       "timestamp": 1796349888.0,
       "peso": 1.25
     }
