@@ -1,5 +1,5 @@
 {
-  "actualizado": "04/12/2026 22:15",
+  "actualizado": "04/12/2026 22:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -54,6 +54,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "“Hay que rematar todo en casa”: Angulo valoró el empate de Peñarol y sueña con el título",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMDI3aWx4U1MwOWk1TmE0NUZLeF84cjdGX0xtMDJ1NEtEd3MyS21XU3dYODVEQm91Y3B1ZUhteTNNSFRyckdCUmlpTnlRSmpaY0M2Nmg1dkZtX29kNE12dUY2dXlrb1dfX1JGWUgtamxoTGNSZ05nOUl3SFFGdThCMldrVk92WDhLSkJKMmw5Vy04QVpMNXhZTEFCZEdnX1AtVEFrdHNCZjl6RFNRV1BwcWZoWm1VVXB5dXV6WTYtSmRNUktmMER0TGRxanRaaTky0gH0AUFVX3lxTE9OS1o5eWlmVEZTaDRSMzZOZ25WQVBnWlprTTB0bGM0QUsxa0xjdURnWXg5MDczdTk4WTJfWHh6NzNjdXhOd09xV3lYMVV1ZmVBTlh3WWJld05CUzBFZDhRV2lYS2cxNml3RWZvLWRlbm1ZQ2JWWlZCUno2dHdKbGJOV2NWR0ljOGwwQkxhYWNSYktWbWMxWWxzVllyTWg1UUFKa3JORTBfd0RCS1RtWUU4OGxDeGR3ZDQ2d3FGRWwzd0V5NURCbVVWQjR3TWxVUHhxcTZ3T1lfUXgwcEtoZmtQTG8xbVNmSk1PTV9GSWIzZzVlQ1c?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 16:09 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "04/12/2026 16:09",
+      "fecha_iso": "2026-12-04T16:09:00-03:00",
+      "fecha_raw": "04/12/2026 16:09 hs",
+      "antiguedad_horas": 6.6,
+      "timestamp": 1796411340.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "“Quiere ir a buscarlo”: la reacción de Ruglio a cambios de Aguirre, que “ama los 0-0”",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUl9LUnVvQ1Z4aENoaEpjV2ZOZ3BIMnNlR2daR0VfUXd5VnVIRDRQdDI5V2FpUktVcGpyN3FfTWVDTHNQV2cycUwzTlh2TVduX0tMTHdaVkFlM0lHTVpaWGFfdTVLeXFHOE9pTEVpSE5FbDRLMlBSVUEwR0pZaVRwZEpLT09yTzdVb1BCSnZTY1dURURVVFk2OVRMWWZsMEJhNmdSc0lIQkNxMkYwd0laRUhBU1lOVTFxaWRqbjlONUU0OEhjUmVWRGln0gHuAUFVX3lxTE1tamhRQlpBV1Flc1lwNzhqU1llTVVRd192dUpUNW55NTZ2WkQ1OUtvU25PS1ZsWGt6NkJUNEFwXzZLb2JhRnZidFlIaFVBWnNqZmo5ZmVLNlNxcUtMS3VURThmbjJGYXk3bVA1R3J4YnJ6Z3hBUC1VZ2Q2SE5MLXF2UXdiTmF2SEhSdjRFdHhpd2xsdXRzdmNibmxXbHJ1NU9xbW14RzRTY0RDXzVmd2dibjVaS2xIamRCWVNEMnotTDB4bkF3bEZDZEVUeWFhWGxkWmxqSWJwZ0VTeUZQS3h5S01QeWtmcjZWbHFVQ2c?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 14:26 hs.",
@@ -61,7 +73,7 @@
       "fecha": "04/12/2026 14:26",
       "fecha_iso": "2026-12-04T14:26:00-03:00",
       "fecha_raw": "04/12/2026 14:26 hs",
-      "antiguedad_horas": 7.8,
+      "antiguedad_horas": 8.3,
       "timestamp": 1796405160.0,
       "peso": 1.2
     },
@@ -73,7 +85,7 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 12.3,
+      "antiguedad_horas": 12.8,
       "timestamp": 1796389200.0,
       "peso": 1.2
     },
@@ -85,7 +97,7 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 13.1,
+      "antiguedad_horas": 13.6,
       "timestamp": 1796386214.0,
       "peso": 1.25
     },
@@ -97,21 +109,9 @@
       "fecha": "04/12/2026 09:08",
       "fecha_iso": "2026-12-04T09:08:00-03:00",
       "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 13.1,
+      "antiguedad_horas": 13.6,
       "timestamp": 1796386080.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "El gran apoyo familiar que tuvo Leonel Jaime en el Parque Viera en la primera final de la Liga AUF Uruguaya entre Peñarol y Liverpool",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSW1kNlhnOVVYX01OcVlGdk9INHFkdVdrSy1EZWd6X1Jsc1AwUHF5OE1SR3EzS1Q2UVFlTFV6Z3VJQ2VVSnZxSkpKUkMzXzNtb0lOeFlBWW11eU4zaVBrMW1WdHYzdjB2RUJrdEo2U2pZS09JdjM3SXBqUjQ0cWZVYjB1TmFtdUFGelFfUEE1a1l5NzhJVFpkMFI5SVlFeVhVOTlXeE9VVmNxYXJQeEtLUU1XazZKNzgxdlY0ekFfajl4NVFuNi04OFRlWTUtUDg5cTBrWTBRQ25kUzVSY3V3WlA2REg5LVNOV3B3OGFGRHNZQjltMERPSVF30gH_AUFVX3lxTE1Eam1Wd2pvUkxDeVVZN3pmb3RLbmNCOHNYNTExWEdMT240LWl4TkhzMGZQZXJKTWk0cDRXeFRNbW5Pd0RTdDJ2MUNoYXNSQkRtUE9SUEtQTWg5blkxQ3piWDFodjJERzBDVXRxbVRpazNfaGQwWU5aQ0JpS2RPLURBcmtpZ1ZKUkRmZTJ2b0pGekVwdy0wbEJQdlhUTEFmNlY1RGxBSVhPaDMyQktscVBWa1d6enFGM1RVYXZHTHZtTjZmQllnbENZZldXc01YcElyRmRfT0tvdWsxRC1xcWs4dmpON0Vfb0xwUnZFaTdBOVBTRnliMHVHN0tlYkxGYw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 04/12/2026 a las 08:40 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "04/12/2026 08:40",
-      "fecha_iso": "2026-12-04T08:40:00-03:00",
-      "fecha_raw": "04/12/2026 08:40 hs",
-      "antiguedad_horas": 13.6,
-      "timestamp": 1796384400.0,
-      "peso": 1.25
     },
     {
       "titulo": "Jorge Fossati tras el empate de Liverpool con Peñarol en la final de ida de la Liga AUF Uruguaya: \"En el segundo tiempo hicimos algún mérito más\"",
@@ -121,9 +121,21 @@
       "fecha": "03/12/2026 23:04",
       "fecha_iso": "2026-12-03T23:04:48-03:00",
       "fecha_raw": "03/12/2026 23:04 hs",
-      "antiguedad_horas": 23.2,
+      "antiguedad_horas": 23.7,
       "timestamp": 1796349888.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Liverpool y Peñarol abren la final del Campeonato Uruguayo en el Parque Viera - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tbDdWVmNKalRuVXE3OU44Ml9jcGdzRGUzbkhoNnFQZ1BrV1FDMFE1TE5hLS0tWDQ3Rk8waU5hM2JYbDJaV0F1cE1wY3kxTEE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 03/12/2026 a las 23:01 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "03/12/2026 23:01",
+      "fecha_iso": "2026-12-03T23:01:10-03:00",
+      "fecha_raw": "03/12/2026 23:01 hs",
+      "antiguedad_horas": 23.7,
+      "timestamp": 1796349670.0,
+      "peso": 1.05
     },
     {
       "titulo": "“Jugamos bien”: Diego Aguirre tras el 1-1 de Peñarol con Liverpool que “no es negativo”",
@@ -133,7 +145,7 @@
       "fecha": "03/12/2026 22:28",
       "fecha_iso": "2026-12-03T22:28:00-03:00",
       "fecha_raw": "03/12/2026 22:28 hs",
-      "antiguedad_horas": 23.8,
+      "antiguedad_horas": 24.3,
       "timestamp": 1796347680.0,
       "peso": 1.2
     },
@@ -145,7 +157,7 @@
       "fecha": "03/12/2026 22:06",
       "fecha_iso": "2026-12-03T22:06:00-03:00",
       "fecha_raw": "03/12/2026 22:06 hs",
-      "antiguedad_horas": 24.2,
+      "antiguedad_horas": 24.7,
       "timestamp": 1796346360.0,
       "peso": 1.2
     },
@@ -157,21 +169,9 @@
       "fecha": "03/12/2026 21:58",
       "fecha_iso": "2026-12-03T21:58:12-03:00",
       "fecha_raw": "03/12/2026 21:58 hs",
-      "antiguedad_horas": 24.3,
+      "antiguedad_horas": 24.8,
       "timestamp": 1796345892.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Los goles de la primera final de la Liga AUF Uruguaya entre Liverpool y Peñarol: el verdugo Ruben Bentancourt y la potencia de Matías Arezo",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUVMzNFEzTGJUS1RndzA4ZGVhS1JNbHk3Nk1aamt0Rk13cmFSS0dJMXR4SEhhVkk0c3RFZ1lCanBZMldKM2RIeGZuNHBnUXZVTVcxQUJsUndMWUJEVFBSbzNxS01mYlZWZFFuOWswcU1nQzNwUk5ZYmNaLXpsVldRU2RLU05UUThUWEx0WVhJZFBwWXJQcGhxT0JoOUUzZlFTY0NOUlh5WWpHbDRJYUFlUFhvSGlsUdIBuwFBVV95cUxNNXlhNy1lMkJjWkNVZkh3Qjk5RjItclNnVlA3Y0RucGlNNFVZSFVoVmJsU21PODlpYlFBRkVCMkNPWEp0ZUt4RmZOa2lMVDBza0pWc3pRNnJLM0V1eFFMUTZSSnJhcmo5VWVZejNERXZBdTZKM09oWV9EaGw4Ym0wcERKcTR2Qnl2aFE2aFo5N3Q5U2pIYkh5TzBnczVIOVBrai1TVFlRemhlbExhOWpzcmxRSk9KQU1vakNv?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 21:41 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "03/12/2026 21:41",
-      "fecha_iso": "2026-12-03T21:41:40-03:00",
-      "fecha_raw": "03/12/2026 21:41 hs",
-      "antiguedad_horas": 24.6,
-      "timestamp": 1796344900.0,
-      "peso": 1.25
     }
   ]
 }
