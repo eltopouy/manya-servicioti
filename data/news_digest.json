@@ -1,5 +1,5 @@
 {
-  "actualizado": "05/12/2026 10:45",
+  "actualizado": "05/12/2026 11:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -56,14 +56,26 @@
     {
       "titulo": "Marcos Acle: por qué apoya a Damiani, el rol que quiere cumplir en Peñarol y el mensaje al socio aurinegro",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbEpsaXpUeXBrd3NPbDhrVDR6Tm5kaTdsSTZLSjRHNFBxZEp3VlkwNTh1OURScWt5cU1CUGx0Qm1nS0EzQzNHeEM2RV83WVc2cG9rMG5Xd0hhNXRSOS05YmhGbFRGeXB3RzdsQUh3V1NONG5XaU1PanZyaUw4WjVJOXdGS2VPb3pNNnk3MDNUNk1Wb1VHTll3VXVuQTNadFB6dHZncDJDbHA5eTMxeXBmSDlFeEFjNDNwckV4eHZlS0RjQUZyWkJPRm01N1FYNG9OdWxPNTFKa2RfVGlPX2c?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 05/12/2026 a las 03:05 hs.",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 05/12/2026 a las 09:11 hs.",
       "fuente": "Ovación Digital (El País)",
-      "fecha": "05/12/2026 03:05",
-      "fecha_iso": "2026-12-05T03:05:27-03:00",
-      "fecha_raw": "05/12/2026 03:05 hs",
-      "antiguedad_horas": 7.7,
-      "timestamp": 1796450727.0,
+      "fecha": "05/12/2026 09:11",
+      "fecha_iso": "2026-12-05T09:11:56-03:00",
+      "fecha_raw": "05/12/2026 09:11 hs",
+      "antiguedad_horas": 2.1,
+      "timestamp": 1796472716.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Se fue la primera final por el Torneo Uruguayo entre Liverpool y Peñarol, pero quedaron las polémicas",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMkxfaEwzaUQ2SjlGQlp0NFBTZVlYSDU1d3JSQXA0M2hVQ2ZQc1YzZWJ5ZU1pN2N4QjJfV1g0aUdpM25rNWhrMXdKSmlPQWhFS2FEMFRtbHZxWlBIS2xUT2dYdGIyc3JuY3kxV3RDT2xmZEttVGVGOUJuYVBCOXlOV01kWHQ5UTRIMUhmYndLdUdPX3p3TUpVei1MNVRnUENURmdwYno0YzlOQUoxT05Lck1WenY1MzNNUFZ2bWliYnFJZWJwOHVUQ1loaWcwX080UGk00gHYAUFVX3lxTE9iTmZXcG5NbTRMZFlDQ3lJQ0VXSlpEWnlFdjlpMHA2YWNvYklwQkZKZ3RIdFZzR1JmdC1YRnBkNTVscUJ2alhEd3plSHJ6ZzFVLTVEZmxweGQxd2JEQmtXNzNRZmZibmFwNTBhaHB1ckQwYkVmOHpQbktDOUxMVWF4YmJldmhEOWl6ZkFSc2xHMHdYUUFPbm5WSHYtYmtMLUQwanBXSGdfcWNEVTM1djNDRWlCTVB3ZlFxRUV0QzFmenZMU2dyX0lNN29WZFdIQzBCTGluQVF5OQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Telenoche el 04/12/2026 a las 19:48 hs.",
+      "fuente": "Telenoche",
+      "fecha": "04/12/2026 19:48",
+      "fecha_iso": "2026-12-04T19:48:00-03:00",
+      "fecha_raw": "04/12/2026 19:48 hs",
+      "antiguedad_horas": 15.5,
+      "timestamp": 1796424480.0,
+      "peso": 1.05
     },
     {
       "titulo": "Freddy García anunció preacuerdo por el naming del Campeón del Siglo: \"Ya negociamos el monto de la inversión\"",
@@ -73,7 +85,7 @@
       "fecha": "04/12/2026 17:15",
       "fecha_iso": "2026-12-04T17:15:05-03:00",
       "fecha_raw": "04/12/2026 17:15 hs",
-      "antiguedad_horas": 17.5,
+      "antiguedad_horas": 18.0,
       "timestamp": 1796415305.0,
       "peso": 1.25
     },
@@ -85,7 +97,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 18.6,
+      "antiguedad_horas": 19.1,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -97,7 +109,7 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 24.8,
+      "antiguedad_horas": 25.3,
       "timestamp": 1796389200.0,
       "peso": 1.2
     },
@@ -109,7 +121,7 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 25.6,
+      "antiguedad_horas": 26.1,
       "timestamp": 1796386214.0,
       "peso": 1.25
     },
@@ -121,7 +133,7 @@
       "fecha": "04/12/2026 09:08",
       "fecha_iso": "2026-12-04T09:08:00-03:00",
       "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 25.6,
+      "antiguedad_horas": 26.1,
       "timestamp": 1796386080.0,
       "peso": 1.2
     },
@@ -133,7 +145,7 @@
       "fecha": "03/12/2026 23:04",
       "fecha_iso": "2026-12-03T23:04:48-03:00",
       "fecha_raw": "03/12/2026 23:04 hs",
-      "antiguedad_horas": 35.7,
+      "antiguedad_horas": 36.2,
       "timestamp": 1796349888.0,
       "peso": 1.25
     },
@@ -145,7 +157,7 @@
       "fecha": "03/12/2026 23:01",
       "fecha_iso": "2026-12-03T23:01:10-03:00",
       "fecha_raw": "03/12/2026 23:01 hs",
-      "antiguedad_horas": 35.7,
+      "antiguedad_horas": 36.2,
       "timestamp": 1796349670.0,
       "peso": 1.05
     },
@@ -157,20 +169,8 @@
       "fecha": "03/12/2026 22:28",
       "fecha_iso": "2026-12-03T22:28:00-03:00",
       "fecha_raw": "03/12/2026 22:28 hs",
-      "antiguedad_horas": 36.3,
+      "antiguedad_horas": 36.8,
       "timestamp": 1796347680.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Arezo y Aguerre valoraron el empate de Peñarol ante Liverpool: “Lo definiremos en casa”",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUjBBalJBTkkyeFdzNEJhLWdmUHZOY2NEUWdpN2ZMN0kzZ0lWcXVVNWkyUDAxb1g0NzA5bEg1eFVPdk42ZmNzOFEzTXlBck0wdHVZRHFMUnBOWlZHMi00eFplSl8ySEJ4eW5BQ3FkdWlTYnNZWVVqZERlbTBYSFpEZnM2ZGFXS3E2Y3Azb3E0ODdKS1BuckQzdDlQajYyN1duNTVVLXVfVl9uLWZ4RnJXSlpUOTFFYzdIakFXV2hBdGdZWTFlX3BPQ2xRX0IzblXSAfMBQVVfeXFMT0lHSTB3dkx4ck1JX1I5M2tmSWhqSlkzdVUtMElCMHZqQlRsZ04tRnBqX3FjMUFqb1lDRWxINTFrNGxxdnF2cm1SMVlmdm1PRU5OR1lTMjJ4TndWVlVPOW5ZWWUyVkJBWHFrT0FaR0dQbHByTHpvXzBBVUFWUk1jVTRYZnFWM0ktQ0sxb09GQ2RlZXByek1EXy1oUDl0VGJpTEpuOFpJaTV6TTdrc2lmR09nZFhhLUUtU1RfR2RMeDY0dUd1ZEFGN2VCRnN6enM1UVczb1A0TVFIZGFOdkJrdUJWdHVzY2dXUXhfa3NDZUNnMk5z?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 03/12/2026 a las 22:20 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "03/12/2026 22:20",
-      "fecha_iso": "2026-12-03T22:20:00-03:00",
-      "fecha_raw": "03/12/2026 22:20 hs",
-      "antiguedad_horas": 36.4,
-      "timestamp": 1796347200.0,
       "peso": 1.2
     }
   ]
