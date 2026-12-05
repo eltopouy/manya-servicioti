@@ -1,5 +1,5 @@
 {
-  "actualizado": "05/12/2026 17:45",
+  "actualizado": "05/12/2026 18:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "05/12/2026 15:06",
       "fecha_iso": "2026-12-05T15:06:23-03:00",
       "fecha_raw": "05/12/2026 15:06 hs",
-      "antiguedad_horas": 2.6,
+      "antiguedad_horas": 3.1,
       "timestamp": 1796493983.0,
       "peso": 1.25
     },
@@ -73,7 +73,7 @@
       "fecha": "05/12/2026 12:33",
       "fecha_iso": "2026-12-05T12:33:00-03:00",
       "fecha_raw": "05/12/2026 12:33 hs",
-      "antiguedad_horas": 5.2,
+      "antiguedad_horas": 5.7,
       "timestamp": 1796484780.0,
       "peso": 1.2
     },
@@ -85,7 +85,7 @@
       "fecha": "05/12/2026 09:52",
       "fecha_iso": "2026-12-05T09:52:00-03:00",
       "fecha_raw": "05/12/2026 09:52 hs",
-      "antiguedad_horas": 7.9,
+      "antiguedad_horas": 8.4,
       "timestamp": 1796475120.0,
       "peso": 1.25
     },
@@ -97,7 +97,7 @@
       "fecha": "05/12/2026 08:44",
       "fecha_iso": "2026-12-05T08:44:41-03:00",
       "fecha_raw": "05/12/2026 08:44 hs",
-      "antiguedad_horas": 9.0,
+      "antiguedad_horas": 9.5,
       "timestamp": 1796471081.0,
       "peso": 1.25
     },
@@ -109,7 +109,7 @@
       "fecha": "05/12/2026 05:00",
       "fecha_iso": "2026-12-05T05:00:00-03:00",
       "fecha_raw": "05/12/2026 05:00 hs",
-      "antiguedad_horas": 12.8,
+      "antiguedad_horas": 13.3,
       "timestamp": 1796457600.0,
       "peso": 1.25
     },
@@ -121,7 +121,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 25.6,
+      "antiguedad_horas": 26.1,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -133,7 +133,7 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 31.8,
+      "antiguedad_horas": 32.3,
       "timestamp": 1796389200.0,
       "peso": 1.2
     },
@@ -145,7 +145,7 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 32.6,
+      "antiguedad_horas": 33.1,
       "timestamp": 1796386214.0,
       "peso": 1.25
     },
@@ -157,20 +157,20 @@
       "fecha": "04/12/2026 09:08",
       "fecha_iso": "2026-12-04T09:08:00-03:00",
       "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 32.6,
+      "antiguedad_horas": 33.1,
       "timestamp": 1796386080.0,
       "peso": 1.2
     },
     {
-      "titulo": "Liverpool, Peñarol y un justo empate: de las atajadas de Aguerre a un final incierto y una llave abierta",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOTZpcXpWa3VzX3pKbm9nYWRaa3VoSjNRS0ZPdC1rbDNXS1VEWkJ5Vy1jOHlwMl82UWxsdklQRXBNSE53YWdWMllKTHBSdklsV2hXOGhMYnpQeFJZNkZ4QjRuS28xVDM5a04tVmZGamIxR2FQRzNpQncyTnNoS0IwZGNuWjNGZlZWQWFrQTBLMTNzbDJXM2JYSVZDck16bERrUzROVzFadnNwZlBpbXFrdk9ZNFQwazBCNk5LX2x4NFRVQ09EZkFkd0JjeG0xQWNaX2xOYjVZQnV1SGc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 03:20 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "04/12/2026 03:20",
-      "fecha_iso": "2026-12-04T03:20:46-03:00",
-      "fecha_raw": "04/12/2026 03:20 hs",
-      "antiguedad_horas": 38.4,
-      "timestamp": 1796365246.0,
+      "titulo": "Jorge Fossati tras el empate de Liverpool con Peñarol en la final de ida de la Liga AUF Uruguaya: \"En el segundo tiempo hicimos algún mérito más\"",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTGVHU1lUNmQ3SkNIc0JlVFNTSE95Z0dWNktWRW1jdGZFTFhtZU81THIxSHpiallQYlNqM2xZMFlETGJjQlZtTElHclhNY0laQXdXVGJFU1hRSVN4WEFFOUd6cTlGcXUtekUzTzRoRVdBUkVoVXl2bWx3bEtoRmZobzVUajZhNENyYzJwVmZCQ0JWS0c2Q3lRaENKenBxYXI0R2gtR1R3VkVTWFlsblYzR016YjVId0V2Si1ZT3lGSk0yeDVSd1M2VTREYTVJZHl0SzVFQ0tpM0M3MjZKRzBhVUZKb2VjUFpzd2RCRkNSNWpwTTNHUHEyRWVPcDlFUdIBgwJBVV95cUxOcHYtYXMyTUl0Ymp5akpjdWZ6c0dpN0NNUFN2ZDlmejZ4MWdMX1pva3VvajdoXy1TQ25SRThfMDEtZHdrNGVFa2szUF9INkI3ZTQyMXBYTHRCRWItRUh5cjgwdUhvaDNvOGJ2QjU4dUJPVDBmMFFKUERjUEtoempLdW45M04zdmF6RWZ0MjFVTG9mZnFudmh5QnJub1dvNjNmRFJkVkVKVl9rOXVyd3QxMXFwb2R6WmVNZUFFMjFpOXctUzZubTNmSFdnazZnV2R3S2tMZjNTOElUUEJNWGduRGhxWFNraUJyVzM4amlNZW9WOGhDMHNXNmppLUNaVWQ3Qlc4?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 23:04 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "03/12/2026 23:04",
+      "fecha_iso": "2026-12-03T23:04:48-03:00",
+      "fecha_raw": "03/12/2026 23:04 hs",
+      "antiguedad_horas": 43.2,
+      "timestamp": 1796349888.0,
       "peso": 1.25
     }
   ]
