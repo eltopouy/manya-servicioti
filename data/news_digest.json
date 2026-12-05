@@ -1,5 +1,5 @@
 {
-  "actualizado": "05/12/2026 04:15",
+  "actualizado": "05/12/2026 04:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -56,13 +56,13 @@
     {
       "titulo": "Marcos Acle: por qué apoya a Damiani, el rol que quiere cumplir en Peñarol y el mensaje al socio aurinegro",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbEpsaXpUeXBrd3NPbDhrVDR6Tm5kaTdsSTZLSjRHNFBxZEp3VlkwNTh1OURScWt5cU1CUGx0Qm1nS0EzQzNHeEM2RV83WVc2cG9rMG5Xd0hhNXRSOS05YmhGbFRGeXB3RzdsQUh3V1NONG5XaU1PanZyaUw4WjVJOXdGS2VPb3pNNnk3MDNUNk1Wb1VHTll3VXVuQTNadFB6dHZncDJDbHA5eTMxeXBmSDlFeEFjNDNwckV4eHZlS0RjQUZyWkJPRm01N1FYNG9OdWxPNTFKa2RfVGlPX2c?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 05/12/2026 a las 03:02 hs.",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 05/12/2026 a las 03:05 hs.",
       "fuente": "Ovación Digital (El País)",
-      "fecha": "05/12/2026 03:02",
-      "fecha_iso": "2026-12-05T03:02:29-03:00",
-      "fecha_raw": "05/12/2026 03:02 hs",
-      "antiguedad_horas": 1.2,
-      "timestamp": 1796450549.0,
+      "fecha": "05/12/2026 03:05",
+      "fecha_iso": "2026-12-05T03:05:27-03:00",
+      "fecha_raw": "05/12/2026 03:05 hs",
+      "antiguedad_horas": 1.7,
+      "timestamp": 1796450727.0,
       "peso": 1.25
     },
     {
@@ -73,7 +73,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 12.1,
+      "antiguedad_horas": 12.6,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -85,7 +85,7 @@
       "fecha": "04/12/2026 14:26",
       "fecha_iso": "2026-12-04T14:26:00-03:00",
       "fecha_raw": "04/12/2026 14:26 hs",
-      "antiguedad_horas": 13.8,
+      "antiguedad_horas": 14.3,
       "timestamp": 1796405160.0,
       "peso": 1.2
     },
@@ -97,7 +97,7 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 18.3,
+      "antiguedad_horas": 18.8,
       "timestamp": 1796389200.0,
       "peso": 1.2
     },
@@ -109,7 +109,7 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 19.1,
+      "antiguedad_horas": 19.6,
       "timestamp": 1796386214.0,
       "peso": 1.25
     },
@@ -121,9 +121,21 @@
       "fecha": "04/12/2026 09:08",
       "fecha_iso": "2026-12-04T09:08:00-03:00",
       "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 19.1,
+      "antiguedad_horas": 19.6,
       "timestamp": 1796386080.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "El gran apoyo familiar que tuvo Leonel Jaime en el Parque Viera en la primera final de la Liga AUF Uruguaya entre Peñarol y Liverpool",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSW1kNlhnOVVYX01OcVlGdk9INHFkdVdrSy1EZWd6X1Jsc1AwUHF5OE1SR3EzS1Q2UVFlTFV6Z3VJQ2VVSnZxSkpKUkMzXzNtb0lOeFlBWW11eU4zaVBrMW1WdHYzdjB2RUJrdEo2U2pZS09JdjM3SXBqUjQ0cWZVYjB1TmFtdUFGelFfUEE1a1l5NzhJVFpkMFI5SVlFeVhVOTlXeE9VVmNxYXJQeEtLUU1XazZKNzgxdlY0ekFfajl4NVFuNi04OFRlWTUtUDg5cTBrWTBRQ25kUzVSY3V3WlA2REg5LVNOV3B3OGFGRHNZQjltMERPSVF30gH_AUFVX3lxTE1Eam1Wd2pvUkxDeVVZN3pmb3RLbmNCOHNYNTExWEdMT240LWl4TkhzMGZQZXJKTWk0cDRXeFRNbW5Pd0RTdDJ2MUNoYXNSQkRtUE9SUEtQTWg5blkxQ3piWDFodjJERzBDVXRxbVRpazNfaGQwWU5aQ0JpS2RPLURBcmtpZ1ZKUkRmZTJ2b0pGekVwdy0wbEJQdlhUTEFmNlY1RGxBSVhPaDMyQktscVBWa1d6enFGM1RVYXZHTHZtTjZmQllnbENZZldXc01YcElyRmRfT0tvdWsxRC1xcWs4dmpON0Vfb0xwUnZFaTdBOVBTRnliMHVHN0tlYkxGYw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 04/12/2026 a las 08:40 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "04/12/2026 08:40",
+      "fecha_iso": "2026-12-04T08:40:00-03:00",
+      "fecha_raw": "04/12/2026 08:40 hs",
+      "antiguedad_horas": 20.1,
+      "timestamp": 1796384400.0,
+      "peso": 1.25
     },
     {
       "titulo": "Jorge Fossati tras el empate de Liverpool con Peñarol en la final de ida de la Liga AUF Uruguaya: \"En el segundo tiempo hicimos algún mérito más\"",
@@ -133,21 +145,9 @@
       "fecha": "03/12/2026 23:04",
       "fecha_iso": "2026-12-03T23:04:48-03:00",
       "fecha_raw": "03/12/2026 23:04 hs",
-      "antiguedad_horas": 29.2,
+      "antiguedad_horas": 29.7,
       "timestamp": 1796349888.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Liverpool y Peñarol abren la final del Campeonato Uruguayo en el Parque Viera - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tbDdWVmNKalRuVXE3OU44Ml9jcGdzRGUzbkhoNnFQZ1BrV1FDMFE1TE5hLS0tWDQ3Rk8waU5hM2JYbDJaV0F1cE1wY3kxTEE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 03/12/2026 a las 23:01 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "03/12/2026 23:01",
-      "fecha_iso": "2026-12-03T23:01:10-03:00",
-      "fecha_raw": "03/12/2026 23:01 hs",
-      "antiguedad_horas": 29.2,
-      "timestamp": 1796349670.0,
-      "peso": 1.05
     },
     {
       "titulo": "Arezo y Aguerre valoraron el empate de Peñarol ante Liverpool: “Lo definiremos en casa”",
@@ -157,7 +157,7 @@
       "fecha": "03/12/2026 22:20",
       "fecha_iso": "2026-12-03T22:20:00-03:00",
       "fecha_raw": "03/12/2026 22:20 hs",
-      "antiguedad_horas": 29.9,
+      "antiguedad_horas": 30.4,
       "timestamp": 1796347200.0,
       "peso": 1.2
     },
@@ -169,7 +169,7 @@
       "fecha": "03/12/2026 22:06",
       "fecha_iso": "2026-12-03T22:06:00-03:00",
       "fecha_raw": "03/12/2026 22:06 hs",
-      "antiguedad_horas": 30.2,
+      "antiguedad_horas": 30.7,
       "timestamp": 1796346360.0,
       "peso": 1.2
     }
