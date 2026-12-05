@@ -1,5 +1,5 @@
 {
-  "actualizado": "05/12/2026 05:15",
+  "actualizado": "05/12/2026 05:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -54,18 +54,6 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Marcos Acle: por qué apoya a Damiani, el rol que quiere cumplir en Peñarol y el mensaje al socio aurinegro",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbEpsaXpUeXBrd3NPbDhrVDR6Tm5kaTdsSTZLSjRHNFBxZEp3VlkwNTh1OURScWt5cU1CUGx0Qm1nS0EzQzNHeEM2RV83WVc2cG9rMG5Xd0hhNXRSOS05YmhGbFRGeXB3RzdsQUh3V1NONG5XaU1PanZyaUw4WjVJOXdGS2VPb3pNNnk3MDNUNk1Wb1VHTll3VXVuQTNadFB6dHZncDJDbHA5eTMxeXBmSDlFeEFjNDNwckV4eHZlS0RjQUZyWkJPRm01N1FYNG9OdWxPNTFKa2RfVGlPX2c?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 05/12/2026 a las 03:05 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "05/12/2026 03:05",
-      "fecha_iso": "2026-12-05T03:05:27-03:00",
-      "fecha_raw": "05/12/2026 03:05 hs",
-      "antiguedad_horas": 2.2,
-      "timestamp": 1796450727.0,
-      "peso": 1.25
-    },
-    {
       "titulo": "Se fue la primera final por el Torneo Uruguayo entre Liverpool y Peñarol, pero quedaron las polémicas",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMkxfaEwzaUQ2SjlGQlp0NFBTZVlYSDU1d3JSQXA0M2hVQ2ZQc1YzZWJ5ZU1pN2N4QjJfV1g0aUdpM25rNWhrMXdKSmlPQWhFS2FEMFRtbHZxWlBIS2xUT2dYdGIyc3JuY3kxV3RDT2xmZEttVGVGOUJuYVBCOXlOV01kWHQ5UTRIMUhmYndLdUdPX3p3TUpVei1MNVRnUENURmdwYno0YzlOQUoxT05Lck1WenY1MzNNUFZ2bWliYnFJZWJwOHVUQ1loaWcwX080UGk00gHYAUFVX3lxTE9iTmZXcG5NbTRMZFlDQ3lJQ0VXSlpEWnlFdjlpMHA2YWNvYklwQkZKZ3RIdFZzR1JmdC1YRnBkNTVscUJ2alhEd3plSHJ6ZzFVLTVEZmxweGQxd2JEQmtXNzNRZmZibmFwNTBhaHB1ckQwYkVmOHpQbktDOUxMVWF4YmJldmhEOWl6ZkFSc2xHMHdYUUFPbm5WSHYtYmtMLUQwanBXSGdfcWNEVTM1djNDRWlCTVB3ZlFxRUV0QzFmenZMU2dyX0lNN29WZFdIQzBCTGluQVF5OQ?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Telenoche el 04/12/2026 a las 19:48 hs.",
@@ -73,9 +61,21 @@
       "fecha": "04/12/2026 19:48",
       "fecha_iso": "2026-12-04T19:48:00-03:00",
       "fecha_raw": "04/12/2026 19:48 hs",
-      "antiguedad_horas": 9.5,
+      "antiguedad_horas": 10.0,
       "timestamp": 1796424480.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Freddy García anunció preacuerdo por el naming del Campeón del Siglo: \"Ya negociamos el monto de la inversión\"",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTTR3aVRpWHdiVE9GRVMxQjVsY242N25UaUx5S3V2MW12bGg3UUJ3M0VrbE1vcGNfbTZWN0JUSEJEQlJxUDZOeTlxWGVKdFVMWHFjRUVnZWJSNjZSdWJjYW1pYlNqTFphNFVTeFRFNmVlOXdJX3hMYjFiNGZxMEtEQzJxc3lzSk9jZGpKNkJtd0p5NUl6NkhsZnhOdWtPN0o1SjZ1N01RejVuUEFiQWxQOXFBTnpndHo5M1hteEdpOWd1SmRxczZSRE50TmhfYXVWSUFnZGw3RlBfUkd5V1hxd0Jn?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 17:15 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "04/12/2026 17:15",
+      "fecha_iso": "2026-12-04T17:15:05-03:00",
+      "fecha_raw": "04/12/2026 17:15 hs",
+      "antiguedad_horas": 12.5,
+      "timestamp": 1796415305.0,
+      "peso": 1.25
     },
     {
       "titulo": "“Hay que rematar todo en casa”: Angulo valoró el empate de Peñarol y sueña con el título",
@@ -85,7 +85,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 13.1,
+      "antiguedad_horas": 13.6,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -97,7 +97,7 @@
       "fecha": "04/12/2026 14:26",
       "fecha_iso": "2026-12-04T14:26:00-03:00",
       "fecha_raw": "04/12/2026 14:26 hs",
-      "antiguedad_horas": 14.8,
+      "antiguedad_horas": 15.3,
       "timestamp": 1796405160.0,
       "peso": 1.2
     },
@@ -109,7 +109,7 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 19.3,
+      "antiguedad_horas": 19.8,
       "timestamp": 1796389200.0,
       "peso": 1.2
     },
@@ -121,7 +121,7 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 20.1,
+      "antiguedad_horas": 20.6,
       "timestamp": 1796386214.0,
       "peso": 1.25
     },
@@ -133,7 +133,7 @@
       "fecha": "04/12/2026 09:08",
       "fecha_iso": "2026-12-04T09:08:00-03:00",
       "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 20.1,
+      "antiguedad_horas": 20.6,
       "timestamp": 1796386080.0,
       "peso": 1.2
     },
@@ -145,7 +145,7 @@
       "fecha": "03/12/2026 23:04",
       "fecha_iso": "2026-12-03T23:04:48-03:00",
       "fecha_raw": "03/12/2026 23:04 hs",
-      "antiguedad_horas": 30.2,
+      "antiguedad_horas": 30.7,
       "timestamp": 1796349888.0,
       "peso": 1.25
     },
@@ -157,7 +157,7 @@
       "fecha": "03/12/2026 23:01",
       "fecha_iso": "2026-12-03T23:01:10-03:00",
       "fecha_raw": "03/12/2026 23:01 hs",
-      "antiguedad_horas": 30.2,
+      "antiguedad_horas": 30.7,
       "timestamp": 1796349670.0,
       "peso": 1.05
     },
@@ -169,7 +169,7 @@
       "fecha": "03/12/2026 22:20",
       "fecha_iso": "2026-12-03T22:20:00-03:00",
       "fecha_raw": "03/12/2026 22:20 hs",
-      "antiguedad_horas": 30.9,
+      "antiguedad_horas": 31.4,
       "timestamp": 1796347200.0,
       "peso": 1.2
     }
