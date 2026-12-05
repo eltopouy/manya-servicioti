@@ -1,5 +1,5 @@
 {
-  "actualizado": "05/12/2026 02:45",
+  "actualizado": "05/12/2026 03:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "04/12/2026 17:15",
       "fecha_iso": "2026-12-04T17:15:05-03:00",
       "fecha_raw": "04/12/2026 17:15 hs",
-      "antiguedad_horas": 9.5,
+      "antiguedad_horas": 10.0,
       "timestamp": 1796415305.0,
       "peso": 1.25
     },
@@ -73,7 +73,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 10.6,
+      "antiguedad_horas": 11.1,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -85,7 +85,7 @@
       "fecha": "04/12/2026 14:26",
       "fecha_iso": "2026-12-04T14:26:00-03:00",
       "fecha_raw": "04/12/2026 14:26 hs",
-      "antiguedad_horas": 12.3,
+      "antiguedad_horas": 12.8,
       "timestamp": 1796405160.0,
       "peso": 1.2
     },
@@ -97,7 +97,7 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 16.8,
+      "antiguedad_horas": 17.3,
       "timestamp": 1796389200.0,
       "peso": 1.2
     },
@@ -109,7 +109,7 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 17.6,
+      "antiguedad_horas": 18.1,
       "timestamp": 1796386214.0,
       "peso": 1.25
     },
@@ -121,9 +121,21 @@
       "fecha": "04/12/2026 09:08",
       "fecha_iso": "2026-12-04T09:08:00-03:00",
       "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 17.6,
+      "antiguedad_horas": 18.1,
       "timestamp": 1796386080.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Liverpool, Peñarol y un justo empate: de las atajadas de Aguerre a un final incierto y una llave abierta",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOTZpcXpWa3VzX3pKbm9nYWRaa3VoSjNRS0ZPdC1rbDNXS1VEWkJ5Vy1jOHlwMl82UWxsdklQRXBNSE53YWdWMllKTHBSdklsV2hXOGhMYnpQeFJZNkZ4QjRuS28xVDM5a04tVmZGamIxR2FQRzNpQncyTnNoS0IwZGNuWjNGZlZWQWFrQTBLMTNzbDJXM2JYSVZDck16bERrUzROVzFadnNwZlBpbXFrdk9ZNFQwazBCNk5LX2x4NFRVQ09EZkFkd0JjeG0xQWNaX2xOYjVZQnV1SGc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 03:20 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "04/12/2026 03:20",
+      "fecha_iso": "2026-12-04T03:20:46-03:00",
+      "fecha_raw": "04/12/2026 03:20 hs",
+      "antiguedad_horas": 23.9,
+      "timestamp": 1796365246.0,
+      "peso": 1.25
     },
     {
       "titulo": "Jorge Fossati tras el empate de Liverpool con Peñarol en la final de ida de la Liga AUF Uruguaya: \"En el segundo tiempo hicimos algún mérito más\"",
@@ -133,7 +145,7 @@
       "fecha": "03/12/2026 23:04",
       "fecha_iso": "2026-12-03T23:04:48-03:00",
       "fecha_raw": "03/12/2026 23:04 hs",
-      "antiguedad_horas": 27.7,
+      "antiguedad_horas": 28.2,
       "timestamp": 1796349888.0,
       "peso": 1.25
     },
@@ -145,7 +157,7 @@
       "fecha": "03/12/2026 23:01",
       "fecha_iso": "2026-12-03T23:01:10-03:00",
       "fecha_raw": "03/12/2026 23:01 hs",
-      "antiguedad_horas": 27.7,
+      "antiguedad_horas": 28.2,
       "timestamp": 1796349670.0,
       "peso": 1.05
     },
@@ -157,20 +169,8 @@
       "fecha": "03/12/2026 22:06",
       "fecha_iso": "2026-12-03T22:06:00-03:00",
       "fecha_raw": "03/12/2026 22:06 hs",
-      "antiguedad_horas": 28.7,
+      "antiguedad_horas": 29.2,
       "timestamp": 1796346360.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Liga AUF Uruguaya: Liverpool y Peñarol empataron 1-1 Viera y todo se define en el CDS",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGZKWDdsSHp3YlZ6Q2EyM0RGOEVIV3ZFTEM0TUl5dTUyYTUzTmtfZjZFT1ZybENSN2RveDFlMzdGRGNFbUkyUGRNZVAxaWdLLUlRMW5pblgzR3pVS3gtajQ0ZXBZSlVQQzB0eml4TWJDTjdIcVM0bUZDb2FjUFNtSDZKTXpCbWI3RU9GZUM0bkJISko4a1ROeUp2LXFFR3pMZE5GQ0J5ZTg3WVFSTW9xSTdLRjVia0pxR0lQUDZPbXZhLTNCcXVRLXBDNUc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 03/12/2026 a las 21:58 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "03/12/2026 21:58",
-      "fecha_iso": "2026-12-03T21:58:12-03:00",
-      "fecha_raw": "03/12/2026 21:58 hs",
-      "antiguedad_horas": 28.8,
-      "timestamp": 1796345892.0,
       "peso": 1.2
     }
   ]
