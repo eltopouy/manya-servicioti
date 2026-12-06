@@ -1,5 +1,5 @@
 {
-  "actualizado": "05/12/2026 22:45",
+  "actualizado": "05/12/2026 23:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -66,6 +66,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Nacional y Peñarol en series separadas y con los 16 equipos confirmados: así se jugará el Torneo Inicial 2027 desde enero, con el fixture listo",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOVI2dlJhendmaXRTMFBwVm9nY0xVajVvNDFvQmliWG40WWJaSWVzcFBxZkZSRVhidlJVME9rWkkzdG5reDhWU0xxeC03QmcwOHNnQy1MTTlUUzF2MzFfQUNESlRIb2ZwSks1dVo3NjAxbkdHdmR1bDQ2ZnRRaUtQbzFnTzBWZlBpYmpNWVFUcU02Z1JVeHV1YlpWVEFzMXpzOEx1UDdtV0hXbU56bEhabDNQMENzYzg1RzV2ck9nQVVqb2Exem1CLV9QVlVLU1d6SmtHNnRkRjdrZDZrYnl6ZjZ4OFBSeUx4TTd1VXZxZklEX0FRV05IZjJDRmx5a0NUbXfSAYcCQVVfeXFMTTBwX1pPUFNFMmpzdlBHdVZpSTNsbFBlYVZDWDJEZnFYNzRnWlo0bWJEN3pvcmVLN25xQ1QtN01USmZ2ODdzSzhiZUdoZFNVV25UQmNGTHBBREExQW5ZNy13b3dHSXgtT1F4alZycjVNLThzbUFVMXJtc25IOGs0RDlPdGk5bHlTeEs0NVNTekN3ZHFZa0tya044QVM1NG5abDJqWHRGOGFZNjVZY21tTnlTUFFqaGJrbU11N1Z6cXJPY2oyMEZ2UzhaTlRQbU9qRWhVajI4TzRvQnBEN3poZlBzS05HYWFKX21HVnJlT3g2OGpQcDJQWE9IS1lHOUNNQ0o5YTFNT28?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 20:02 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "05/12/2026 20:02",
+      "fecha_iso": "2026-12-05T20:02:00-03:00",
+      "fecha_raw": "05/12/2026 20:02 hs",
+      "antiguedad_horas": 3.2,
+      "timestamp": 1796511720.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Los cuatro estados de WhatsApp que subió Ignacio Ruglio para despedirse de la presidencia de Peñarol, antes de la final contra Liverpool: \"He sido muy feliz\"",
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNLTBEWHJ5VktQUU1nVEhKNmM1bkdpRzlNUmh3dDB5ZjRfSjFpN3NCVHFmU3lnczcyVFpMXzVwWU9qLU42VFhUTTJFWGl2SlN5QmJPY0NqNE5nbkZLaHNOV2JEVXl1cm9BZExucS1yR3pvU2F0aGNpNzZ3Y21wbGlYbktmT3JLMGJQeUhLRjQ1WkxCVXV0bU1PdkZ6cVQwdVJFaFJQWVV6S09ZenJ5bFNrLUFPT2hQT3FwUm1LVlNBcE52b200SFNEdVZxSlA5a0RMVXlyMGRLMUQ4cEJmT1BfUGpzX3ZNLVpXMVFSeVJXNHZxNlh0TzBJX2w3bFpLN2NfdFlKRG9tUnV0UEJRdldOMWdn0gGXAkFVX3lxTE9NeDdpZzY3d2tUX2RkOU1rUUJrWlowb2lFdVNZTDhSNEk2eEtSbFRNclQ1amcwN09TSEoyYTZGMDZfc0t5NHZreDBITC1BOGlqRkd0R2tCcTV3UU9IbUNyX29Cc0k2U3p0Y3llckt2SjF5WlhJcGFUa2I5Rks2NkVHSFhpWFAzdS1pUjM0U3diN29YZjNwZEw0NlU3WUtwa2FHSTkyVWpWSGdVOTlLOGNaSnRhZmhudHplSzZSYWgwV3U5d0JmQUlVMW1zMU5OMk9nVGtEa0FIY3ZpU19PT3RqSHZsVW5kRHZvMGdObmU5TTU0MnRiRDVPSmNCTVVtVUp4cjhucWs1ekw0VnRJMTMyWjFmRl9QQQ?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 19:27 hs.",
@@ -73,7 +85,7 @@
       "fecha": "05/12/2026 19:27",
       "fecha_iso": "2026-12-05T19:27:00-03:00",
       "fecha_raw": "05/12/2026 19:27 hs",
-      "antiguedad_horas": 3.3,
+      "antiguedad_horas": 3.8,
       "timestamp": 1796509620.0,
       "peso": 1.25
     },
@@ -85,7 +97,7 @@
       "fecha": "05/12/2026 15:06",
       "fecha_iso": "2026-12-05T15:06:23-03:00",
       "fecha_raw": "05/12/2026 15:06 hs",
-      "antiguedad_horas": 7.6,
+      "antiguedad_horas": 8.1,
       "timestamp": 1796493983.0,
       "peso": 1.25
     },
@@ -97,7 +109,7 @@
       "fecha": "05/12/2026 12:33",
       "fecha_iso": "2026-12-05T12:33:00-03:00",
       "fecha_raw": "05/12/2026 12:33 hs",
-      "antiguedad_horas": 10.2,
+      "antiguedad_horas": 10.7,
       "timestamp": 1796484780.0,
       "peso": 1.2
     },
@@ -109,7 +121,7 @@
       "fecha": "05/12/2026 09:52",
       "fecha_iso": "2026-12-05T09:52:00-03:00",
       "fecha_raw": "05/12/2026 09:52 hs",
-      "antiguedad_horas": 12.9,
+      "antiguedad_horas": 13.4,
       "timestamp": 1796475120.0,
       "peso": 1.25
     },
@@ -121,7 +133,7 @@
       "fecha": "05/12/2026 09:11",
       "fecha_iso": "2026-12-05T09:11:56-03:00",
       "fecha_raw": "05/12/2026 09:11 hs",
-      "antiguedad_horas": 13.6,
+      "antiguedad_horas": 14.1,
       "timestamp": 1796472716.0,
       "peso": 1.25
     },
@@ -133,7 +145,7 @@
       "fecha": "05/12/2026 08:44",
       "fecha_iso": "2026-12-05T08:44:41-03:00",
       "fecha_raw": "05/12/2026 08:44 hs",
-      "antiguedad_horas": 14.0,
+      "antiguedad_horas": 14.5,
       "timestamp": 1796471081.0,
       "peso": 1.25
     },
@@ -145,7 +157,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 30.6,
+      "antiguedad_horas": 31.1,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -157,7 +169,7 @@
       "fecha": "04/12/2026 14:26",
       "fecha_iso": "2026-12-04T14:26:00-03:00",
       "fecha_raw": "04/12/2026 14:26 hs",
-      "antiguedad_horas": 32.3,
+      "antiguedad_horas": 32.8,
       "timestamp": 1796405160.0,
       "peso": 1.2
     },
@@ -169,21 +181,9 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 36.8,
+      "antiguedad_horas": 37.3,
       "timestamp": 1796389200.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Se agotaron las entradas para la segunda final de la Liga AUF Uruguaya 2026 entre Peñarol y Liverpool",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS0t1ZThfUGZXeGlyX0NvTkFtb0Jva095dXVleVRNZHRMOG8wQnBxRTZGTmhfcEZZcEhaM0xXSWRGRHh1UVU3Vk9OX0tfWGxYV0tieVBLLWRicWV0QW96Y3ZxOU0xRnJrMU9nV3ZkbEFWMWRjQ2tsTS02MVdkYmM0WHRZd3Vqcjh5RE5BODF2SUtHNEFRSVluZ1VUUGEwY3RMTWxoMjIzWGw1S2g0VU8tSFdhazdBT3NoNVBNTXdpNDFLYV9xb3JUUGRDdVF2TVVYOEIzZUNxRWJNdw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 09:10 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "04/12/2026 09:10",
-      "fecha_iso": "2026-12-04T09:10:14-03:00",
-      "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 37.6,
-      "timestamp": 1796386214.0,
-      "peso": 1.25
     }
   ]
 }
