@@ -1,49 +1,37 @@
 {
-  "actualizado": "05/12/2026 23:45",
+  "actualizado": "06/12/2026 00:05",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
-  "fase_publicacion": "PREVIA",
+  "fase_publicacion": "HOY_JUEGA",
   "partido_id": "401936534",
   "penarol_anual_pts": 67,
   "partido_nombre": "Peñarol vs Liverpool",
   "blogger_post_url": "https://www.servicioti.com.uy/2026/11/penarol-en-vivo-la-previa-paciencia-de.html",
-  "titular_dia": "Caldera encendida en el Campeón del Siglo: Peñarol define la gloria ante Liverpool con entradas agotadas",
-  "bajada_seo": "Previa de la segunda final del Campeonato Uruguayo entre Peñarol y Liverpool en el Campeón del Siglo. Con 67 puntos en la Anual y la duda de Leonardo Fernández, el Carbonero busca liquidar la serie tras el 1-1.",
-  "epigrafe_estilo": "Tribunas colmadas y ambiente de definición absoluta para la revancha decisiva en la fortaleza aurinegra.",
+  "titular_dia": "A rematar en el Campeón del Siglo: Peñarol define el título ante Liverpool con la mira en Leo Fernández y el clima electoral al rojo vivo",
+  "bajada_seo": "La previa de la final entre Peñarol y Liverpool en el Campeón del Siglo: estado de Leonardo Fernández, planteo de Diego Aguirre y tensión en Los Aromos.",
+  "epigrafe_estilo": "Noventa minutos para liquidar la historia en casa, con el mandato de salir a ganar y la tabla anual de respaldo.",
   "claves_60_segundos": [
-    "Entradas totalmente agotadas: el Campeón del Siglo será un hervidero colmado exclusivamente por la parcialidad mirasol para empujar al equipo.",
-    "La sanidad en el foco: el cuerpo técnico resuelve a última hora si Leonardo Fernández integra el once titular o espera su momento en el banco.",
-    "El peso de los 67 puntos en la Tabla Anual: regularidad incuestionable que respalda la jerarquía aurinegra a lo largo de todo el certamen.",
-    "Planteo táctico sin fisuras: Diego Aguirre afina el cerrojo defensivo y la salida rápida para no darle espacios a un rival que llega confiado tras el 1-1 de la ida."
+    "Incógnita médica determinante: Leonardo Fernández continúa bajo evaluación diaria del cuerpo técnico para resolver si inicia como titular o espera su momento desde el banco.",
+    "El mandato de la localía: Tras rescatar la igualdad en el primer chico, el plantel aurinegro asume la obligación de ir a buscar el partido y coronar la temporada ante su gente.",
+    "Cierre de ciclo dirigencial: Ignacio Ruglio transita sus últimas horas de gestión al frente de la institución en plena antesala del cruce definitivo.",
+    "Aislamiento deportivo: Pese a los anuncios sobre acuerdos de naming y la efervescencia electoral, el vestuario selló filas para enfocarse exclusivamente en el choque decisivo."
   ],
   "prismas_analisis": [
-    {
-      "enfoque": "Táctico",
-      "detalle": "La gestión de los tiempos y el equilibrio en la medular resultan capitales; no regalar contragolpes a la velocidad de las bandas negriazules mientras se impone el rigor físico."
-    },
-    {
-      "enfoque": "Físico",
-      "detalle": "La recuperación y la respuesta muscular de los futbolistas de creación tras una campaña extenuante marcarán la lucidez en los últimos metros de la cancha."
-    },
-    {
-      "enfoque": "Anímico",
-      "detalle": "El impacto del aliento incesante en el Campeón del Siglo debe transformarse en presión sofocante sobre el adversario desde el pitazo inicial."
-    },
-    {
-      "enfoque": "Estratégico",
-      "detalle": "La pelota quieta emerge como llave de resolución directa en un cruce cerrado donde el margen de error está reducido a cero."
-    }
+    "Prisma táctico: El balance de Diego Aguirre entre su pragmatismo para conservar el orden defensivo y la exigencia del Campeón del Siglo, que pedirá asfixiar a Liverpool desde el silbatazo inicial.",
+    "Prisma físico: La gestión de minutos de Leonardo Fernández. Arriesgarlo de arranque otorga jerarquía inmediata en la pelota parada, pero una recaída limitaría las variantes ofensivas en el complemento.",
+    "Prisma anímico: El impacto positivo del primer empate, capitalizado en las declaraciones de Angulo sobre liquidar la serie en casa con el empuje de las cuatro tribunas.",
+    "Prisma institucional: La definición deportiva coincide con el punto más álgido de la política interna, donde alzar el trofeo significaría coronar un año de 67 puntos en la Anual con absoluta tranquilidad."
   ],
   "articulo_principal": {
     "parrafos": [
-      "El Estadio Campeón del Siglo vestirá sus mejores galas para recibir el choque definitorio de la Liga AUF Uruguaya. Con los boletos completamente agotados y una marea carbonera copando cada rincón de las tribunas, Peñarol asume el compromiso decisivo frente a Liverpool con la convicción que forjó a lo largo de una temporada en la que conquistó 67 puntos en la Tabla Anual. Tras el empate 1-1 cosechado en el primer choque, la balanza se inclina hacia la personalidad de un plantel obligado a dictar condiciones en su casa.",
-      "El punto de inflexión en la pizarra de Diego Aguirre pasa por el estado físico de Leonardo Fernández. El talentoso volante se encuentra bajo estricta evaluación médica para determinar si arranca desde el vamos o si se dosifica su participación para evitar un resentimiento mayor. La estructura táctica aurinegra, caracterizada por la disciplina defensiva, el orden posicional y la agresividad en la recuperación, no admite concesiones ante un adversario que demostró ser punzante cuando encuentra grietas en el fondo.",
-      "Por el lado de la Cuchilla, los de Belvedere llegan entonados tras haber rescatado la igualdad en los instantes finales del primer cotejo, con declaraciones que presagian una batalla abierta en territorio mangangá. No obstante, Peñarol conoce el peso de estas instancias decisivas. Con el aliento ensordecedor de su gente y la concentración llevada al extremo, el Carbonero saldrá a neutralizar los circuitos ofensivos rivales y golpear con contundencia para sellar el grito de campeón."
+      "El Estadio Campeón del Siglo se alista para albergar noventa minutos sin margen de error ni concesiones tácticas. Peñarol llega a la segunda final frente a Liverpool con la serie abierta y la certeza indiscutible de que el punto rescatado en la ida dejó el escenario servido para dar la vuelta olímpica ante su gente. Diego Aguirre ajusta los últimos detalles con el respaldo contundente de los 67 puntos obtenidos en la Tabla Anual, planificando un compromiso donde la solidez defensiva será la plataforma para golpear en los momentos justos.",
+      "La mayor inquietud en Los Aromos pasa por el estado sanitario de Leonardo Fernández. El volante ofensivo, pieza determinante por pegada y generación de juego, arrastra molestias musculares y será exigido a fondo en la última sesión para definir si forma parte del once inicial o si aguarda como alternativa de recambio. El cuerpo técnico no tomará resoluciones apresuradas: entienden que una final de esta envergadura precisa futbolistas al ciento por ciento de su capacidad física, aunque prescindir de su pegada en jugadas de balón detenido representaría una baja de peso.",
+      "Al mismo tiempo, el entorno aurinegro convive con una atmósfera particular debido al inminente recambio de autoridades y la despedida de la actual directiva, pero el grupo de futbolistas trazó una línea divisoria para blindar la concentración. Con la convicción transmitida por Angulo en ataque y el empuje constante de las tribunas, el Carbonero saldrá al campo con una única premisa: imponer condiciones desde el arranque, doblegar la resistencia negriazul y sentenciar el campeonato sin depender de especulaciones ni tiempos suplementarios."
     ]
   },
   "portada_visual": {
-    "titular_portada": "⚡ La Previa Aurinegra: Peñarol vs Liverpool en Estadio Campeón del Siglo • Camino al Título 2026",
-    "bajada_portada": "Peñarol prepara el duelo Peñarol vs Liverpool (Domingo 06/12/2026 19:00 hs) en Estadio Campeón del Siglo por Campeonato Uruguayo • Championship Playoff Semifinal. Tabla Anual: 67 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
+    "titular_portada": "⚡ ¡Hoy juega el Manya! Peñarol vs Liverpool en Estadio Campeón del Siglo • Camino al Título 2026",
+    "bajada_portada": "Peñarol prepara el duelo Peñarol vs Liverpool (Domingo 06/12/2026 19:00 hs) en Estadio Campeón del Siglo por Campeonato Uruguayo 2026. Tabla Anual: 67 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
     "cuenta": "@oficialcap",
     "ubicacion": "📍 Estadio Campeón del Siglo",
     "categoria": "partidos 1891",
@@ -52,16 +40,19 @@
   },
   "preguntas_frecuentes": [
     {
-      "pregunta": "¿Qué resultado necesita Peñarol para quedarse con el título en los 90 minutos?",
-      "respuesta": "Tras haber igualado 1-1 en el cruce de ida, Peñarol necesita imponerse por cualquier diferencia de gol para consagrarse campeón sin necesidad de prórroga."
+      "pregunta": "¿Jugará Leonardo Fernández como titular en la vuelta ante Liverpool?",
+      "pregunta_seo": "leo fernandez titular penarol vs liverpool segunda final",
+      "respuesta": "El cuerpo técnico y la sanidad lo resolverán a último momento tras una evaluación física definitiva, barajando la opción de incluirlo de arranque o reservarlo para el complemento."
     },
     {
-      "pregunta": "¿Cuál es la situación física de Leonardo Fernández para la revancha?",
-      "respuesta": "El cuerpo técnico y la sanidad aurinegra evalúan minuciosamente las cargas musculares del futbolista para definir hasta último momento si va desde el arranque o si se reserva para el complemento."
+      "pregunta": "¿Qué resultado necesita Peñarol para consagrarse campeón?",
+      "pregunta_seo": "que necesita penarol para salir campeon contra liverpool",
+      "respuesta": "Al haber empatado el partido de ida, Peñarol necesita ganar por cualquier marcador en los noventa minutos para levantar el trofeo de forma directa; una nueva igualdad forzará tiempo suplementario."
     },
     {
-      "pregunta": "¿Cómo se define el Campeonato Uruguayo en caso de persistir el empate?",
-      "respuesta": "Si el marcador continúa igualado tras los noventa minutos de juego en el Campeón del Siglo, se disputará un tiempo suplementario de 30 minutos y, de ser necesario, tanda de penales."
+      "pregunta": "¿Cómo repercute el ambiente electoral dentro del plantel aurinegro?",
+      "pregunta_seo": "elecciones penarol concentracion plantel los aromos",
+      "respuesta": "Diego Aguirre y los referentes aislaron por completo al vestuario en Los Aromos, garantizando que el debate político y los anuncios de campaña no interfieran en la preparación deportiva."
     }
   ],
   "noticias_fuentes": [
@@ -73,7 +64,7 @@
       "fecha": "05/12/2026 20:02",
       "fecha_iso": "2026-12-05T20:02:00-03:00",
       "fecha_raw": "05/12/2026 20:02 hs",
-      "antiguedad_horas": 3.7,
+      "antiguedad_horas": 4.1,
       "timestamp": 1796511720.0,
       "peso": 1.25
     },
@@ -85,20 +76,8 @@
       "fecha": "05/12/2026 19:27",
       "fecha_iso": "2026-12-05T19:27:00-03:00",
       "fecha_raw": "05/12/2026 19:27 hs",
-      "antiguedad_horas": 4.3,
+      "antiguedad_horas": 4.6,
       "timestamp": 1796509620.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Ruglio agradeció al “Z”, a “los dos capitanes” y a las “cuatro personas” que marcaron su camino en Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaVpld2VHT1dJYjd6VmQ3NWVWWnhOVmZIY2FVaTgyejJEcmR3eWVJd0lxTnJOa3g1bDN6d3d3RV9lVjVMc1VfQ2tSUjMtYlJOUHU2enhvT214RUpPVUU3d01sb29XRDl3RlVNVnUxS3ZYek1ZMG9GTkE0QU9pN1NPeWd5TUtmUTJtME9UU2NDdUt2OW8wcTBPc0Y0d3kwWlZmSHQxT21JdGVSM2VFcXRfTUQ2NEpqOHhqamV0dnc3a2tkNmxrU3loWGx0TlJuWGxDYUNiMDBLcw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 05/12/2026 a las 15:06 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "05/12/2026 15:06",
-      "fecha_iso": "2026-12-05T15:06:23-03:00",
-      "fecha_raw": "05/12/2026 15:06 hs",
-      "antiguedad_horas": 8.6,
-      "timestamp": 1796493983.0,
       "peso": 1.25
     },
     {
@@ -109,7 +88,7 @@
       "fecha": "05/12/2026 12:33",
       "fecha_iso": "2026-12-05T12:33:00-03:00",
       "fecha_raw": "05/12/2026 12:33 hs",
-      "antiguedad_horas": 11.2,
+      "antiguedad_horas": 11.5,
       "timestamp": 1796484780.0,
       "peso": 1.2
     },
@@ -121,21 +100,9 @@
       "fecha": "05/12/2026 09:52",
       "fecha_iso": "2026-12-05T09:52:00-03:00",
       "fecha_raw": "05/12/2026 09:52 hs",
-      "antiguedad_horas": 13.9,
+      "antiguedad_horas": 14.2,
       "timestamp": 1796475120.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol se consagró campeón en sub-19 y representará a Uruguay en la Libertadores Sub-20",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdy05TmZSNTJjVkUxUWtaNVdEcC1Nd0tYbGh6ZTdBOHNnWXJxTDFCQ04xemJiM19HMDlDYzIxU0NObmNSemlDVWI0dUVWeW11Ql85UWNpcE1TY24wRFJ3Ujh5ZWxUNjI0TF9lM3JkX0lLZ0ZQX1hpVFgzZU51TTN6TW9iZXVOZkhCRU01bEhCckJpY2RfcG5wTU5mT3BlWkY3cWQxbVdobVFSYzJhaEFIRkhkS2pNTDlMLWJxQTM5b1k1b1VYLXJpTVM0aExOVFoxWGfSAfYBQVVfeXFMTS12QnNuVGM3b3N6cVdQbXk4d0hRRTRJMU1oUDhzUjZtaWhFWU1pcmszelVYNWZBNU9XT3dPVVV2QjhHYmRBRGxMb3JUWHlOemtuNlYtdzhjd3FuVkFNYzMtLXlxNDBlYWdBcU9RNlFWVHR6ZzlYZnd3bXZUalJjTkJ0eFZyUGRUMFJneklkQ21meUgzNmE3UHBxdUFwZ0gwSk9jYlZJNTVZbldadTl1SldZZEVVMHRKTjZ4RkFCUDB5YlhFdW80STNrdlIxZEU4ODFDd19sdUhRMmZaZ3NTY0ZWV0Q0allKM3NjQXFVTWVsQk9pd1NB?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 05/12/2026 a las 09:12 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "05/12/2026 09:12",
-      "fecha_iso": "2026-12-05T09:12:00-03:00",
-      "fecha_raw": "05/12/2026 09:12 hs",
-      "antiguedad_horas": 14.6,
-      "timestamp": 1796472720.0,
-      "peso": 1.2
     },
     {
       "titulo": "Marcos Acle: por qué apoya a Damiani, el rol que quiere cumplir en Peñarol y el mensaje al socio aurinegro",
@@ -145,7 +112,7 @@
       "fecha": "05/12/2026 09:11",
       "fecha_iso": "2026-12-05T09:11:56-03:00",
       "fecha_raw": "05/12/2026 09:11 hs",
-      "antiguedad_horas": 14.6,
+      "antiguedad_horas": 14.9,
       "timestamp": 1796472716.0,
       "peso": 1.25
     },
@@ -157,7 +124,7 @@
       "fecha": "05/12/2026 08:44",
       "fecha_iso": "2026-12-05T08:44:41-03:00",
       "fecha_raw": "05/12/2026 08:44 hs",
-      "antiguedad_horas": 15.0,
+      "antiguedad_horas": 15.3,
       "timestamp": 1796471081.0,
       "peso": 1.25
     },
@@ -169,7 +136,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 31.6,
+      "antiguedad_horas": 31.9,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -181,9 +148,33 @@
       "fecha": "04/12/2026 14:26",
       "fecha_iso": "2026-12-04T14:26:00-03:00",
       "fecha_raw": "04/12/2026 14:26 hs",
-      "antiguedad_horas": 33.3,
+      "antiguedad_horas": 33.7,
       "timestamp": 1796405160.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Peñarol: la impresionante cantidad de familiares de Jaime que viajaron a ver las finales",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVVpmWS1vSWkzOElvTGMzdjhZQ0VsSTBMSEZkbmxBV1R2Y1NJMmhNcW1KMUFZQ1NMd181VVdYdVlvNkxJdVFNT041cmtLdngtS1U2dXlyQ0tIbGE0d29GaDBpT2ZLcVBONHdjQTF5MGRnNEFfN3l4YVNSWndPVGMxUjVyQ0gySlcwMWdtSHU0NXp0NWM5OGxIMHdfLWxKMHBWVmlnSlBsU0xReHd4aXRfMXVsbmxqOE04MXd2eVpyMUNSWkxxNWZHMW1ocG42Tm1P0gH0AUFVX3lxTE9KYTRwOUVvSk9BTTNCeTFhZ2d2YUJyek5XNWltMEFMX3lxeldNTTRpbFdPYVhQN29TSmNpOUI0d0JHTjUwY0JGbmo1NHktYXpIQ2Z3Rk9NWUZDbnFhMFNmN3FiQU1ma0l4bk5GYUZyV2gzODdSWUlPdlk4Y2pmSUFDYjlEZTNvdjQ3Z3lJU3ktc1ZOZ1dPNDVmMktRRTRCZk9KTmxJQm9EUFFZTmZ3bDFTb2l3dnp5aTVhOHNCLUZ2Ty1UXzdfWkJoWkVVelVYTzZEc2s2M1lYNTRhUUIwQ21DZjhFQzA1b052V3lJcEtya3hDN3I?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 10:00 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "04/12/2026 10:00",
+      "fecha_iso": "2026-12-04T10:00:00-03:00",
+      "fecha_raw": "04/12/2026 10:00 hs",
+      "antiguedad_horas": 38.1,
+      "timestamp": 1796389200.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Se agotaron las entradas para la segunda final de la Liga AUF Uruguaya 2026 entre Peñarol y Liverpool",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS0t1ZThfUGZXeGlyX0NvTkFtb0Jva095dXVleVRNZHRMOG8wQnBxRTZGTmhfcEZZcEhaM0xXSWRGRHh1UVU3Vk9OX0tfWGxYV0tieVBLLWRicWV0QW96Y3ZxOU0xRnJrMU9nV3ZkbEFWMWRjQ2tsTS02MVdkYmM0WHRZd3Vqcjh5RE5BODF2SUtHNEFRSVluZ1VUUGEwY3RMTWxoMjIzWGw1S2g0VU8tSFdhazdBT3NoNVBNTXdpNDFLYV9xb3JUUGRDdVF2TVVYOEIzZUNxRWJNdw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 09:10 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "04/12/2026 09:10",
+      "fecha_iso": "2026-12-04T09:10:14-03:00",
+      "fecha_raw": "04/12/2026 09:10 hs",
+      "antiguedad_horas": 38.9,
+      "timestamp": 1796386214.0,
+      "peso": 1.25
     }
   ]
 }
