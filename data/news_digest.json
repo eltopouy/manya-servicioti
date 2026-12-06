@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 16:45",
+  "actualizado": "06/12/2026 17:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -64,32 +64,8 @@
       "fecha": "06/12/2026 15:49",
       "fecha_iso": "2026-12-06T15:49:28-03:00",
       "fecha_raw": "06/12/2026 15:49 hs",
-      "antiguedad_horas": 0.9,
+      "antiguedad_horas": 1.4,
       "timestamp": 1796582968.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol vs Liverpool: a qué hora juega hoy y dónde ver la finalísima de la Liga AUF Uruguaya 2026",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSnNpeHgxaTNxMTl1RXNMVU1CLVE1b3VIMkJySU5lOXctTWpzVklCS3BJQng4d2pycWhqWWtXNUFSX3hNTHFtNmlNRnpldUhfXzRqdzFrWnB2SmJ0Z3lrX2dzbl90WE9XSDVjemRNb0ladHFlSTJ0cWZkM0xiWW0zR1M4SmpwdWRiaHp5MXRPbVJvRi1wSXF3V3lqNUR4WGV4cllfZ09QeHBnVVpBdFZsOHlyYUotTl9xTkNJcjJSRGdrb3FFRGdmRtIBzgFBVV95cUxPQ0ZKWXVPNGkxQTNZejB2NzQ1QUpZVm9JcjZIMkVjeWJCQ3d2anFtOEJNMmxYTWctc3NRa19HSVNuUDNFWDdaTHBRQVd2QTVieVZNYTl0aUtpb1hONmJ0NUlDdHNKUmFnNkxTODZjN1otb0w5NUZ3T0VQY3hzcnJpc0pDanlEV1ZUUW03MDFyUDFjX3BXRzg1N2xLMVRnS0tGSURVampGOVQwc0hVWXZyLXcwM0JsUFMxNmxodkdKRUZkVnpjWUNDand4MHJEUQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 15:17 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "06/12/2026 15:17",
-      "fecha_iso": "2026-12-06T15:17:00-03:00",
-      "fecha_raw": "06/12/2026 15:17 hs",
-      "antiguedad_horas": 1.5,
-      "timestamp": 1796581020.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol tiene a sus 22 elegidos para la final ante Liverpool por la Liga AUF Uruguaya, con el regreso de Leonardo Fernández tras ocho meses",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYnI4ZHV4dnZCbWRGbnBZWlF5blFGM3JWblVjMDlHNUV4UFRJTm9lRGc2YkhmNW9NdnZRVmZFSXB0NlQ1dlRzY08tbHgwaHE3TEZkN1R5ZEhKNUJwaFd6OVZvM0Z0VGt6R0ExN0x4c2ZPQzJJQXRNS2VVXzQzaWZ4YlBUNmt3aTBmYUZ4SmtXZzFYek16Wm9Qb2xlMDI4RDBsbWpZUlllc3NLQzhSTWZEZWRMZ3pGZkx2QVJzS3lOdUgyTDh3TnZOel9pQ0J5aFFGbEJJRHo0Rjc5ZmQzbWI4R3dOZ0NWMzBzMm1VM2Jfc9IB9AFBVV95cUxPaDhRdm52a3BNXzlia0ZZaEJxYmQtMnNZQU1kVVh6eVJHNHdmZFFEc3gyZ3hLYllGT3REdXVURFNmSjE1NkJCbnhpNHlLdXBHOGNZVzVJZmRoOHh5c25pV0ZRd25wMFhUZHlxWWQzZzE2Wl95T0lEUGUxM2lOM1VpY1BJdUNQM1VXX3pWdmFydFhyS2N3aS1UbklMdEJIb2Y2d2NMWlcyUWNuUjBBeV9yMVZvS3BqY3NRbEV3TUFJeXo5Unc2Q08yU2lqRndvdk1COFo1ZXlJNl9jYW9PanNEZEs0RkdVQ0txOWdXdEVFM3NMLWRP?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 13:19 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "06/12/2026 13:19",
-      "fecha_iso": "2026-12-06T13:19:00-03:00",
-      "fecha_raw": "06/12/2026 13:19 hs",
-      "antiguedad_horas": 3.4,
-      "timestamp": 1796573940.0,
       "peso": 1.25
     },
     {
@@ -100,20 +76,8 @@
       "fecha": "06/12/2026 13:11",
       "fecha_iso": "2026-12-06T13:11:00-03:00",
       "fecha_raw": "06/12/2026 13:11 hs",
-      "antiguedad_horas": 3.6,
+      "antiguedad_horas": 4.1,
       "timestamp": 1796573460.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Freddy García prometió que “Sergio Ramos jugará en Peñarol” si es electo presidente",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlZ0UXQ3em13bXVFejlHRHFCMHk2VmtQOXpLS2J4X2pJc241MXVWQ2YyTHN6bGNPVld2MnpnMXhMQlgxd0Y2MzVUdzh1Q2E3U2ExME5hck1obXpEZjljd3d2MVdWSzF0ZnhyUWhMZUZtVGZqbW13MXY1VnJHSTEtS1gwVlFuV0RGbXItaTFmaFE4NWpQN2E2eGdLZWRJcWU1R1NPUUx6a18zX1lVRTFWU2Q3MmdqZzU0VHRqWElaSkxKa1BIVVJRNtIB7AFBVV95cUxQS1ZFUWdLMEcyemxydFZ1WWRTcEZGdjFrVEFyVVZYNzVqUlVJb2pSRzFVLTJxTWFBMnBIMTFQWVgtcnMzR09CbHBBMGE0SnJEWl8xRDNSczNVWWxmN1VzaEtRYU9oMTdqdmpYSUFJb1JsR1VFaGVOWF9LWDdCZjVkV0E2V19pQTVRTV8yanJYN2duanNmZHdRSWFGdE1wSkJZd0M5OUZrbE1YbTN4UFNENENoc1ByVHp1SG9jZUo3bTRRcGpOQXJjWU1wbmJoYUF1YUFHMlA5cmk5R3NhcW5YdGlVN08zVEkxdmJCcA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 06/12/2026 a las 11:33 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "06/12/2026 11:33",
-      "fecha_iso": "2026-12-06T11:33:00-03:00",
-      "fecha_raw": "06/12/2026 11:33 hs",
-      "antiguedad_horas": 5.2,
-      "timestamp": 1796567580.0,
       "peso": 1.2
     },
     {
@@ -124,7 +88,7 @@
       "fecha": "06/12/2026 11:05",
       "fecha_iso": "2026-12-06T11:05:00-03:00",
       "fecha_raw": "06/12/2026 11:05 hs",
-      "antiguedad_horas": 5.7,
+      "antiguedad_horas": 6.2,
       "timestamp": 1796565900.0,
       "peso": 1.1
     },
@@ -136,7 +100,7 @@
       "fecha": "06/12/2026 09:00",
       "fecha_iso": "2026-12-06T09:00:00-03:00",
       "fecha_raw": "06/12/2026 09:00 hs",
-      "antiguedad_horas": 7.8,
+      "antiguedad_horas": 8.3,
       "timestamp": 1796558400.0,
       "peso": 1.05
     },
@@ -148,7 +112,7 @@
       "fecha": "06/12/2026 08:25",
       "fecha_iso": "2026-12-06T08:25:00-03:00",
       "fecha_raw": "06/12/2026 08:25 hs",
-      "antiguedad_horas": 8.3,
+      "antiguedad_horas": 8.8,
       "timestamp": 1796556300.0,
       "peso": 1.2
     },
@@ -160,7 +124,7 @@
       "fecha": "06/12/2026 03:05",
       "fecha_iso": "2026-12-06T03:05:12-03:00",
       "fecha_raw": "06/12/2026 03:05 hs",
-      "antiguedad_horas": 13.7,
+      "antiguedad_horas": 14.2,
       "timestamp": 1796537112.0,
       "peso": 1.25
     },
@@ -172,9 +136,45 @@
       "fecha": "05/12/2026 22:48",
       "fecha_iso": "2026-12-05T22:48:00-03:00",
       "fecha_raw": "05/12/2026 22:48 hs",
-      "antiguedad_horas": 18.0,
+      "antiguedad_horas": 18.5,
       "timestamp": 1796521680.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Peñarol despidió a Tita Picarelli, una de sus hinchas más queridas y socia desde 1944",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ0dqTXh1TzRzUFgzV2hkYVdjYUh0bjFYWU1JcXc2M0lSVGtKSnEwZWYxXzZ0YUN1U1lxa2FGV0w4Uzg5N0dCVHFTSE1lRnI2SHAwY1poWm1PVXFKdUxHcm85QlBBZTdRLTBUYVF2dEhWYjZ3OFctUmF6SG1mbGlvWXhhUFpCZGtuRXQybFBsZlExS3B3Q3M2cFJNUExXTUZsSW5YU1RIQmRhMFotdWFCX3hoM3c2d0Y2NVV0YzVNTHdqaHBlcXpuS1dYLU8?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 05/12/2026 a las 21:13 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "05/12/2026 21:13",
+      "fecha_iso": "2026-12-05T21:13:00-03:00",
+      "fecha_raw": "05/12/2026 21:13 hs",
+      "antiguedad_horas": 20.0,
+      "timestamp": 1796515980.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Nacional y Peñarol en series separadas y con los 16 equipos confirmados: así se jugará el Torneo Inicial 2027 desde enero, con el fixture listo",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOVI2dlJhendmaXRTMFBwVm9nY0xVajVvNDFvQmliWG40WWJaSWVzcFBxZkZSRVhidlJVME9rWkkzdG5reDhWU0xxeC03QmcwOHNnQy1MTTlUUzF2MzFfQUNESlRIb2ZwSks1dVo3NjAxbkdHdmR1bDQ2ZnRRaUtQbzFnTzBWZlBpYmpNWVFUcU02Z1JVeHV1YlpWVEFzMXpzOEx1UDdtV0hXbU56bEhabDNQMENzYzg1RzV2ck9nQVVqb2Exem1CLV9QVlVLU1d6SmtHNnRkRjdrZDZrYnl6ZjZ4OFBSeUx4TTd1VXZxZklEX0FRV05IZjJDRmx5a0NUbXfSAYcCQVVfeXFMTTBwX1pPUFNFMmpzdlBHdVZpSTNsbFBlYVZDWDJEZnFYNzRnWlo0bWJEN3pvcmVLN25xQ1QtN01USmZ2ODdzSzhiZUdoZFNVV25UQmNGTHBBREExQW5ZNy13b3dHSXgtT1F4alZycjVNLThzbUFVMXJtc25IOGs0RDlPdGk5bHlTeEs0NVNTekN3ZHFZa0tya044QVM1NG5abDJqWHRGOGFZNjVZY21tTnlTUFFqaGJrbU11N1Z6cXJPY2oyMEZ2UzhaTlRQbU9qRWhVajI4TzRvQnBEN3poZlBzS05HYWFKX21HVnJlT3g2OGpQcDJQWE9IS1lHOUNNQ0o5YTFNT28?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 20:02 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "05/12/2026 20:02",
+      "fecha_iso": "2026-12-05T20:02:00-03:00",
+      "fecha_raw": "05/12/2026 20:02 hs",
+      "antiguedad_horas": 21.2,
+      "timestamp": 1796511720.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Ruglio agradeció al “Z”, a “los dos capitanes” y a las “cuatro personas” que marcaron su camino en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaVpld2VHT1dJYjd6VmQ3NWVWWnhOVmZIY2FVaTgyejJEcmR3eWVJd0lxTnJOa3g1bDN6d3d3RV9lVjVMc1VfQ2tSUjMtYlJOUHU2enhvT214RUpPVUU3d01sb29XRDl3RlVNVnUxS3ZYek1ZMG9GTkE0QU9pN1NPeWd5TUtmUTJtME9UU2NDdUt2OW8wcTBPc0Y0d3kwWlZmSHQxT21JdGVSM2VFcXRfTUQ2NEpqOHhqamV0dnc3a2tkNmxrU3loWGx0TlJuWGxDYUNiMDBLcw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 05/12/2026 a las 15:06 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "05/12/2026 15:06",
+      "fecha_iso": "2026-12-05T15:06:23-03:00",
+      "fecha_raw": "05/12/2026 15:06 hs",
+      "antiguedad_horas": 26.1,
+      "timestamp": 1796493983.0,
+      "peso": 1.25
     }
   ]
 }
