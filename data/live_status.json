@@ -1,10 +1,10 @@
 {
-  "actualizado": "06/12/2026 02:45",
+  "actualizado": "06/12/2026 03:15",
   "schema_version": "11.0",
   "fase_partido": "PREVIA",
   "estado_ciclo_vida": "PREVIA",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 52.8,
+  "horas_desde_ultimo_partido": 53.3,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
@@ -1787,11 +1787,11 @@
     "coordenadas": "-34.7969, -56.0672",
     "temperatura_c": 18.5,
     "sensacion_c": 17.5,
-    "viento_kmh": 13.9,
+    "viento_kmh": 14.1,
     "humedad_pct": 72,
-    "weather_code": 51,
-    "condicion": "Garúa leve en el Campeón del Siglo",
-    "recomendacion_hincha": "Posible llovizna en Bañados de Carrasco: llevar rompevientos impermeable.",
+    "weather_code": 3,
+    "condicion": "Cielo cubierto sobre la Catedral Aurinegra",
+    "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
     "pronostico_partido": {
       "disponible": true,
       "partido": "Peñarol vs Liverpool",
@@ -1806,7 +1806,7 @@
       "condicion": "Cielo cubierto sobre la Catedral Aurinegra",
       "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana."
     },
-    "actualizado": "06/12/2026 02:45"
+    "actualizado": "06/12/2026 03:15"
   },
   "minuto_a_minuto": [
     {
