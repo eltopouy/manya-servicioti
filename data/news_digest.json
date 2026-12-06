@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 09:15",
+  "actualizado": "06/12/2026 09:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -64,7 +64,7 @@
       "fecha": "06/12/2026 09:00",
       "fecha_iso": "2026-12-06T09:00:00-03:00",
       "fecha_raw": "06/12/2026 09:00 hs",
-      "antiguedad_horas": 0.3,
+      "antiguedad_horas": 0.8,
       "timestamp": 1796558400.0,
       "peso": 1.05
     },
@@ -76,7 +76,7 @@
       "fecha": "06/12/2026 08:34",
       "fecha_iso": "2026-12-06T08:34:05-03:00",
       "fecha_raw": "06/12/2026 08:34 hs",
-      "antiguedad_horas": 0.7,
+      "antiguedad_horas": 1.2,
       "timestamp": 1796556845.0,
       "peso": 1.25
     },
@@ -88,9 +88,21 @@
       "fecha": "05/12/2026 22:48",
       "fecha_iso": "2026-12-05T22:48:00-03:00",
       "fecha_raw": "05/12/2026 22:48 hs",
-      "antiguedad_horas": 10.5,
+      "antiguedad_horas": 11.0,
       "timestamp": 1796521680.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Ignacio Ruglio confirmó que Leonardo Fernández tiene chances de integrar el plantel de Peñarol en la final de vuelta contra Liverpool: \"Le está pegando como en 2024\"",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQNm5KNXNFUDR1SGtEcFpQOVQwVmRIa1gtVU5LZ3NrRGZYTlFZUW5lcUJaT3N1bEtoVmhNWWxvemoySVEwbTBQTXZMZ0dudGJGYUZCeDRJNFpReHdNZ3Q2OW5JQzNwR3hpSXM4LThXYTUydDZ6dzIteU9GUDR4X3Q1Wk5PWTlza0RGcHZGQURwdmhEcEd4VnFIMmoxQkNBcG8wMVJCX21pQnRfck13OGMzb1QzSFN0cUJVZXhDNDBfM0ZXVEZBMC1CYnktQk9DOE52MWNNV3hlZllGbVowV0t4WkI4SGFHbXNSZkNlcXBWemVXUXA4cEhYejBmRHBRc0YwdS1ocUpRaXhKQWJEdVU2d0V6R0NBaG9fb0FtSDBQZVnSAaYCQVVfeXFMT1BpcFVqazNHbVdHNzg4TmdkVUZIUk5oQmJMOUFCd0N1WTNQbGQwaTliLU1GcEtnelczRlFSVmt6cFh1N1liNVJuWFE3cXJrSUt5QjAzOGRWWkx3STdBcnFsa0oyaE1GalhlM2RMZ04zRWQ2U3BxbDVsV2Y0VUVPMzdQQ1ZCbmM5aUJPUHZHQ2VmU05Gb0p5TVM4OG9DNE5fUjFyNUs4Y1Z0d1hMSzNYRkNzVGJQUWEyRXFFN09XaFgwUkZJdldGR25XMi14UVpmXy12ODQ4S2MwVzZCcGRmcURqOUx4V2phY250ZEhqOEFLVmhabEhVa1FEYS1ObXZCU3R0alUyUXVid0RJY1A3MXEyYlk5UC1hcEZheENPTjVDdFY4eFpn?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 17:49 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "05/12/2026 17:49",
+      "fecha_iso": "2026-12-05T17:49:00-03:00",
+      "fecha_raw": "05/12/2026 17:49 hs",
+      "antiguedad_horas": 15.9,
+      "timestamp": 1796503740.0,
+      "peso": 1.25
     },
     {
       "titulo": "Ruglio agradeció al “Z”, a “los dos capitanes” y a las “cuatro personas” que marcaron su camino en Peñarol",
@@ -100,7 +112,7 @@
       "fecha": "05/12/2026 15:06",
       "fecha_iso": "2026-12-05T15:06:23-03:00",
       "fecha_raw": "05/12/2026 15:06 hs",
-      "antiguedad_horas": 18.1,
+      "antiguedad_horas": 18.6,
       "timestamp": 1796493983.0,
       "peso": 1.25
     },
@@ -112,21 +124,9 @@
       "fecha": "05/12/2026 12:33",
       "fecha_iso": "2026-12-05T12:33:00-03:00",
       "fecha_raw": "05/12/2026 12:33 hs",
-      "antiguedad_horas": 20.7,
+      "antiguedad_horas": 21.2,
       "timestamp": 1796484780.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Piden que los campeones de la Copa Sudamericana clasifiquen al Mundial de Clubes: así están Peñarol y Nacional en el ranking Conmebol",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObEFhRUxUZlNQT0E0ZkpBdGkwUXQyaGpPV0FQeEN5QWRWTTRpSUVtejhrcUtQUElLZHh3UkxERkEtLVEyeVIzdGxRVFB1M2NJcFRuN2tjWEFuZVdTQnQ2eVZsY3ZKYWpyRTJIVzktYXFkTUZ6dG85ZDJPMkNULXFoY2NsVFJWUS1peFJ1d3lJNlZZTjBUZ0hhUG14Y0szbTg5TnRFVF9jV0VyMkc2aXI4cUsxQ2hWbkdPR3Jic0hlazlVbDBzQl9EX0lPWXdlOUJyOWhWZEUxSGFUZ0JJWnNZUmg4ckJUNHAtOTFlOHhubERXTDNBdWk4UjM1SXVWWmFQdG1JUTlSZC1BalYzeW02WEtBONIBmAJBVV95cUxQdmFZa19heXF2LVItWEZWMV9LYVZuY3B4WU15cGNpSGVyeHVaM1NxTFFyLURhSkZfME1pM0hLN20zcGtzQXFzODlIcnpZYmp1S3ZXbXdzQUNyRXNZWFBmcHFqek45eUdqUXNCV3hlMS0zYzFySXF1OHhiUVhOTGwyM0NFLUg5X0ozM0dCT3laMTROWkpEQXd4bTlteWV0UzhvbldzY1FIdXhnUkIzck1UNmJmZmVyWmNvVEpFQkRGNWp1VVpITGZOT0JKS0lkeVpRZlRrY1pDSGZvcl9vS2NGVm5hMTJoMmJNQ184Ynltclh0M1FkX3dldVJZMEtDakdmaVhRRjlGaWdHdjk0TEg2bFZhRzhnSkNG?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 09:52 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "05/12/2026 09:52",
-      "fecha_iso": "2026-12-05T09:52:00-03:00",
-      "fecha_raw": "05/12/2026 09:52 hs",
-      "antiguedad_horas": 23.4,
-      "timestamp": 1796475120.0,
-      "peso": 1.25
     },
     {
       "titulo": "Marcos Acle: por qué apoya a Damiani, el rol que quiere cumplir en Peñarol y el mensaje al socio aurinegro",
@@ -136,20 +136,8 @@
       "fecha": "05/12/2026 09:11",
       "fecha_iso": "2026-12-05T09:11:56-03:00",
       "fecha_raw": "05/12/2026 09:11 hs",
-      "antiguedad_horas": 24.1,
+      "antiguedad_horas": 24.6,
       "timestamp": 1796472716.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Freddy García anunció preacuerdo por el naming del Campeón del Siglo: \"Ya negociamos el monto de la inversión\"",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTTR3aVRpWHdiVE9GRVMxQjVsY242N25UaUx5S3V2MW12bGg3UUJ3M0VrbE1vcGNfbTZWN0JUSEJEQlJxUDZOeTlxWGVKdFVMWHFjRUVnZWJSNjZSdWJjYW1pYlNqTFphNFVTeFRFNmVlOXdJX3hMYjFiNGZxMEtEQzJxc3lzSk9jZGpKNkJtd0p5NUl6NkhsZnhOdWtPN0o1SjZ1N01RejVuUEFiQWxQOXFBTnpndHo5M1hteEdpOWd1SmRxczZSRE50TmhfYXVWSUFnZGw3RlBfUkd5V1hxd0Jn?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 17:15 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "04/12/2026 17:15",
-      "fecha_iso": "2026-12-04T17:15:05-03:00",
-      "fecha_raw": "04/12/2026 17:15 hs",
-      "antiguedad_horas": 40.0,
-      "timestamp": 1796415305.0,
       "peso": 1.25
     },
     {
@@ -160,7 +148,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 41.1,
+      "antiguedad_horas": 41.6,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -172,9 +160,21 @@
       "fecha": "04/12/2026 14:26",
       "fecha_iso": "2026-12-04T14:26:00-03:00",
       "fecha_raw": "04/12/2026 14:26 hs",
-      "antiguedad_horas": 42.8,
+      "antiguedad_horas": 43.3,
       "timestamp": 1796405160.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Se agotaron las entradas para la segunda final de la Liga AUF Uruguaya 2026 entre Peñarol y Liverpool",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS0t1ZThfUGZXeGlyX0NvTkFtb0Jva095dXVleVRNZHRMOG8wQnBxRTZGTmhfcEZZcEhaM0xXSWRGRHh1UVU3Vk9OX0tfWGxYV0tieVBLLWRicWV0QW96Y3ZxOU0xRnJrMU9nV3ZkbEFWMWRjQ2tsTS02MVdkYmM0WHRZd3Vqcjh5RE5BODF2SUtHNEFRSVluZ1VUUGEwY3RMTWxoMjIzWGw1S2g0VU8tSFdhazdBT3NoNVBNTXdpNDFLYV9xb3JUUGRDdVF2TVVYOEIzZUNxRWJNdw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 09:10 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "04/12/2026 09:10",
+      "fecha_iso": "2026-12-04T09:10:14-03:00",
+      "fecha_raw": "04/12/2026 09:10 hs",
+      "antiguedad_horas": 48.6,
+      "timestamp": 1796386214.0,
+      "peso": 1.25
     }
   ]
 }
