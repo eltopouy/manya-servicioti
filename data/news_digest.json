@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 19:45",
+  "actualizado": "06/12/2026 20:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -64,7 +64,7 @@
       "fecha": "06/12/2026 18:16",
       "fecha_iso": "2026-12-06T18:16:12-03:00",
       "fecha_raw": "06/12/2026 18:16 hs",
-      "antiguedad_horas": 1.5,
+      "antiguedad_horas": 2.0,
       "timestamp": 1796591772.0,
       "peso": 1.05
     },
@@ -76,7 +76,7 @@
       "fecha": "06/12/2026 18:03",
       "fecha_iso": "2026-12-06T18:03:00-03:00",
       "fecha_raw": "06/12/2026 18:03 hs",
-      "antiguedad_horas": 1.7,
+      "antiguedad_horas": 2.2,
       "timestamp": 1796590980.0,
       "peso": 1.25
     },
@@ -88,7 +88,7 @@
       "fecha": "06/12/2026 15:49",
       "fecha_iso": "2026-12-06T15:49:28-03:00",
       "fecha_raw": "06/12/2026 15:49 hs",
-      "antiguedad_horas": 3.9,
+      "antiguedad_horas": 4.4,
       "timestamp": 1796582968.0,
       "peso": 1.25
     },
@@ -100,7 +100,7 @@
       "fecha": "06/12/2026 13:11",
       "fecha_iso": "2026-12-06T13:11:00-03:00",
       "fecha_raw": "06/12/2026 13:11 hs",
-      "antiguedad_horas": 6.6,
+      "antiguedad_horas": 7.1,
       "timestamp": 1796573460.0,
       "peso": 1.2
     },
@@ -112,7 +112,7 @@
       "fecha": "06/12/2026 11:33",
       "fecha_iso": "2026-12-06T11:33:00-03:00",
       "fecha_raw": "06/12/2026 11:33 hs",
-      "antiguedad_horas": 8.2,
+      "antiguedad_horas": 8.7,
       "timestamp": 1796567580.0,
       "peso": 1.2
     },
@@ -124,7 +124,7 @@
       "fecha": "06/12/2026 11:05",
       "fecha_iso": "2026-12-06T11:05:00-03:00",
       "fecha_raw": "06/12/2026 11:05 hs",
-      "antiguedad_horas": 8.7,
+      "antiguedad_horas": 9.2,
       "timestamp": 1796565900.0,
       "peso": 1.1
     },
@@ -136,9 +136,21 @@
       "fecha": "06/12/2026 11:05",
       "fecha_iso": "2026-12-06T11:05:00-03:00",
       "fecha_raw": "06/12/2026 11:05 hs",
-      "antiguedad_horas": 8.7,
+      "antiguedad_horas": 9.2,
       "timestamp": 1796565900.0,
       "peso": 1.1
+    },
+    {
+      "titulo": "La sorpresa de Peñarol en el equipo de Diego Aguirre para enfrentar a Liverpool en la final de la Liga AUF Uruguaya, además de lo que suceda con Leonardo Fernández",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMTRBeWRrbXQyclZtUXBiOURrc08zYm1fZ3ZhVkd1YklBVno0TzZtVkV3QUpIaDdvaVRmU2VZNWRLR3hHbzlmamlhNUdWTkc2V1FSZlJsWU5YM1JmVEFqR2pXNk5jaF9JbTY1cTBlUUJrajV3RWU5Z0lpbmppLWhzVHU4NDZuMjFqVlFuWEFQalh4aE9YcHBnV1NRdFhDZWxyOFhtR09vRERFME5OT25fT0NpekZTQUxsMWNhU3prd1AzaWszZUJUX2c5N0hQZ0dldWNkX2xzQzhjVFVqZ0x2UjFyS0FaRDBrdks3VFYyQlNsRldEMkxIeEVmYkY0cVlXSXhMVlJLclNfZHBVUkHSAZMCQVVfeXFMTlVKXy1CR3VIMld5cGFOWm5TWFYyeEMtQXVjOG9vMXFsZXFIc1dMRHB4eW05QXVGSHRoNmllWlNveUhmNlRTNk8yc0lTbldRUEZMTXZQcWRaYy1vaHFFT2lXZVB6TjN3Y2RQVTdjVHhmWXhHUjB2YVAzWENuNFU5ZkszYVA0OHE1OEg4SXBWaWtqTzJQaWVIV3ZzUXVkY1BYd1ZVX2lDUmZnblc4S2FCQ1VBcFJTbE1MNVNhSmZZRzZXMElGRnlpQXY0YVdPOHNWLUVIUGYtSmdSQXJ0TkRkZGh6OFFnUEJLTjJVb2l6aXpZVllTM0R1QVo5cWpWTG5EVmZnLUEzRVNJekIza05PRzZxcTA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 10:39 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "06/12/2026 10:39",
+      "fecha_iso": "2026-12-06T10:39:00-03:00",
+      "fecha_raw": "06/12/2026 10:39 hs",
+      "antiguedad_horas": 9.6,
+      "timestamp": 1796564340.0,
+      "peso": 1.25
     },
     {
       "titulo": "Los títulos que conquistó Peñarol durante la última década antes de la final ante Liverpool - 365Scores",
@@ -148,7 +160,7 @@
       "fecha": "06/12/2026 09:00",
       "fecha_iso": "2026-12-06T09:00:00-03:00",
       "fecha_raw": "06/12/2026 09:00 hs",
-      "antiguedad_horas": 10.8,
+      "antiguedad_horas": 11.3,
       "timestamp": 1796558400.0,
       "peso": 1.05
     },
@@ -160,21 +172,9 @@
       "fecha": "06/12/2026 08:25",
       "fecha_iso": "2026-12-06T08:25:00-03:00",
       "fecha_raw": "06/12/2026 08:25 hs",
-      "antiguedad_horas": 11.3,
+      "antiguedad_horas": 11.8,
       "timestamp": 1796556300.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Freddy García negocia con el campeón del mundo Sergio Ramos, que jugará en Peñarol si la Lista 1414 gana las elecciones",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbG10UDJrcFczR1N6QXhUOVVLU2NraXE3WFE0U1FGa3pPYzdxU01Mem03a25OOEpqV2J4Umx0WXBGQ0YzcjlJV2x6T1JRMmVEQVZEMkpNRkYwblI3ckFwMEt6UEFuNnpwdnlORkp1Sll4WnhjYXJWT29RUncyQVowdWVEV1JPMHBybFlRUk9fVWN4dlpRLXVISnlkeEVNalNoVFFqaTk5dV94YVNhM3ZrTXpQb3BkalJUWUFMTUlUbmt2Ni10alhqc2QwZ1BDT3dHYjlkalhSUXd3YkFmSXBnMnRxS0hQUjBnNFE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 06/12/2026 a las 03:05 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "06/12/2026 03:05",
-      "fecha_iso": "2026-12-06T03:05:12-03:00",
-      "fecha_raw": "06/12/2026 03:05 hs",
-      "antiguedad_horas": 16.7,
-      "timestamp": 1796537112.0,
-      "peso": 1.25
     }
   ]
 }

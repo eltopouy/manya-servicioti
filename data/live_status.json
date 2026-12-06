@@ -1,14 +1,14 @@
 {
-  "actualizado": "06/12/2026 19:45",
+  "actualizado": "06/12/2026 20:15",
   "schema_version": "11.0",
   "fase_partido": "EN_VIVO",
   "estado_ciclo_vida": "EN_VIVO",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 69.8,
+  "horas_desde_ultimo_partido": 70.3,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
-  "alerta_banner": "🔴 EN VIVO AHORA: Peñarol 1 - 0 Liverpool (45')",
+  "alerta_banner": "🔴 EN VIVO AHORA: Peñarol 1 - 0 Liverpool (56')",
   "resumen_temporada": {
     "penarol_anual_pts": 67,
     "penarol_anual_pos": 1,
@@ -57,8 +57,8 @@
       "winner": false,
       "shootout_score": null
     },
-    "minuto_reloj": "45'",
-    "tiempo_periodo": 1,
+    "minuto_reloj": "56'",
+    "tiempo_periodo": 2,
     "completado": false,
     "state": "in",
     "tv": "VTV Plus / Disney+ Premium",
@@ -109,8 +109,8 @@
       "winner": false,
       "shootout_score": null
     },
-    "minuto_reloj": "45'",
-    "tiempo_periodo": 1,
+    "minuto_reloj": "56'",
+    "tiempo_periodo": 2,
     "completado": false,
     "state": "in",
     "tv": "VTV Plus / Disney+ Premium",
@@ -467,8 +467,8 @@
         "winner": false,
         "shootout_score": null
       },
-      "minuto_reloj": "45'",
-      "tiempo_periodo": 1,
+      "minuto_reloj": "56'",
+      "tiempo_periodo": 2,
       "completado": false,
       "state": "in",
       "tv": "VTV Plus / Disney+ Premium",
@@ -1791,10 +1791,10 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 21.0,
-    "sensacion_c": 23.1,
-    "viento_kmh": 3.8,
-    "humedad_pct": 81,
+    "temperatura_c": 20.3,
+    "sensacion_c": 22.6,
+    "viento_kmh": 2.4,
+    "humedad_pct": 84,
     "weather_code": 1,
     "condicion": "Mayormente despejado en el Campeón del Siglo",
     "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
@@ -1806,13 +1806,13 @@
       "fecha_legible": "Domingo 06/12/2026 19:00 hs",
       "temperatura_c": 22.9,
       "sensacion_c": 24.5,
-      "prob_lluvia_pct": 0,
+      "prob_lluvia_pct": 1,
       "viento_kmh": 6.9,
       "weather_code": 1,
       "condicion": "Mayormente despejado en el Campeón del Siglo",
       "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana."
     },
-    "actualizado": "06/12/2026 19:45"
+    "actualizado": "06/12/2026 20:15"
   },
   "minuto_a_minuto": [
     {
