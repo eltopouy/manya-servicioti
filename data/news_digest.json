@@ -1,5 +1,5 @@
 {
-  "actualizado": "05/12/2026 21:15",
+  "actualizado": "05/12/2026 21:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "05/12/2026 15:06",
       "fecha_iso": "2026-12-05T15:06:23-03:00",
       "fecha_raw": "05/12/2026 15:06 hs",
-      "antiguedad_horas": 6.1,
+      "antiguedad_horas": 6.6,
       "timestamp": 1796493983.0,
       "peso": 1.25
     },
@@ -73,7 +73,7 @@
       "fecha": "05/12/2026 12:33",
       "fecha_iso": "2026-12-05T12:33:00-03:00",
       "fecha_raw": "05/12/2026 12:33 hs",
-      "antiguedad_horas": 8.7,
+      "antiguedad_horas": 9.2,
       "timestamp": 1796484780.0,
       "peso": 1.2
     },
@@ -85,7 +85,7 @@
       "fecha": "05/12/2026 09:52",
       "fecha_iso": "2026-12-05T09:52:00-03:00",
       "fecha_raw": "05/12/2026 09:52 hs",
-      "antiguedad_horas": 11.4,
+      "antiguedad_horas": 11.9,
       "timestamp": 1796475120.0,
       "peso": 1.25
     },
@@ -97,20 +97,8 @@
       "fecha": "05/12/2026 08:44",
       "fecha_iso": "2026-12-05T08:44:41-03:00",
       "fecha_raw": "05/12/2026 08:44 hs",
-      "antiguedad_horas": 12.5,
+      "antiguedad_horas": 13.0,
       "timestamp": 1796471081.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol vs Liverpool: día, hora y dónde ver la finalísima de la Liga AUF Uruguaya 2026",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSnNpeHgxaTNxMTl1RXNMVU1CLVE1b3VIMkJySU5lOXctTWpzVklCS3BJQng4d2pycWhqWWtXNUFSX3hNTHFtNmlNRnpldUhfXzRqdzFrWnB2SmJ0Z3lrX2dzbl90WE9XSDVjemRNb0ladHFlSTJ0cWZkM0xiWW0zR1M4SmpwdWRiaHp5MXRPbVJvRi1wSXF3V3lqNUR4WGV4cllfZ09QeHBnVVpBdFZsOHlyYUotTl9xTkNJcjJSRGdrb3FFRGdmRtIBzgFBVV95cUxPQ0ZKWXVPNGkxQTNZejB2NzQ1QUpZVm9JcjZIMkVjeWJCQ3d2anFtOEJNMmxYTWctc3NRa19HSVNuUDNFWDdaTHBRQVd2QTVieVZNYTl0aUtpb1hONmJ0NUlDdHNKUmFnNkxTODZjN1otb0w5NUZ3T0VQY3hzcnJpc0pDanlEV1ZUUW03MDFyUDFjX3BXRzg1N2xLMVRnS0tGSURVampGOVQwc0hVWXZyLXcwM0JsUFMxNmxodkdKRUZkVnpjWUNDand4MHJEUQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 05:00 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "05/12/2026 05:00",
-      "fecha_iso": "2026-12-05T05:00:00-03:00",
-      "fecha_raw": "05/12/2026 05:00 hs",
-      "antiguedad_horas": 16.3,
-      "timestamp": 1796457600.0,
       "peso": 1.25
     },
     {
@@ -121,7 +109,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 29.1,
+      "antiguedad_horas": 29.6,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -133,7 +121,7 @@
       "fecha": "04/12/2026 14:26",
       "fecha_iso": "2026-12-04T14:26:00-03:00",
       "fecha_raw": "04/12/2026 14:26 hs",
-      "antiguedad_horas": 30.8,
+      "antiguedad_horas": 31.3,
       "timestamp": 1796405160.0,
       "peso": 1.2
     },
@@ -145,21 +133,9 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 35.3,
+      "antiguedad_horas": 35.8,
       "timestamp": 1796389200.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Se agotaron las entradas para la segunda final de la Liga AUF Uruguaya 2026 entre Peñarol y Liverpool",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS0t1ZThfUGZXeGlyX0NvTkFtb0Jva095dXVleVRNZHRMOG8wQnBxRTZGTmhfcEZZcEhaM0xXSWRGRHh1UVU3Vk9OX0tfWGxYV0tieVBLLWRicWV0QW96Y3ZxOU0xRnJrMU9nV3ZkbEFWMWRjQ2tsTS02MVdkYmM0WHRZd3Vqcjh5RE5BODF2SUtHNEFRSVluZ1VUUGEwY3RMTWxoMjIzWGw1S2g0VU8tSFdhazdBT3NoNVBNTXdpNDFLYV9xb3JUUGRDdVF2TVVYOEIzZUNxRWJNdw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 09:10 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "04/12/2026 09:10",
-      "fecha_iso": "2026-12-04T09:10:14-03:00",
-      "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 36.1,
-      "timestamp": 1796386214.0,
-      "peso": 1.25
     },
     {
       "titulo": "“Sabor amargo”: jugadores de Liverpool, que vaticinan “final feliz”, tras 1-1 con Peñarol",
@@ -169,9 +145,33 @@
       "fecha": "04/12/2026 09:08",
       "fecha_iso": "2026-12-04T09:08:00-03:00",
       "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 36.1,
+      "antiguedad_horas": 36.6,
       "timestamp": 1796386080.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Liverpool, Peñarol y un justo empate: de las atajadas de Aguerre a un final incierto y una llave abierta",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOTZpcXpWa3VzX3pKbm9nYWRaa3VoSjNRS0ZPdC1rbDNXS1VEWkJ5Vy1jOHlwMl82UWxsdklQRXBNSE53YWdWMllKTHBSdklsV2hXOGhMYnpQeFJZNkZ4QjRuS28xVDM5a04tVmZGamIxR2FQRzNpQncyTnNoS0IwZGNuWjNGZlZWQWFrQTBLMTNzbDJXM2JYSVZDck16bERrUzROVzFadnNwZlBpbXFrdk9ZNFQwazBCNk5LX2x4NFRVQ09EZkFkd0JjeG0xQWNaX2xOYjVZQnV1SGc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 03:20 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "04/12/2026 03:20",
+      "fecha_iso": "2026-12-04T03:20:46-03:00",
+      "fecha_raw": "04/12/2026 03:20 hs",
+      "antiguedad_horas": 42.4,
+      "timestamp": 1796365246.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Jorge Fossati tras el empate de Liverpool con Peñarol en la final de ida de la Liga AUF Uruguaya: \"En el segundo tiempo hicimos algún mérito más\"",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTGVHU1lUNmQ3SkNIc0JlVFNTSE95Z0dWNktWRW1jdGZFTFhtZU81THIxSHpiallQYlNqM2xZMFlETGJjQlZtTElHclhNY0laQXdXVGJFU1hRSVN4WEFFOUd6cTlGcXUtekUzTzRoRVdBUkVoVXl2bWx3bEtoRmZobzVUajZhNENyYzJwVmZCQ0JWS0c2Q3lRaENKenBxYXI0R2gtR1R3VkVTWFlsblYzR016YjVId0V2Si1ZT3lGSk0yeDVSd1M2VTREYTVJZHl0SzVFQ0tpM0M3MjZKRzBhVUZKb2VjUFpzd2RCRkNSNWpwTTNHUHEyRWVPcDlFUdIBgwJBVV95cUxOcHYtYXMyTUl0Ymp5akpjdWZ6c0dpN0NNUFN2ZDlmejZ4MWdMX1pva3VvajdoXy1TQ25SRThfMDEtZHdrNGVFa2szUF9INkI3ZTQyMXBYTHRCRWItRUh5cjgwdUhvaDNvOGJ2QjU4dUJPVDBmMFFKUERjUEtoempLdW45M04zdmF6RWZ0MjFVTG9mZnFudmh5QnJub1dvNjNmRFJkVkVKVl9rOXVyd3QxMXFwb2R6WmVNZUFFMjFpOXctUzZubTNmSFdnazZnV2R3S2tMZjNTOElUUEJNWGduRGhxWFNraUJyVzM4amlNZW9WOGhDMHNXNmppLUNaVWQ3Qlc4?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 23:04 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "03/12/2026 23:04",
+      "fecha_iso": "2026-12-03T23:04:48-03:00",
+      "fecha_raw": "03/12/2026 23:04 hs",
+      "antiguedad_horas": 46.7,
+      "timestamp": 1796349888.0,
+      "peso": 1.25
     }
   ]
 }
