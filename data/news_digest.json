@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 02:40",
+  "actualizado": "06/12/2026 02:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -64,7 +64,7 @@
       "fecha": "05/12/2026 20:02",
       "fecha_iso": "2026-12-05T20:02:00-03:00",
       "fecha_raw": "05/12/2026 20:02 hs",
-      "antiguedad_horas": 6.6,
+      "antiguedad_horas": 6.7,
       "timestamp": 1796511720.0,
       "peso": 1.25
     },
@@ -76,9 +76,21 @@
       "fecha": "05/12/2026 19:27",
       "fecha_iso": "2026-12-05T19:27:00-03:00",
       "fecha_raw": "05/12/2026 19:27 hs",
-      "antiguedad_horas": 7.2,
+      "antiguedad_horas": 7.3,
       "timestamp": 1796509620.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Así se vio la final entre Liverpool y Peñarol desde la cámara que portó el árbitro",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbGxKQzJUeWhrd2pmQzF3THZ2U0Jxd2NXREJQcHdmY3RlNm5ZWE9veDdhUTk2cng0VDl0amFDR3JMdkhFQ01tcC1wT0lham1weDVKakpmblAwXzRBVUYxRmxMMVVvSVJpbzRCYmlHa0pkMVlCU1Vad1hyRW1wTmtIbEpuX2JmZWhPSEFnWExxOFEyLW9SVF9QbzdOUU1LUjBtalk0OTVDWXc0eVhzMThnVWl2VXJrc2pRLUVxcVBoYUw1dk1UbGVIalFn?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 05/12/2026 a las 15:07 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "05/12/2026 15:07",
+      "fecha_iso": "2026-12-05T15:07:00-03:00",
+      "fecha_raw": "05/12/2026 15:07 hs",
+      "antiguedad_horas": 11.6,
+      "timestamp": 1796494020.0,
+      "peso": 1.2
     },
     {
       "titulo": "Ruglio agradeció al “Z”, a “los dos capitanes” y a las “cuatro personas” que marcaron su camino en Peñarol",
@@ -100,7 +112,7 @@
       "fecha": "05/12/2026 12:33",
       "fecha_iso": "2026-12-05T12:33:00-03:00",
       "fecha_raw": "05/12/2026 12:33 hs",
-      "antiguedad_horas": 14.1,
+      "antiguedad_horas": 14.2,
       "timestamp": 1796484780.0,
       "peso": 1.2
     },
@@ -112,7 +124,7 @@
       "fecha": "05/12/2026 09:52",
       "fecha_iso": "2026-12-05T09:52:00-03:00",
       "fecha_raw": "05/12/2026 09:52 hs",
-      "antiguedad_horas": 16.8,
+      "antiguedad_horas": 16.9,
       "timestamp": 1796475120.0,
       "peso": 1.25
     },
@@ -124,7 +136,7 @@
       "fecha": "05/12/2026 09:12",
       "fecha_iso": "2026-12-05T09:12:00-03:00",
       "fecha_raw": "05/12/2026 09:12 hs",
-      "antiguedad_horas": 17.5,
+      "antiguedad_horas": 17.6,
       "timestamp": 1796472720.0,
       "peso": 1.2
     },
@@ -136,7 +148,7 @@
       "fecha": "05/12/2026 09:11",
       "fecha_iso": "2026-12-05T09:11:56-03:00",
       "fecha_raw": "05/12/2026 09:11 hs",
-      "antiguedad_horas": 17.5,
+      "antiguedad_horas": 17.6,
       "timestamp": 1796472716.0,
       "peso": 1.25
     },
@@ -148,7 +160,7 @@
       "fecha": "05/12/2026 08:44",
       "fecha_iso": "2026-12-05T08:44:41-03:00",
       "fecha_raw": "05/12/2026 08:44 hs",
-      "antiguedad_horas": 17.9,
+      "antiguedad_horas": 18.0,
       "timestamp": 1796471081.0,
       "peso": 1.25
     },
@@ -160,20 +172,8 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 34.5,
+      "antiguedad_horas": 34.6,
       "timestamp": 1796411340.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Peñarol: la impresionante cantidad de familiares de Jaime que viajaron a ver las finales",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVVpmWS1vSWkzOElvTGMzdjhZQ0VsSTBMSEZkbmxBV1R2Y1NJMmhNcW1KMUFZQ1NMd181VVdYdVlvNkxJdVFNT041cmtLdngtS1U2dXlyQ0tIbGE0d29GaDBpT2ZLcVBONHdjQTF5MGRnNEFfN3l4YVNSWndPVGMxUjVyQ0gySlcwMWdtSHU0NXp0NWM5OGxIMHdfLWxKMHBWVmlnSlBsU0xReHd4aXRfMXVsbmxqOE04MXd2eVpyMUNSWkxxNWZHMW1ocG42Tm1P0gH0AUFVX3lxTE9KYTRwOUVvSk9BTTNCeTFhZ2d2YUJyek5XNWltMEFMX3lxeldNTTRpbFdPYVhQN29TSmNpOUI0d0JHTjUwY0JGbmo1NHktYXpIQ2Z3Rk9NWUZDbnFhMFNmN3FiQU1ma0l4bk5GYUZyV2gzODdSWUlPdlk4Y2pmSUFDYjlEZTNvdjQ3Z3lJU3ktc1ZOZ1dPNDVmMktRRTRCZk9KTmxJQm9EUFFZTmZ3bDFTb2l3dnp5aTVhOHNCLUZ2Ty1UXzdfWkJoWkVVelVYTzZEc2s2M1lYNTRhUUIwQ21DZjhFQzA1b052V3lJcEtya3hDN3I?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 10:00 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "04/12/2026 10:00",
-      "fecha_iso": "2026-12-04T10:00:00-03:00",
-      "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 40.7,
-      "timestamp": 1796389200.0,
       "peso": 1.2
     }
   ]
