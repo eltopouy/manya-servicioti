@@ -1,55 +1,67 @@
 {
-  "actualizado": "05/12/2026 21:45",
+  "actualizado": "05/12/2026 22:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
-  "fase_publicacion": "CRONICA_POST_PARTIDO",
-  "partido_id": "401936535",
+  "fase_publicacion": "PREVIA",
+  "partido_id": "401936534",
   "penarol_anual_pts": 67,
-  "partido_nombre": "Liverpool vs Peñarol",
+  "partido_nombre": "Peñarol vs Liverpool",
   "blogger_post_url": "https://www.servicioti.com.uy/2026/11/penarol-en-vivo-la-previa-paciencia-de.html",
-  "titular_dia": "Tablas en el Viera: Peñarol se trae un 1-1 estratégico y define el Uruguayo en casa",
-  "bajada_seo": "Peñarol igualó 1-1 frente a Liverpool en la primera final disputada en el Parque Viera y buscará sellar el Campeonato Uruguayo con entradas agotadas en el Campeón del Siglo.",
-  "epigrafe_estilo": "El equipo de Diego Aguirre absorbió la fricción en el Prado, sostuvo el trámite y dejó la consagración al alcance de la mano ante su gente.",
+  "titular_dia": "Caldera encendida en el Campeón del Siglo: Peñarol define la gloria ante Liverpool con entradas agotadas",
+  "bajada_seo": "Previa de la segunda final del Campeonato Uruguayo entre Peñarol y Liverpool en el Campeón del Siglo. Con 67 puntos en la Anual y la duda de Leonardo Fernández, el Carbonero busca liquidar la serie tras el 1-1.",
+  "epigrafe_estilo": "Tribunas colmadas y ambiente de definición absoluta para la revancha decisiva en la fortaleza aurinegra.",
   "claves_60_segundos": [
-    "Empate con sabor a negocio: Peñarol igualó 1-1 ante Liverpool en el Parque Viera y dejó la definición totalmente abierta para la revancha.",
-    "Lectura táctica de Aguirre: La Fiera movió el banco, dosificó cargas y consideró que el resultado en reducto ajeno no es negativo para la resolución de la llave.",
-    "El mensaje de Angulo: El delantero aurinegro subrayó la entereza del plantel y sentenció que el objetivo inexcusable es rematar la faena en condición de local.",
-    "Campeón del Siglo a reventar: Se agotaron de forma inmediata todas las localidades para el segundo cruce que coronará al monarca de la temporada."
+    "Entradas totalmente agotadas: el Campeón del Siglo será un hervidero colmado exclusivamente por la parcialidad mirasol para empujar al equipo.",
+    "La sanidad en el foco: el cuerpo técnico resuelve a última hora si Leonardo Fernández integra el once titular o espera su momento en el banco.",
+    "El peso de los 67 puntos en la Tabla Anual: regularidad incuestionable que respalda la jerarquía aurinegra a lo largo de todo el certamen.",
+    "Planteo táctico sin fisuras: Diego Aguirre afina el cerrojo defensivo y la salida rápida para no darle espacios a un rival que llega confiado tras el 1-1 de la ida."
   ],
   "prismas_analisis": [
-    "Pragmatismo al límite: Peñarol no rifó la serie, cerró los caminos cuando Liverpool apretó y gestionó los ritmos en un terreno complejo.",
-    "El termómetro de la Anual: El respaldo de los 67 puntos acumulados ratifica la consistencia de un equipo forjado para definiciones de alto voltaje.",
-    "Duelo de pizarras: Aguirre contuvo el embate ordenado por Jorge Fossati en el complemento y apostó a transiciones rápidas sin perder el orden.",
-    "Efecto caldera: Con las tribunas colmadas y el aliento aurinegro, la presión psicológica se traslada plenamente a la visita en la vuelta."
+    {
+      "enfoque": "Táctico",
+      "detalle": "La gestión de los tiempos y el equilibrio en la medular resultan capitales; no regalar contragolpes a la velocidad de las bandas negriazules mientras se impone el rigor físico."
+    },
+    {
+      "enfoque": "Físico",
+      "detalle": "La recuperación y la respuesta muscular de los futbolistas de creación tras una campaña extenuante marcarán la lucidez en los últimos metros de la cancha."
+    },
+    {
+      "enfoque": "Anímico",
+      "detalle": "El impacto del aliento incesante en el Campeón del Siglo debe transformarse en presión sofocante sobre el adversario desde el pitazo inicial."
+    },
+    {
+      "enfoque": "Estratégico",
+      "detalle": "La pelota quieta emerge como llave de resolución directa en un cruce cerrado donde el margen de error está reducido a cero."
+    }
   ],
   "articulo_principal": {
     "parrafos": [
-      "El primer asalto por el Campeonato Uruguayo dejó la certeza de que Peñarol sabe disputar finales con el pulso firme. En un Parque Alfredo Víctor Viera cargado de tensión, el Carbonero plantó cara ante un Liverpool respondón, administró los tiempos del pleito y selló un 1-1 que premia la inteligencia táctica de Diego Aguirre. Lejos de desordenarse ante los embates rivales, el equipo mantuvo la templanza defensiva y golpeó en el momento exacto para anular la ventaja anímica de los locales.",
-      "La postura del cuerpo técnico encontró respaldo en la voz del vestuario tras el pitazo final. Aguirre catalogó el resultado como una faena correcta que no condiciona negativamente el desenlace, mientras que atacantes como Angulo remarcaron de inmediato la necesidad inapelable de sentenciar la gloria en territorio propio. La lectura dirigencial y deportiva coincide plenamente: en choques de 180 minutos, saber sufrir y salir de pie de una cancha complicada constituye la mitad del camino hacia la consagración.",
-      "El desenlace tendrá el escenario que la historia exige. Con el canje y la venta de boletos totalmente agotados en tiempo récord, el Estadio Campeón del Siglo vestirá sus mejores galas para cobijar la segunda y definitiva final. Peñarol arriba a los últimos noventa minutos con el respaldo numérico de una Tabla Anual sólida, la jerarquía de un plantel curtido en batallas decisivas y el mandato ineludible de rematar el campeonato frente a su multitud."
+      "El Estadio Campeón del Siglo vestirá sus mejores galas para recibir el choque definitorio de la Liga AUF Uruguaya. Con los boletos completamente agotados y una marea carbonera copando cada rincón de las tribunas, Peñarol asume el compromiso decisivo frente a Liverpool con la convicción que forjó a lo largo de una temporada en la que conquistó 67 puntos en la Tabla Anual. Tras el empate 1-1 cosechado en el primer choque, la balanza se inclina hacia la personalidad de un plantel obligado a dictar condiciones en su casa.",
+      "El punto de inflexión en la pizarra de Diego Aguirre pasa por el estado físico de Leonardo Fernández. El talentoso volante se encuentra bajo estricta evaluación médica para determinar si arranca desde el vamos o si se dosifica su participación para evitar un resentimiento mayor. La estructura táctica aurinegra, caracterizada por la disciplina defensiva, el orden posicional y la agresividad en la recuperación, no admite concesiones ante un adversario que demostró ser punzante cuando encuentra grietas en el fondo.",
+      "Por el lado de la Cuchilla, los de Belvedere llegan entonados tras haber rescatado la igualdad en los instantes finales del primer cotejo, con declaraciones que presagian una batalla abierta en territorio mangangá. No obstante, Peñarol conoce el peso de estas instancias decisivas. Con el aliento ensordecedor de su gente y la concentración llevada al extremo, el Carbonero saldrá a neutralizar los circuitos ofensivos rivales y golpear con contundencia para sellar el grito de campeón."
     ]
   },
   "portada_visual": {
-    "titular_portada": "🏆 LIVERPOOL 1 - 1 PEÑAROL • PEÑAROL (67 PTS)",
-    "bajada_portada": "Peñarol igualó 1 - 1 ante Liverpool en Parque Alfredo Víctor Viera con goles de Rubén Bentancourt 44' y Matías Arezo 52'. Tabla Anual: 67 pts (+24 DG).",
+    "titular_portada": "⚡ La Previa Aurinegra: Peñarol vs Liverpool en Estadio Campeón del Siglo • Camino al Título 2026",
+    "bajada_portada": "Peñarol prepara el duelo Peñarol vs Liverpool (Domingo 06/12/2026 19:00 hs) en Estadio Campeón del Siglo por Campeonato Uruguayo • Championship Playoff Semifinal. Tabla Anual: 67 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
     "cuenta": "@oficialcap",
-    "ubicacion": "📍 Parque Alfredo Víctor Viera • Montevideo",
+    "ubicacion": "📍 Estadio Campeón del Siglo",
     "categoria": "partidos 1891",
     "imagen_webp": "assets/gallery/1891_liverpool_54195_01.webp",
     "imagen_jpg": "assets/gallery/1891_liverpool_54195_01.jpg"
   },
   "preguntas_frecuentes": [
     {
-      "pregunta": "¿Cuál fue el resultado de la primera final entre Liverpool y Peñarol?",
-      "respuesta": "El partido de ida culminó empatado 1-1 en el Parque Alfredo Víctor Viera, dejando abierta la resolución del título para el cruce de vuelta."
+      "pregunta": "¿Qué resultado necesita Peñarol para quedarse con el título en los 90 minutos?",
+      "respuesta": "Tras haber igualado 1-1 en el cruce de ida, Peñarol necesita imponerse por cualquier diferencia de gol para consagrarse campeón sin necesidad de prórroga."
     },
     {
-      "pregunta": "¿Qué balance realizó Diego Aguirre tras el empate en el Parque Viera?",
-      "respuesta": "El director técnico aurinegro afirmó que Peñarol jugó bien, valoró la disciplina táctica del equipo y consideró que el 1-1 en cancha ajena no es un resultado negativo."
+      "pregunta": "¿Cuál es la situación física de Leonardo Fernández para la revancha?",
+      "respuesta": "El cuerpo técnico y la sanidad aurinegra evalúan minuciosamente las cargas musculares del futbolista para definir hasta último momento si va desde el arranque o si se reserva para el complemento."
     },
     {
-      "pregunta": "¿Cómo está la venta de entradas para la final de vuelta en el Campeón del Siglo?",
-      "respuesta": "Las entradas para la segunda final se agotaron en su totalidad a las pocas horas de habilitarse, garantizando un marco multitudinario en el estadio aurinegro."
+      "pregunta": "¿Cómo se define el Campeonato Uruguayo en caso de persistir el empate?",
+      "respuesta": "Si el marcador continúa igualado tras los noventa minutos de juego en el Campeón del Siglo, se disputará un tiempo suplementario de 30 minutos y, de ser necesario, tanda de penales."
     }
   ],
   "noticias_fuentes": [
@@ -61,7 +73,7 @@
       "fecha": "05/12/2026 15:06",
       "fecha_iso": "2026-12-05T15:06:23-03:00",
       "fecha_raw": "05/12/2026 15:06 hs",
-      "antiguedad_horas": 6.6,
+      "antiguedad_horas": 7.1,
       "timestamp": 1796493983.0,
       "peso": 1.25
     },
@@ -73,7 +85,7 @@
       "fecha": "05/12/2026 12:33",
       "fecha_iso": "2026-12-05T12:33:00-03:00",
       "fecha_raw": "05/12/2026 12:33 hs",
-      "antiguedad_horas": 9.2,
+      "antiguedad_horas": 9.7,
       "timestamp": 1796484780.0,
       "peso": 1.2
     },
@@ -85,7 +97,7 @@
       "fecha": "05/12/2026 09:52",
       "fecha_iso": "2026-12-05T09:52:00-03:00",
       "fecha_raw": "05/12/2026 09:52 hs",
-      "antiguedad_horas": 11.9,
+      "antiguedad_horas": 12.4,
       "timestamp": 1796475120.0,
       "peso": 1.25
     },
@@ -97,21 +109,9 @@
       "fecha": "05/12/2026 08:44",
       "fecha_iso": "2026-12-05T08:44:41-03:00",
       "fecha_raw": "05/12/2026 08:44 hs",
-      "antiguedad_horas": 13.0,
+      "antiguedad_horas": 13.5,
       "timestamp": 1796471081.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "“Hay que rematar todo en casa”: Angulo valoró el empate de Peñarol y sueña con el título",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMDI3aWx4U1MwOWk1TmE0NUZLeF84cjdGX0xtMDJ1NEtEd3MyS21XU3dYODVEQm91Y3B1ZUhteTNNSFRyckdCUmlpTnlRSmpaY0M2Nmg1dkZtX29kNE12dUY2dXlrb1dfX1JGWUgtamxoTGNSZ05nOUl3SFFGdThCMldrVk92WDhLSkJKMmw5Vy04QVpMNXhZTEFCZEdnX1AtVEFrdHNCZjl6RFNRV1BwcWZoWm1VVXB5dXV6WTYtSmRNUktmMER0TGRxanRaaTky0gH0AUFVX3lxTE9OS1o5eWlmVEZTaDRSMzZOZ25WQVBnWlprTTB0bGM0QUsxa0xjdURnWXg5MDczdTk4WTJfWHh6NzNjdXhOd09xV3lYMVV1ZmVBTlh3WWJld05CUzBFZDhRV2lYS2cxNml3RWZvLWRlbm1ZQ2JWWlZCUno2dHdKbGJOV2NWR0ljOGwwQkxhYWNSYktWbWMxWWxzVllyTWg1UUFKa3JORTBfd0RCS1RtWUU4OGxDeGR3ZDQ2d3FGRWwzd0V5NURCbVVWQjR3TWxVUHhxcTZ3T1lfUXgwcEtoZmtQTG8xbVNmSk1PTV9GSWIzZzVlQ1c?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 16:09 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "04/12/2026 16:09",
-      "fecha_iso": "2026-12-04T16:09:00-03:00",
-      "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 29.6,
-      "timestamp": 1796411340.0,
-      "peso": 1.2
     },
     {
       "titulo": "“Quiere ir a buscarlo”: la reacción de Ruglio a cambios de Aguirre, que “ama los 0-0”",
@@ -121,7 +121,7 @@
       "fecha": "04/12/2026 14:26",
       "fecha_iso": "2026-12-04T14:26:00-03:00",
       "fecha_raw": "04/12/2026 14:26 hs",
-      "antiguedad_horas": 31.3,
+      "antiguedad_horas": 31.8,
       "timestamp": 1796405160.0,
       "peso": 1.2
     },
@@ -133,9 +133,21 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 35.8,
+      "antiguedad_horas": 36.3,
       "timestamp": 1796389200.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Se agotaron las entradas para la segunda final de la Liga AUF Uruguaya 2026 entre Peñarol y Liverpool",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS0t1ZThfUGZXeGlyX0NvTkFtb0Jva095dXVleVRNZHRMOG8wQnBxRTZGTmhfcEZZcEhaM0xXSWRGRHh1UVU3Vk9OX0tfWGxYV0tieVBLLWRicWV0QW96Y3ZxOU0xRnJrMU9nV3ZkbEFWMWRjQ2tsTS02MVdkYmM0WHRZd3Vqcjh5RE5BODF2SUtHNEFRSVluZ1VUUGEwY3RMTWxoMjIzWGw1S2g0VU8tSFdhazdBT3NoNVBNTXdpNDFLYV9xb3JUUGRDdVF2TVVYOEIzZUNxRWJNdw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 09:10 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "04/12/2026 09:10",
+      "fecha_iso": "2026-12-04T09:10:14-03:00",
+      "fecha_raw": "04/12/2026 09:10 hs",
+      "antiguedad_horas": 37.1,
+      "timestamp": 1796386214.0,
+      "peso": 1.25
     },
     {
       "titulo": "“Sabor amargo”: jugadores de Liverpool, que vaticinan “final feliz”, tras 1-1 con Peñarol",
@@ -145,21 +157,9 @@
       "fecha": "04/12/2026 09:08",
       "fecha_iso": "2026-12-04T09:08:00-03:00",
       "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 36.6,
+      "antiguedad_horas": 37.1,
       "timestamp": 1796386080.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Liverpool, Peñarol y un justo empate: de las atajadas de Aguerre a un final incierto y una llave abierta",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOTZpcXpWa3VzX3pKbm9nYWRaa3VoSjNRS0ZPdC1rbDNXS1VEWkJ5Vy1jOHlwMl82UWxsdklQRXBNSE53YWdWMllKTHBSdklsV2hXOGhMYnpQeFJZNkZ4QjRuS28xVDM5a04tVmZGamIxR2FQRzNpQncyTnNoS0IwZGNuWjNGZlZWQWFrQTBLMTNzbDJXM2JYSVZDck16bERrUzROVzFadnNwZlBpbXFrdk9ZNFQwazBCNk5LX2x4NFRVQ09EZkFkd0JjeG0xQWNaX2xOYjVZQnV1SGc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 03:20 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "04/12/2026 03:20",
-      "fecha_iso": "2026-12-04T03:20:46-03:00",
-      "fecha_raw": "04/12/2026 03:20 hs",
-      "antiguedad_horas": 42.4,
-      "timestamp": 1796365246.0,
-      "peso": 1.25
     },
     {
       "titulo": "Jorge Fossati tras el empate de Liverpool con Peñarol en la final de ida de la Liga AUF Uruguaya: \"En el segundo tiempo hicimos algún mérito más\"",
@@ -169,9 +169,21 @@
       "fecha": "03/12/2026 23:04",
       "fecha_iso": "2026-12-03T23:04:48-03:00",
       "fecha_raw": "03/12/2026 23:04 hs",
-      "antiguedad_horas": 46.7,
+      "antiguedad_horas": 47.2,
       "timestamp": 1796349888.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Liverpool y Peñarol abren la final del Campeonato Uruguayo en el Parque Viera - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tbDdWVmNKalRuVXE3OU44Ml9jcGdzRGUzbkhoNnFQZ1BrV1FDMFE1TE5hLS0tWDQ3Rk8waU5hM2JYbDJaV0F1cE1wY3kxTEE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 03/12/2026 a las 23:01 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "03/12/2026 23:01",
+      "fecha_iso": "2026-12-03T23:01:10-03:00",
+      "fecha_raw": "03/12/2026 23:01 hs",
+      "antiguedad_horas": 47.2,
+      "timestamp": 1796349670.0,
+      "peso": 1.05
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "generado_el": "05/12/2026 21:45",
-  "fase_contexto": "POST_PARTIDO",
+  "generado_el": "05/12/2026 22:15",
+  "fase_contexto": "PREVIA",
   "rival_nombre": "Liverpool Fútbol Club",
   "rival_corto": "Liverpool",
   "rival_slug": "liverpool",
@@ -13,14 +13,14 @@
     "web_oficial": "https://liverpoolfc.com.uy/"
   },
   "scouting_tactico": {
-    "entrenador": "Jorge Fossati",
+    "entrenador": "Joaquín Papa",
     "esquema_base": "4-3-3 dinámico con presión alta y amplitud ofensiva",
-    "propuesta_juego": "Liverpool Fútbol Club, conducido por Jorge Fossati, despliega un esquema 4-3-3 dinámico con presión alta y amplitud ofensiva con foco en orden defensivo, intensidad en mediocampo y transiciones rápidas. Peñarol buscará imponerse con la pegada de Leo Fernández, el desequilibrio de Leonel Jaime y la contundencia de Matías Arezo.",
+    "propuesta_juego": "Liverpool Fútbol Club, conducido por Joaquín Papa, despliega un esquema 4-3-3 dinámico con presión alta y amplitud ofensiva con foco en orden defensivo, intensidad en mediocampo y transiciones rápidas. Peñarol buscará imponerse con la pegada de Leo Fernández, el desequilibrio de Leonel Jaime y la contundencia de Matías Arezo.",
     "figuras_a_seguir": [
       {
         "nombre": "Eje del Mediocampo de Liverpool",
         "rol": "Volantes",
-        "analisis": "Organización, recuperación y ritmo táctico según el plan de Jorge Fossati."
+        "analisis": "Organización, recuperación y ritmo táctico según el plan de Joaquín Papa."
       },
       {
         "nombre": "Frente Ofensivo de Liverpool",
@@ -52,7 +52,7 @@
         "jugador": "Eje Central de Liverpool",
         "dorsal": "5 / 8",
         "rol": "Volantes de Contención",
-        "atributos_clave": "Orden táctico, cierre de líneas de pase y presión escalonada planteada por Jorge Fossati."
+        "atributos_clave": "Orden táctico, cierre de líneas de pase y presión escalonada planteada por Joaquín Papa."
       },
       "clave_del_duelo": "Si Peñarol logra girar a espaldas del doble cinco de Liverpool, desarticula el bloque rival y genera situaciones claras de gol."
     },

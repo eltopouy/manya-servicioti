@@ -1,14 +1,14 @@
 {
-  "actualizado": "05/12/2026 21:45",
+  "actualizado": "05/12/2026 22:15",
   "schema_version": "11.0",
-  "fase_partido": "POST_PARTIDO",
-  "estado_ciclo_vida": "POST_48H",
+  "fase_partido": "PREVIA",
+  "estado_ciclo_vida": "PREVIA",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 47.8,
+  "horas_desde_ultimo_partido": 48.3,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
-  "alerta_banner": "🏁 FINALIZADO: Liverpool 1 - 1 Peñarol (67 pts) • ⚽ Rubén Bentancourt 44' y Matías Arezo 52'",
+  "alerta_banner": "⚡ PRÓXIMO PARTIDO: Peñarol vs Liverpool el Domingo 06/12/2026 a las 19:00 hs (Estadio Campeón del Siglo) • VTV Plus / Disney+ Premium.",
   "resumen_temporada": {
     "penarol_anual_pts": 67,
     "penarol_anual_pos": 1,
@@ -28,174 +28,50 @@
     }
   },
   "partido_activo": {
-    "event_id": "401936535",
+    "event_id": "401936534",
     "es_partido_oficial_espn": true,
-    "nombre": "Liverpool vs Peñarol",
-    "fecha_iso": "2026-12-03T20:00:00-03:00",
-    "fecha_legible": "Jueves 03/12/2026 20:00 hs",
-    "torneo": "Campeonato Uruguayo • Championship Playoff Finals",
-    "estadio": "Parque Alfredo Víctor Viera",
+    "nombre": "Peñarol vs Liverpool",
+    "fecha_iso": "2026-12-06T19:00:00-03:00",
+    "fecha_legible": "Domingo 06/12/2026 19:00 hs",
+    "torneo": "Campeonato Uruguayo • Championship Playoff Semifinal",
+    "estadio": "Estadio Campeón del Siglo",
     "local": {
-      "id": "5492",
-      "nombre": "Liverpool",
-      "abreviatura": "LIV",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
-      "escudo": "assets/img/escudos/escudo_liverpool.webp",
-      "goles": "1",
-      "es_penarol": false,
-      "winner": false,
-      "shootout_score": null
-    },
-    "visitante": {
       "id": "2683",
       "nombre": "Peñarol",
       "abreviatura": "PEN",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
-      "goles": "1",
+      "goles": "-",
       "es_penarol": true,
       "winner": false,
       "shootout_score": null
     },
-    "minuto_reloj": "90'+7'",
-    "tiempo_periodo": 2,
-    "completado": true,
-    "state": "post",
+    "visitante": {
+      "id": "5492",
+      "nombre": "Liverpool",
+      "abreviatura": "LIV",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
+      "escudo": "assets/img/escudos/escudo_liverpool.webp",
+      "goles": "-",
+      "es_penarol": false,
+      "winner": false,
+      "shootout_score": null
+    },
+    "minuto_reloj": "0'",
+    "tiempo_periodo": 0,
+    "completado": false,
+    "state": "pre",
     "tv": "VTV Plus / Disney+ Premium",
     "es_hoy": false,
-    "id_1891": 54195,
-    "fase_1891": "Final",
-    "juez": "Andrés Matonte",
-    "goles_texto": "Rubén Bentancourt 44' y Matías Arezo 52'",
-    "observacion_oficial": "",
-    "dt_rival": "Jorge Fossati",
-    "video_youtube_id": "EOh5YmG_68A",
-    "video_youtube_url": "https://www.youtube.com/watch?v=EOh5YmG_68A",
-    "alineacion_1891": [
-      "Washington Aguerre",
-      "Ignacio Alegre",
-      "Nahuel Herrera",
-      "Germán Pezzella",
-      "Maximiliano Olivera",
-      "Eric Remedi",
-      "Nicolás Fernández",
-      "Eduardo Darias",
-      "Leonel Jaime",
-      "Leandro Umpiérrez",
-      "Matías Arezo"
-    ],
-    "cambios_1891": [
-      {
-        "minuto": "46'",
-        "entra": "Thiago Espinosa",
-        "sale": "Ignacio Alegre"
-      },
-      {
-        "minuto": "46'",
-        "entra": "Lucas Ferreira",
-        "sale": "Nahuel Herrera"
-      },
-      {
-        "minuto": "74'",
-        "entra": "Luis Angulo",
-        "sale": "Maximiliano Olivera"
-      },
-      {
-        "minuto": "74'",
-        "entra": "Franco González",
-        "sale": "Leonel Jaime"
-      },
-      {
-        "minuto": "80'",
-        "entra": "Abel Hernández",
-        "sale": "Matías Arezo"
-      }
-    ],
-    "fase": "POST_PARTIDO",
+    "es_definicion_final": true,
+    "fase": "PREVIA",
     "detalles_avanzados": {
-      "goles": [
-        {
-          "minuto": "44'",
-          "texto": "Rubén Betancourt (Liverpool) Gol a los 44'",
-          "equipo": "Liverpool"
-        },
-        {
-          "minuto": "53'",
-          "texto": "Matías Arezo (Peñarol) Gol a los 53'",
-          "equipo": "Peñarol"
-        }
-      ],
-      "tarjetas": [
-        {
-          "minuto": "4'",
-          "texto": "Nahuel Herrera (Peñarol) Tarjeta amarilla a los 4'",
-          "equipo": "Peñarol"
-        },
-        {
-          "minuto": "21'",
-          "texto": "Santiago Strasorier (Liverpool) Tarjeta amarilla a los 21'",
-          "equipo": "Liverpool"
-        },
-        {
-          "minuto": "43'",
-          "texto": "Ignacio Alegre (Peñarol) Tarjeta amarilla a los 43'",
-          "equipo": "Peñarol"
-        },
-        {
-          "minuto": "48'",
-          "texto": "Lucas Ferreira (Peñarol) Tarjeta amarilla a los 48'",
-          "equipo": "Peñarol"
-        },
-        {
-          "minuto": "66'",
-          "texto": "Enzo Castillo (Liverpool) Tarjeta amarilla a los 66'",
-          "equipo": "Liverpool"
-        },
-        {
-          "minuto": "87'",
-          "texto": "Eric Remedi (Peñarol) Tarjeta amarilla a los 87'",
-          "equipo": "Peñarol"
-        }
-      ],
+      "goles": [],
+      "tarjetas": [],
       "estadisticas": {},
-      "titulares_penarol": [
-        "#29 Washington Aguerre (SUB)",
-        "#2 Germán Pezzella (SUB)",
-        "#11 Leonel Jaime (SUB)",
-        "#34 Nahuel Herrera (SUB)",
-        "#5 Eric Remedi (SUB)",
-        "#13 Eduardo Darias (SUB)",
-        "#15 Maximiliano Olivera (SUB)",
-        "#19 Matías Arezo (SUB)",
-        "#8 Nicolás Fernández (SUB)",
-        "#32 Leandro Umpiérrez (SUB)",
-        "#28 Ignacio Alegre (SUB)"
-      ],
-      "suplentes_penarol": [
-        "#9 Facundo Batista (SUB)",
-        "#77 Luis Miguel Angulo (SUB)",
-        "#21 Jesús Trindade (SUB)",
-        "#30 Stiven Mülhethaler (SUB)",
-        "#6 Lucas Ferreira (SUB)",
-        "#27 Lucas Hernández (SUB)",
-        "#1 Sebastián Britos (SUB)",
-        "#80 Franco González (SUB)",
-        "#99 Abel Hernández (SUB)",
-        "#26 Thiago Espinosa (SUB)"
-      ],
-      "titulares_rival": [
-        "#7 Federico Martínez (SUB)",
-        "#24 Rafael Haller (SUB)",
-        "#16 Lucas Acosta (SUB)",
-        "#10 Ramiro Degregorio (SUB)",
-        "#5 Nicolás Garayalde (SUB)",
-        "#19 Rubén Betancourt (SUB)",
-        "#18 Agustín Cayetano (SUB)",
-        "#1 Mathias Bernatene (SUB)",
-        "#23 Enzo Castillo (SUB)",
-        "#34 Kevin Lewis (SUB)",
-        "#3 Santiago Strasorier (SUB)"
-      ]
+      "titulares_penarol": [],
+      "suplentes_penarol": [],
+      "titulares_rival": []
     }
   },
   "proximo_partido": {
@@ -1912,10 +1788,10 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 21.9,
-    "sensacion_c": 20.7,
-    "viento_kmh": 8.1,
-    "humedad_pct": 46,
+    "temperatura_c": 21.5,
+    "sensacion_c": 20.3,
+    "viento_kmh": 8.2,
+    "humedad_pct": 47,
     "weather_code": 1,
     "condicion": "Mayormente despejado en el Campeón del Siglo",
     "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
@@ -1933,7 +1809,7 @@
       "condicion": "Cielo cubierto sobre la Catedral Aurinegra",
       "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana."
     },
-    "actualizado": "05/12/2026 21:45"
+    "actualizado": "05/12/2026 22:15"
   },
   "minuto_a_minuto": [
     {
