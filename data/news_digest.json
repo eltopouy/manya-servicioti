@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 13:45",
+  "actualizado": "06/12/2026 14:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -64,21 +64,9 @@
       "fecha": "06/12/2026 12:06",
       "fecha_iso": "2026-12-06T12:06:00-03:00",
       "fecha_raw": "06/12/2026 12:06 hs",
-      "antiguedad_horas": 1.7,
+      "antiguedad_horas": 2.2,
       "timestamp": 1796569560.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Freddy García prometió que “Sergio Ramos jugará en Peñarol” si es electo presidente",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlZ0UXQ3em13bXVFejlHRHFCMHk2VmtQOXpLS2J4X2pJc241MXVWQ2YyTHN6bGNPVld2MnpnMXhMQlgxd0Y2MzVUdzh1Q2E3U2ExME5hck1obXpEZjljd3d2MVdWSzF0ZnhyUWhMZUZtVGZqbW13MXY1VnJHSTEtS1gwVlFuV0RGbXItaTFmaFE4NWpQN2E2eGdLZWRJcWU1R1NPUUx6a18zX1lVRTFWU2Q3MmdqZzU0VHRqWElaSkxKa1BIVVJRNtIB7AFBVV95cUxQS1ZFUWdLMEcyemxydFZ1WWRTcEZGdjFrVEFyVVZYNzVqUlVJb2pSRzFVLTJxTWFBMnBIMTFQWVgtcnMzR09CbHBBMGE0SnJEWl8xRDNSczNVWWxmN1VzaEtRYU9oMTdqdmpYSUFJb1JsR1VFaGVOWF9LWDdCZjVkV0E2V19pQTVRTV8yanJYN2duanNmZHdRSWFGdE1wSkJZd0M5OUZrbE1YbTN4UFNENENoc1ByVHp1SG9jZUo3bTRRcGpOQXJjWU1wbmJoYUF1YUFHMlA5cmk5R3NhcW5YdGlVN08zVEkxdmJCcA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 06/12/2026 a las 11:33 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "06/12/2026 11:33",
-      "fecha_iso": "2026-12-06T11:33:00-03:00",
-      "fecha_raw": "06/12/2026 11:33 hs",
-      "antiguedad_horas": 2.2,
-      "timestamp": 1796567580.0,
-      "peso": 1.2
     },
     {
       "titulo": "Peñarol y Liverpool definen hoy el Campeonato Uruguayo: entradas agotadas en el Campeón del Siglo",
@@ -88,7 +76,7 @@
       "fecha": "06/12/2026 11:05",
       "fecha_iso": "2026-12-06T11:05:00-03:00",
       "fecha_raw": "06/12/2026 11:05 hs",
-      "antiguedad_horas": 2.7,
+      "antiguedad_horas": 3.2,
       "timestamp": 1796565900.0,
       "peso": 1.1
     },
@@ -100,7 +88,7 @@
       "fecha": "06/12/2026 09:00",
       "fecha_iso": "2026-12-06T09:00:00-03:00",
       "fecha_raw": "06/12/2026 09:00 hs",
-      "antiguedad_horas": 4.8,
+      "antiguedad_horas": 5.3,
       "timestamp": 1796558400.0,
       "peso": 1.05
     },
@@ -112,9 +100,9 @@
       "fecha": "06/12/2026 08:25",
       "fecha_iso": "2026-12-06T08:25:00-03:00",
       "fecha_raw": "06/12/2026 08:25 hs",
-      "antiguedad_horas": 5.3,
+      "antiguedad_horas": 5.8,
       "timestamp": 1796556300.0,
-      "peso": 1.05
+      "peso": 1.2
     },
     {
       "titulo": "Freddy García negocia con un campeón del mundo español que jugará en Peñarol si la Lista 1414 gana las elecciones",
@@ -124,7 +112,7 @@
       "fecha": "06/12/2026 03:05",
       "fecha_iso": "2026-12-06T03:05:12-03:00",
       "fecha_raw": "06/12/2026 03:05 hs",
-      "antiguedad_horas": 10.7,
+      "antiguedad_horas": 11.2,
       "timestamp": 1796537112.0,
       "peso": 1.25
     },
@@ -136,7 +124,7 @@
       "fecha": "05/12/2026 22:48",
       "fecha_iso": "2026-12-05T22:48:00-03:00",
       "fecha_raw": "05/12/2026 22:48 hs",
-      "antiguedad_horas": 15.0,
+      "antiguedad_horas": 15.5,
       "timestamp": 1796521680.0,
       "peso": 1.2
     },
@@ -148,7 +136,7 @@
       "fecha": "05/12/2026 21:13",
       "fecha_iso": "2026-12-05T21:13:00-03:00",
       "fecha_raw": "05/12/2026 21:13 hs",
-      "antiguedad_horas": 16.5,
+      "antiguedad_horas": 17.0,
       "timestamp": 1796515980.0,
       "peso": 1.2
     },
@@ -160,7 +148,7 @@
       "fecha": "05/12/2026 20:02",
       "fecha_iso": "2026-12-05T20:02:00-03:00",
       "fecha_raw": "05/12/2026 20:02 hs",
-      "antiguedad_horas": 17.7,
+      "antiguedad_horas": 18.2,
       "timestamp": 1796511720.0,
       "peso": 1.25
     },
@@ -172,9 +160,21 @@
       "fecha": "05/12/2026 15:06",
       "fecha_iso": "2026-12-05T15:06:23-03:00",
       "fecha_raw": "05/12/2026 15:06 hs",
-      "antiguedad_horas": 22.6,
+      "antiguedad_horas": 23.1,
       "timestamp": 1796493983.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "“Lo vamos a hablar”: Peñarol evaluará si Leonardo Fernández juega la segunda final",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcVZ6amUwQ3VyUmxfWGd0UnFLc1VSWEFSdGUyOFlzZEU5X09xZGJYUXJVdjh0Tm9zck1fdmxrWXdySG5aNHRkaUwzdUlWYjdKUi1ZN1VDMzhxZE9WdjF4WkMzYXNkZERXVDRlbE03Y2pUc3FfamJFWnFaTXVwVDhMSjdvZ3JfdGxBWm1DVHNjbEFvU1puSEl4U3hocG43cjNIYlIxcG84UTBHbThKTVpCRWkwaEd4TE5uc0JMVEY0T1dfWF85TGpobNIB7AFBVV95cUxQRkpIVUJ5SGtIZ2hfbjRzanNaV1hGSVRfbkt4N2V1NmhaQUlHRUdFN25aY3h4QzUxRFN2aTktNUg3SlVtek80TUN4T0dXZ1M0LVl5OV8xQkZfVkFPRTVfUVZoeTAwOUVrNkpraUNzQ05hN1hocFQzXzFLa2ZmOWFYdFdGN1pSaVMtMExLQXpfNFg4NWt3dTdSbUE1UVQtaThXMjNrY3p4U3RDQUg0X0xaYUl2UHRpYkUtY2VwQlNRU2JrcWh0NWN4N1hJMC1Ic0JuVkF0ZjgtTU5odWNSU0U2VmFrZFZNSV9uam1Xaw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 05/12/2026 a las 12:33 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "05/12/2026 12:33",
+      "fecha_iso": "2026-12-05T12:33:00-03:00",
+      "fecha_raw": "05/12/2026 12:33 hs",
+      "antiguedad_horas": 25.7,
+      "timestamp": 1796484780.0,
+      "peso": 1.2
     }
   ]
 }
