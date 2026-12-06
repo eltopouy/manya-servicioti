@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 00:15",
+  "actualizado": "06/12/2026 00:20",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -57,30 +57,6 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Nacional y Peñarol en series separadas y con los 16 equipos confirmados: así se jugará el Torneo Inicial 2027 desde enero, con el fixture listo",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOVI2dlJhendmaXRTMFBwVm9nY0xVajVvNDFvQmliWG40WWJaSWVzcFBxZkZSRVhidlJVME9rWkkzdG5reDhWU0xxeC03QmcwOHNnQy1MTTlUUzF2MzFfQUNESlRIb2ZwSks1dVo3NjAxbkdHdmR1bDQ2ZnRRaUtQbzFnTzBWZlBpYmpNWVFUcU02Z1JVeHV1YlpWVEFzMXpzOEx1UDdtV0hXbU56bEhabDNQMENzYzg1RzV2ck9nQVVqb2Exem1CLV9QVlVLU1d6SmtHNnRkRjdrZDZrYnl6ZjZ4OFBSeUx4TTd1VXZxZklEX0FRV05IZjJDRmx5a0NUbXfSAYcCQVVfeXFMTTBwX1pPUFNFMmpzdlBHdVZpSTNsbFBlYVZDWDJEZnFYNzRnWlo0bWJEN3pvcmVLN25xQ1QtN01USmZ2ODdzSzhiZUdoZFNVV25UQmNGTHBBREExQW5ZNy13b3dHSXgtT1F4alZycjVNLThzbUFVMXJtc25IOGs0RDlPdGk5bHlTeEs0NVNTekN3ZHFZa0tya044QVM1NG5abDJqWHRGOGFZNjVZY21tTnlTUFFqaGJrbU11N1Z6cXJPY2oyMEZ2UzhaTlRQbU9qRWhVajI4TzRvQnBEN3poZlBzS05HYWFKX21HVnJlT3g2OGpQcDJQWE9IS1lHOUNNQ0o5YTFNT28?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 20:02 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "05/12/2026 20:02",
-      "fecha_iso": "2026-12-05T20:02:00-03:00",
-      "fecha_raw": "05/12/2026 20:02 hs",
-      "antiguedad_horas": 4.2,
-      "timestamp": 1796511720.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Los cuatro estados de WhatsApp que subió Ignacio Ruglio para despedirse de la presidencia de Peñarol, antes de la final contra Liverpool: \"He sido muy feliz\"",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNLTBEWHJ5VktQUU1nVEhKNmM1bkdpRzlNUmh3dDB5ZjRfSjFpN3NCVHFmU3lnczcyVFpMXzVwWU9qLU42VFhUTTJFWGl2SlN5QmJPY0NqNE5nbkZLaHNOV2JEVXl1cm9BZExucS1yR3pvU2F0aGNpNzZ3Y21wbGlYbktmT3JLMGJQeUhLRjQ1WkxCVXV0bU1PdkZ6cVQwdVJFaFJQWVV6S09ZenJ5bFNrLUFPT2hQT3FwUm1LVlNBcE52b200SFNEdVZxSlA5a0RMVXlyMGRLMUQ4cEJmT1BfUGpzX3ZNLVpXMVFSeVJXNHZxNlh0TzBJX2w3bFpLN2NfdFlKRG9tUnV0UEJRdldOMWdn0gGXAkFVX3lxTE9NeDdpZzY3d2tUX2RkOU1rUUJrWlowb2lFdVNZTDhSNEk2eEtSbFRNclQ1amcwN09TSEoyYTZGMDZfc0t5NHZreDBITC1BOGlqRkd0R2tCcTV3UU9IbUNyX29Cc0k2U3p0Y3llckt2SjF5WlhJcGFUa2I5Rks2NkVHSFhpWFAzdS1pUjM0U3diN29YZjNwZEw0NlU3WUtwa2FHSTkyVWpWSGdVOTlLOGNaSnRhZmhudHplSzZSYWgwV3U5d0JmQUlVMW1zMU5OMk9nVGtEa0FIY3ZpU19PT3RqSHZsVW5kRHZvMGdObmU5TTU0MnRiRDVPSmNCTVVtVUp4cjhucWs1ekw0VnRJMTMyWjFmRl9QQQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 19:27 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "05/12/2026 19:27",
-      "fecha_iso": "2026-12-05T19:27:00-03:00",
-      "fecha_raw": "05/12/2026 19:27 hs",
-      "antiguedad_horas": 4.8,
-      "timestamp": 1796509620.0,
-      "peso": 1.25
-    },
-    {
       "titulo": "Ruglio agradeció al “Z”, a “los dos capitanes” y a las “cuatro personas” que marcaron su camino en Peñarol",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaVpld2VHT1dJYjd6VmQ3NWVWWnhOVmZIY2FVaTgyejJEcmR3eWVJd0lxTnJOa3g1bDN6d3d3RV9lVjVMc1VfQ2tSUjMtYlJOUHU2enhvT214RUpPVUU3d01sb29XRDl3RlVNVnUxS3ZYek1ZMG9GTkE0QU9pN1NPeWd5TUtmUTJtME9UU2NDdUt2OW8wcTBPc0Y0d3kwWlZmSHQxT21JdGVSM2VFcXRfTUQ2NEpqOHhqamV0dnc3a2tkNmxrU3loWGx0TlJuWGxDYUNiMDBLcw?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 05/12/2026 a las 15:06 hs.",
@@ -88,7 +64,7 @@
       "fecha": "05/12/2026 15:06",
       "fecha_iso": "2026-12-05T15:06:23-03:00",
       "fecha_raw": "05/12/2026 15:06 hs",
-      "antiguedad_horas": 9.1,
+      "antiguedad_horas": 9.2,
       "timestamp": 1796493983.0,
       "peso": 1.25
     },
@@ -100,7 +76,7 @@
       "fecha": "05/12/2026 12:33",
       "fecha_iso": "2026-12-05T12:33:00-03:00",
       "fecha_raw": "05/12/2026 12:33 hs",
-      "antiguedad_horas": 11.7,
+      "antiguedad_horas": 11.8,
       "timestamp": 1796484780.0,
       "peso": 1.2
     },
@@ -112,7 +88,7 @@
       "fecha": "05/12/2026 09:52",
       "fecha_iso": "2026-12-05T09:52:00-03:00",
       "fecha_raw": "05/12/2026 09:52 hs",
-      "antiguedad_horas": 14.4,
+      "antiguedad_horas": 14.5,
       "timestamp": 1796475120.0,
       "peso": 1.25
     },
@@ -129,15 +105,15 @@
       "peso": 1.25
     },
     {
-      "titulo": "Freddy García, candidato a presidente de Peñarol, anunció un preacuerdo para el naming del Campeon del Siglo",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ0dlWWt2Y1VTX3k0eFk2MmhrSjI5cU85dEZZVkRLZkFHOGktU0ZQTTlTWDNOa2ZOOTlCLUg3XzVwRmVCQWpXVUNUQVAxVGQ3cEsyTnFCQmhrNmoyVXQwWGpNbTBORlJYbEJLMEsxUWYyZE1wZWYtdXJFTkYxcC1rWHJSbi1OcENIUzM3eGZrTmE0a1cyYVBNUTlHR3JEZzZWcjgxMDZ3aVNNOXM3MmIwZnFRVFRhYnpFQWx3UGd2YThkd0hORWFTaEZnUXU5V2NEOTVoTVd0Rk4wdkQx0gHiAUFVX3lxTE00U0RSZVRmNlkxZGFNcnlYOG9xa0N1Y1ExV1hWZEp1enFJbTk1bkdpSE55aEx4RUtFS1JUNE9KOUxOV0VMT0ZNOVR4cG45RFRLbGxWMWJkcEY5NDRHVUpmNWtCWXAtRk9HdmhxYkpJMkNtLTdLVGw2OENGVW5hYnJaSjc5cUJVQ1dBNUYtS05TZDhIcHk5WW5sZm9DR1NaYWFGN21HZXg0aUh6TVNtQWVYM1ZfUjZKdHRkbzlUUWtRX2hOaWstSkNQb3NpT2RERGxnX1lwc1VFbE9vdm5rZVBrLWc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 08:44 hs.",
+      "titulo": "Peñarol vs Liverpool: día, hora y dónde ver la finalísima de la Liga AUF Uruguaya 2026",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSnNpeHgxaTNxMTl1RXNMVU1CLVE1b3VIMkJySU5lOXctTWpzVklCS3BJQng4d2pycWhqWWtXNUFSX3hNTHFtNmlNRnpldUhfXzRqdzFrWnB2SmJ0Z3lrX2dzbl90WE9XSDVjemRNb0ladHFlSTJ0cWZkM0xiWW0zR1M4SmpwdWRiaHp5MXRPbVJvRi1wSXF3V3lqNUR4WGV4cllfZ09QeHBnVVpBdFZsOHlyYUotTl9xTkNJcjJSRGdrb3FFRGdmRtIBzgFBVV95cUxPQ0ZKWXVPNGkxQTNZejB2NzQ1QUpZVm9JcjZIMkVjeWJCQ3d2anFtOEJNMmxYTWctc3NRa19HSVNuUDNFWDdaTHBRQVd2QTVieVZNYTl0aUtpb1hONmJ0NUlDdHNKUmFnNkxTODZjN1otb0w5NUZ3T0VQY3hzcnJpc0pDanlEV1ZUUW03MDFyUDFjX3BXRzg1N2xLMVRnS0tGSURVampGOVQwc0hVWXZyLXcwM0JsUFMxNmxodkdKRUZkVnpjWUNDand4MHJEUQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 05:00 hs.",
       "fuente": "Referí (El Observador)",
-      "fecha": "05/12/2026 08:44",
-      "fecha_iso": "2026-12-05T08:44:41-03:00",
-      "fecha_raw": "05/12/2026 08:44 hs",
-      "antiguedad_horas": 15.5,
-      "timestamp": 1796471081.0,
+      "fecha": "05/12/2026 05:00",
+      "fecha_iso": "2026-12-05T05:00:00-03:00",
+      "fecha_raw": "05/12/2026 05:00 hs",
+      "antiguedad_horas": 19.3,
+      "timestamp": 1796457600.0,
       "peso": 1.25
     },
     {
@@ -148,7 +124,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 32.1,
+      "antiguedad_horas": 32.2,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -160,7 +136,7 @@
       "fecha": "04/12/2026 14:26",
       "fecha_iso": "2026-12-04T14:26:00-03:00",
       "fecha_raw": "04/12/2026 14:26 hs",
-      "antiguedad_horas": 33.8,
+      "antiguedad_horas": 33.9,
       "timestamp": 1796405160.0,
       "peso": 1.2
     },
@@ -174,6 +150,30 @@
       "fecha_raw": "04/12/2026 10:00 hs",
       "antiguedad_horas": 38.3,
       "timestamp": 1796389200.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Se agotaron las entradas para la segunda final de la Liga AUF Uruguaya 2026 entre Peñarol y Liverpool",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS0t1ZThfUGZXeGlyX0NvTkFtb0Jva095dXVleVRNZHRMOG8wQnBxRTZGTmhfcEZZcEhaM0xXSWRGRHh1UVU3Vk9OX0tfWGxYV0tieVBLLWRicWV0QW96Y3ZxOU0xRnJrMU9nV3ZkbEFWMWRjQ2tsTS02MVdkYmM0WHRZd3Vqcjh5RE5BODF2SUtHNEFRSVluZ1VUUGEwY3RMTWxoMjIzWGw1S2g0VU8tSFdhazdBT3NoNVBNTXdpNDFLYV9xb3JUUGRDdVF2TVVYOEIzZUNxRWJNdw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 09:10 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "04/12/2026 09:10",
+      "fecha_iso": "2026-12-04T09:10:14-03:00",
+      "fecha_raw": "04/12/2026 09:10 hs",
+      "antiguedad_horas": 39.2,
+      "timestamp": 1796386214.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "“Sabor amargo”: jugadores de Liverpool, que vaticinan “final feliz”, tras 1-1 con Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQVA2NEYyRzVGRUk4TWpIV0JScjFIQzMzNi1nRkFHMHdIQjZ1anJGUDBFcGJVSThiQ1E1UFdrU0tpcG1mSkRrTE5fNElTOW1YS0dmb3FkVnBXR0EwZ1ItV3UyX3F5TUNqd05SZmYzaHllcjFHN28yRjNSV0VYX3dqc1hBZGVEZnRpbHU3XzNIRGg1VllhTDdmazY2U1d2NldxSHRvNlFmV1MwYVI0ZHpSQVZlTDQ1akp6dGlYRDV5cHZBTjdiMDdnVWlYempOQdIB8gFBVV95cUxQQnR4el9pdWNzOEtlTUo4Mng0bmluaFRSbTFiSEVFQkc5b3Z1YWZkQU02X0N1X3ZBc0RPNDR6bWZ6enpodTYwMnBEbzRGMGdVczlZbXo4VmtCeTByQ0oyamxqWDNPaldKeHpxVXFmekVoYTNVckNzeGo5Umlkc2tXclVaR05wbGhEMlE2RTVZelhsdllCN01DS0N6c2JhQWlwRlVGS0o3djlOc2JXRElkNnk0ZVlNZTFYOWlBUUNnVUVmVUlMaDJxV3c4bjlPWG9DUU9iRmZuY2Z4czJENXRSQ2lNekw1RkhLNlcybmhhcktvZw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 09:08 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "04/12/2026 09:08",
+      "fecha_iso": "2026-12-04T09:08:00-03:00",
+      "fecha_raw": "04/12/2026 09:08 hs",
+      "antiguedad_horas": 39.2,
+      "timestamp": 1796386080.0,
       "peso": 1.2
     }
   ]
