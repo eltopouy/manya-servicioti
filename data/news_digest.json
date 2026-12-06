@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 14:15",
+  "actualizado": "06/12/2026 15:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -57,6 +57,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "“Merece ser campeón”: el mensaje de Barrera por el “último baile” de Aguirre en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc0Y0SjRodGtYZF94Yk84dWxHTFRGV0NkVTNrczhXaVhMaGVISlVuQkVzMTR3OUI2V1FMUmtFVWlKQWJMUTViOWtFXzFyMHVpaFBGRV9MeEtKOWtpNE9ING5FTndUS0ljZzI5SEVTdVNxdkszNTFvc0lIeVFoWXFQUlFhbXFfRUhMR3RJNnh6NlphcUlFRTlKVFpTYUxBTG5VOG92a3pGU2E4RlBnVV9fM0ZvMjRjeWo1WFBrb3hrcDkyLVE3TjhFQlc1akE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 06/12/2026 a las 13:11 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "06/12/2026 13:11",
+      "fecha_iso": "2026-12-06T13:11:00-03:00",
+      "fecha_raw": "06/12/2026 13:11 hs",
+      "antiguedad_horas": 2.1,
+      "timestamp": 1796573460.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "Peñarol vs Liverpool: a qué hora juega hoy y dónde ver la finalísima de la Liga AUF Uruguaya 2026",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSnNpeHgxaTNxMTl1RXNMVU1CLVE1b3VIMkJySU5lOXctTWpzVklCS3BJQng4d2pycWhqWWtXNUFSX3hNTHFtNmlNRnpldUhfXzRqdzFrWnB2SmJ0Z3lrX2dzbl90WE9XSDVjemRNb0ladHFlSTJ0cWZkM0xiWW0zR1M4SmpwdWRiaHp5MXRPbVJvRi1wSXF3V3lqNUR4WGV4cllfZ09QeHBnVVpBdFZsOHlyYUotTl9xTkNJcjJSRGdrb3FFRGdmRtIBzgFBVV95cUxPQ0ZKWXVPNGkxQTNZejB2NzQ1QUpZVm9JcjZIMkVjeWJCQ3d2anFtOEJNMmxYTWctc3NRa19HSVNuUDNFWDdaTHBRQVd2QTVieVZNYTl0aUtpb1hONmJ0NUlDdHNKUmFnNkxTODZjN1otb0w5NUZ3T0VQY3hzcnJpc0pDanlEV1ZUUW03MDFyUDFjX3BXRzg1N2xLMVRnS0tGSURVampGOVQwc0hVWXZyLXcwM0JsUFMxNmxodkdKRUZkVnpjWUNDand4MHJEUQ?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 12:06 hs.",
@@ -64,9 +76,21 @@
       "fecha": "06/12/2026 12:06",
       "fecha_iso": "2026-12-06T12:06:00-03:00",
       "fecha_raw": "06/12/2026 12:06 hs",
-      "antiguedad_horas": 2.2,
+      "antiguedad_horas": 3.2,
       "timestamp": 1796569560.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Freddy García prometió que “Sergio Ramos jugará en Peñarol” si es electo presidente",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlZ0UXQ3em13bXVFejlHRHFCMHk2VmtQOXpLS2J4X2pJc241MXVWQ2YyTHN6bGNPVld2MnpnMXhMQlgxd0Y2MzVUdzh1Q2E3U2ExME5hck1obXpEZjljd3d2MVdWSzF0ZnhyUWhMZUZtVGZqbW13MXY1VnJHSTEtS1gwVlFuV0RGbXItaTFmaFE4NWpQN2E2eGdLZWRJcWU1R1NPUUx6a18zX1lVRTFWU2Q3MmdqZzU0VHRqWElaSkxKa1BIVVJRNtIB7AFBVV95cUxQS1ZFUWdLMEcyemxydFZ1WWRTcEZGdjFrVEFyVVZYNzVqUlVJb2pSRzFVLTJxTWFBMnBIMTFQWVgtcnMzR09CbHBBMGE0SnJEWl8xRDNSczNVWWxmN1VzaEtRYU9oMTdqdmpYSUFJb1JsR1VFaGVOWF9LWDdCZjVkV0E2V19pQTVRTV8yanJYN2duanNmZHdRSWFGdE1wSkJZd0M5OUZrbE1YbTN4UFNENENoc1ByVHp1SG9jZUo3bTRRcGpOQXJjWU1wbmJoYUF1YUFHMlA5cmk5R3NhcW5YdGlVN08zVEkxdmJCcA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 06/12/2026 a las 11:33 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "06/12/2026 11:33",
+      "fecha_iso": "2026-12-06T11:33:00-03:00",
+      "fecha_raw": "06/12/2026 11:33 hs",
+      "antiguedad_horas": 3.7,
+      "timestamp": 1796567580.0,
+      "peso": 1.2
     },
     {
       "titulo": "Peñarol y Liverpool definen hoy el Campeonato Uruguayo: entradas agotadas en el Campeón del Siglo",
@@ -76,7 +100,7 @@
       "fecha": "06/12/2026 11:05",
       "fecha_iso": "2026-12-06T11:05:00-03:00",
       "fecha_raw": "06/12/2026 11:05 hs",
-      "antiguedad_horas": 3.2,
+      "antiguedad_horas": 4.2,
       "timestamp": 1796565900.0,
       "peso": 1.1
     },
@@ -88,7 +112,7 @@
       "fecha": "06/12/2026 09:00",
       "fecha_iso": "2026-12-06T09:00:00-03:00",
       "fecha_raw": "06/12/2026 09:00 hs",
-      "antiguedad_horas": 5.3,
+      "antiguedad_horas": 6.3,
       "timestamp": 1796558400.0,
       "peso": 1.05
     },
@@ -100,19 +124,19 @@
       "fecha": "06/12/2026 08:25",
       "fecha_iso": "2026-12-06T08:25:00-03:00",
       "fecha_raw": "06/12/2026 08:25 hs",
-      "antiguedad_horas": 5.8,
+      "antiguedad_horas": 6.8,
       "timestamp": 1796556300.0,
       "peso": 1.2
     },
     {
-      "titulo": "Freddy García negocia con un campeón del mundo español que jugará en Peñarol si la Lista 1414 gana las elecciones",
+      "titulo": "Freddy García negocia con el campeón del mundo Sergio Ramos, que jugará en Peñarol si la Lista 1414 gana las elecciones",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbG10UDJrcFczR1N6QXhUOVVLU2NraXE3WFE0U1FGa3pPYzdxU01Mem03a25OOEpqV2J4Umx0WXBGQ0YzcjlJV2x6T1JRMmVEQVZEMkpNRkYwblI3ckFwMEt6UEFuNnpwdnlORkp1Sll4WnhjYXJWT29RUncyQVowdWVEV1JPMHBybFlRUk9fVWN4dlpRLXVISnlkeEVNalNoVFFqaTk5dV94YVNhM3ZrTXpQb3BkalJUWUFMTUlUbmt2Ni10alhqc2QwZ1BDT3dHYjlkalhSUXd3YkFmSXBnMnRxS0hQUjBnNFE?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 06/12/2026 a las 03:05 hs.",
       "fuente": "Ovación Digital (El País)",
       "fecha": "06/12/2026 03:05",
       "fecha_iso": "2026-12-06T03:05:12-03:00",
       "fecha_raw": "06/12/2026 03:05 hs",
-      "antiguedad_horas": 11.2,
+      "antiguedad_horas": 12.2,
       "timestamp": 1796537112.0,
       "peso": 1.25
     },
@@ -124,7 +148,7 @@
       "fecha": "05/12/2026 22:48",
       "fecha_iso": "2026-12-05T22:48:00-03:00",
       "fecha_raw": "05/12/2026 22:48 hs",
-      "antiguedad_horas": 15.5,
+      "antiguedad_horas": 16.5,
       "timestamp": 1796521680.0,
       "peso": 1.2
     },
@@ -136,7 +160,7 @@
       "fecha": "05/12/2026 21:13",
       "fecha_iso": "2026-12-05T21:13:00-03:00",
       "fecha_raw": "05/12/2026 21:13 hs",
-      "antiguedad_horas": 17.0,
+      "antiguedad_horas": 18.0,
       "timestamp": 1796515980.0,
       "peso": 1.2
     },
@@ -148,33 +172,9 @@
       "fecha": "05/12/2026 20:02",
       "fecha_iso": "2026-12-05T20:02:00-03:00",
       "fecha_raw": "05/12/2026 20:02 hs",
-      "antiguedad_horas": 18.2,
+      "antiguedad_horas": 19.2,
       "timestamp": 1796511720.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Ruglio agradeció al “Z”, a “los dos capitanes” y a las “cuatro personas” que marcaron su camino en Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaVpld2VHT1dJYjd6VmQ3NWVWWnhOVmZIY2FVaTgyejJEcmR3eWVJd0lxTnJOa3g1bDN6d3d3RV9lVjVMc1VfQ2tSUjMtYlJOUHU2enhvT214RUpPVUU3d01sb29XRDl3RlVNVnUxS3ZYek1ZMG9GTkE0QU9pN1NPeWd5TUtmUTJtME9UU2NDdUt2OW8wcTBPc0Y0d3kwWlZmSHQxT21JdGVSM2VFcXRfTUQ2NEpqOHhqamV0dnc3a2tkNmxrU3loWGx0TlJuWGxDYUNiMDBLcw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 05/12/2026 a las 15:06 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "05/12/2026 15:06",
-      "fecha_iso": "2026-12-05T15:06:23-03:00",
-      "fecha_raw": "05/12/2026 15:06 hs",
-      "antiguedad_horas": 23.1,
-      "timestamp": 1796493983.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "“Lo vamos a hablar”: Peñarol evaluará si Leonardo Fernández juega la segunda final",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcVZ6amUwQ3VyUmxfWGd0UnFLc1VSWEFSdGUyOFlzZEU5X09xZGJYUXJVdjh0Tm9zck1fdmxrWXdySG5aNHRkaUwzdUlWYjdKUi1ZN1VDMzhxZE9WdjF4WkMzYXNkZERXVDRlbE03Y2pUc3FfamJFWnFaTXVwVDhMSjdvZ3JfdGxBWm1DVHNjbEFvU1puSEl4U3hocG43cjNIYlIxcG84UTBHbThKTVpCRWkwaEd4TE5uc0JMVEY0T1dfWF85TGpobNIB7AFBVV95cUxQRkpIVUJ5SGtIZ2hfbjRzanNaV1hGSVRfbkt4N2V1NmhaQUlHRUdFN25aY3h4QzUxRFN2aTktNUg3SlVtek80TUN4T0dXZ1M0LVl5OV8xQkZfVkFPRTVfUVZoeTAwOUVrNkpraUNzQ05hN1hocFQzXzFLa2ZmOWFYdFdGN1pSaVMtMExLQXpfNFg4NWt3dTdSbUE1UVQtaThXMjNrY3p4U3RDQUg0X0xaYUl2UHRpYkUtY2VwQlNRU2JrcWh0NWN4N1hJMC1Ic0JuVkF0ZjgtTU5odWNSU0U2VmFrZFZNSV9uam1Xaw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 05/12/2026 a las 12:33 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "05/12/2026 12:33",
-      "fecha_iso": "2026-12-05T12:33:00-03:00",
-      "fecha_raw": "05/12/2026 12:33 hs",
-      "antiguedad_horas": 25.7,
-      "timestamp": 1796484780.0,
-      "peso": 1.2
     }
   ]
 }
