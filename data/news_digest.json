@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 07:45",
+  "actualizado": "06/12/2026 08:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -64,7 +64,7 @@
       "fecha": "06/12/2026 07:08",
       "fecha_iso": "2026-12-06T07:08:33-03:00",
       "fecha_raw": "06/12/2026 07:08 hs",
-      "antiguedad_horas": 0.6,
+      "antiguedad_horas": 1.1,
       "timestamp": 1796551713.0,
       "peso": 1.25
     },
@@ -76,20 +76,8 @@
       "fecha": "05/12/2026 22:48",
       "fecha_iso": "2026-12-05T22:48:00-03:00",
       "fecha_raw": "05/12/2026 22:48 hs",
-      "antiguedad_horas": 9.0,
+      "antiguedad_horas": 9.5,
       "timestamp": 1796521680.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Peñarol despidió a Tita Picarelli, una de sus hinchas más queridas y socia desde 1944",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ0dqTXh1TzRzUFgzV2hkYVdjYUh0bjFYWU1JcXc2M0lSVGtKSnEwZWYxXzZ0YUN1U1lxa2FGV0w4Uzg5N0dCVHFTSE1lRnI2SHAwY1poWm1PVXFKdUxHcm85QlBBZTdRLTBUYVF2dEhWYjZ3OFctUmF6SG1mbGlvWXhhUFpCZGtuRXQybFBsZlExS3B3Q3M2cFJNUExXTUZsSW5YU1RIQmRhMFotdWFCX3hoM3c2d0Y2NVV0YzVNTHdqaHBlcXpuS1dYLU8?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 05/12/2026 a las 21:13 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "05/12/2026 21:13",
-      "fecha_iso": "2026-12-05T21:13:00-03:00",
-      "fecha_raw": "05/12/2026 21:13 hs",
-      "antiguedad_horas": 10.5,
-      "timestamp": 1796515980.0,
       "peso": 1.2
     },
     {
@@ -100,7 +88,7 @@
       "fecha": "05/12/2026 20:02",
       "fecha_iso": "2026-12-05T20:02:00-03:00",
       "fecha_raw": "05/12/2026 20:02 hs",
-      "antiguedad_horas": 11.7,
+      "antiguedad_horas": 12.2,
       "timestamp": 1796511720.0,
       "peso": 1.25
     },
@@ -112,7 +100,7 @@
       "fecha": "05/12/2026 19:27",
       "fecha_iso": "2026-12-05T19:27:00-03:00",
       "fecha_raw": "05/12/2026 19:27 hs",
-      "antiguedad_horas": 12.3,
+      "antiguedad_horas": 12.8,
       "timestamp": 1796509620.0,
       "peso": 1.25
     },
@@ -124,7 +112,7 @@
       "fecha": "05/12/2026 15:06",
       "fecha_iso": "2026-12-05T15:06:23-03:00",
       "fecha_raw": "05/12/2026 15:06 hs",
-      "antiguedad_horas": 16.6,
+      "antiguedad_horas": 17.1,
       "timestamp": 1796493983.0,
       "peso": 1.25
     },
@@ -136,7 +124,7 @@
       "fecha": "05/12/2026 12:33",
       "fecha_iso": "2026-12-05T12:33:00-03:00",
       "fecha_raw": "05/12/2026 12:33 hs",
-      "antiguedad_horas": 19.2,
+      "antiguedad_horas": 19.7,
       "timestamp": 1796484780.0,
       "peso": 1.2
     },
@@ -148,7 +136,7 @@
       "fecha": "05/12/2026 09:52",
       "fecha_iso": "2026-12-05T09:52:00-03:00",
       "fecha_raw": "05/12/2026 09:52 hs",
-      "antiguedad_horas": 21.9,
+      "antiguedad_horas": 22.4,
       "timestamp": 1796475120.0,
       "peso": 1.25
     },
@@ -160,7 +148,7 @@
       "fecha": "05/12/2026 09:11",
       "fecha_iso": "2026-12-05T09:11:56-03:00",
       "fecha_raw": "05/12/2026 09:11 hs",
-      "antiguedad_horas": 22.6,
+      "antiguedad_horas": 23.1,
       "timestamp": 1796472716.0,
       "peso": 1.25
     },
@@ -172,9 +160,21 @@
       "fecha": "05/12/2026 08:44",
       "fecha_iso": "2026-12-05T08:44:41-03:00",
       "fecha_raw": "05/12/2026 08:44 hs",
-      "antiguedad_horas": 23.0,
+      "antiguedad_horas": 23.5,
       "timestamp": 1796471081.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "“Hay que rematar todo en casa”: Angulo valoró el empate de Peñarol y sueña con el título",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMDI3aWx4U1MwOWk1TmE0NUZLeF84cjdGX0xtMDJ1NEtEd3MyS21XU3dYODVEQm91Y3B1ZUhteTNNSFRyckdCUmlpTnlRSmpaY0M2Nmg1dkZtX29kNE12dUY2dXlrb1dfX1JGWUgtamxoTGNSZ05nOUl3SFFGdThCMldrVk92WDhLSkJKMmw5Vy04QVpMNXhZTEFCZEdnX1AtVEFrdHNCZjl6RFNRV1BwcWZoWm1VVXB5dXV6WTYtSmRNUktmMER0TGRxanRaaTky0gH0AUFVX3lxTE9OS1o5eWlmVEZTaDRSMzZOZ25WQVBnWlprTTB0bGM0QUsxa0xjdURnWXg5MDczdTk4WTJfWHh6NzNjdXhOd09xV3lYMVV1ZmVBTlh3WWJld05CUzBFZDhRV2lYS2cxNml3RWZvLWRlbm1ZQ2JWWlZCUno2dHdKbGJOV2NWR0ljOGwwQkxhYWNSYktWbWMxWWxzVllyTWg1UUFKa3JORTBfd0RCS1RtWUU4OGxDeGR3ZDQ2d3FGRWwzd0V5NURCbVVWQjR3TWxVUHhxcTZ3T1lfUXgwcEtoZmtQTG8xbVNmSk1PTV9GSWIzZzVlQ1c?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 16:09 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "04/12/2026 16:09",
+      "fecha_iso": "2026-12-04T16:09:00-03:00",
+      "fecha_raw": "04/12/2026 16:09 hs",
+      "antiguedad_horas": 40.1,
+      "timestamp": 1796411340.0,
+      "peso": 1.2
     }
   ]
 }
