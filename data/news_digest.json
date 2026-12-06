@@ -1,5 +1,5 @@
 {
-  "actualizado": "05/12/2026 20:45",
+  "actualizado": "05/12/2026 21:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "05/12/2026 15:06",
       "fecha_iso": "2026-12-05T15:06:23-03:00",
       "fecha_raw": "05/12/2026 15:06 hs",
-      "antiguedad_horas": 5.6,
+      "antiguedad_horas": 6.1,
       "timestamp": 1796493983.0,
       "peso": 1.25
     },
@@ -73,7 +73,7 @@
       "fecha": "05/12/2026 12:33",
       "fecha_iso": "2026-12-05T12:33:00-03:00",
       "fecha_raw": "05/12/2026 12:33 hs",
-      "antiguedad_horas": 8.2,
+      "antiguedad_horas": 8.7,
       "timestamp": 1796484780.0,
       "peso": 1.2
     },
@@ -85,8 +85,20 @@
       "fecha": "05/12/2026 09:52",
       "fecha_iso": "2026-12-05T09:52:00-03:00",
       "fecha_raw": "05/12/2026 09:52 hs",
-      "antiguedad_horas": 10.9,
+      "antiguedad_horas": 11.4,
       "timestamp": 1796475120.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Freddy García, candidato a presidente de Peñarol, anunció un preacuerdo para el naming del Campeon del Siglo",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ0dlWWt2Y1VTX3k0eFk2MmhrSjI5cU85dEZZVkRLZkFHOGktU0ZQTTlTWDNOa2ZOOTlCLUg3XzVwRmVCQWpXVUNUQVAxVGQ3cEsyTnFCQmhrNmoyVXQwWGpNbTBORlJYbEJLMEsxUWYyZE1wZWYtdXJFTkYxcC1rWHJSbi1OcENIUzM3eGZrTmE0a1cyYVBNUTlHR3JEZzZWcjgxMDZ3aVNNOXM3MmIwZnFRVFRhYnpFQWx3UGd2YThkd0hORWFTaEZnUXU5V2NEOTVoTVd0Rk4wdkQx0gHiAUFVX3lxTE00U0RSZVRmNlkxZGFNcnlYOG9xa0N1Y1ExV1hWZEp1enFJbTk1bkdpSE55aEx4RUtFS1JUNE9KOUxOV0VMT0ZNOVR4cG45RFRLbGxWMWJkcEY5NDRHVUpmNWtCWXAtRk9HdmhxYkpJMkNtLTdLVGw2OENGVW5hYnJaSjc5cUJVQ1dBNUYtS05TZDhIcHk5WW5sZm9DR1NaYWFGN21HZXg0aUh6TVNtQWVYM1ZfUjZKdHRkbzlUUWtRX2hOaWstSkNQb3NpT2RERGxnX1lwc1VFbE9vdm5rZVBrLWc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 08:44 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "05/12/2026 08:44",
+      "fecha_iso": "2026-12-05T08:44:41-03:00",
+      "fecha_raw": "05/12/2026 08:44 hs",
+      "antiguedad_horas": 12.5,
+      "timestamp": 1796471081.0,
       "peso": 1.25
     },
     {
@@ -97,7 +109,7 @@
       "fecha": "05/12/2026 05:00",
       "fecha_iso": "2026-12-05T05:00:00-03:00",
       "fecha_raw": "05/12/2026 05:00 hs",
-      "antiguedad_horas": 15.8,
+      "antiguedad_horas": 16.3,
       "timestamp": 1796457600.0,
       "peso": 1.25
     },
@@ -109,7 +121,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 28.6,
+      "antiguedad_horas": 29.1,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -121,7 +133,7 @@
       "fecha": "04/12/2026 14:26",
       "fecha_iso": "2026-12-04T14:26:00-03:00",
       "fecha_raw": "04/12/2026 14:26 hs",
-      "antiguedad_horas": 30.3,
+      "antiguedad_horas": 30.8,
       "timestamp": 1796405160.0,
       "peso": 1.2
     },
@@ -133,7 +145,7 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 34.8,
+      "antiguedad_horas": 35.3,
       "timestamp": 1796389200.0,
       "peso": 1.2
     },
@@ -145,7 +157,7 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 35.6,
+      "antiguedad_horas": 36.1,
       "timestamp": 1796386214.0,
       "peso": 1.25
     },
@@ -157,21 +169,9 @@
       "fecha": "04/12/2026 09:08",
       "fecha_iso": "2026-12-04T09:08:00-03:00",
       "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 35.6,
+      "antiguedad_horas": 36.1,
       "timestamp": 1796386080.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Liverpool, Peñarol y un justo empate: de las atajadas de Aguerre a un final incierto y una llave abierta",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOTZpcXpWa3VzX3pKbm9nYWRaa3VoSjNRS0ZPdC1rbDNXS1VEWkJ5Vy1jOHlwMl82UWxsdklQRXBNSE53YWdWMllKTHBSdklsV2hXOGhMYnpQeFJZNkZ4QjRuS28xVDM5a04tVmZGamIxR2FQRzNpQncyTnNoS0IwZGNuWjNGZlZWQWFrQTBLMTNzbDJXM2JYSVZDck16bERrUzROVzFadnNwZlBpbXFrdk9ZNFQwazBCNk5LX2x4NFRVQ09EZkFkd0JjeG0xQWNaX2xOYjVZQnV1SGc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 03:20 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "04/12/2026 03:20",
-      "fecha_iso": "2026-12-04T03:20:46-03:00",
-      "fecha_raw": "04/12/2026 03:20 hs",
-      "antiguedad_horas": 41.4,
-      "timestamp": 1796365246.0,
-      "peso": 1.25
     }
   ]
 }
