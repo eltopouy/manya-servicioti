@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 19:15",
+  "actualizado": "06/12/2026 19:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -57,6 +57,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Alineaciones de Peñarol vs Liverpool por la final de vuelta de la Liga AUF Uruguaya 2026 - 365Scores",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQWpGbTlUZFMzWW5IdlluUW1uY2xhSlNjSnk4emJ3OEVTUldQTmxiYmQ1RjVrZHVRSGg4NV9Jc285aVVnRUVtM0lWSV9nUUVlVUtySmZpV0JkRWJGeFMyNnNGQnc2QWJWZ04xWENDN2haTk9KVTRHT2ZRM1MwZjFITEJpd00?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 06/12/2026 a las 18:16 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "06/12/2026 18:16",
+      "fecha_iso": "2026-12-06T18:16:12-03:00",
+      "fecha_raw": "06/12/2026 18:16 hs",
+      "antiguedad_horas": 1.5,
+      "timestamp": 1796591772.0,
+      "peso": 1.05
+    },
+    {
       "titulo": "Peñarol vs Liverpool: a qué hora juega hoy y dónde ver la finalísima de la Liga AUF Uruguaya 2026",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSnNpeHgxaTNxMTl1RXNMVU1CLVE1b3VIMkJySU5lOXctTWpzVklCS3BJQng4d2pycWhqWWtXNUFSX3hNTHFtNmlNRnpldUhfXzRqdzFrWnB2SmJ0Z3lrX2dzbl90WE9XSDVjemRNb0ladHFlSTJ0cWZkM0xiWW0zR1M4SmpwdWRiaHp5MXRPbVJvRi1wSXF3V3lqNUR4WGV4cllfZ09QeHBnVVpBdFZsOHlyYUotTl9xTkNJcjJSRGdrb3FFRGdmRtIBzgFBVV95cUxPQ0ZKWXVPNGkxQTNZejB2NzQ1QUpZVm9JcjZIMkVjeWJCQ3d2anFtOEJNMmxYTWctc3NRa19HSVNuUDNFWDdaTHBRQVd2QTVieVZNYTl0aUtpb1hONmJ0NUlDdHNKUmFnNkxTODZjN1otb0w5NUZ3T0VQY3hzcnJpc0pDanlEV1ZUUW03MDFyUDFjX3BXRzg1N2xLMVRnS0tGSURVampGOVQwc0hVWXZyLXcwM0JsUFMxNmxodkdKRUZkVnpjWUNDand4MHJEUQ?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 18:03 hs.",
@@ -64,7 +76,7 @@
       "fecha": "06/12/2026 18:03",
       "fecha_iso": "2026-12-06T18:03:00-03:00",
       "fecha_raw": "06/12/2026 18:03 hs",
-      "antiguedad_horas": 1.2,
+      "antiguedad_horas": 1.7,
       "timestamp": 1796590980.0,
       "peso": 1.25
     },
@@ -76,7 +88,7 @@
       "fecha": "06/12/2026 15:49",
       "fecha_iso": "2026-12-06T15:49:28-03:00",
       "fecha_raw": "06/12/2026 15:49 hs",
-      "antiguedad_horas": 3.4,
+      "antiguedad_horas": 3.9,
       "timestamp": 1796582968.0,
       "peso": 1.25
     },
@@ -88,8 +100,20 @@
       "fecha": "06/12/2026 13:11",
       "fecha_iso": "2026-12-06T13:11:00-03:00",
       "fecha_raw": "06/12/2026 13:11 hs",
-      "antiguedad_horas": 6.1,
+      "antiguedad_horas": 6.6,
       "timestamp": 1796573460.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Freddy García prometió que “Sergio Ramos jugará en Peñarol” si es electo presidente",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlZ0UXQ3em13bXVFejlHRHFCMHk2VmtQOXpLS2J4X2pJc241MXVWQ2YyTHN6bGNPVld2MnpnMXhMQlgxd0Y2MzVUdzh1Q2E3U2ExME5hck1obXpEZjljd3d2MVdWSzF0ZnhyUWhMZUZtVGZqbW13MXY1VnJHSTEtS1gwVlFuV0RGbXItaTFmaFE4NWpQN2E2eGdLZWRJcWU1R1NPUUx6a18zX1lVRTFWU2Q3MmdqZzU0VHRqWElaSkxKa1BIVVJRNtIB7AFBVV95cUxQS1ZFUWdLMEcyemxydFZ1WWRTcEZGdjFrVEFyVVZYNzVqUlVJb2pSRzFVLTJxTWFBMnBIMTFQWVgtcnMzR09CbHBBMGE0SnJEWl8xRDNSczNVWWxmN1VzaEtRYU9oMTdqdmpYSUFJb1JsR1VFaGVOWF9LWDdCZjVkV0E2V19pQTVRTV8yanJYN2duanNmZHdRSWFGdE1wSkJZd0M5OUZrbE1YbTN4UFNENENoc1ByVHp1SG9jZUo3bTRRcGpOQXJjWU1wbmJoYUF1YUFHMlA5cmk5R3NhcW5YdGlVN08zVEkxdmJCcA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 06/12/2026 a las 11:33 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "06/12/2026 11:33",
+      "fecha_iso": "2026-12-06T11:33:00-03:00",
+      "fecha_raw": "06/12/2026 11:33 hs",
+      "antiguedad_horas": 8.2,
+      "timestamp": 1796567580.0,
       "peso": 1.2
     },
     {
@@ -100,7 +124,7 @@
       "fecha": "06/12/2026 11:05",
       "fecha_iso": "2026-12-06T11:05:00-03:00",
       "fecha_raw": "06/12/2026 11:05 hs",
-      "antiguedad_horas": 8.2,
+      "antiguedad_horas": 8.7,
       "timestamp": 1796565900.0,
       "peso": 1.1
     },
@@ -112,7 +136,7 @@
       "fecha": "06/12/2026 11:05",
       "fecha_iso": "2026-12-06T11:05:00-03:00",
       "fecha_raw": "06/12/2026 11:05 hs",
-      "antiguedad_horas": 8.2,
+      "antiguedad_horas": 8.7,
       "timestamp": 1796565900.0,
       "peso": 1.1
     },
@@ -124,7 +148,7 @@
       "fecha": "06/12/2026 09:00",
       "fecha_iso": "2026-12-06T09:00:00-03:00",
       "fecha_raw": "06/12/2026 09:00 hs",
-      "antiguedad_horas": 10.3,
+      "antiguedad_horas": 10.8,
       "timestamp": 1796558400.0,
       "peso": 1.05
     },
@@ -136,7 +160,7 @@
       "fecha": "06/12/2026 08:25",
       "fecha_iso": "2026-12-06T08:25:00-03:00",
       "fecha_raw": "06/12/2026 08:25 hs",
-      "antiguedad_horas": 10.8,
+      "antiguedad_horas": 11.3,
       "timestamp": 1796556300.0,
       "peso": 1.2
     },
@@ -148,33 +172,9 @@
       "fecha": "06/12/2026 03:05",
       "fecha_iso": "2026-12-06T03:05:12-03:00",
       "fecha_raw": "06/12/2026 03:05 hs",
-      "antiguedad_horas": 16.2,
+      "antiguedad_horas": 16.7,
       "timestamp": 1796537112.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol perfila el once para Liverpool con novedades y Leo Fernández concentrado",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR18tNlBROERxalZralNYVkRJaS02el84UkQtN2k0ek1Ya3hVXzRCeVFQTEx1Y0tyNGItOXp4dUxqckFNOW4weWM3Q1UxcVpXTlpnOHNTd2toUldFVUVfQzdQUEhQcnV2dGgyakZaVmk2R1NkeDBvdDRXc0hXOGoxMEN2TUE0eUNCREJRUkhmS2QzZXl1NGs2V01DNVQ5Z2tscTl4SHBhRV8xU3NQaGJ2WW1VQkVGWVlkZHlkWlJTRGxZQ0lhZC1R0gHrAUFVX3lxTE5TamVQZnNwYWFjMWl3MGJ5UXVjWU96bXYySm5mN2IzUWZ1TVEtUkJaMHJjU3JURDhoWWxNVW5hZHdDN0xWemZ0emF1WEplZjhIczgxd3dqcVNNYlE0NFR4TVZMRGxBYVR1b1FReGlsUlhHT3pMTmhwVXZzeG1COXRpblJRLUFxWkFFTnFKa1RxWXo5d1BEM0pNR0JNcktJUEpUYWxUbGtzUmhXM0RNMVBkTTRveGZYeXFUOFdXdDkyTWhHOVN4eTZKQWhnbjVIN1dfTDNnQ2gzbC1OMm01ajB4cUFSTXduS1hvWG8?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 05/12/2026 a las 22:48 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "05/12/2026 22:48",
-      "fecha_iso": "2026-12-05T22:48:00-03:00",
-      "fecha_raw": "05/12/2026 22:48 hs",
-      "antiguedad_horas": 20.5,
-      "timestamp": 1796521680.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Peñarol despidió a Tita Picarelli, una de sus hinchas más queridas y socia desde 1944",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ0dqTXh1TzRzUFgzV2hkYVdjYUh0bjFYWU1JcXc2M0lSVGtKSnEwZWYxXzZ0YUN1U1lxa2FGV0w4Uzg5N0dCVHFTSE1lRnI2SHAwY1poWm1PVXFKdUxHcm85QlBBZTdRLTBUYVF2dEhWYjZ3OFctUmF6SG1mbGlvWXhhUFpCZGtuRXQybFBsZlExS3B3Q3M2cFJNUExXTUZsSW5YU1RIQmRhMFotdWFCX3hoM3c2d0Y2NVV0YzVNTHdqaHBlcXpuS1dYLU8?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 05/12/2026 a las 21:13 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "05/12/2026 21:13",
-      "fecha_iso": "2026-12-05T21:13:00-03:00",
-      "fecha_raw": "05/12/2026 21:13 hs",
-      "antiguedad_horas": 22.0,
-      "timestamp": 1796515980.0,
-      "peso": 1.2
     }
   ]
 }
