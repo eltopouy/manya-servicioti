@@ -1,5 +1,5 @@
 {
-  "actualizado": "05/12/2026 23:15",
+  "actualizado": "05/12/2026 23:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -73,7 +73,7 @@
       "fecha": "05/12/2026 20:02",
       "fecha_iso": "2026-12-05T20:02:00-03:00",
       "fecha_raw": "05/12/2026 20:02 hs",
-      "antiguedad_horas": 3.2,
+      "antiguedad_horas": 3.7,
       "timestamp": 1796511720.0,
       "peso": 1.25
     },
@@ -85,7 +85,7 @@
       "fecha": "05/12/2026 19:27",
       "fecha_iso": "2026-12-05T19:27:00-03:00",
       "fecha_raw": "05/12/2026 19:27 hs",
-      "antiguedad_horas": 3.8,
+      "antiguedad_horas": 4.3,
       "timestamp": 1796509620.0,
       "peso": 1.25
     },
@@ -97,7 +97,7 @@
       "fecha": "05/12/2026 15:06",
       "fecha_iso": "2026-12-05T15:06:23-03:00",
       "fecha_raw": "05/12/2026 15:06 hs",
-      "antiguedad_horas": 8.1,
+      "antiguedad_horas": 8.6,
       "timestamp": 1796493983.0,
       "peso": 1.25
     },
@@ -109,7 +109,7 @@
       "fecha": "05/12/2026 12:33",
       "fecha_iso": "2026-12-05T12:33:00-03:00",
       "fecha_raw": "05/12/2026 12:33 hs",
-      "antiguedad_horas": 10.7,
+      "antiguedad_horas": 11.2,
       "timestamp": 1796484780.0,
       "peso": 1.2
     },
@@ -121,9 +121,21 @@
       "fecha": "05/12/2026 09:52",
       "fecha_iso": "2026-12-05T09:52:00-03:00",
       "fecha_raw": "05/12/2026 09:52 hs",
-      "antiguedad_horas": 13.4,
+      "antiguedad_horas": 13.9,
       "timestamp": 1796475120.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol se consagró campeón en sub-19 y representará a Uruguay en la Libertadores Sub-20",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdy05TmZSNTJjVkUxUWtaNVdEcC1Nd0tYbGh6ZTdBOHNnWXJxTDFCQ04xemJiM19HMDlDYzIxU0NObmNSemlDVWI0dUVWeW11Ql85UWNpcE1TY24wRFJ3Ujh5ZWxUNjI0TF9lM3JkX0lLZ0ZQX1hpVFgzZU51TTN6TW9iZXVOZkhCRU01bEhCckJpY2RfcG5wTU5mT3BlWkY3cWQxbVdobVFSYzJhaEFIRkhkS2pNTDlMLWJxQTM5b1k1b1VYLXJpTVM0aExOVFoxWGfSAfYBQVVfeXFMTS12QnNuVGM3b3N6cVdQbXk4d0hRRTRJMU1oUDhzUjZtaWhFWU1pcmszelVYNWZBNU9XT3dPVVV2QjhHYmRBRGxMb3JUWHlOemtuNlYtdzhjd3FuVkFNYzMtLXlxNDBlYWdBcU9RNlFWVHR6ZzlYZnd3bXZUalJjTkJ0eFZyUGRUMFJneklkQ21meUgzNmE3UHBxdUFwZ0gwSk9jYlZJNTVZbldadTl1SldZZEVVMHRKTjZ4RkFCUDB5YlhFdW80STNrdlIxZEU4ODFDd19sdUhRMmZaZ3NTY0ZWV0Q0allKM3NjQXFVTWVsQk9pd1NB?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 05/12/2026 a las 09:12 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "05/12/2026 09:12",
+      "fecha_iso": "2026-12-05T09:12:00-03:00",
+      "fecha_raw": "05/12/2026 09:12 hs",
+      "antiguedad_horas": 14.6,
+      "timestamp": 1796472720.0,
+      "peso": 1.2
     },
     {
       "titulo": "Marcos Acle: por qué apoya a Damiani, el rol que quiere cumplir en Peñarol y el mensaje al socio aurinegro",
@@ -133,7 +145,7 @@
       "fecha": "05/12/2026 09:11",
       "fecha_iso": "2026-12-05T09:11:56-03:00",
       "fecha_raw": "05/12/2026 09:11 hs",
-      "antiguedad_horas": 14.1,
+      "antiguedad_horas": 14.6,
       "timestamp": 1796472716.0,
       "peso": 1.25
     },
@@ -145,7 +157,7 @@
       "fecha": "05/12/2026 08:44",
       "fecha_iso": "2026-12-05T08:44:41-03:00",
       "fecha_raw": "05/12/2026 08:44 hs",
-      "antiguedad_horas": 14.5,
+      "antiguedad_horas": 15.0,
       "timestamp": 1796471081.0,
       "peso": 1.25
     },
@@ -157,7 +169,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 31.1,
+      "antiguedad_horas": 31.6,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -169,20 +181,8 @@
       "fecha": "04/12/2026 14:26",
       "fecha_iso": "2026-12-04T14:26:00-03:00",
       "fecha_raw": "04/12/2026 14:26 hs",
-      "antiguedad_horas": 32.8,
+      "antiguedad_horas": 33.3,
       "timestamp": 1796405160.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Peñarol: la impresionante cantidad de familiares de Jaime que viajaron a ver las finales",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVVpmWS1vSWkzOElvTGMzdjhZQ0VsSTBMSEZkbmxBV1R2Y1NJMmhNcW1KMUFZQ1NMd181VVdYdVlvNkxJdVFNT041cmtLdngtS1U2dXlyQ0tIbGE0d29GaDBpT2ZLcVBONHdjQTF5MGRnNEFfN3l4YVNSWndPVGMxUjVyQ0gySlcwMWdtSHU0NXp0NWM5OGxIMHdfLWxKMHBWVmlnSlBsU0xReHd4aXRfMXVsbmxqOE04MXd2eVpyMUNSWkxxNWZHMW1ocG42Tm1P0gH0AUFVX3lxTE9KYTRwOUVvSk9BTTNCeTFhZ2d2YUJyek5XNWltMEFMX3lxeldNTTRpbFdPYVhQN29TSmNpOUI0d0JHTjUwY0JGbmo1NHktYXpIQ2Z3Rk9NWUZDbnFhMFNmN3FiQU1ma0l4bk5GYUZyV2gzODdSWUlPdlk4Y2pmSUFDYjlEZTNvdjQ3Z3lJU3ktc1ZOZ1dPNDVmMktRRTRCZk9KTmxJQm9EUFFZTmZ3bDFTb2l3dnp5aTVhOHNCLUZ2Ty1UXzdfWkJoWkVVelVYTzZEc2s2M1lYNTRhUUIwQ21DZjhFQzA1b052V3lJcEtya3hDN3I?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 10:00 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "04/12/2026 10:00",
-      "fecha_iso": "2026-12-04T10:00:00-03:00",
-      "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 37.3,
-      "timestamp": 1796389200.0,
       "peso": 1.2
     }
   ]
