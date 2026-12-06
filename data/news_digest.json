@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 03:15",
+  "actualizado": "06/12/2026 03:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -57,6 +57,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Peñarol despidió a Tita Picarelli, una de sus hinchas más queridas y socia desde 1944",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ0dqTXh1TzRzUFgzV2hkYVdjYUh0bjFYWU1JcXc2M0lSVGtKSnEwZWYxXzZ0YUN1U1lxa2FGV0w4Uzg5N0dCVHFTSE1lRnI2SHAwY1poWm1PVXFKdUxHcm85QlBBZTdRLTBUYVF2dEhWYjZ3OFctUmF6SG1mbGlvWXhhUFpCZGtuRXQybFBsZlExS3B3Q3M2cFJNUExXTUZsSW5YU1RIQmRhMFotdWFCX3hoM3c2d0Y2NVV0YzVNTHdqaHBlcXpuS1dYLU8?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 05/12/2026 a las 21:13 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "05/12/2026 21:13",
+      "fecha_iso": "2026-12-05T21:13:00-03:00",
+      "fecha_raw": "05/12/2026 21:13 hs",
+      "antiguedad_horas": 6.5,
+      "timestamp": 1796515980.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "Nacional y Peñarol en series separadas y con los 16 equipos confirmados: así se jugará el Torneo Inicial 2027 desde enero, con el fixture listo",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOVI2dlJhendmaXRTMFBwVm9nY0xVajVvNDFvQmliWG40WWJaSWVzcFBxZkZSRVhidlJVME9rWkkzdG5reDhWU0xxeC03QmcwOHNnQy1MTTlUUzF2MzFfQUNESlRIb2ZwSks1dVo3NjAxbkdHdmR1bDQ2ZnRRaUtQbzFnTzBWZlBpYmpNWVFUcU02Z1JVeHV1YlpWVEFzMXpzOEx1UDdtV0hXbU56bEhabDNQMENzYzg1RzV2ck9nQVVqb2Exem1CLV9QVlVLU1d6SmtHNnRkRjdrZDZrYnl6ZjZ4OFBSeUx4TTd1VXZxZklEX0FRV05IZjJDRmx5a0NUbXfSAYcCQVVfeXFMTTBwX1pPUFNFMmpzdlBHdVZpSTNsbFBlYVZDWDJEZnFYNzRnWlo0bWJEN3pvcmVLN25xQ1QtN01USmZ2ODdzSzhiZUdoZFNVV25UQmNGTHBBREExQW5ZNy13b3dHSXgtT1F4alZycjVNLThzbUFVMXJtc25IOGs0RDlPdGk5bHlTeEs0NVNTekN3ZHFZa0tya044QVM1NG5abDJqWHRGOGFZNjVZY21tTnlTUFFqaGJrbU11N1Z6cXJPY2oyMEZ2UzhaTlRQbU9qRWhVajI4TzRvQnBEN3poZlBzS05HYWFKX21HVnJlT3g2OGpQcDJQWE9IS1lHOUNNQ0o5YTFNT28?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 20:02 hs.",
@@ -64,7 +76,7 @@
       "fecha": "05/12/2026 20:02",
       "fecha_iso": "2026-12-05T20:02:00-03:00",
       "fecha_raw": "05/12/2026 20:02 hs",
-      "antiguedad_horas": 7.2,
+      "antiguedad_horas": 7.7,
       "timestamp": 1796511720.0,
       "peso": 1.25
     },
@@ -76,21 +88,9 @@
       "fecha": "05/12/2026 19:27",
       "fecha_iso": "2026-12-05T19:27:00-03:00",
       "fecha_raw": "05/12/2026 19:27 hs",
-      "antiguedad_horas": 7.8,
+      "antiguedad_horas": 8.3,
       "timestamp": 1796509620.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Así se vio la final entre Liverpool y Peñarol desde la cámara que portó el árbitro",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbGxKQzJUeWhrd2pmQzF3THZ2U0Jxd2NXREJQcHdmY3RlNm5ZWE9veDdhUTk2cng0VDl0amFDR3JMdkhFQ01tcC1wT0lham1weDVKakpmblAwXzRBVUYxRmxMMVVvSVJpbzRCYmlHa0pkMVlCU1Vad1hyRW1wTmtIbEpuX2JmZWhPSEFnWExxOFEyLW9SVF9QbzdOUU1LUjBtalk0OTVDWXc0eVhzMThnVWl2VXJrc2pRLUVxcVBoYUw1dk1UbGVIalFn?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 05/12/2026 a las 15:07 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "05/12/2026 15:07",
-      "fecha_iso": "2026-12-05T15:07:00-03:00",
-      "fecha_raw": "05/12/2026 15:07 hs",
-      "antiguedad_horas": 12.1,
-      "timestamp": 1796494020.0,
-      "peso": 1.2
     },
     {
       "titulo": "Ruglio agradeció al “Z”, a “los dos capitanes” y a las “cuatro personas” que marcaron su camino en Peñarol",
@@ -100,7 +100,7 @@
       "fecha": "05/12/2026 15:06",
       "fecha_iso": "2026-12-05T15:06:23-03:00",
       "fecha_raw": "05/12/2026 15:06 hs",
-      "antiguedad_horas": 12.1,
+      "antiguedad_horas": 12.6,
       "timestamp": 1796493983.0,
       "peso": 1.25
     },
@@ -112,7 +112,7 @@
       "fecha": "05/12/2026 12:33",
       "fecha_iso": "2026-12-05T12:33:00-03:00",
       "fecha_raw": "05/12/2026 12:33 hs",
-      "antiguedad_horas": 14.7,
+      "antiguedad_horas": 15.2,
       "timestamp": 1796484780.0,
       "peso": 1.2
     },
@@ -124,21 +124,9 @@
       "fecha": "05/12/2026 09:52",
       "fecha_iso": "2026-12-05T09:52:00-03:00",
       "fecha_raw": "05/12/2026 09:52 hs",
-      "antiguedad_horas": 17.4,
+      "antiguedad_horas": 17.9,
       "timestamp": 1796475120.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol se consagró campeón en sub-19 y representará a Uruguay en la Libertadores Sub-20",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdy05TmZSNTJjVkUxUWtaNVdEcC1Nd0tYbGh6ZTdBOHNnWXJxTDFCQ04xemJiM19HMDlDYzIxU0NObmNSemlDVWI0dUVWeW11Ql85UWNpcE1TY24wRFJ3Ujh5ZWxUNjI0TF9lM3JkX0lLZ0ZQX1hpVFgzZU51TTN6TW9iZXVOZkhCRU01bEhCckJpY2RfcG5wTU5mT3BlWkY3cWQxbVdobVFSYzJhaEFIRkhkS2pNTDlMLWJxQTM5b1k1b1VYLXJpTVM0aExOVFoxWGc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 05/12/2026 a las 09:12 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "05/12/2026 09:12",
-      "fecha_iso": "2026-12-05T09:12:00-03:00",
-      "fecha_raw": "05/12/2026 09:12 hs",
-      "antiguedad_horas": 18.1,
-      "timestamp": 1796472720.0,
-      "peso": 1.2
     },
     {
       "titulo": "Marcos Acle: por qué apoya a Damiani, el rol que quiere cumplir en Peñarol y el mensaje al socio aurinegro",
@@ -148,7 +136,7 @@
       "fecha": "05/12/2026 09:11",
       "fecha_iso": "2026-12-05T09:11:56-03:00",
       "fecha_raw": "05/12/2026 09:11 hs",
-      "antiguedad_horas": 18.1,
+      "antiguedad_horas": 18.6,
       "timestamp": 1796472716.0,
       "peso": 1.25
     },
@@ -160,7 +148,7 @@
       "fecha": "05/12/2026 08:44",
       "fecha_iso": "2026-12-05T08:44:41-03:00",
       "fecha_raw": "05/12/2026 08:44 hs",
-      "antiguedad_horas": 18.5,
+      "antiguedad_horas": 19.0,
       "timestamp": 1796471081.0,
       "peso": 1.25
     },
@@ -172,8 +160,20 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 35.1,
+      "antiguedad_horas": 35.6,
       "timestamp": 1796411340.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "“Quiere ir a buscarlo”: la reacción de Ruglio a cambios de Aguirre, que “ama los 0-0”",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUl9LUnVvQ1Z4aENoaEpjV2ZOZ3BIMnNlR2daR0VfUXd5VnVIRDRQdDI5V2FpUktVcGpyN3FfTWVDTHNQV2cycUwzTlh2TVduX0tMTHdaVkFlM0lHTVpaWGFfdTVLeXFHOE9pTEVpSE5FbDRLMlBSVUEwR0pZaVRwZEpLT09yTzdVb1BCSnZTY1dURURVVFk2OVRMWWZsMEJhNmdSc0lIQkNxMkYwd0laRUhBU1lOVTFxaWRqbjlONUU0OEhjUmVWRGln0gHuAUFVX3lxTE1tamhRQlpBV1Flc1lwNzhqU1llTVVRd192dUpUNW55NTZ2WkQ1OUtvU25PS1ZsWGt6NkJUNEFwXzZLb2JhRnZidFlIaFVBWnNqZmo5ZmVLNlNxcUtMS3VURThmbjJGYXk3bVA1R3J4YnJ6Z3hBUC1VZ2Q2SE5MLXF2UXdiTmF2SEhSdjRFdHhpd2xsdXRzdmNibmxXbHJ1NU9xbW14RzRTY0RDXzVmd2dibjVaS2xIamRCWVNEMnotTDB4bkF3bEZDZEVUeWFhWGxkWmxqSWJwZ0VTeUZQS3h5S01QeWtmcjZWbHFVQ2c?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 14:26 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "04/12/2026 14:26",
+      "fecha_iso": "2026-12-04T14:26:00-03:00",
+      "fecha_raw": "04/12/2026 14:26 hs",
+      "antiguedad_horas": 37.3,
+      "timestamp": 1796405160.0,
       "peso": 1.2
     }
   ]
