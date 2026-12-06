@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 05:45",
+  "actualizado": "06/12/2026 06:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -57,6 +57,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Peñarol perfila el once para Liverpool con novedades y Leo Fernández concentrado",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR18tNlBROERxalZralNYVkRJaS02el84UkQtN2k0ek1Ya3hVXzRCeVFQTEx1Y0tyNGItOXp4dUxqckFNOW4weWM3Q1UxcVpXTlpnOHNTd2toUldFVUVfQzdQUEhQcnV2dGgyakZaVmk2R1NkeDBvdDRXc0hXOGoxMEN2TUE0eUNCREJRUkhmS2QzZXl1NGs2V01DNVQ5Z2tscTl4SHBhRV8xU3NQaGJ2WW1VQkVGWVlkZHlkWlJTRGxZQ0lhZC1R0gHrAUFVX3lxTE5TamVQZnNwYWFjMWl3MGJ5UXVjWU96bXYySm5mN2IzUWZ1TVEtUkJaMHJjU3JURDhoWWxNVW5hZHdDN0xWemZ0emF1WEplZjhIczgxd3dqcVNNYlE0NFR4TVZMRGxBYVR1b1FReGlsUlhHT3pMTmhwVXZzeG1COXRpblJRLUFxWkFFTnFKa1RxWXo5d1BEM0pNR0JNcktJUEpUYWxUbGtzUmhXM0RNMVBkTTRveGZYeXFUOFdXdDkyTWhHOVN4eTZKQWhnbjVIN1dfTDNnQ2gzbC1OMm01ajB4cUFSTXduS1hvWG8?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 05/12/2026 a las 22:48 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "05/12/2026 22:48",
+      "fecha_iso": "2026-12-05T22:48:00-03:00",
+      "fecha_raw": "05/12/2026 22:48 hs",
+      "antiguedad_horas": 7.5,
+      "timestamp": 1796521680.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "Peñarol despidió a Tita Picarelli, una de sus hinchas más queridas y socia desde 1944",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ0dqTXh1TzRzUFgzV2hkYVdjYUh0bjFYWU1JcXc2M0lSVGtKSnEwZWYxXzZ0YUN1U1lxa2FGV0w4Uzg5N0dCVHFTSE1lRnI2SHAwY1poWm1PVXFKdUxHcm85QlBBZTdRLTBUYVF2dEhWYjZ3OFctUmF6SG1mbGlvWXhhUFpCZGtuRXQybFBsZlExS3B3Q3M2cFJNUExXTUZsSW5YU1RIQmRhMFotdWFCX3hoM3c2d0Y2NVV0YzVNTHdqaHBlcXpuS1dYLU8?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 05/12/2026 a las 21:13 hs.",
@@ -64,7 +76,7 @@
       "fecha": "05/12/2026 21:13",
       "fecha_iso": "2026-12-05T21:13:00-03:00",
       "fecha_raw": "05/12/2026 21:13 hs",
-      "antiguedad_horas": 8.5,
+      "antiguedad_horas": 9.0,
       "timestamp": 1796515980.0,
       "peso": 1.2
     },
@@ -76,7 +88,7 @@
       "fecha": "05/12/2026 20:02",
       "fecha_iso": "2026-12-05T20:02:00-03:00",
       "fecha_raw": "05/12/2026 20:02 hs",
-      "antiguedad_horas": 9.7,
+      "antiguedad_horas": 10.2,
       "timestamp": 1796511720.0,
       "peso": 1.25
     },
@@ -88,8 +100,32 @@
       "fecha": "05/12/2026 19:27",
       "fecha_iso": "2026-12-05T19:27:00-03:00",
       "fecha_raw": "05/12/2026 19:27 hs",
-      "antiguedad_horas": 10.3,
+      "antiguedad_horas": 10.8,
       "timestamp": 1796509620.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Así se vio la final entre Liverpool y Peñarol desde la cámara que portó el árbitro",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbGxKQzJUeWhrd2pmQzF3THZ2U0Jxd2NXREJQcHdmY3RlNm5ZWE9veDdhUTk2cng0VDl0amFDR3JMdkhFQ01tcC1wT0lham1weDVKakpmblAwXzRBVUYxRmxMMVVvSVJpbzRCYmlHa0pkMVlCU1Vad1hyRW1wTmtIbEpuX2JmZWhPSEFnWExxOFEyLW9SVF9QbzdOUU1LUjBtalk0OTVDWXc0eVhzMThnVWl2VXJrc2pRLUVxcVBoYUw1dk1UbGVIalFn?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 05/12/2026 a las 15:07 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "05/12/2026 15:07",
+      "fecha_iso": "2026-12-05T15:07:00-03:00",
+      "fecha_raw": "05/12/2026 15:07 hs",
+      "antiguedad_horas": 15.1,
+      "timestamp": 1796494020.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Ruglio agradeció al “Z”, a “los dos capitanes” y a las “cuatro personas” que marcaron su camino en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaVpld2VHT1dJYjd6VmQ3NWVWWnhOVmZIY2FVaTgyejJEcmR3eWVJd0lxTnJOa3g1bDN6d3d3RV9lVjVMc1VfQ2tSUjMtYlJOUHU2enhvT214RUpPVUU3d01sb29XRDl3RlVNVnUxS3ZYek1ZMG9GTkE0QU9pN1NPeWd5TUtmUTJtME9UU2NDdUt2OW8wcTBPc0Y0d3kwWlZmSHQxT21JdGVSM2VFcXRfTUQ2NEpqOHhqamV0dnc3a2tkNmxrU3loWGx0TlJuWGxDYUNiMDBLcw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 05/12/2026 a las 15:06 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "05/12/2026 15:06",
+      "fecha_iso": "2026-12-05T15:06:23-03:00",
+      "fecha_raw": "05/12/2026 15:06 hs",
+      "antiguedad_horas": 15.1,
+      "timestamp": 1796493983.0,
       "peso": 1.25
     },
     {
@@ -100,7 +136,7 @@
       "fecha": "05/12/2026 12:33",
       "fecha_iso": "2026-12-05T12:33:00-03:00",
       "fecha_raw": "05/12/2026 12:33 hs",
-      "antiguedad_horas": 17.2,
+      "antiguedad_horas": 17.7,
       "timestamp": 1796484780.0,
       "peso": 1.2
     },
@@ -112,7 +148,7 @@
       "fecha": "05/12/2026 09:52",
       "fecha_iso": "2026-12-05T09:52:00-03:00",
       "fecha_raw": "05/12/2026 09:52 hs",
-      "antiguedad_horas": 19.9,
+      "antiguedad_horas": 20.4,
       "timestamp": 1796475120.0,
       "peso": 1.25
     },
@@ -124,7 +160,7 @@
       "fecha": "05/12/2026 09:12",
       "fecha_iso": "2026-12-05T09:12:00-03:00",
       "fecha_raw": "05/12/2026 09:12 hs",
-      "antiguedad_horas": 20.6,
+      "antiguedad_horas": 21.1,
       "timestamp": 1796472720.0,
       "peso": 1.2
     },
@@ -136,45 +172,9 @@
       "fecha": "05/12/2026 09:11",
       "fecha_iso": "2026-12-05T09:11:56-03:00",
       "fecha_raw": "05/12/2026 09:11 hs",
-      "antiguedad_horas": 20.6,
+      "antiguedad_horas": 21.1,
       "timestamp": 1796472716.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Freddy García, candidato a presidente de Peñarol, anunció un preacuerdo para el naming del Campeon del Siglo",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ0dlWWt2Y1VTX3k0eFk2MmhrSjI5cU85dEZZVkRLZkFHOGktU0ZQTTlTWDNOa2ZOOTlCLUg3XzVwRmVCQWpXVUNUQVAxVGQ3cEsyTnFCQmhrNmoyVXQwWGpNbTBORlJYbEJLMEsxUWYyZE1wZWYtdXJFTkYxcC1rWHJSbi1OcENIUzM3eGZrTmE0a1cyYVBNUTlHR3JEZzZWcjgxMDZ3aVNNOXM3MmIwZnFRVFRhYnpFQWx3UGd2YThkd0hORWFTaEZnUXU5V2NEOTVoTVd0Rk4wdkQx0gHiAUFVX3lxTE00U0RSZVRmNlkxZGFNcnlYOG9xa0N1Y1ExV1hWZEp1enFJbTk1bkdpSE55aEx4RUtFS1JUNE9KOUxOV0VMT0ZNOVR4cG45RFRLbGxWMWJkcEY5NDRHVUpmNWtCWXAtRk9HdmhxYkpJMkNtLTdLVGw2OENGVW5hYnJaSjc5cUJVQ1dBNUYtS05TZDhIcHk5WW5sZm9DR1NaYWFGN21HZXg0aUh6TVNtQWVYM1ZfUjZKdHRkbzlUUWtRX2hOaWstSkNQb3NpT2RERGxnX1lwc1VFbE9vdm5rZVBrLWc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 08:44 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "05/12/2026 08:44",
-      "fecha_iso": "2026-12-05T08:44:41-03:00",
-      "fecha_raw": "05/12/2026 08:44 hs",
-      "antiguedad_horas": 21.0,
-      "timestamp": 1796471081.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "“Hay que rematar todo en casa”: Angulo valoró el empate de Peñarol y sueña con el título",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMDI3aWx4U1MwOWk1TmE0NUZLeF84cjdGX0xtMDJ1NEtEd3MyS21XU3dYODVEQm91Y3B1ZUhteTNNSFRyckdCUmlpTnlRSmpaY0M2Nmg1dkZtX29kNE12dUY2dXlrb1dfX1JGWUgtamxoTGNSZ05nOUl3SFFGdThCMldrVk92WDhLSkJKMmw5Vy04QVpMNXhZTEFCZEdnX1AtVEFrdHNCZjl6RFNRV1BwcWZoWm1VVXB5dXV6WTYtSmRNUktmMER0TGRxanRaaTky0gH0AUFVX3lxTE9OS1o5eWlmVEZTaDRSMzZOZ25WQVBnWlprTTB0bGM0QUsxa0xjdURnWXg5MDczdTk4WTJfWHh6NzNjdXhOd09xV3lYMVV1ZmVBTlh3WWJld05CUzBFZDhRV2lYS2cxNml3RWZvLWRlbm1ZQ2JWWlZCUno2dHdKbGJOV2NWR0ljOGwwQkxhYWNSYktWbWMxWWxzVllyTWg1UUFKa3JORTBfd0RCS1RtWUU4OGxDeGR3ZDQ2d3FGRWwzd0V5NURCbVVWQjR3TWxVUHhxcTZ3T1lfUXgwcEtoZmtQTG8xbVNmSk1PTV9GSWIzZzVlQ1c?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 16:09 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "04/12/2026 16:09",
-      "fecha_iso": "2026-12-04T16:09:00-03:00",
-      "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 37.6,
-      "timestamp": 1796411340.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Peñarol: la impresionante cantidad de familiares de Jaime que viajaron a ver las finales",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVVpmWS1vSWkzOElvTGMzdjhZQ0VsSTBMSEZkbmxBV1R2Y1NJMmhNcW1KMUFZQ1NMd181VVdYdVlvNkxJdVFNT041cmtLdngtS1U2dXlyQ0tIbGE0d29GaDBpT2ZLcVBONHdjQTF5MGRnNEFfN3l4YVNSWndPVGMxUjVyQ0gySlcwMWdtSHU0NXp0NWM5OGxIMHdfLWxKMHBWVmlnSlBsU0xReHd4aXRfMXVsbmxqOE04MXd2eVpyMUNSWkxxNWZHMW1ocG42Tm1P0gH0AUFVX3lxTE9KYTRwOUVvSk9BTTNCeTFhZ2d2YUJyek5XNWltMEFMX3lxeldNTTRpbFdPYVhQN29TSmNpOUI0d0JHTjUwY0JGbmo1NHktYXpIQ2Z3Rk9NWUZDbnFhMFNmN3FiQU1ma0l4bk5GYUZyV2gzODdSWUlPdlk4Y2pmSUFDYjlEZTNvdjQ3Z3lJU3ktc1ZOZ1dPNDVmMktRRTRCZk9KTmxJQm9EUFFZTmZ3bDFTb2l3dnp5aTVhOHNCLUZ2Ty1UXzdfWkJoWkVVelVYTzZEc2s2M1lYNTRhUUIwQ21DZjhFQzA1b052V3lJcEtya3hDN3I?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 10:00 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "04/12/2026 10:00",
-      "fecha_iso": "2026-12-04T10:00:00-03:00",
-      "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 43.8,
-      "timestamp": 1796389200.0,
-      "peso": 1.2
     }
   ]
 }
