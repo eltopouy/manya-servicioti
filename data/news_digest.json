@@ -1,5 +1,5 @@
 {
-  "actualizado": "05/12/2026 22:15",
+  "actualizado": "05/12/2026 22:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -66,6 +66,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Los cuatro estados de WhatsApp que subió Ignacio Ruglio para despedirse de la presidencia de Peñarol, antes de la final contra Liverpool: \"He sido muy feliz\"",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNLTBEWHJ5VktQUU1nVEhKNmM1bkdpRzlNUmh3dDB5ZjRfSjFpN3NCVHFmU3lnczcyVFpMXzVwWU9qLU42VFhUTTJFWGl2SlN5QmJPY0NqNE5nbkZLaHNOV2JEVXl1cm9BZExucS1yR3pvU2F0aGNpNzZ3Y21wbGlYbktmT3JLMGJQeUhLRjQ1WkxCVXV0bU1PdkZ6cVQwdVJFaFJQWVV6S09ZenJ5bFNrLUFPT2hQT3FwUm1LVlNBcE52b200SFNEdVZxSlA5a0RMVXlyMGRLMUQ4cEJmT1BfUGpzX3ZNLVpXMVFSeVJXNHZxNlh0TzBJX2w3bFpLN2NfdFlKRG9tUnV0UEJRdldOMWdn0gGXAkFVX3lxTE9NeDdpZzY3d2tUX2RkOU1rUUJrWlowb2lFdVNZTDhSNEk2eEtSbFRNclQ1amcwN09TSEoyYTZGMDZfc0t5NHZreDBITC1BOGlqRkd0R2tCcTV3UU9IbUNyX29Cc0k2U3p0Y3llckt2SjF5WlhJcGFUa2I5Rks2NkVHSFhpWFAzdS1pUjM0U3diN29YZjNwZEw0NlU3WUtwa2FHSTkyVWpWSGdVOTlLOGNaSnRhZmhudHplSzZSYWgwV3U5d0JmQUlVMW1zMU5OMk9nVGtEa0FIY3ZpU19PT3RqSHZsVW5kRHZvMGdObmU5TTU0MnRiRDVPSmNCTVVtVUp4cjhucWs1ekw0VnRJMTMyWjFmRl9QQQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 19:27 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "05/12/2026 19:27",
+      "fecha_iso": "2026-12-05T19:27:00-03:00",
+      "fecha_raw": "05/12/2026 19:27 hs",
+      "antiguedad_horas": 3.3,
+      "timestamp": 1796509620.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Ruglio agradeció al “Z”, a “los dos capitanes” y a las “cuatro personas” que marcaron su camino en Peñarol",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaVpld2VHT1dJYjd6VmQ3NWVWWnhOVmZIY2FVaTgyejJEcmR3eWVJd0lxTnJOa3g1bDN6d3d3RV9lVjVMc1VfQ2tSUjMtYlJOUHU2enhvT214RUpPVUU3d01sb29XRDl3RlVNVnUxS3ZYek1ZMG9GTkE0QU9pN1NPeWd5TUtmUTJtME9UU2NDdUt2OW8wcTBPc0Y0d3kwWlZmSHQxT21JdGVSM2VFcXRfTUQ2NEpqOHhqamV0dnc3a2tkNmxrU3loWGx0TlJuWGxDYUNiMDBLcw?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 05/12/2026 a las 15:06 hs.",
@@ -73,7 +85,7 @@
       "fecha": "05/12/2026 15:06",
       "fecha_iso": "2026-12-05T15:06:23-03:00",
       "fecha_raw": "05/12/2026 15:06 hs",
-      "antiguedad_horas": 7.1,
+      "antiguedad_horas": 7.6,
       "timestamp": 1796493983.0,
       "peso": 1.25
     },
@@ -85,7 +97,7 @@
       "fecha": "05/12/2026 12:33",
       "fecha_iso": "2026-12-05T12:33:00-03:00",
       "fecha_raw": "05/12/2026 12:33 hs",
-      "antiguedad_horas": 9.7,
+      "antiguedad_horas": 10.2,
       "timestamp": 1796484780.0,
       "peso": 1.2
     },
@@ -97,8 +109,20 @@
       "fecha": "05/12/2026 09:52",
       "fecha_iso": "2026-12-05T09:52:00-03:00",
       "fecha_raw": "05/12/2026 09:52 hs",
-      "antiguedad_horas": 12.4,
+      "antiguedad_horas": 12.9,
       "timestamp": 1796475120.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Marcos Acle: por qué apoya a Damiani, el rol que quiere cumplir en Peñarol y el mensaje al socio aurinegro",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbEpsaXpUeXBrd3NPbDhrVDR6Tm5kaTdsSTZLSjRHNFBxZEp3VlkwNTh1OURScWt5cU1CUGx0Qm1nS0EzQzNHeEM2RV83WVc2cG9rMG5Xd0hhNXRSOS05YmhGbFRGeXB3RzdsQUh3V1NONG5XaU1PanZyaUw4WjVJOXdGS2VPb3pNNnk3MDNUNk1Wb1VHTll3VXVuQTNadFB6dHZncDJDbHA5eTMxeXBmSDlFeEFjNDNwckV4eHZlS0RjQUZyWkJPRm01N1FYNG9OdWxPNTFKa2RfVGlPX2c?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 05/12/2026 a las 09:11 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "05/12/2026 09:11",
+      "fecha_iso": "2026-12-05T09:11:56-03:00",
+      "fecha_raw": "05/12/2026 09:11 hs",
+      "antiguedad_horas": 13.6,
+      "timestamp": 1796472716.0,
       "peso": 1.25
     },
     {
@@ -109,9 +133,21 @@
       "fecha": "05/12/2026 08:44",
       "fecha_iso": "2026-12-05T08:44:41-03:00",
       "fecha_raw": "05/12/2026 08:44 hs",
-      "antiguedad_horas": 13.5,
+      "antiguedad_horas": 14.0,
       "timestamp": 1796471081.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "“Hay que rematar todo en casa”: Angulo valoró el empate de Peñarol y sueña con el título",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMDI3aWx4U1MwOWk1TmE0NUZLeF84cjdGX0xtMDJ1NEtEd3MyS21XU3dYODVEQm91Y3B1ZUhteTNNSFRyckdCUmlpTnlRSmpaY0M2Nmg1dkZtX29kNE12dUY2dXlrb1dfX1JGWUgtamxoTGNSZ05nOUl3SFFGdThCMldrVk92WDhLSkJKMmw5Vy04QVpMNXhZTEFCZEdnX1AtVEFrdHNCZjl6RFNRV1BwcWZoWm1VVXB5dXV6WTYtSmRNUktmMER0TGRxanRaaTky0gH0AUFVX3lxTE9OS1o5eWlmVEZTaDRSMzZOZ25WQVBnWlprTTB0bGM0QUsxa0xjdURnWXg5MDczdTk4WTJfWHh6NzNjdXhOd09xV3lYMVV1ZmVBTlh3WWJld05CUzBFZDhRV2lYS2cxNml3RWZvLWRlbm1ZQ2JWWlZCUno2dHdKbGJOV2NWR0ljOGwwQkxhYWNSYktWbWMxWWxzVllyTWg1UUFKa3JORTBfd0RCS1RtWUU4OGxDeGR3ZDQ2d3FGRWwzd0V5NURCbVVWQjR3TWxVUHhxcTZ3T1lfUXgwcEtoZmtQTG8xbVNmSk1PTV9GSWIzZzVlQ1c?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 16:09 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "04/12/2026 16:09",
+      "fecha_iso": "2026-12-04T16:09:00-03:00",
+      "fecha_raw": "04/12/2026 16:09 hs",
+      "antiguedad_horas": 30.6,
+      "timestamp": 1796411340.0,
+      "peso": 1.2
     },
     {
       "titulo": "“Quiere ir a buscarlo”: la reacción de Ruglio a cambios de Aguirre, que “ama los 0-0”",
@@ -121,7 +157,7 @@
       "fecha": "04/12/2026 14:26",
       "fecha_iso": "2026-12-04T14:26:00-03:00",
       "fecha_raw": "04/12/2026 14:26 hs",
-      "antiguedad_horas": 31.8,
+      "antiguedad_horas": 32.3,
       "timestamp": 1796405160.0,
       "peso": 1.2
     },
@@ -133,7 +169,7 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 36.3,
+      "antiguedad_horas": 36.8,
       "timestamp": 1796389200.0,
       "peso": 1.2
     },
@@ -145,45 +181,9 @@
       "fecha": "04/12/2026 09:10",
       "fecha_iso": "2026-12-04T09:10:14-03:00",
       "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 37.1,
+      "antiguedad_horas": 37.6,
       "timestamp": 1796386214.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "“Sabor amargo”: jugadores de Liverpool, que vaticinan “final feliz”, tras 1-1 con Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQVA2NEYyRzVGRUk4TWpIV0JScjFIQzMzNi1nRkFHMHdIQjZ1anJGUDBFcGJVSThiQ1E1UFdrU0tpcG1mSkRrTE5fNElTOW1YS0dmb3FkVnBXR0EwZ1ItV3UyX3F5TUNqd05SZmYzaHllcjFHN28yRjNSV0VYX3dqc1hBZGVEZnRpbHU3XzNIRGg1VllhTDdmazY2U1d2NldxSHRvNlFmV1MwYVI0ZHpSQVZlTDQ1akp6dGlYRDV5cHZBTjdiMDdnVWlYempOQdIB8gFBVV95cUxQQnR4el9pdWNzOEtlTUo4Mng0bmluaFRSbTFiSEVFQkc5b3Z1YWZkQU02X0N1X3ZBc0RPNDR6bWZ6enpodTYwMnBEbzRGMGdVczlZbXo4VmtCeTByQ0oyamxqWDNPaldKeHpxVXFmekVoYTNVckNzeGo5Umlkc2tXclVaR05wbGhEMlE2RTVZelhsdllCN01DS0N6c2JhQWlwRlVGS0o3djlOc2JXRElkNnk0ZVlNZTFYOWlBUUNnVUVmVUlMaDJxV3c4bjlPWG9DUU9iRmZuY2Z4czJENXRSQ2lNekw1RkhLNlcybmhhcktvZw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 04/12/2026 a las 09:08 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "04/12/2026 09:08",
-      "fecha_iso": "2026-12-04T09:08:00-03:00",
-      "fecha_raw": "04/12/2026 09:08 hs",
-      "antiguedad_horas": 37.1,
-      "timestamp": 1796386080.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Jorge Fossati tras el empate de Liverpool con Peñarol en la final de ida de la Liga AUF Uruguaya: \"En el segundo tiempo hicimos algún mérito más\"",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTGVHU1lUNmQ3SkNIc0JlVFNTSE95Z0dWNktWRW1jdGZFTFhtZU81THIxSHpiallQYlNqM2xZMFlETGJjQlZtTElHclhNY0laQXdXVGJFU1hRSVN4WEFFOUd6cTlGcXUtekUzTzRoRVdBUkVoVXl2bWx3bEtoRmZobzVUajZhNENyYzJwVmZCQ0JWS0c2Q3lRaENKenBxYXI0R2gtR1R3VkVTWFlsblYzR016YjVId0V2Si1ZT3lGSk0yeDVSd1M2VTREYTVJZHl0SzVFQ0tpM0M3MjZKRzBhVUZKb2VjUFpzd2RCRkNSNWpwTTNHUHEyRWVPcDlFUdIBgwJBVV95cUxOcHYtYXMyTUl0Ymp5akpjdWZ6c0dpN0NNUFN2ZDlmejZ4MWdMX1pva3VvajdoXy1TQ25SRThfMDEtZHdrNGVFa2szUF9INkI3ZTQyMXBYTHRCRWItRUh5cjgwdUhvaDNvOGJ2QjU4dUJPVDBmMFFKUERjUEtoempLdW45M04zdmF6RWZ0MjFVTG9mZnFudmh5QnJub1dvNjNmRFJkVkVKVl9rOXVyd3QxMXFwb2R6WmVNZUFFMjFpOXctUzZubTNmSFdnazZnV2R3S2tMZjNTOElUUEJNWGduRGhxWFNraUJyVzM4amlNZW9WOGhDMHNXNmppLUNaVWQ3Qlc4?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 03/12/2026 a las 23:04 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "03/12/2026 23:04",
-      "fecha_iso": "2026-12-03T23:04:48-03:00",
-      "fecha_raw": "03/12/2026 23:04 hs",
-      "antiguedad_horas": 47.2,
-      "timestamp": 1796349888.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Liverpool y Peñarol abren la final del Campeonato Uruguayo en el Parque Viera - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tbDdWVmNKalRuVXE3OU44Ml9jcGdzRGUzbkhoNnFQZ1BrV1FDMFE1TE5hLS0tWDQ3Rk8waU5hM2JYbDJaV0F1cE1wY3kxTEE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 03/12/2026 a las 23:01 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "03/12/2026 23:01",
-      "fecha_iso": "2026-12-03T23:01:10-03:00",
-      "fecha_raw": "03/12/2026 23:01 hs",
-      "antiguedad_horas": 47.2,
-      "timestamp": 1796349670.0,
-      "peso": 1.05
     }
   ]
 }
