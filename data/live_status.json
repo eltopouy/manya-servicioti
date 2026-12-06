@@ -1,14 +1,14 @@
 {
-  "actualizado": "06/12/2026 18:45",
+  "actualizado": "06/12/2026 19:15",
   "schema_version": "11.0",
-  "fase_partido": "PREVIA",
-  "estado_ciclo_vida": "PREVIA",
+  "fase_partido": "EN_VIVO",
+  "estado_ciclo_vida": "EN_VIVO",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 68.8,
+  "horas_desde_ultimo_partido": 69.3,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
-  "alerta_banner": "🟡⚫ ¡HOY JUEGA PEÑAROL! Peñarol vs Liverpool a las 19:00 hs en Estadio Campeón del Siglo • VTV Plus / Disney+ Premium.",
+  "alerta_banner": "🔴 EN VIVO AHORA: Peñarol 1 - 0 Liverpool (14')",
   "resumen_temporada": {
     "penarol_anual_pts": 67,
     "penarol_anual_pos": 1,
@@ -41,7 +41,7 @@
       "abreviatura": "PEN",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
-      "goles": "0",
+      "goles": "1",
       "es_penarol": true,
       "winner": false,
       "shootout_score": null
@@ -57,15 +57,21 @@
       "winner": false,
       "shootout_score": null
     },
-    "minuto_reloj": "0'",
-    "tiempo_periodo": 0,
+    "minuto_reloj": "14'",
+    "tiempo_periodo": 1,
     "completado": false,
-    "state": "pre",
+    "state": "in",
     "tv": "VTV Plus / Disney+ Premium",
     "es_hoy": true,
-    "fase": "PREVIA",
+    "fase": "EN_VIVO",
     "detalles_avanzados": {
-      "goles": [],
+      "goles": [
+        {
+          "minuto": "9'",
+          "texto": "Matías Arezo (Peñarol) Gol a los 9'",
+          "equipo": "Peñarol"
+        }
+      ],
       "tarjetas": [],
       "estadisticas": {},
       "titulares_penarol": [],
@@ -87,7 +93,7 @@
       "abreviatura": "PEN",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
-      "goles": "0",
+      "goles": "1",
       "es_penarol": true,
       "winner": false,
       "shootout_score": null
@@ -103,10 +109,10 @@
       "winner": false,
       "shootout_score": null
     },
-    "minuto_reloj": "0'",
-    "tiempo_periodo": 0,
+    "minuto_reloj": "14'",
+    "tiempo_periodo": 1,
     "completado": false,
-    "state": "pre",
+    "state": "in",
     "tv": "VTV Plus / Disney+ Premium",
     "es_hoy": true
   },
@@ -445,7 +451,7 @@
         "abreviatura": "PEN",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
         "escudo": "assets/img/escudos/escudo_penarol.webp",
-        "goles": "0",
+        "goles": "1",
         "es_penarol": true,
         "winner": false,
         "shootout_score": null
@@ -461,10 +467,10 @@
         "winner": false,
         "shootout_score": null
       },
-      "minuto_reloj": "0'",
-      "tiempo_periodo": 0,
+      "minuto_reloj": "14'",
+      "tiempo_periodo": 1,
       "completado": false,
-      "state": "pre",
+      "state": "in",
       "tv": "VTV Plus / Disney+ Premium",
       "es_hoy": true
     }
@@ -1785,12 +1791,12 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 23.4,
-    "sensacion_c": 24.9,
-    "viento_kmh": 7.0,
-    "humedad_pct": 68,
-    "weather_code": 2,
-    "condicion": "Parcialmente nublado en Ruta 102",
+    "temperatura_c": 22.3,
+    "sensacion_c": 24.0,
+    "viento_kmh": 6.2,
+    "humedad_pct": 74,
+    "weather_code": 1,
+    "condicion": "Mayormente despejado en el Campeón del Siglo",
     "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
     "pronostico_partido": {
       "disponible": true,
@@ -1806,73 +1812,24 @@
       "condicion": "Mayormente despejado en el Campeón del Siglo",
       "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana."
     },
-    "actualizado": "06/12/2026 18:45"
+    "actualizado": "06/12/2026 19:15"
   },
   "minuto_a_minuto": [
     {
       "minuto": "1'",
       "icono": "🟢",
       "tipo": "inicio",
-      "titulo": "Comenzó el partido en Parque Alfredo Víctor Viera",
-      "descripcion": "Rueda la pelota para Liverpool vs Peñarol por Campeonato Uruguayo • Championship Playoff Finals (Árbitro: Andrés Matonte)."
+      "titulo": "Comenzó el partido en Estadio Campeón del Siglo",
+      "descripcion": "Rueda la pelota para Peñarol vs Liverpool por Campeonato Uruguayo 2026."
     },
     {
-      "minuto": "44'",
-      "icono": "⚽",
-      "tipo": "gol_rival",
-      "titulo": "Gol de Liverpool",
-      "descripcion": "Rubén Betancourt (Liverpool) Gol a los 44'"
-    },
-    {
-      "minuto": "46'",
-      "icono": "🔄",
-      "tipo": "cambio",
-      "titulo": "Variante en Peñarol",
-      "descripcion": "Ingresó Thiago Espinosa en lugar de Ignacio Alegre."
-    },
-    {
-      "minuto": "46'",
-      "icono": "🔄",
-      "tipo": "cambio",
-      "titulo": "Variante en Peñarol",
-      "descripcion": "Ingresó Lucas Ferreira en lugar de Nahuel Herrera."
-    },
-    {
-      "minuto": "53'",
+      "minuto": "9'",
       "icono": "⚽",
       "tipo": "gol_penarol",
       "titulo": "¡GOOOL DE PEÑAROL!",
-      "descripcion": "Matías Arezo (Peñarol) Gol a los 53'"
-    },
-    {
-      "minuto": "74'",
-      "icono": "🔄",
-      "tipo": "cambio",
-      "titulo": "Variante en Peñarol",
-      "descripcion": "Ingresó Luis Angulo en lugar de Maximiliano Olivera."
-    },
-    {
-      "minuto": "74'",
-      "icono": "🔄",
-      "tipo": "cambio",
-      "titulo": "Variante en Peñarol",
-      "descripcion": "Ingresó Franco González en lugar de Leonel Jaime."
-    },
-    {
-      "minuto": "80'",
-      "icono": "🔄",
-      "tipo": "cambio",
-      "titulo": "Variante en Peñarol",
-      "descripcion": "Ingresó Abel Hernández en lugar de Matías Arezo."
-    },
-    {
-      "minuto": "90'",
-      "icono": "🏁",
-      "tipo": "final",
-      "titulo": "Final del partido: Liverpool 1 - 1 Peñarol",
-      "descripcion": "Pitazo final en Parque Alfredo Víctor Viera. Resultado definitivo: Liverpool 1 - 1 Peñarol."
+      "descripcion": "Matías Arezo (Peñarol) Gol a los 9'"
     }
   ],
-  "minuto_a_minuto_event_id": "401936535",
+  "minuto_a_minuto_event_id": "401936534",
   "blogger_live_url": "https://www.servicioti.com.uy/p/penarol-proximo-partido-radiografia.html"
 }
