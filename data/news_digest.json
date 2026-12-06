@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 02:15",
+  "actualizado": "06/12/2026 02:40",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -64,7 +64,7 @@
       "fecha": "05/12/2026 20:02",
       "fecha_iso": "2026-12-05T20:02:00-03:00",
       "fecha_raw": "05/12/2026 20:02 hs",
-      "antiguedad_horas": 6.2,
+      "antiguedad_horas": 6.6,
       "timestamp": 1796511720.0,
       "peso": 1.25
     },
@@ -76,8 +76,20 @@
       "fecha": "05/12/2026 19:27",
       "fecha_iso": "2026-12-05T19:27:00-03:00",
       "fecha_raw": "05/12/2026 19:27 hs",
-      "antiguedad_horas": 6.8,
+      "antiguedad_horas": 7.2,
       "timestamp": 1796509620.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Ruglio agradeció al “Z”, a “los dos capitanes” y a las “cuatro personas” que marcaron su camino en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaVpld2VHT1dJYjd6VmQ3NWVWWnhOVmZIY2FVaTgyejJEcmR3eWVJd0lxTnJOa3g1bDN6d3d3RV9lVjVMc1VfQ2tSUjMtYlJOUHU2enhvT214RUpPVUU3d01sb29XRDl3RlVNVnUxS3ZYek1ZMG9GTkE0QU9pN1NPeWd5TUtmUTJtME9UU2NDdUt2OW8wcTBPc0Y0d3kwWlZmSHQxT21JdGVSM2VFcXRfTUQ2NEpqOHhqamV0dnc3a2tkNmxrU3loWGx0TlJuWGxDYUNiMDBLcw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 05/12/2026 a las 15:06 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "05/12/2026 15:06",
+      "fecha_iso": "2026-12-05T15:06:23-03:00",
+      "fecha_raw": "05/12/2026 15:06 hs",
+      "antiguedad_horas": 11.6,
+      "timestamp": 1796493983.0,
       "peso": 1.25
     },
     {
@@ -88,7 +100,7 @@
       "fecha": "05/12/2026 12:33",
       "fecha_iso": "2026-12-05T12:33:00-03:00",
       "fecha_raw": "05/12/2026 12:33 hs",
-      "antiguedad_horas": 13.7,
+      "antiguedad_horas": 14.1,
       "timestamp": 1796484780.0,
       "peso": 1.2
     },
@@ -100,7 +112,7 @@
       "fecha": "05/12/2026 09:52",
       "fecha_iso": "2026-12-05T09:52:00-03:00",
       "fecha_raw": "05/12/2026 09:52 hs",
-      "antiguedad_horas": 16.4,
+      "antiguedad_horas": 16.8,
       "timestamp": 1796475120.0,
       "peso": 1.25
     },
@@ -112,7 +124,7 @@
       "fecha": "05/12/2026 09:12",
       "fecha_iso": "2026-12-05T09:12:00-03:00",
       "fecha_raw": "05/12/2026 09:12 hs",
-      "antiguedad_horas": 17.1,
+      "antiguedad_horas": 17.5,
       "timestamp": 1796472720.0,
       "peso": 1.2
     },
@@ -124,7 +136,7 @@
       "fecha": "05/12/2026 09:11",
       "fecha_iso": "2026-12-05T09:11:56-03:00",
       "fecha_raw": "05/12/2026 09:11 hs",
-      "antiguedad_horas": 17.1,
+      "antiguedad_horas": 17.5,
       "timestamp": 1796472716.0,
       "peso": 1.25
     },
@@ -136,7 +148,7 @@
       "fecha": "05/12/2026 08:44",
       "fecha_iso": "2026-12-05T08:44:41-03:00",
       "fecha_raw": "05/12/2026 08:44 hs",
-      "antiguedad_horas": 17.5,
+      "antiguedad_horas": 17.9,
       "timestamp": 1796471081.0,
       "peso": 1.25
     },
@@ -148,7 +160,7 @@
       "fecha": "04/12/2026 16:09",
       "fecha_iso": "2026-12-04T16:09:00-03:00",
       "fecha_raw": "04/12/2026 16:09 hs",
-      "antiguedad_horas": 34.1,
+      "antiguedad_horas": 34.5,
       "timestamp": 1796411340.0,
       "peso": 1.2
     },
@@ -160,21 +172,9 @@
       "fecha": "04/12/2026 10:00",
       "fecha_iso": "2026-12-04T10:00:00-03:00",
       "fecha_raw": "04/12/2026 10:00 hs",
-      "antiguedad_horas": 40.3,
+      "antiguedad_horas": 40.7,
       "timestamp": 1796389200.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Se agotaron las entradas para la segunda final de la Liga AUF Uruguaya 2026 entre Peñarol y Liverpool",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS0t1ZThfUGZXeGlyX0NvTkFtb0Jva095dXVleVRNZHRMOG8wQnBxRTZGTmhfcEZZcEhaM0xXSWRGRHh1UVU3Vk9OX0tfWGxYV0tieVBLLWRicWV0QW96Y3ZxOU0xRnJrMU9nV3ZkbEFWMWRjQ2tsTS02MVdkYmM0WHRZd3Vqcjh5RE5BODF2SUtHNEFRSVluZ1VUUGEwY3RMTWxoMjIzWGw1S2g0VU8tSFdhazdBT3NoNVBNTXdpNDFLYV9xb3JUUGRDdVF2TVVYOEIzZUNxRWJNdw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 04/12/2026 a las 09:10 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "04/12/2026 09:10",
-      "fecha_iso": "2026-12-04T09:10:14-03:00",
-      "fecha_raw": "04/12/2026 09:10 hs",
-      "antiguedad_horas": 41.1,
-      "timestamp": 1796386214.0,
-      "peso": 1.25
     }
   ]
 }
