@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 20:15",
+  "actualizado": "06/12/2026 20:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -57,15 +57,27 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Alineaciones de Peñarol vs Liverpool por la final de vuelta de la Liga AUF Uruguaya 2026 - 365Scores",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQWpGbTlUZFMzWW5IdlluUW1uY2xhSlNjSnk4emJ3OEVTUldQTmxiYmQ1RjVrZHVRSGg4NV9Jc285aVVnRUVtM0lWSV9nUUVlVUtySmZpV0JkRWJGeFMyNnNGQnc2QWJWZ04xWENDN2haTk9KVTRHT2ZRM1MwZjFITEJpd00?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 06/12/2026 a las 18:16 hs.",
+      "titulo": "Final del Uruguayo: Matías Arezo anotó en el inicio del partido y Peñarol le gana 1-0 a Liverpool",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdm1KZFo1SWJ0eE1EbTg2TGpuUHdOQkdMdTBsbHpyQlcyeWVVUng0QjIyUF9SQkI2WGpUdm1VQmtOdWFpbmJ6a2Q1ZDMxQWMzcXRPdWphTEdCbzl5ak85YWtvNlFCeG4wQ0EzV0k1YnQyTzVuaHB1VnltcE1VSVhTdnZTYkU1cm1pSmtEODhNYzZVbUR5eTFxUjU5NXozSkZ1MnY2N3dhSlM4cG8zR0hvYVM0TUU5ZjNzZFp3c2F0WEU3eFpHQWlVMtIBzgFBVV95cUxPVC16Ry1Ld0N6SGZENnpNUnFibW4yS1UxdVZCb3BGa0dtTUtyVlV6WkRaN0RFRG85MnVja0tVOXFUUjFrSV9oZGo5SEEwX0RzbGF2NTZNSjhpTHNtTHBhOWw4Uy14MG5EVnFGUEd5QVc5X2U5RWRfNnVCTF9McFU0Tnh2RTd5MUFkbzF0VEt5NDhYNTlwNmxTV2VyblUzZ0RuQ09oR2lVX1dud3VhdkhRUlU1UHhZWHprUmloT0w4NWpmQzFjS0JhbzVnYVBRZw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 06/12/2026 a las 20:06 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "06/12/2026 20:06",
+      "fecha_iso": "2026-12-06T20:06:39-03:00",
+      "fecha_raw": "06/12/2026 20:06 hs",
+      "antiguedad_horas": 0.6,
+      "timestamp": 1796598399.0,
+      "peso": 1.1
+    },
+    {
+      "titulo": "Peñarol vs Liverpool FC: Resultado EN VIVO y minuto a minuto del gran final - 365Scores",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByU1pFQ05tM0lyTnN4M0NhLWl0UlUzMTd5aWVpRWtTa2RQMGY3MHY2RkpLOXZCTjJUcjJfeDdicHFwNnRTaXd4aVR3VzEyMjhtWjJZMnVZa1d3cWFya2l3Tl9Wb2hzaUlmcndvbERqTXZVbmZRNnhVZ1NaOA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 06/12/2026 a las 19:10 hs.",
       "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "06/12/2026 18:16",
-      "fecha_iso": "2026-12-06T18:16:12-03:00",
-      "fecha_raw": "06/12/2026 18:16 hs",
-      "antiguedad_horas": 2.0,
-      "timestamp": 1796591772.0,
+      "fecha": "06/12/2026 19:10",
+      "fecha_iso": "2026-12-06T19:10:00-03:00",
+      "fecha_raw": "06/12/2026 19:10 hs",
+      "antiguedad_horas": 1.6,
+      "timestamp": 1796595000.0,
       "peso": 1.05
     },
     {
@@ -76,7 +88,7 @@
       "fecha": "06/12/2026 18:03",
       "fecha_iso": "2026-12-06T18:03:00-03:00",
       "fecha_raw": "06/12/2026 18:03 hs",
-      "antiguedad_horas": 2.2,
+      "antiguedad_horas": 2.7,
       "timestamp": 1796590980.0,
       "peso": 1.25
     },
@@ -88,8 +100,20 @@
       "fecha": "06/12/2026 15:49",
       "fecha_iso": "2026-12-06T15:49:28-03:00",
       "fecha_raw": "06/12/2026 15:49 hs",
-      "antiguedad_horas": 4.4,
+      "antiguedad_horas": 4.9,
       "timestamp": 1796582968.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Una alfombra para la gran final de la Liga AUF Uruguaya entre Peñarol vs Liverpool: el video de Emiliano Albín mostrando la puesta a punto del Campeón del Siglo",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxORURvQTFEdEcwdFY3M0xhNXdUMmZxb2RZbWdudkNORlg2a3hEcWdhamJtbnVyaFcyaDdkRE83dHNkYkx3NVVWTm53NDlyeW9CenA1ZThMeG9pY2s3RVB4aHhrWHV3Zi1YcVl5ajFfRWlhRGYwMnNNQ1A1Nk1rQmxPbVJTOW9yaVY0UjN6VkRWQ3JKRzU5RmpMUHRILUpTVGdtZWN3T0RIeWdKb01fbG4xLVJlTWZaQkZuMFNBUlpPaEpCaGd5T20tS2JWLW9UYVNTejdqNjY1N2hwVDRTTlJFSTlteFh6U3BMYnFHdklYSUc5OVlEMEo1VDFVN2ItN1pmTGJEcmxFSHBSLVctczJ6Y3pOa0pGZU3SAZwCQVVfeXFMUGJlWEFIVlZMY0taeWYzVmxDM19HekxURTlnblVTMkVCS0IzRERSRUVEN0pyOWl2OHBjaVo4cjBUcWpNV080M3VqQ1BhRGxrVXRQSjZadzh4UlQ0VWNLLWtOZDZtenZiN185QnZnb0pLR0plWURaX2ZoZXhqb2RyUTFtUmxUVEp6Ti1wT05WY0tnZVFkNmR4RzVPR2xUNENvazNERDFwVFFMd3pwTlNBV0x4bVV6eVEwMkY0UUZZUjRQYmE5QzRId2hGdWI2Q0QtQXg5MXhfaW1tS0hoenVlSDNyWFVOQWFiV2ZHd1BKYUdsemo3Wk9tLTR1dWFqOHBxdVhCVTNVOExqTEFVSklHTENiYzJ6UU9mQndYT0o?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 15:00 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "06/12/2026 15:00",
+      "fecha_iso": "2026-12-06T15:00:00-03:00",
+      "fecha_raw": "06/12/2026 15:00 hs",
+      "antiguedad_horas": 5.8,
+      "timestamp": 1796580000.0,
       "peso": 1.25
     },
     {
@@ -100,7 +124,7 @@
       "fecha": "06/12/2026 13:11",
       "fecha_iso": "2026-12-06T13:11:00-03:00",
       "fecha_raw": "06/12/2026 13:11 hs",
-      "antiguedad_horas": 7.1,
+      "antiguedad_horas": 7.6,
       "timestamp": 1796573460.0,
       "peso": 1.2
     },
@@ -112,7 +136,7 @@
       "fecha": "06/12/2026 11:33",
       "fecha_iso": "2026-12-06T11:33:00-03:00",
       "fecha_raw": "06/12/2026 11:33 hs",
-      "antiguedad_horas": 8.7,
+      "antiguedad_horas": 9.2,
       "timestamp": 1796567580.0,
       "peso": 1.2
     },
@@ -124,7 +148,7 @@
       "fecha": "06/12/2026 11:05",
       "fecha_iso": "2026-12-06T11:05:00-03:00",
       "fecha_raw": "06/12/2026 11:05 hs",
-      "antiguedad_horas": 9.2,
+      "antiguedad_horas": 9.7,
       "timestamp": 1796565900.0,
       "peso": 1.1
     },
@@ -136,7 +160,7 @@
       "fecha": "06/12/2026 11:05",
       "fecha_iso": "2026-12-06T11:05:00-03:00",
       "fecha_raw": "06/12/2026 11:05 hs",
-      "antiguedad_horas": 9.2,
+      "antiguedad_horas": 9.7,
       "timestamp": 1796565900.0,
       "peso": 1.1
     },
@@ -148,33 +172,9 @@
       "fecha": "06/12/2026 10:39",
       "fecha_iso": "2026-12-06T10:39:00-03:00",
       "fecha_raw": "06/12/2026 10:39 hs",
-      "antiguedad_horas": 9.6,
+      "antiguedad_horas": 10.1,
       "timestamp": 1796564340.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Los títulos que conquistó Peñarol durante la última década antes de la final ante Liverpool - 365Scores",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rS3V2WERZWnRlS0ZNX0k2eXBxMnppTjkxNGllbV9wVzU0N1BOb1ZtSmVoWW96bnB4d3FDX0Y4QlpoNzdvSXY0LXM4M19zZ3paVGQ0ZWg4OWNsZXVCME5oSjFEWlVsM2J2djRFdDhXNnFZV0NFWWJEYkxwMnN4Szg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 06/12/2026 a las 09:00 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "06/12/2026 09:00",
-      "fecha_iso": "2026-12-06T09:00:00-03:00",
-      "fecha_raw": "06/12/2026 09:00 hs",
-      "antiguedad_horas": 11.3,
-      "timestamp": 1796558400.0,
-      "peso": 1.05
-    },
-    {
-      "titulo": "Peñarol y Liverpool definen hoy al nuevo campeón: hora, equipos y cómo ver la final",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOenVueG4xTGh2ZnMtd1hkald1QXZ4QkxyT3FQdjlraTNQbDgyT2ZJMGpxb1ZaSnFiTWlzTjB5REZrNmpVWFoyWHNiWXhmWGxTM1ltRWxCaEVOTk1IaURJMHliNm1lLUNFZFZSVFpyd2JaWnV3QU5xU0k4R3pXaWY1U3hSMWhpYTZDMEx1Y1VDbC1Nb2RWSEo5OTVoMWhrTzlGaGNCU1NBdHNjWjBTcWVHMVdZSXRCVmxNczlqaFFyUnllZkxkbXFWTNIB7AFBVV95cUxOT2JlTDRELVdZUVZnd3ppeXdDQm9kcUZKQXBfbUFsUk5jR2w3OGl4UzRDZGs2TmxBa01NR0FmejVfbUNnb0U4VThPd3RpdWptc2lzdHI4bGZmRXhhMFN5cTh1ek5DdHdraUFZUE8tZmdBRHpQdlA0TkYyQXgtWFFqWEsyR2dmRzA5a3JMSjlNczhpdVJaaVhtb1Q3RUFYM3JCT1V5Q2Y4bmdQUTJ1cVZjb0JVcURDdFhBaEJfQTkyaGNhSUdWaVRyYnJWX1JBbVQ0dHBRTldrR0R6Z2E5TW03NE54dUNHRHhER3VjUQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 06/12/2026 a las 08:25 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "06/12/2026 08:25",
-      "fecha_iso": "2026-12-06T08:25:00-03:00",
-      "fecha_raw": "06/12/2026 08:25 hs",
-      "antiguedad_horas": 11.8,
-      "timestamp": 1796556300.0,
-      "peso": 1.2
     }
   ]
 }
