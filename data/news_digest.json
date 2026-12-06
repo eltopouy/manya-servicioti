@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 18:15",
+  "actualizado": "06/12/2026 18:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "HOY_JUEGA",
@@ -57,6 +57,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Peñarol vs Liverpool: a qué hora juega hoy y dónde ver la finalísima de la Liga AUF Uruguaya 2026",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSnNpeHgxaTNxMTl1RXNMVU1CLVE1b3VIMkJySU5lOXctTWpzVklCS3BJQng4d2pycWhqWWtXNUFSX3hNTHFtNmlNRnpldUhfXzRqdzFrWnB2SmJ0Z3lrX2dzbl90WE9XSDVjemRNb0ladHFlSTJ0cWZkM0xiWW0zR1M4SmpwdWRiaHp5MXRPbVJvRi1wSXF3V3lqNUR4WGV4cllfZ09QeHBnVVpBdFZsOHlyYUotTl9xTkNJcjJSRGdrb3FFRGdmRtIBzgFBVV95cUxPQ0ZKWXVPNGkxQTNZejB2NzQ1QUpZVm9JcjZIMkVjeWJCQ3d2anFtOEJNMmxYTWctc3NRa19HSVNuUDNFWDdaTHBRQVd2QTVieVZNYTl0aUtpb1hONmJ0NUlDdHNKUmFnNkxTODZjN1otb0w5NUZ3T0VQY3hzcnJpc0pDanlEV1ZUUW03MDFyUDFjX3BXRzg1N2xLMVRnS0tGSURVampGOVQwc0hVWXZyLXcwM0JsUFMxNmxodkdKRUZkVnpjWUNDand4MHJEUQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 18:03 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "06/12/2026 18:03",
+      "fecha_iso": "2026-12-06T18:03:00-03:00",
+      "fecha_raw": "06/12/2026 18:03 hs",
+      "antiguedad_horas": 0.7,
+      "timestamp": 1796590980.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Confirmado el fixture del Torneo Inicial 2027: grupos, formato y contra quiénes debutan Peñarol y Nacional",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZXVSaXpYWlpLVE9maU96bmlTNlFFdGRDeDI3TlpvTXNJdUszX1dzQkNubUQxSjEwZkQwY1hJQmpodkJQRlNMZGEtbk8wakRaR0hFSmFyVWxBSWtHY2RXQTl3OFRxMGNreGpGQ0hRNWtqMGYzQm5IY3VJV0ZLN0EzNFRXMml6YkFiMnUyajFfZUJISnhvVkl0SE9za0o3cXJKeG05R19idzAzTlRxUGFaTHI3UTdhNl9EOGJyYlBpR3J4OWhqd2lLVlg0X25SQldpeWdvNGNCWEtCNVU?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 06/12/2026 a las 15:49 hs.",
@@ -64,7 +76,7 @@
       "fecha": "06/12/2026 15:49",
       "fecha_iso": "2026-12-06T15:49:28-03:00",
       "fecha_raw": "06/12/2026 15:49 hs",
-      "antiguedad_horas": 2.4,
+      "antiguedad_horas": 2.9,
       "timestamp": 1796582968.0,
       "peso": 1.25
     },
@@ -76,7 +88,7 @@
       "fecha": "06/12/2026 13:11",
       "fecha_iso": "2026-12-06T13:11:00-03:00",
       "fecha_raw": "06/12/2026 13:11 hs",
-      "antiguedad_horas": 5.1,
+      "antiguedad_horas": 5.6,
       "timestamp": 1796573460.0,
       "peso": 1.2
     },
@@ -88,7 +100,7 @@
       "fecha": "06/12/2026 11:05",
       "fecha_iso": "2026-12-06T11:05:00-03:00",
       "fecha_raw": "06/12/2026 11:05 hs",
-      "antiguedad_horas": 7.2,
+      "antiguedad_horas": 7.7,
       "timestamp": 1796565900.0,
       "peso": 1.1
     },
@@ -100,7 +112,7 @@
       "fecha": "06/12/2026 11:05",
       "fecha_iso": "2026-12-06T11:05:00-03:00",
       "fecha_raw": "06/12/2026 11:05 hs",
-      "antiguedad_horas": 7.2,
+      "antiguedad_horas": 7.7,
       "timestamp": 1796565900.0,
       "peso": 1.1
     },
@@ -112,7 +124,7 @@
       "fecha": "06/12/2026 09:00",
       "fecha_iso": "2026-12-06T09:00:00-03:00",
       "fecha_raw": "06/12/2026 09:00 hs",
-      "antiguedad_horas": 9.3,
+      "antiguedad_horas": 9.8,
       "timestamp": 1796558400.0,
       "peso": 1.05
     },
@@ -124,7 +136,7 @@
       "fecha": "06/12/2026 08:25",
       "fecha_iso": "2026-12-06T08:25:00-03:00",
       "fecha_raw": "06/12/2026 08:25 hs",
-      "antiguedad_horas": 9.8,
+      "antiguedad_horas": 10.3,
       "timestamp": 1796556300.0,
       "peso": 1.2
     },
@@ -136,7 +148,7 @@
       "fecha": "06/12/2026 03:05",
       "fecha_iso": "2026-12-06T03:05:12-03:00",
       "fecha_raw": "06/12/2026 03:05 hs",
-      "antiguedad_horas": 15.2,
+      "antiguedad_horas": 15.7,
       "timestamp": 1796537112.0,
       "peso": 1.25
     },
@@ -148,7 +160,7 @@
       "fecha": "05/12/2026 22:48",
       "fecha_iso": "2026-12-05T22:48:00-03:00",
       "fecha_raw": "05/12/2026 22:48 hs",
-      "antiguedad_horas": 19.5,
+      "antiguedad_horas": 20.0,
       "timestamp": 1796521680.0,
       "peso": 1.2
     },
@@ -160,21 +172,9 @@
       "fecha": "05/12/2026 21:13",
       "fecha_iso": "2026-12-05T21:13:00-03:00",
       "fecha_raw": "05/12/2026 21:13 hs",
-      "antiguedad_horas": 21.0,
+      "antiguedad_horas": 21.5,
       "timestamp": 1796515980.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Nacional y Peñarol en series separadas y con los 16 equipos confirmados: así se jugará el Torneo Inicial 2027 desde enero, con el fixture listo",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOVI2dlJhendmaXRTMFBwVm9nY0xVajVvNDFvQmliWG40WWJaSWVzcFBxZkZSRVhidlJVME9rWkkzdG5reDhWU0xxeC03QmcwOHNnQy1MTTlUUzF2MzFfQUNESlRIb2ZwSks1dVo3NjAxbkdHdmR1bDQ2ZnRRaUtQbzFnTzBWZlBpYmpNWVFUcU02Z1JVeHV1YlpWVEFzMXpzOEx1UDdtV0hXbU56bEhabDNQMENzYzg1RzV2ck9nQVVqb2Exem1CLV9QVlVLU1d6SmtHNnRkRjdrZDZrYnl6ZjZ4OFBSeUx4TTd1VXZxZklEX0FRV05IZjJDRmx5a0NUbXfSAYcCQVVfeXFMTTBwX1pPUFNFMmpzdlBHdVZpSTNsbFBlYVZDWDJEZnFYNzRnWlo0bWJEN3pvcmVLN25xQ1QtN01USmZ2ODdzSzhiZUdoZFNVV25UQmNGTHBBREExQW5ZNy13b3dHSXgtT1F4alZycjVNLThzbUFVMXJtc25IOGs0RDlPdGk5bHlTeEs0NVNTekN3ZHFZa0tya044QVM1NG5abDJqWHRGOGFZNjVZY21tTnlTUFFqaGJrbU11N1Z6cXJPY2oyMEZ2UzhaTlRQbU9qRWhVajI4TzRvQnBEN3poZlBzS05HYWFKX21HVnJlT3g2OGpQcDJQWE9IS1lHOUNNQ0o5YTFNT28?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 05/12/2026 a las 20:02 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "05/12/2026 20:02",
-      "fecha_iso": "2026-12-05T20:02:00-03:00",
-      "fecha_raw": "05/12/2026 20:02 hs",
-      "antiguedad_horas": 22.2,
-      "timestamp": 1796511720.0,
-      "peso": 1.25
     }
   ]
 }
