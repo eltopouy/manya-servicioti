@@ -1,5 +1,5 @@
 {
-  "actualizado": "07/12/2026 00:45",
+  "actualizado": "07/12/2026 01:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "06/12/2026 22:27",
       "fecha_iso": "2026-12-06T22:27:46-03:00",
       "fecha_raw": "06/12/2026 22:27 hs",
-      "antiguedad_horas": 2.3,
+      "antiguedad_horas": 2.8,
       "timestamp": 1796606866.0,
       "peso": 1.05
     },
@@ -73,21 +73,9 @@
       "fecha": "06/12/2026 21:54",
       "fecha_iso": "2026-12-06T21:54:00-03:00",
       "fecha_raw": "06/12/2026 21:54 hs",
-      "antiguedad_horas": 2.9,
+      "antiguedad_horas": 3.4,
       "timestamp": 1796604840.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "“Nunca nos den por muertos” y “somos el más grande”: Arezo tras título de Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSURMUU1QYmZ4SVhzeDZVRnZtaHpkT3BSMGRfWnlyUE5rS0NEQlNtUzkyMFV6cjFXd0VaZ2EzR2NHMWRQeWUtNzVXcGdyR0Q1azRXVHoxUnBMd1hJVFNHZUxMYnExQ3JrLVk5MTNIM0hlYVpBVDAydFpIMGpmOHNfTl9jRDZrMGhvVFhLMzZXZ09ZV0dNTW5hdk1BVE5UdDFkVG5tSjJWUXNVSEpGSk5ZeWpKQUh4MHZlSzhZNXZHbnpHYlpt0gHoAUFVX3lxTE9FZU0xM1ZkdFdyYS1tM0h4MDNDZU5OOThyaVd6REUwOVpZazJyaTNBdHNEek9hVl9vb3h2VUVVSmJ3NDFBME5qZldVbDJodUFDYjVWaHBWd3FhQUNycnRMRVoxYVoxMnFOOTlybVJuZnVYTERTZTJTQm92NEl3UlRrRjNBRWZPeER5emtnaFRNbUZrSFh3QVQ2WEY5NG9hVVQ5WjRYeE1ZZTZNOC0xLUgwUUVCT2lsRmpmdDRTMXYxV3d6ZWlyNU1naWhNXzg3d1RaSUo4M01MWTBnWEpuWVpULVdndF9mYUI?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 06/12/2026 a las 21:53 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "06/12/2026 21:53",
-      "fecha_iso": "2026-12-06T21:53:00-03:00",
-      "fecha_raw": "06/12/2026 21:53 hs",
-      "antiguedad_horas": 2.9,
-      "timestamp": 1796604780.0,
-      "peso": 1.2
     },
     {
       "titulo": "Peñarol campeón de la Liga AUF Uruguaya 2026: tres títulos en el año, el mejor de la Anual, los goles de Arezo y las manos de Aguerre",
@@ -97,7 +85,7 @@
       "fecha": "06/12/2026 21:48",
       "fecha_iso": "2026-12-06T21:48:00-03:00",
       "fecha_raw": "06/12/2026 21:48 hs",
-      "antiguedad_horas": 3.0,
+      "antiguedad_horas": 3.5,
       "timestamp": 1796604480.0,
       "peso": 1.25
     },
@@ -109,9 +97,21 @@
       "fecha": "06/12/2026 21:33",
       "fecha_iso": "2026-12-06T21:33:33-03:00",
       "fecha_raw": "06/12/2026 21:33 hs",
-      "antiguedad_horas": 3.2,
+      "antiguedad_horas": 3.7,
       "timestamp": 1796603613.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Peñarol: Arezo y Darias sobresalieron en la segunda final del título ante Liverpool",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd3RBYmlNcEgyTGtPakVfS19FaFdWdWFDZkNaeGtvdWhZLS1Pal9RU1pqRnNXTlNwM25DbDhuZW56NENUaEphejFMZVRuRGlMQll1V2FtVnprMnA1UEphZVVRMjRQR3J6WGkxeDFjZDdxMFVtT3d2VHhRc1BmVlFwbFBzc0lkRG1RMGtCMGRXN0lhRWtvLVRSOVFSNm5zdzZ6ZEdGd29Fb0p1MnBsc29oejRKSEhnT21FeTFGZ19iem8tVGgwYzAyZnl30gHuAUFVX3lxTFBoUzNIbllrVFhlMlRNbFpiYWNiNndndm5ka1Q4VXQxWTNXTklySVBCV3BiLUQ5cXVQbkhub0RxVWxCUXVtMDlBcGtJemtBX2N5M0VwYi1BTlZ6eno2NGJOS1JfT2stejRpS2RkSElkNGxWM2xELTlrWkxvTE9RdkRBUWsyNEFhVjlOZGRJekVvUTNaZGVFNnNXbVZkNnM1ck9jSzJhWFc3cjRqb0tPRi0xLXdjUnV1ak84eHdUdTc1aFpRRkpkZ1RzVXVodGJIRm1ILWJZdWdzNFZuWV83MWFUdzhNUFJuXzVqMGx5eUE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 06/12/2026 a las 21:33 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "06/12/2026 21:33",
+      "fecha_iso": "2026-12-06T21:33:00-03:00",
+      "fecha_raw": "06/12/2026 21:33 hs",
+      "antiguedad_horas": 3.7,
+      "timestamp": 1796603580.0,
+      "peso": 1.2
     },
     {
       "titulo": "El camino del Peñarol campeón de Liga AUF: sin Apertura ni Clausura, pero con una Anual clave para el título",
@@ -121,7 +121,7 @@
       "fecha": "06/12/2026 20:57",
       "fecha_iso": "2026-12-06T20:57:16-03:00",
       "fecha_raw": "06/12/2026 20:57 hs",
-      "antiguedad_horas": 3.8,
+      "antiguedad_horas": 4.3,
       "timestamp": 1796601436.0,
       "peso": 1.25
     },
@@ -133,7 +133,7 @@
       "fecha": "06/12/2026 20:54",
       "fecha_iso": "2026-12-06T20:54:00-03:00",
       "fecha_raw": "06/12/2026 20:54 hs",
-      "antiguedad_horas": 3.9,
+      "antiguedad_horas": 4.4,
       "timestamp": 1796601240.0,
       "peso": 1.1
     },
@@ -145,7 +145,7 @@
       "fecha": "06/12/2026 20:53",
       "fecha_iso": "2026-12-06T20:53:00-03:00",
       "fecha_raw": "06/12/2026 20:53 hs",
-      "antiguedad_horas": 3.9,
+      "antiguedad_horas": 4.4,
       "timestamp": 1796601180.0,
       "peso": 1.2
     },
@@ -157,7 +157,7 @@
       "fecha": "06/12/2026 20:36",
       "fecha_iso": "2026-12-06T20:36:00-03:00",
       "fecha_raw": "06/12/2026 20:36 hs",
-      "antiguedad_horas": 4.2,
+      "antiguedad_horas": 4.7,
       "timestamp": 1796600160.0,
       "peso": 1.25
     },
@@ -169,7 +169,7 @@
       "fecha": "06/12/2026 20:06",
       "fecha_iso": "2026-12-06T20:06:39-03:00",
       "fecha_raw": "06/12/2026 20:06 hs",
-      "antiguedad_horas": 4.6,
+      "antiguedad_horas": 5.1,
       "timestamp": 1796598399.0,
       "peso": 1.1
     }
