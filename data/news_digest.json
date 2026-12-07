@@ -1,5 +1,5 @@
 {
-  "actualizado": "07/12/2026 18:15",
+  "actualizado": "07/12/2026 18:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "07/12/2026 15:43",
       "fecha_iso": "2026-12-07T15:43:44-03:00",
       "fecha_raw": "07/12/2026 15:43 hs",
-      "antiguedad_horas": 2.5,
+      "antiguedad_horas": 3.0,
       "timestamp": 1796669024.0,
       "peso": 1.25
     },
@@ -73,9 +73,21 @@
       "fecha": "07/12/2026 15:18",
       "fecha_iso": "2026-12-07T15:18:00-03:00",
       "fecha_raw": "07/12/2026 15:18 hs",
-      "antiguedad_horas": 3.0,
+      "antiguedad_horas": 3.5,
       "timestamp": 1796667480.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "El posteo del Dibu Martínez a Pezzella por su título con Peñarol y la emoción del zaguero",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVHU0QzhmMHVDSV9WYWRFUFVXTnJGZmF2RHpVQ1RKVlV4Vkx2LVN6WkNzMlJpX1FEV1VCeGZnWmREZ3NsTmpaUHVBSkRlaWxRQTlXUG9OVEFSVnZnazd6eWZsdFdBWU8tUnZVNHRLeXFVWUFSSEVmUDR5ZXFHLUtvZWVvUjdrR1VMNTVDbmY0aldvSUF1T29BSThhb0VxMW5mTnBIdzFPRHExZlhMeERFeC1pVlYzRkg5ZFRDcUE4MTNQNHY1dDB4Y21xRjNPZ3k5NWlz?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 15:17 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "07/12/2026 15:17",
+      "fecha_iso": "2026-12-07T15:17:00-03:00",
+      "fecha_raw": "07/12/2026 15:17 hs",
+      "antiguedad_horas": 3.5,
+      "timestamp": 1796667420.0,
+      "peso": 1.2
     },
     {
       "titulo": "Los 43 campeones de Peñarol en la Liga AUF Uruguaya 2026; repasá todos los futbolistas que utilizó Diego Aguirre en la temporada",
@@ -85,7 +97,7 @@
       "fecha": "07/12/2026 14:30",
       "fecha_iso": "2026-12-07T14:30:00-03:00",
       "fecha_raw": "07/12/2026 14:30 hs",
-      "antiguedad_horas": 3.8,
+      "antiguedad_horas": 4.3,
       "timestamp": 1796664600.0,
       "peso": 1.25
     },
@@ -97,9 +109,21 @@
       "fecha": "07/12/2026 12:45",
       "fecha_iso": "2026-12-07T12:45:00-03:00",
       "fecha_raw": "07/12/2026 12:45 hs",
-      "antiguedad_horas": 5.5,
+      "antiguedad_horas": 6.0,
       "timestamp": 1796658300.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "El mensaje de Matías Arezo dirigido a un ahora excandidato a la presidencia de Peñarol que cuestionó la celeridad de su fichaje y le exigió ser campeón",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPSkp2N2V5ZFJCWmE0WDM0OU9yckFIa0tFUnE2ZDBrVXNWSXhPT0tJZEVmTWUwbmJ6VElrX2lmWHRjcjlwUkU3ZDVEaVVZRXpnZ0s0RHpNZHNCUGppeWhLcXkyZGctWTVnMEFxU29RQjc0XzdxWHRXT04tbTBxbGhHRzhMVFd0YlF5dldIS1QwZXJVcjdCeWNyWFFDVVlzMWZMVF9nbFZobnVmZW5XMDI4Zjc0eUJNLWx6bDEwWHk4cjNoUHlmNllGdFA2R3lZWXpiQnZac1FjTUp5Z1VPMndsa3ZjZjVNWDFtaTNxSnZPeUtqLThNeU1OeV9sXzNwWW50X2l6LUJtbUp6UHh3bm83RFJ2X23SAZoCQVVfeXFMTkI1LU9sdkVRQ2ZVZHJtaVJ5enlaeGNqMlN2c1JhME5Pc19YOVlxU2lSb1owZTAweGpQeVlIQm81YTFkSU10dnFMMWx1NVdObkYtUlZuYjdRMjZIMkYxVmc4S3JjMEVINE1odVRxVXhJcUl0Q2NvV0Q3a3FGT0x4aTdwNlV1eW5JU0VWR3FONHBtQkMzeVNoZ05TWjAtMFBsV2RWQXVLU3k2RjNOY3FlTkYxaVlnM1Z4a28tSzczVFRwVFJRQkRsZzNWbUVjTGlUZDJxZ1RfU2RNM3BKSW5PcENxUUhKTnByVGdLa1VfUDhXOGhKdGl2c3plZ2RpbDVNRjRUZHFsVjFmNzZjN045TGh1R1p4T1NhdWt3?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 12:01 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "07/12/2026 12:01",
+      "fecha_iso": "2026-12-07T12:01:00-03:00",
+      "fecha_raw": "07/12/2026 12:01 hs",
+      "antiguedad_horas": 6.7,
+      "timestamp": 1796655660.0,
+      "peso": 1.25
     },
     {
       "titulo": "La fiesta del campeón 2026, en fotos: así celebró Peñarol su nuevo Campeonato Uruguayo",
@@ -109,7 +133,7 @@
       "fecha": "07/12/2026 11:40",
       "fecha_iso": "2026-12-07T11:40:19-03:00",
       "fecha_raw": "07/12/2026 11:40 hs",
-      "antiguedad_horas": 6.6,
+      "antiguedad_horas": 7.1,
       "timestamp": 1796654419.0,
       "peso": 1.1
     },
@@ -121,7 +145,7 @@
       "fecha": "07/12/2026 09:55",
       "fecha_iso": "2026-12-07T09:55:00-03:00",
       "fecha_raw": "07/12/2026 09:55 hs",
-      "antiguedad_horas": 8.3,
+      "antiguedad_horas": 8.8,
       "timestamp": 1796648100.0,
       "peso": 1.2
     },
@@ -133,7 +157,7 @@
       "fecha": "07/12/2026 09:04",
       "fecha_iso": "2026-12-07T09:04:00-03:00",
       "fecha_raw": "07/12/2026 09:04 hs",
-      "antiguedad_horas": 9.2,
+      "antiguedad_horas": 9.7,
       "timestamp": 1796645040.0,
       "peso": 1.25
     },
@@ -145,33 +169,9 @@
       "fecha": "07/12/2026 07:53",
       "fecha_iso": "2026-12-07T07:53:00-03:00",
       "fecha_raw": "07/12/2026 07:53 hs",
-      "antiguedad_horas": 10.4,
+      "antiguedad_horas": 10.9,
       "timestamp": 1796640780.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Mirá En Clave País, el streaming de El País, en vivo: Peñarol campeón uruguayo y entrevista a Mario Bidegain",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPcnhiamMzWURIYXI2NnJ0OFJNUGxGd1VVZXZhY2lsUmJGeHVVeFQ2REM0UHU2TWF0MjlpX3VmV3NLSmVKd1dnVDN4aktPbVdNbTNBMTMtbmRqUEpZclA2Z3RyMkEzLUMyN3BDTldkOUlkVHVHQTVjdXU5bTV6eVEzV3NuQktqNEtvQUlJN0FHUWtCUE1QbzVwTXB5VWhKVTB4VTA1amh6WkN3OUJtb1BXZU1MYm1TWHFEc1NzUmtkakFzcGhMcU1qMDFrT2FzM29lTDVVODgxQUU1YUY0SFJGU0g2NkZMRVpFSEFaTjA0cmFuUFM3cFhlNFBqQ0dzTDIxdXFjeHd1eS12WjFOSW45bVc5NDQxUQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 07/12/2026 a las 07:31 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "07/12/2026 07:31",
-      "fecha_iso": "2026-12-07T07:31:21-03:00",
-      "fecha_raw": "07/12/2026 07:31 hs",
-      "antiguedad_horas": 10.7,
-      "timestamp": 1796639481.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "“No sé qué más quieren de un club”: ¿Qué dijo Ignacio Ruglio tras el título de Peñarol?",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcVAwT19jQ3hrNktMMV9RbE43UDRIUmtocFNxcjRadXNwejF1SFd1NnA3WVRnSFA5c3JXeTE5SGF1Mm1wTHBmZ0pOalhVZ216QTZQX1lua2FKNjdBVFVkOXo0ajZYYWtvRXg2RVFObzBIX0Y1VDY1RzJWSUtIVFhMclphWnhqWFBmOWxMTkpJMjk4bzlOYkRqN29IRnBlRVNuZUNVR1RzRHZBeWJ5MEFuWFJGbTNUWnZIdzJPN2dLRG5rVTB1RkN5ZVktdnR0Z9IB8gFBVV95cUxQSjJvMlU1MC1fZUNHRzk3TlE1bl9CWkY5cFJIRFhCN2tTakNPZlFELWRYZDJ3VlRaNU93TnY2RmZuSWw5b3d6bVMxREw1QTY0bklDS2ZNMi1EaWVIR091QzMwSXptSnFmYTh1UWNBWGRyOS1IdW9ueTRObVBUdFk0TkhxalkxYWdkR3FBb3hIbnlPOGx4SU1XaFNtZF8yakFuMGxHaVh0V0xMQTE1Yy1aZVVwMmNQallOYnRKUXowdmN2UXJIdUktZ0RsTEVZMFBVX1dmUnRkRDFqLU5mVm9IODZDemdEVGQ3dHJfT0FXRk5IUQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 07:00 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "07/12/2026 07:00",
-      "fecha_iso": "2026-12-07T07:00:00-03:00",
-      "fecha_raw": "07/12/2026 07:00 hs",
-      "antiguedad_horas": 11.3,
-      "timestamp": 1796637600.0,
-      "peso": 1.2
     }
   ]
 }
