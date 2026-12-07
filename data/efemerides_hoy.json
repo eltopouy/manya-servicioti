@@ -2,101 +2,98 @@
   "fecha_consulta": "06/12/2026",
   "dia_mes": "6 de Diciembre",
   "fuente": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
-  "total_partidos_dia": 7,
+  "total_partidos_dia": 9,
   "partidos_historicos": [
     {
-      "fecha": "2017-12-06",
-      "ano": "2017",
-      "rival": "Defensor Sporting",
+      "fecha": "2021-12-07",
+      "ano": "2021",
+      "rival": "Plaza Colonia",
       "goles_penarol": 1,
-      "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 Defensor Sporting",
+      "goles_rival": 1,
+      "resultado": "Peñarol 1 - 1 Plaza Colonia",
       "torneo": "Campeonato Uruguayo",
       "estadio": "Centenario",
-      "goles_detalle": "Cristian Rodríguez (P) 90+3'"
+      "goles_detalle": "Renzo López (Pl) 35' y Facundo Torres (Pe) 40'"
     },
     {
-      "fecha": "2015-12-06",
-      "ano": "2015",
-      "rival": "Juventud de Las Piedras",
-      "goles_penarol": 1,
+      "fecha": "2013-12-07",
+      "ano": "2013",
+      "rival": "Liverpool",
+      "goles_penarol": 2,
       "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 Juventud de Las Piedras",
+      "resultado": "Peñarol 2 - 0 Liverpool",
       "torneo": "Torneo Apertura",
       "estadio": "Centenario",
-      "goles_detalle": "Cristian Palacios (P) 25'"
+      "goles_detalle": "Luis Aguiar (P) 14' y Jonathan Rodríguez (P) 17'"
     },
     {
-      "fecha": "1996-12-06",
-      "ano": "1996",
-      "rival": "River Plate",
-      "goles_penarol": 3,
-      "goles_rival": 0,
-      "resultado": "Peñarol 3 - 0 River Plate",
-      "torneo": "Torneo Liguilla Pre Libertadores",
+      "fecha": "1985-12-07",
+      "ano": "1985",
+      "rival": "Danubio",
+      "goles_penarol": 4,
+      "goles_rival": 1,
+      "resultado": "Peñarol 4 - 1 Danubio",
+      "torneo": "Campeonato Uruguayo",
       "estadio": "Centenario",
-      "goles_detalle": "Carlos Aguilera (P) 18', Carlos Aguilera (P) 46' de penal y Carlos Aguilera (P) 59'"
+      "goles_detalle": "Antonio Alzamendi (2) 23' y 55', Sergio Daniel Oddine 83' y Eliseo Rivero 86'"
     },
     {
-      "fecha": "1995-12-06",
-      "ano": "1995",
-      "rival": "River Plate",
+      "fecha": "1980-12-07",
+      "ano": "1980",
+      "rival": "Sud América",
+      "goles_penarol": 4,
+      "goles_rival": 1,
+      "resultado": "Peñarol 4 - 1 Sud América",
+      "torneo": "Torneo Montevideo",
+      "estadio": "Luis Alberto Tróccoli",
+      "goles_detalle": "Daniel Cáceres 29', Alberto Santelli (2) 68' y 87' y Alfredo Arias 82'"
+    },
+    {
+      "fecha": "1978-12-07",
+      "ano": "1978",
+      "rival": "Montevideo Wanderers",
       "goles_penarol": 2,
       "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 River Plate",
+      "resultado": "Peñarol 2 - 1 Montevideo Wanderers",
       "torneo": "Torneo Liguilla Pre Libertadores",
       "estadio": "Centenario",
-      "goles_detalle": "Federico Magallanes (P) 44', Federico Magallanes (P) 66' y Fernando Picún (R) 90'"
+      "goles_detalle": "Ildo Maneiro 16' y 27'"
     },
     {
-      "fecha": "1981-12-06",
-      "ano": "1981",
-      "rival": "Danubio",
-      "goles_penarol": 1,
-      "goles_rival": 1,
-      "resultado": "Peñarol 1 - 1 Danubio",
+      "fecha": "1969-12-07",
+      "ano": "1969",
+      "rival": "Sud América",
+      "goles_penarol": 6,
+      "goles_rival": 0,
+      "resultado": "Peñarol 6 - 0 Sud América",
       "torneo": "Campeonato Uruguayo",
       "estadio": "Centenario",
-      "goles_detalle": "Rubén Paz 54'"
+      "goles_detalle": "Pedro Rocha (3) 5' de penal, 8' y 45', Alberto Spencer 11', Julio Losada 19' y Milton Viera 78'"
     },
     {
-      "fecha": "1971-12-06",
-      "ano": "1971",
-      "rival": "Danubio",
-      "goles_penarol": 2,
-      "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 Danubio",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Omar Caetano 25' de penal y Alfredo Lamas 52'"
-    },
-    {
-      "fecha": "1936-12-06",
-      "ano": "1936",
-      "rival": "Rampla Juniors",
+      "fecha": "1961-12-07",
+      "ano": "1961",
+      "rival": "Boca Juniors",
       "goles_penarol": 3,
       "goles_rival": 0,
-      "resultado": "Peñarol 3 - 0 Rampla Juniors",
+      "resultado": "Peñarol 3 - 0 Boca Juniors",
+      "torneo": "Amistoso (internacional)",
+      "estadio": "Centenario",
+      "goles_detalle": "José Sasía (P) 52', Alberto Spencer (P) 58' y Luis Cubilla (P) 80'"
+    },
+    {
+      "fecha": "1952-12-07",
+      "ano": "1952",
+      "rival": "Sud América",
+      "goles_penarol": 4,
+      "goles_rival": 1,
+      "resultado": "Peñarol 4 - 1 Sud América",
       "torneo": "Campeonato Uruguayo",
-      "estadio": "Parque Almirante Nelson",
-      "goles_detalle": "Severino Varela (P) 40', Juan José García (P) 62' y Segundo Villadóniga (P) 75'"
+      "estadio": "Centenario",
+      "goles_detalle": "Óscar Míguez (2) 6' y 46', Julio César Abbadie 22' y Juan Eduardo Hohberg 49'"
     }
   ],
   "cumpleanos_glorias": [
-    {
-      "nombre": "Alberto Spencer",
-      "fecha_nacimiento": "1937-12-06T00:00:00.000Z",
-      "partidos": null,
-      "goles": null,
-      "titulos": 0
-    },
-    {
-      "nombre": "Walkir Silva",
-      "fecha_nacimiento": "1959-12-06T00:00:00.000Z",
-      "partidos": null,
-      "goles": null,
-      "titulos": 0
-    },
     {
       "nombre": "Raúl Schiaffino",
       "fecha_nacimiento": "1923-12-07T00:00:00.000Z",

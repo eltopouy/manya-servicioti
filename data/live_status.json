@@ -1,19 +1,19 @@
 {
-  "actualizado": "06/12/2026 20:45",
+  "actualizado": "06/12/2026 21:15",
   "schema_version": "11.0",
-  "fase_partido": "EN_VIVO",
-  "estado_ciclo_vida": "EN_VIVO",
+  "fase_partido": "PREVIA",
+  "estado_ciclo_vida": "PREVIA",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 70.8,
+  "horas_desde_ultimo_partido": 71.3,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
-  "alerta_banner": "🔴 EN VIVO AHORA: Peñarol 1 - 0 Liverpool (86')",
+  "alerta_banner": "🏆 ¡PEÑAROL CAMPEÓN DE LA TABLA ANUAL (69 PTS)! Clasificado directo a la Gran Final del Uruguayo 2026 (rival: Liverpool).",
   "resumen_temporada": {
-    "penarol_anual_pts": 67,
+    "penarol_anual_pts": 69,
     "penarol_anual_pos": 1,
     "penarol_anual_pj": 37,
-    "penarol_anual_dg": "+24",
+    "penarol_anual_dg": "+25",
     "penarol_clausura_pts": 26,
     "penarol_clausura_pos": 4,
     "penarol_clausura_pj": 15,
@@ -24,97 +24,98 @@
       "fecha_semifinal": "Domingo 29/11/2026",
       "semifinal_espn_event_id": "",
       "ganador_semifinal": "Liverpool",
-      "finales": "Peñarol vs Liverpool • Domingo 06/12/2026 19:00 hs"
+      "finales": "Peñarol (Campeón Tabla Anual) vs Liverpool — Ida: Jueves 3/12 • Vuelta: Domingo 6/12"
     }
   },
   "partido_activo": {
-    "event_id": "401936534",
-    "es_partido_oficial_espn": true,
+    "event_id": "uf2026_final_ida",
+    "es_partido_oficial_espn": false,
+    "es_definicion_final": true,
     "nombre": "Peñarol vs Liverpool",
-    "fecha_iso": "2026-12-06T19:00:00-03:00",
-    "fecha_legible": "Domingo 06/12/2026 19:00 hs",
-    "torneo": "Campeonato Uruguayo 2026",
-    "estadio": "Estadio Campeón del Siglo",
+    "fecha_iso": "2026-12-03T20:00:00-03:00",
+    "fecha_legible": "Jueves 03/12/2026 • Horario a confirmar AUF",
+    "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
+    "estadio": "Estadio Campeón del Siglo / Sede a sortear",
     "local": {
       "id": "2683",
       "nombre": "Peñarol",
-      "abreviatura": "PEN",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
+      "abreviatura": "CAP",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
-      "goles": "1",
-      "es_penarol": true,
-      "winner": false,
-      "shootout_score": null
+      "goles": "-",
+      "es_penarol": true
     },
     "visitante": {
-      "id": "5492",
+      "id": "tbd",
       "nombre": "Liverpool",
       "abreviatura": "LIV",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
       "escudo": "assets/img/escudos/escudo_liverpool.webp",
-      "goles": "0",
-      "es_penarol": false,
-      "winner": false,
-      "shootout_score": null
+      "goles": "-",
+      "es_penarol": false
     },
-    "minuto_reloj": "86'",
-    "tiempo_periodo": 2,
-    "completado": false,
-    "state": "in",
     "tv": "VTV Plus / Disney+ Premium",
-    "es_hoy": true,
-    "fase": "EN_VIVO",
-    "detalles_avanzados": {
-      "goles": [
-        {
-          "minuto": "9'",
-          "texto": "Matías Arezo (Peñarol) Gol a los 9'",
-          "equipo": "Peñarol"
-        }
-      ],
-      "tarjetas": [],
-      "estadisticas": {},
-      "titulares_penarol": [],
-      "suplentes_penarol": [],
-      "titulares_rival": []
-    }
+    "completado": false,
+    "state": "pre",
+    "es_hoy": false,
+    "nota_definicion": "Peñarol conquistó la Tabla Anual con 69 puntos, aseguró fase de grupos de Copa Libertadores 2027 y disputará la Gran Final del Uruguayo frente a Liverpool.",
+    "semifinal": {
+      "detectada_espn": false,
+      "event_id": "",
+      "equipos": "Racing vs Liverpool",
+      "fecha_tentativa": "Domingo 29/11/2026",
+      "fecha_iso": "",
+      "estadio": "Estadio Centenario (a confirmar AUF)",
+      "state": "pre",
+      "completado": false,
+      "marcador": "",
+      "ganador": "Liverpool",
+      "contexto": "Campeón Apertura (Racing) vs Campeón Clausura (Liverpool)"
+    },
+    "fase": "PREVIA",
+    "detalles_avanzados": {}
   },
   "proximo_partido": {
-    "event_id": "401936534",
-    "es_partido_oficial_espn": true,
+    "event_id": "uf2026_final_ida",
+    "es_partido_oficial_espn": false,
+    "es_definicion_final": true,
     "nombre": "Peñarol vs Liverpool",
-    "fecha_iso": "2026-12-06T19:00:00-03:00",
-    "fecha_legible": "Domingo 06/12/2026 19:00 hs",
-    "torneo": "Campeonato Uruguayo 2026",
-    "estadio": "Estadio Campeón del Siglo",
+    "fecha_iso": "2026-12-03T20:00:00-03:00",
+    "fecha_legible": "Jueves 03/12/2026 • Horario a confirmar AUF",
+    "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
+    "estadio": "Estadio Campeón del Siglo / Sede a sortear",
     "local": {
       "id": "2683",
       "nombre": "Peñarol",
-      "abreviatura": "PEN",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
+      "abreviatura": "CAP",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
-      "goles": "1",
-      "es_penarol": true,
-      "winner": false,
-      "shootout_score": null
+      "goles": "-",
+      "es_penarol": true
     },
     "visitante": {
-      "id": "5492",
+      "id": "tbd",
       "nombre": "Liverpool",
       "abreviatura": "LIV",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
       "escudo": "assets/img/escudos/escudo_liverpool.webp",
-      "goles": "0",
-      "es_penarol": false,
-      "winner": false,
-      "shootout_score": null
+      "goles": "-",
+      "es_penarol": false
     },
-    "minuto_reloj": "86'",
-    "tiempo_periodo": 2,
-    "completado": false,
-    "state": "in",
     "tv": "VTV Plus / Disney+ Premium",
-    "es_hoy": true
+    "completado": false,
+    "state": "pre",
+    "es_hoy": false,
+    "nota_definicion": "Peñarol conquistó la Tabla Anual con 69 puntos, aseguró fase de grupos de Copa Libertadores 2027 y disputará la Gran Final del Uruguayo frente a Liverpool.",
+    "semifinal": {
+      "detectada_espn": false,
+      "event_id": "",
+      "equipos": "Racing vs Liverpool",
+      "fecha_tentativa": "Domingo 29/11/2026",
+      "fecha_iso": "",
+      "estadio": "Estadio Centenario (a confirmar AUF)",
+      "state": "pre",
+      "completado": false,
+      "marcador": "",
+      "ganador": "Liverpool",
+      "contexto": "Campeón Apertura (Racing) vs Campeón Clausura (Liverpool)"
+    }
   },
   "ultimo_partido": {
     "event_id": "401936535",
@@ -438,41 +439,48 @@
   ],
   "proximos_partidos": [
     {
-      "event_id": "401936534",
-      "es_partido_oficial_espn": true,
+      "event_id": "uf2026_final_ida",
+      "es_partido_oficial_espn": false,
+      "es_definicion_final": true,
       "nombre": "Peñarol vs Liverpool",
-      "fecha_iso": "2026-12-06T19:00:00-03:00",
-      "fecha_legible": "Domingo 06/12/2026 19:00 hs",
-      "torneo": "Campeonato Uruguayo 2026",
-      "estadio": "Estadio Campeón del Siglo",
+      "fecha_iso": "2026-12-03T20:00:00-03:00",
+      "fecha_legible": "Jueves 03/12/2026 • Horario a confirmar AUF",
+      "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
+      "estadio": "Estadio Campeón del Siglo / Sede a sortear",
       "local": {
         "id": "2683",
         "nombre": "Peñarol",
-        "abreviatura": "PEN",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
+        "abreviatura": "CAP",
         "escudo": "assets/img/escudos/escudo_penarol.webp",
-        "goles": "1",
-        "es_penarol": true,
-        "winner": false,
-        "shootout_score": null
+        "goles": "-",
+        "es_penarol": true
       },
       "visitante": {
-        "id": "5492",
+        "id": "tbd",
         "nombre": "Liverpool",
         "abreviatura": "LIV",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
         "escudo": "assets/img/escudos/escudo_liverpool.webp",
-        "goles": "0",
-        "es_penarol": false,
-        "winner": false,
-        "shootout_score": null
+        "goles": "-",
+        "es_penarol": false
       },
-      "minuto_reloj": "86'",
-      "tiempo_periodo": 2,
-      "completado": false,
-      "state": "in",
       "tv": "VTV Plus / Disney+ Premium",
-      "es_hoy": true
+      "completado": false,
+      "state": "pre",
+      "es_hoy": false,
+      "nota_definicion": "Peñarol conquistó la Tabla Anual con 69 puntos, aseguró fase de grupos de Copa Libertadores 2027 y disputará la Gran Final del Uruguayo frente a Liverpool.",
+      "semifinal": {
+        "detectada_espn": false,
+        "event_id": "",
+        "equipos": "Racing vs Liverpool",
+        "fecha_tentativa": "Domingo 29/11/2026",
+        "fecha_iso": "",
+        "estadio": "Estadio Centenario (a confirmar AUF)",
+        "state": "pre",
+        "completado": false,
+        "marcador": "",
+        "ganador": "Liverpool",
+        "contexto": "Campeón Apertura (Racing) vs Campeón Clausura (Liverpool)"
+      }
     }
   ],
   "torneo_activo_id": "anual",
@@ -482,14 +490,14 @@
       "equipo": "Peñarol",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
       "es_penarol": true,
-      "pts": 67,
+      "pts": 69,
       "pj": 37,
-      "pg": 19,
-      "pe": 11,
+      "pg": 20,
+      "pe": 10,
       "pp": 7,
       "gf": 54,
-      "gc": 30,
-      "dg": "+24"
+      "gc": 29,
+      "dg": "+25"
     },
     {
       "pos": 2,
@@ -524,14 +532,14 @@
       "equipo": "Liverpool",
       "escudo": "assets/img/escudos/escudo_liverpool.webp",
       "es_penarol": false,
-      "pts": 63,
+      "pts": 62,
       "pj": 37,
       "pg": 17,
-      "pe": 12,
-      "pp": 8,
-      "gf": 50,
+      "pe": 11,
+      "pp": 9,
+      "gf": 49,
       "gc": 33,
-      "dg": "+17"
+      "dg": "+16"
     },
     {
       "pos": 5,
@@ -708,14 +716,14 @@
       "equipo": "Peñarol",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
       "es_penarol": true,
-      "pts": 67,
+      "pts": 69,
       "pj": 37,
-      "pg": 19,
-      "pe": 11,
+      "pg": 20,
+      "pe": 10,
       "pp": 7,
       "gf": 54,
-      "gc": 30,
-      "dg": "+24"
+      "gc": 29,
+      "dg": "+25"
     },
     {
       "pos": 2,
@@ -750,14 +758,14 @@
       "equipo": "Liverpool",
       "escudo": "assets/img/escudos/escudo_liverpool.webp",
       "es_penarol": false,
-      "pts": 63,
+      "pts": 62,
       "pj": 37,
       "pg": 17,
-      "pe": 12,
-      "pp": 8,
-      "gf": 50,
+      "pe": 11,
+      "pp": 9,
+      "gf": 49,
       "gc": 33,
-      "dg": "+17"
+      "dg": "+16"
     },
     {
       "pos": 5,
@@ -1238,7 +1246,7 @@
       "nombre": "Tabla Anual Acumulada Oficial (AUF)",
       "nombre_corto": "Tabla Anual",
       "icono": "🏆",
-      "badge": "Campeón Anual • 67 pts",
+      "badge": "Campeón Anual • 69 pts",
       "es_proximo": true,
       "datos": [
         {
@@ -1246,14 +1254,14 @@
           "equipo": "Peñarol",
           "escudo": "assets/img/escudos/escudo_penarol.webp",
           "es_penarol": true,
-          "pts": 67,
+          "pts": 69,
           "pj": 37,
-          "pg": 19,
-          "pe": 11,
+          "pg": 20,
+          "pe": 10,
           "pp": 7,
           "gf": 54,
-          "gc": 30,
-          "dg": "+24"
+          "gc": 29,
+          "dg": "+25"
         },
         {
           "pos": 2,
@@ -1288,14 +1296,14 @@
           "equipo": "Liverpool",
           "escudo": "assets/img/escudos/escudo_liverpool.webp",
           "es_penarol": false,
-          "pts": 63,
+          "pts": 62,
           "pj": 37,
           "pg": 17,
-          "pe": 12,
-          "pp": 8,
-          "gf": 50,
+          "pe": 11,
+          "pp": 9,
+          "gf": 49,
           "gc": 33,
-          "dg": "+17"
+          "dg": "+16"
         },
         {
           "pos": 5,
@@ -1792,44 +1800,82 @@
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
     "temperatura_c": 20.1,
-    "sensacion_c": 22.2,
-    "viento_kmh": 3.0,
-    "humedad_pct": 83,
+    "sensacion_c": 21.8,
+    "viento_kmh": 4.7,
+    "humedad_pct": 81,
     "weather_code": 1,
     "condicion": "Mayormente despejado en el Campeón del Siglo",
     "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
     "pronostico_partido": {
-      "disponible": true,
-      "partido": "Peñarol vs Liverpool",
-      "estadio": "Estadio Campeón del Siglo",
-      "hora_objetivo": "2026-12-06T19:00",
-      "fecha_legible": "Domingo 06/12/2026 19:00 hs",
-      "temperatura_c": 22.9,
-      "sensacion_c": 24.5,
-      "prob_lluvia_pct": 1,
-      "viento_kmh": 6.9,
-      "weather_code": 1,
-      "condicion": "Mayormente despejado en el Campeón del Siglo",
-      "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana."
+      "disponible": false
     },
-    "actualizado": "06/12/2026 20:45"
+    "actualizado": "06/12/2026 21:15"
   },
   "minuto_a_minuto": [
     {
       "minuto": "1'",
       "icono": "🟢",
       "tipo": "inicio",
-      "titulo": "Comenzó el partido en Estadio Campeón del Siglo",
-      "descripcion": "Rueda la pelota para Peñarol vs Liverpool por Campeonato Uruguayo 2026."
+      "titulo": "Comenzó el partido en Parque Alfredo Víctor Viera",
+      "descripcion": "Rueda la pelota para Liverpool vs Peñarol por Campeonato Uruguayo • Championship Playoff Finals (Árbitro: Andrés Matonte)."
     },
     {
-      "minuto": "9'",
+      "minuto": "44'",
+      "icono": "⚽",
+      "tipo": "gol_rival",
+      "titulo": "Gol de Liverpool",
+      "descripcion": "Rubén Betancourt (Liverpool) Gol a los 44'"
+    },
+    {
+      "minuto": "46'",
+      "icono": "🔄",
+      "tipo": "cambio",
+      "titulo": "Variante en Peñarol",
+      "descripcion": "Ingresó Thiago Espinosa en lugar de Ignacio Alegre."
+    },
+    {
+      "minuto": "46'",
+      "icono": "🔄",
+      "tipo": "cambio",
+      "titulo": "Variante en Peñarol",
+      "descripcion": "Ingresó Lucas Ferreira en lugar de Nahuel Herrera."
+    },
+    {
+      "minuto": "53'",
       "icono": "⚽",
       "tipo": "gol_penarol",
       "titulo": "¡GOOOL DE PEÑAROL!",
-      "descripcion": "Matías Arezo (Peñarol) Gol a los 9'"
+      "descripcion": "Matías Arezo (Peñarol) Gol a los 53'"
+    },
+    {
+      "minuto": "74'",
+      "icono": "🔄",
+      "tipo": "cambio",
+      "titulo": "Variante en Peñarol",
+      "descripcion": "Ingresó Luis Angulo en lugar de Maximiliano Olivera."
+    },
+    {
+      "minuto": "74'",
+      "icono": "🔄",
+      "tipo": "cambio",
+      "titulo": "Variante en Peñarol",
+      "descripcion": "Ingresó Franco González en lugar de Leonel Jaime."
+    },
+    {
+      "minuto": "80'",
+      "icono": "🔄",
+      "tipo": "cambio",
+      "titulo": "Variante en Peñarol",
+      "descripcion": "Ingresó Abel Hernández en lugar de Matías Arezo."
+    },
+    {
+      "minuto": "90'",
+      "icono": "🏁",
+      "tipo": "final",
+      "titulo": "Final del partido: Liverpool 1 - 1 Peñarol",
+      "descripcion": "Pitazo final en Parque Alfredo Víctor Viera. Resultado definitivo: Liverpool 1 - 1 Peñarol."
     }
   ],
-  "minuto_a_minuto_event_id": "401936534",
+  "minuto_a_minuto_event_id": "401936535",
   "blogger_live_url": "https://www.servicioti.com.uy/p/penarol-proximo-partido-radiografia.html"
 }
