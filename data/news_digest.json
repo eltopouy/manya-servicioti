@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 21:45",
+  "actualizado": "06/12/2026 22:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,9 +61,21 @@
       "fecha": "06/12/2026 21:33",
       "fecha_iso": "2026-12-06T21:33:33-03:00",
       "fecha_raw": "06/12/2026 21:33 hs",
-      "antiguedad_horas": 0.2,
+      "antiguedad_horas": 0.7,
       "timestamp": 1796603613.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "El camino del Peñarol campeón de Liga AUF: sin Apertura ni Clausura, pero con una Anual clave para el título",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYVV2V0toZW02TWV6NWlKc0hkVER6eEpIdE1BYzNUbjBDVTVtemFOWWtBOS1NUnFOU3VDQW90Y3lJMmVEaEFuZXktYzdiMnkzbFB5aFZsZURFX3FoQ2MwcmdKUF9NTTk4WlpVZHFMSERCTjRRdld1eW5mc2JNMXN5VXpRZENXdkJtdXRXUzg1VFQyYXBGVlAzMURiamhRUWxlME1hV0JYeEt6S2ZidzJJZExPQzFLODZqb1ctYW00bUJOSU9lQW12ZUxfMG5rNUxxcHF1Q2dUSHdXTExyUjJVRw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 06/12/2026 a las 20:57 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "06/12/2026 20:57",
+      "fecha_iso": "2026-12-06T20:57:16-03:00",
+      "fecha_raw": "06/12/2026 20:57 hs",
+      "antiguedad_horas": 1.3,
+      "timestamp": 1796601436.0,
+      "peso": 1.25
     },
     {
       "titulo": "Peñarol es campeón uruguayo 2026 tras ganarle 1-0 a Liverpool en el Campeón del Siglo",
@@ -73,7 +85,7 @@
       "fecha": "06/12/2026 20:54",
       "fecha_iso": "2026-12-06T20:54:00-03:00",
       "fecha_raw": "06/12/2026 20:54 hs",
-      "antiguedad_horas": 0.9,
+      "antiguedad_horas": 1.4,
       "timestamp": 1796601240.0,
       "peso": 1.1
     },
@@ -85,9 +97,21 @@
       "fecha": "06/12/2026 20:06",
       "fecha_iso": "2026-12-06T20:06:39-03:00",
       "fecha_raw": "06/12/2026 20:06 hs",
-      "antiguedad_horas": 1.6,
+      "antiguedad_horas": 2.1,
       "timestamp": 1796598399.0,
       "peso": 1.1
+    },
+    {
+      "titulo": "El 1x1 de Peñarol en el primer tiempo de la final de la Liga AUF Uruguaya ante Liverpool: Arezo es la figura Mirasol",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOX1VIWV9WTDRiWnR4Q2hmcEZHdHZkTlpYOWxSeHpoV3lKOXpOR0xJYlJzel92S0lVSlZ6b0FjcnEySnZXcGRLZFh6ZS1MT0tHWXZCd0RQYmMyMGJOLWstQnFOXzJIT1AxY0lQN3ROLVNwZi1LcS1icl9ROUhaYmlfbF9sR0luQW15aFRSa3FiUnFLYjNFU3B6ZmxLU2lqdjlRODJGMFIxZ29KWGJHeGloelVhZ1NXMVdwNU5NQTk4bTNTblVIUzdfYXV0cHRxeHJRZ0ZuVngtcURuWEU1c3Fab0FuSlBYbjZ2bVVGSg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 06/12/2026 a las 19:47 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "06/12/2026 19:47",
+      "fecha_iso": "2026-12-06T19:47:28-03:00",
+      "fecha_raw": "06/12/2026 19:47 hs",
+      "antiguedad_horas": 2.5,
+      "timestamp": 1796597248.0,
+      "peso": 1.25
     },
     {
       "titulo": "Peñarol vs Liverpool: a qué hora juega hoy y dónde ver la finalísima de la Liga AUF Uruguaya 2026",
@@ -97,7 +121,7 @@
       "fecha": "06/12/2026 18:03",
       "fecha_iso": "2026-12-06T18:03:00-03:00",
       "fecha_raw": "06/12/2026 18:03 hs",
-      "antiguedad_horas": 3.7,
+      "antiguedad_horas": 4.2,
       "timestamp": 1796590980.0,
       "peso": 1.25
     },
@@ -109,21 +133,33 @@
       "fecha": "06/12/2026 15:49",
       "fecha_iso": "2026-12-06T15:49:28-03:00",
       "fecha_raw": "06/12/2026 15:49 hs",
-      "antiguedad_horas": 5.9,
+      "antiguedad_horas": 6.4,
       "timestamp": 1796582968.0,
       "peso": 1.25
     },
     {
-      "titulo": "Una alfombra para la gran final de la Liga AUF Uruguaya entre Peñarol vs Liverpool: el video de Emiliano Albín mostrando la puesta a punto del Campeón del Siglo",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxORURvQTFEdEcwdFY3M0xhNXdUMmZxb2RZbWdudkNORlg2a3hEcWdhamJtbnVyaFcyaDdkRE83dHNkYkx3NVVWTm53NDlyeW9CenA1ZThMeG9pY2s3RVB4aHhrWHV3Zi1YcVl5ajFfRWlhRGYwMnNNQ1A1Nk1rQmxPbVJTOW9yaVY0UjN6VkRWQ3JKRzU5RmpMUHRILUpTVGdtZWN3T0RIeWdKb01fbG4xLVJlTWZaQkZuMFNBUlpPaEpCaGd5T20tS2JWLW9UYVNTejdqNjY1N2hwVDRTTlJFSTlteFh6U3BMYnFHdklYSUc5OVlEMEo1VDFVN2ItN1pmTGJEcmxFSHBSLVctczJ6Y3pOa0pGZU3SAZwCQVVfeXFMUGJlWEFIVlZMY0taeWYzVmxDM19HekxURTlnblVTMkVCS0IzRERSRUVEN0pyOWl2OHBjaVo4cjBUcWpNV080M3VqQ1BhRGxrVXRQSjZadzh4UlQ0VWNLLWtOZDZtenZiN185QnZnb0pLR0plWURaX2ZoZXhqb2RyUTFtUmxUVEp6Ti1wT05WY0tnZVFkNmR4RzVPR2xUNENvazNERDFwVFFMd3pwTlNBV0x4bVV6eVEwMkY0UUZZUjRQYmE5QzRId2hGdWI2Q0QtQXg5MXhfaW1tS0hoenVlSDNyWFVOQWFiV2ZHd1BKYUdsemo3Wk9tLTR1dWFqOHBxdVhCVTNVOExqTEFVSklHTENiYzJ6UU9mQndYT0o?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 15:00 hs.",
+      "titulo": "Peñarol tiene a sus 22 elegidos para la final ante Liverpool por la Liga AUF Uruguaya, con el regreso de Leonardo Fernández tras ocho meses",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYnI4ZHV4dnZCbWRGbnBZWlF5blFGM3JWblVjMDlHNUV4UFRJTm9lRGc2YkhmNW9NdnZRVmZFSXB0NlQ1dlRzY08tbHgwaHE3TEZkN1R5ZEhKNUJwaFd6OVZvM0Z0VGt6R0ExN0x4c2ZPQzJJQXRNS2VVXzQzaWZ4YlBUNmt3aTBmYUZ4SmtXZzFYek16Wm9Qb2xlMDI4RDBsbWpZUlllc3NLQzhSTWZEZWRMZ3pGZkx2QVJzS3lOdUgyTDh3TnZOel9pQ0J5aFFGbEJJRHo0Rjc5ZmQzbWI4R3dOZ0NWMzBzMm1VM2Jfc9IB9AFBVV95cUxPaDhRdm52a3BNXzlia0ZZaEJxYmQtMnNZQU1kVVh6eVJHNHdmZFFEc3gyZ3hLYllGT3REdXVURFNmSjE1NkJCbnhpNHlLdXBHOGNZVzVJZmRoOHh5c25pV0ZRd25wMFhUZHlxWWQzZzE2Wl95T0lEUGUxM2lOM1VpY1BJdUNQM1VXX3pWdmFydFhyS2N3aS1UbklMdEJIb2Y2d2NMWlcyUWNuUjBBeV9yMVZvS3BqY3NRbEV3TUFJeXo5Unc2Q08yU2lqRndvdk1COFo1ZXlJNl9jYW9PanNEZEs0RkdVQ0txOWdXdEVFM3NMLWRP?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 13:19 hs.",
       "fuente": "Referí (El Observador)",
-      "fecha": "06/12/2026 15:00",
-      "fecha_iso": "2026-12-06T15:00:00-03:00",
-      "fecha_raw": "06/12/2026 15:00 hs",
-      "antiguedad_horas": 6.8,
-      "timestamp": 1796580000.0,
+      "fecha": "06/12/2026 13:19",
+      "fecha_iso": "2026-12-06T13:19:00-03:00",
+      "fecha_raw": "06/12/2026 13:19 hs",
+      "antiguedad_horas": 8.9,
+      "timestamp": 1796573940.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "“Merece ser campeón”: el mensaje de Barrera por el “último baile” de Aguirre en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc0Y0SjRodGtYZF94Yk84dWxHTFRGV0NkVTNrczhXaVhMaGVISlVuQkVzMTR3OUI2V1FMUmtFVWlKQWJMUTViOWtFXzFyMHVpaFBGRV9MeEtKOWtpNE9ING5FTndUS0ljZzI5SEVTdVNxdkszNTFvc0lIeVFoWXFQUlFhbXFfRUhMR3RJNnh6NlphcUlFRTlKVFpTYUxBTG5VOG92a3pGU2E4RlBnVV9fM0ZvMjRjeWo1WFBrb3hrcDkyLVE3TjhFQlc1akE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 06/12/2026 a las 13:11 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "06/12/2026 13:11",
+      "fecha_iso": "2026-12-06T13:11:00-03:00",
+      "fecha_raw": "06/12/2026 13:11 hs",
+      "antiguedad_horas": 9.1,
+      "timestamp": 1796573460.0,
+      "peso": 1.2
     },
     {
       "titulo": "Freddy García prometió que “Sergio Ramos jugará en Peñarol” si es electo presidente",
@@ -133,45 +169,9 @@
       "fecha": "06/12/2026 11:33",
       "fecha_iso": "2026-12-06T11:33:00-03:00",
       "fecha_raw": "06/12/2026 11:33 hs",
-      "antiguedad_horas": 10.2,
+      "antiguedad_horas": 10.7,
       "timestamp": 1796567580.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Peñarol y Liverpool definen hoy el Campeonato Uruguayo: Leonardo Fernández vuelve al banco de suplentes",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORE0xVUZhc2VNakhPNnByZDB1QS1qUXIzRWdPLXhkQmdSY3p4dVQ5WDhEWG1oRlF5bl91c3JlNWVwVHRzSmpOODIyV3lpQmlKYmRIUExsT0lYTjMxY2FqcFl6VE1nUzI0TlUwVE5mamQ2dWg4ZmJMdkhyM29yVDdRM2xOb2NIR2xvQTN4c3l2Nl8wcW9MN1A0ME5TLWczUXdIZks2VW1SRzk4SzV6aXJFYU1QNm1HODJXRXdmdjc0bkp4OTlORHRvQ1hWUzhvOTlsZXNZ0gHYAUFVX3lxTE5wemRmNUFFdGlYZXhTZFpLNkZDUVR2NEwwb3czSUd6clFWbFVZWGY2b3lOV0ltbHZmQnJaSjlSTWcyaW9QWm42Tk56T1YwaERnNHZ0S3VCbmNJQXNuSTJta05mdkZLczJtRU9fbzZIWW1FOHQ2X21zNWpjek5qMnk3eWRGSHFmSUdLMDV3LXpYXzVvalZQNl95S2JjMEJxQ0RLbTlHcVZFOVlqY0ltWHFBNk5iLUoxbEV0bmg3M2xWdVh4OGxXTXdoZzV3OFJ1TGU4NWo0THFwbA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 06/12/2026 a las 11:05 hs.",
-      "fuente": "Subrayado Deportes",
-      "fecha": "06/12/2026 11:05",
-      "fecha_iso": "2026-12-06T11:05:00-03:00",
-      "fecha_raw": "06/12/2026 11:05 hs",
-      "antiguedad_horas": 10.7,
-      "timestamp": 1796565900.0,
-      "peso": 1.1
-    },
-    {
-      "titulo": "Peñarol y Liverpool definen hoy el Campeonato Uruguayo: entradas agotadas en el Campeón del Siglo",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORU5JUWF5bTZyYm5FWTktcWRTbjcxVWJXNnB3UERDSW5lX251dmRqQVVSOXdSUzcwSXNBUzJjX1ZQWXZxZTFsakNFNDczeGZLdGJOUGt1WVhqbVlvUW1iSFcxTXVsVWtBRnN3VUI4M1U0NGZuZG45VHQ5aUktZUVyMXk5MDVyNkp5Y29FYTI2djluaFo4Q0lWdlZpT1llam1id3hNMUs2a255eklybm9Tem5qcm82cnFIWm9iQl9lXzBkaXpndTFDUkU0RdIB0AFBVV95cUxPY0xnSzRFUkRGNlRsQldHNnFRa3BNRnh4STI1TjFTNDk3YnZ6U3k4WFhiR0RONGF3OF9tX1NtU0UxMUZwSVdLWWp6LWJJQWFDSjJSOTVQV25QbjhsMUJQMXlOM0twVVVRQnAwdld6cllUVDhuRld6bFRUT0xlSlZSYnB4NG9XSXZfWENiS2dBV2ZJaTlmek1JNWdsWnBJSUUtUVJkblVJT3RxX0NrS0R2dFJ0REEwRnB5dzI2SzJEM3lwMEtyXzdDUk1HM2VWUVp0?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 06/12/2026 a las 11:05 hs.",
-      "fuente": "Subrayado Deportes",
-      "fecha": "06/12/2026 11:05",
-      "fecha_iso": "2026-12-06T11:05:00-03:00",
-      "fecha_raw": "06/12/2026 11:05 hs",
-      "antiguedad_horas": 10.7,
-      "timestamp": 1796565900.0,
-      "peso": 1.1
-    },
-    {
-      "titulo": "La sorpresa de Peñarol en el equipo de Diego Aguirre para enfrentar a Liverpool en la final de la Liga AUF Uruguaya, además de lo que suceda con Leonardo Fernández",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMTRBeWRrbXQyclZtUXBiOURrc08zYm1fZ3ZhVkd1YklBVno0TzZtVkV3QUpIaDdvaVRmU2VZNWRLR3hHbzlmamlhNUdWTkc2V1FSZlJsWU5YM1JmVEFqR2pXNk5jaF9JbTY1cTBlUUJrajV3RWU5Z0lpbmppLWhzVHU4NDZuMjFqVlFuWEFQalh4aE9YcHBnV1NRdFhDZWxyOFhtR09vRERFME5OT25fT0NpekZTQUxsMWNhU3prd1AzaWszZUJUX2c5N0hQZ0dldWNkX2xzQzhjVFVqZ0x2UjFyS0FaRDBrdks3VFYyQlNsRldEMkxIeEVmYkY0cVlXSXhMVlJLclNfZHBVUkHSAZMCQVVfeXFMTlVKXy1CR3VIMld5cGFOWm5TWFYyeEMtQXVjOG9vMXFsZXFIc1dMRHB4eW05QXVGSHRoNmllWlNveUhmNlRTNk8yc0lTbldRUEZMTXZQcWRaYy1vaHFFT2lXZVB6TjN3Y2RQVTdjVHhmWXhHUjB2YVAzWENuNFU5ZkszYVA0OHE1OEg4SXBWaWtqTzJQaWVIV3ZzUXVkY1BYd1ZVX2lDUmZnblc4S2FCQ1VBcFJTbE1MNVNhSmZZRzZXMElGRnlpQXY0YVdPOHNWLUVIUGYtSmdSQXJ0TkRkZGh6OFFnUEJLTjJVb2l6aXpZVllTM0R1QVo5cWpWTG5EVmZnLUEzRVNJekIza05PRzZxcTA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 10:39 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "06/12/2026 10:39",
-      "fecha_iso": "2026-12-06T10:39:00-03:00",
-      "fecha_raw": "06/12/2026 10:39 hs",
-      "antiguedad_horas": 11.1,
-      "timestamp": 1796564340.0,
-      "peso": 1.25
     }
   ]
 }
