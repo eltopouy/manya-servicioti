@@ -1,5 +1,5 @@
 {
-  "actualizado": "07/12/2026 07:45",
+  "actualizado": "07/12/2026 08:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "07/12/2026 03:31",
       "fecha_iso": "2026-12-07T03:31:07-03:00",
       "fecha_raw": "07/12/2026 03:31 hs",
-      "antiguedad_horas": 4.2,
+      "antiguedad_horas": 5.2,
       "timestamp": 1796625067.0,
       "peso": 1.25
     },
@@ -73,7 +73,7 @@
       "fecha": "06/12/2026 23:41",
       "fecha_iso": "2026-12-06T23:41:00-03:00",
       "fecha_raw": "06/12/2026 23:41 hs",
-      "antiguedad_horas": 8.1,
+      "antiguedad_horas": 9.1,
       "timestamp": 1796611260.0,
       "peso": 1.05
     },
@@ -85,7 +85,7 @@
       "fecha": "06/12/2026 23:02",
       "fecha_iso": "2026-12-06T23:02:00-03:00",
       "fecha_raw": "06/12/2026 23:02 hs",
-      "antiguedad_horas": 8.7,
+      "antiguedad_horas": 9.7,
       "timestamp": 1796608920.0,
       "peso": 1.2
     },
@@ -97,7 +97,7 @@
       "fecha": "06/12/2026 22:32",
       "fecha_iso": "2026-12-06T22:32:58-03:00",
       "fecha_raw": "06/12/2026 22:32 hs",
-      "antiguedad_horas": 9.2,
+      "antiguedad_horas": 10.2,
       "timestamp": 1796607178.0,
       "peso": 1.05
     },
@@ -109,7 +109,7 @@
       "fecha": "06/12/2026 22:27",
       "fecha_iso": "2026-12-06T22:27:46-03:00",
       "fecha_raw": "06/12/2026 22:27 hs",
-      "antiguedad_horas": 9.3,
+      "antiguedad_horas": 10.3,
       "timestamp": 1796606866.0,
       "peso": 1.05
     },
@@ -121,33 +121,9 @@
       "fecha": "06/12/2026 22:20",
       "fecha_iso": "2026-12-06T22:20:00-03:00",
       "fecha_raw": "06/12/2026 22:20 hs",
-      "antiguedad_horas": 9.4,
+      "antiguedad_horas": 10.4,
       "timestamp": 1796606400.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "La emoción de Diego Aguirre al ganar su cuarta Liga AUF Uruguaya con Peñarol, en finales ante Liverpool: \"Esta fue la que más disfruté\"",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZVZEdm5VelhTZzBVNTlUZElZUmVicUpZbDNGekxQYXAwNEVkQXJqTUp2WXlrRFZka0h1enNFWEJwUnZYdXo0M3VZb05jNzNaNXRCbWN6TkxFRWdqMkVSNTgtQWlmd3k2ZlFUWlhFYllEN3Q0bU91V0NoUWNLT0loRlY3SlR6TGlfWFo1NkNOZFJHQnA4NEJQcEJFUmN5eXVrOHpuU01BdGhYVmpabTJuR0FmN1ZST0VyeFR0a2wtMEhua3hJeHhoNnR1SnRfNDhvWkxacFpISVBTb3NTZ2xSVFVEeXJSOEE5ZWlId0NtM1Rjd1pWVEtF0gH8AUFVX3lxTE96bngySnV6eG1jRGUxVk9aY2QtOEZDZXd2WE1QR1hMQkNWRHRVWldqUkRuempjSi1VUnBGVkt3YXU4VWlZZ1dPVllEV21CSFBKYW83cDhLUjBEODRtbDJjNGxSWk1JYkU1a0t2d20zbXJ0TXdEeDhGRmxlTXd0ZmR3eUVIRFlyN0xaTDNSQ3lPbkhGVGlsQ2lPQVRSU0tCc2d5MVBBOVp0M2VSZ3Nncks5UlJiU1pXOEVTX0dhT1hHLXRHWlZDd3VaX29jQm1SVEE5MHlZM2U5M1lORWtQMzBFTUFwYS1lRkdwWTYwT2gtX21hRlIzOEJPOUxHdw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 21:54 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "06/12/2026 21:54",
-      "fecha_iso": "2026-12-06T21:54:00-03:00",
-      "fecha_raw": "06/12/2026 21:54 hs",
-      "antiguedad_horas": 9.9,
-      "timestamp": 1796604840.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol campeón de la Liga AUF Uruguaya 2026: tres títulos en el año, el mejor de la Anual, los goles de Arezo y las manos de Aguerre",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQa3g2bk1TbEozYkpIRUdBdTJYQmVmS2lMb2dZNEJkdnhscmdBM2QxazRGa3FNUEpnci1NaENzTFJhRU9QQmNMakhTRlZhY0dYRTlhcjN0bE15dkd6QndpUmwxN2k1M1ota0R5aXFaSE5yb3c1Q3A5TE9fUDJseTM0bXBaeVFQeTRtRzFmNzVMYWxDaVdGdGItM3I1WUlJdG8wU3RVQVU2aUxmR2lXUl91bEZRdTJLRk5jcWtfLUwxU2wzSVN3bnhSSkJiNThyZXdQUzZZT2I5QlY3UnJoS05aRjB5dmxONG13Q3ZYTzVxcnZtQWdLd2fSAfsBQVVfeXFMTkIyVnBkdmxUYXBKM3l5UVdoWTNBT1NnWm12YU41aE4xZVYxbFBKRXBiZkFramJKclZkcm1iTlJYYlR1MllQWXY4SGxSM0p3dUF1djRqSlRUeDB4NDlJajBhbWNOcndtcGFMZVFpSmdJbndYWHFOcDhrSFlEb2h4TGl0eC1hS2RVSmhFaUhPRUV3blV1RXBZSzM2aElydDd2SHAyTnZ5UzdlVkFEVHY3ZG5UcnBEaEM4NWhxdll3RGxXQzFoRmFkQS12dXhfMG9IQ1hyUTMzS1VKN3EyemRmd1ZEeHdBTHNVOFVNeDZfYmNyNlV3cDc2YS1yNVk?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 21:48 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "06/12/2026 21:48",
-      "fecha_iso": "2026-12-06T21:48:00-03:00",
-      "fecha_raw": "06/12/2026 21:48 hs",
-      "antiguedad_horas": 10.0,
-      "timestamp": 1796604480.0,
-      "peso": 1.25
     },
     {
       "titulo": "El camino del Peñarol campeón de Liga AUF: sin Apertura ni Clausura, pero con una Anual clave para el título",
@@ -157,7 +133,7 @@
       "fecha": "06/12/2026 20:57",
       "fecha_iso": "2026-12-06T20:57:16-03:00",
       "fecha_raw": "06/12/2026 20:57 hs",
-      "antiguedad_horas": 10.8,
+      "antiguedad_horas": 11.8,
       "timestamp": 1796601436.0,
       "peso": 1.25
     },
@@ -169,8 +145,32 @@
       "fecha": "06/12/2026 20:54",
       "fecha_iso": "2026-12-06T20:54:00-03:00",
       "fecha_raw": "06/12/2026 20:54 hs",
-      "antiguedad_horas": 10.9,
+      "antiguedad_horas": 11.9,
       "timestamp": 1796601240.0,
+      "peso": 1.1
+    },
+    {
+      "titulo": "Uruguayo: Peñarol se consagró campeón luego de vencer 1-0 a Liverpool en el CDS",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdDZ2Rlp2VFY2SUhjWFhiRkljdVU4enFmdFZMMjZRUzFYOS1kbmFVRGZ6OU1RYTVxd0kzN1hXOXB1ZXFpWkJqeVdfWVlfWmZiQWFvWExteVVzWTFobEZiSXh0dDVHMlhRUWljTm5fejhabEgxV2VNd0FDX2w4aURacXkwU2ZBaWhDYk52blFfd0JPQkZ1Y0FzYjJZa2tYSDZnM1FfT3lMM1JTSmtEeElRajVwQWtDVGQ5dlVpV1U5RUlia3Bh?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 06/12/2026 a las 20:53 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "06/12/2026 20:53",
+      "fecha_iso": "2026-12-06T20:53:00-03:00",
+      "fecha_raw": "06/12/2026 20:53 hs",
+      "antiguedad_horas": 11.9,
+      "timestamp": 1796601180.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Final del Uruguayo: Matías Arezo anotó en el inicio del partido y Peñarol le gana 1-0 a Liverpool",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdm1KZFo1SWJ0eE1EbTg2TGpuUHdOQkdMdTBsbHpyQlcyeWVVUng0QjIyUF9SQkI2WGpUdm1VQmtOdWFpbmJ6a2Q1ZDMxQWMzcXRPdWphTEdCbzl5ak85YWtvNlFCeG4wQ0EzV0k1YnQyTzVuaHB1VnltcE1VSVhTdnZTYkU1cm1pSmtEODhNYzZVbUR5eTFxUjU5NXozSkZ1MnY2N3dhSlM4cG8zR0hvYVM0TUU5ZjNzZFp3c2F0WEU3eFpHQWlVMtIBzgFBVV95cUxPVC16Ry1Ld0N6SGZENnpNUnFibW4yS1UxdVZCb3BGa0dtTUtyVlV6WkRaN0RFRG85MnVja0tVOXFUUjFrSV9oZGo5SEEwX0RzbGF2NTZNSjhpTHNtTHBhOWw4Uy14MG5EVnFGUEd5QVc5X2U5RWRfNnVCTF9McFU0Tnh2RTd5MUFkbzF0VEt5NDhYNTlwNmxTV2VyblUzZ0RuQ09oR2lVX1dud3VhdkhRUlU1UHhZWHprUmloT0w4NWpmQzFjS0JhbzVnYVBRZw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 06/12/2026 a las 20:06 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "06/12/2026 20:06",
+      "fecha_iso": "2026-12-06T20:06:39-03:00",
+      "fecha_raw": "06/12/2026 20:06 hs",
+      "antiguedad_horas": 12.6,
+      "timestamp": 1796598399.0,
       "peso": 1.1
     }
   ]
