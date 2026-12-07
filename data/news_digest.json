@@ -1,5 +1,5 @@
 {
-  "actualizado": "07/12/2026 17:45",
+  "actualizado": "07/12/2026 18:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,8 +61,32 @@
       "fecha": "07/12/2026 15:43",
       "fecha_iso": "2026-12-07T15:43:44-03:00",
       "fecha_raw": "07/12/2026 15:43 hs",
-      "antiguedad_horas": 2.0,
+      "antiguedad_horas": 2.5,
       "timestamp": 1796669024.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "La comparación de las campañas de Nacional y Peñarol en la Liga AUF Uruguaya 2026: el manya salió campeón con 7 puntos más que el bolso, que terminó sexto",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUzhNOTI4MW51VVpMTjJmWHZReHowa3JLU2NkVm9uOUl4S3owT2dtMUg4WmRoVmkwdFV3cnRZeC1PSkppbVhocHA2LVRURDNoWFZBQklXRU5CYzhhSExoTnN5eWV5Vkk3SHplOE44S3ltMUhfdG8wdTdjejZMUzlHX1FpY0pPV0dXR2JrOVlKMVgxb1dtVmIyNldLSGFmOXR4Y2pZWTUzZFQ0WmFySEdGYWl3OVA0MFBCbE5JT080bXlucWY2c3FicEkzMUhmM3FXOUxKOHRiTGFsWFBKMEh3R1dZM3hZTjNsVTlNNXEtcTJRRHFGMGFDQVJCSVlqdVd3VGNiUklSRUpoNG5yYTJZZDZYeUV3UdIBmwJBVV95cUxNLUZEaVl0ZjJtNWlEYlpuaGFlc013aDNaMXFyZGFoR1FLWGd6bmtzbHBYMWJPMDF3SWRtN0xOQ1E3RXdsV19EWjVNN2h2SS1OQ3RtVTVjRjEtVW9CdFJIYmRqaVFFVDlJVG43djhoRGhIaUhHYV9CbklobFZwOUhyTllPRGl3eEt2LVRCNk9neUxjQzVRZk5MZzJHYjloVUIzbDhGS2RQNDFiN2RJbTRDbzFuU29RRWU4N0M5TDB0clM1MzhIR0dQOVpvaVNvZ0I5ZVVFVkRKLTRqdkoxQ2syRFVlRUV3TkxyVFB0NXQzSUk0Wld6cmxPWHFRRy0yRVR1R1huR1VGTjJLaGJGcXJwRnB5Vld3eXVRQkg0?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 15:18 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "07/12/2026 15:18",
+      "fecha_iso": "2026-12-07T15:18:00-03:00",
+      "fecha_raw": "07/12/2026 15:18 hs",
+      "antiguedad_horas": 3.0,
+      "timestamp": 1796667480.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Los 43 campeones de Peñarol en la Liga AUF Uruguaya 2026; repasá todos los futbolistas que utilizó Diego Aguirre en la temporada",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQeWpJUEM2YW9BV3BpQndhV3RKTUhPa1BQVDRRem9qR3FDV1FERExjUFhEalRVY181MzZBaEZ1M3ktdE1FMFVQZ3JIekZURWZLV2labEJZRTMwOFhHUm5HaTl1NU9UZkExcE81WEk3V0ZRS0tEUXVrRnpSdllmMnlYUHo3WlNGRGUtWENnY21oS3FFbFZIQ0NwNF9YSGVPNWJhVkE4aFRkY3lFcEMxWDJwTWZuQy1MTU9UUlIzQXAzS0dKQTBrQVRFaHppNFo1Skw4SWR1amRXVkZlbU1uNTdadXAtdzNTSWx1S2tRWW85UDBlMC05UDB1UkFR0gH_AUFVX3lxTE9oZHloSDI3WWo0d1BlVXgwcDZxb3A4QV96YjlVYnJtc0tZV3VicTY5cHBoVXlQcWxLMmk0WU5ZemNQbTZuQjdUZGN5ZERMaHVRNnI4SW9oNV8xTFgyM0gtc0RDbXYwbmMzcGs0TExBWFV4YTlWcXphM2VuSlBDaHVucy1IbVBfZTBpS09tQmxSdlNGZEUyd3VvZnYwTERlN0VEOGR2aWNYbndTR3Vrc3RYWkpNRDg1bm5DSkoyLTdsOHJGYnlRczU3d2padElLX3NtR2NCRFh3VVQ3ZDE1dDVrTzVyQkk1ZHA0Z1BJSlZ1b2VOMmV5Q0dBbFpUWmozTQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 14:30 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "07/12/2026 14:30",
+      "fecha_iso": "2026-12-07T14:30:00-03:00",
+      "fecha_raw": "07/12/2026 14:30 hs",
+      "antiguedad_horas": 3.8,
+      "timestamp": 1796664600.0,
       "peso": 1.25
     },
     {
@@ -73,7 +97,7 @@
       "fecha": "07/12/2026 12:45",
       "fecha_iso": "2026-12-07T12:45:00-03:00",
       "fecha_raw": "07/12/2026 12:45 hs",
-      "antiguedad_horas": 5.0,
+      "antiguedad_horas": 5.5,
       "timestamp": 1796658300.0,
       "peso": 1.2
     },
@@ -85,7 +109,7 @@
       "fecha": "07/12/2026 11:40",
       "fecha_iso": "2026-12-07T11:40:19-03:00",
       "fecha_raw": "07/12/2026 11:40 hs",
-      "antiguedad_horas": 6.1,
+      "antiguedad_horas": 6.6,
       "timestamp": 1796654419.0,
       "peso": 1.1
     },
@@ -97,7 +121,7 @@
       "fecha": "07/12/2026 09:55",
       "fecha_iso": "2026-12-07T09:55:00-03:00",
       "fecha_raw": "07/12/2026 09:55 hs",
-      "antiguedad_horas": 7.8,
+      "antiguedad_horas": 8.3,
       "timestamp": 1796648100.0,
       "peso": 1.2
     },
@@ -109,8 +133,20 @@
       "fecha": "07/12/2026 09:04",
       "fecha_iso": "2026-12-07T09:04:00-03:00",
       "fecha_raw": "07/12/2026 09:04 hs",
-      "antiguedad_horas": 8.7,
+      "antiguedad_horas": 9.2,
       "timestamp": 1796645040.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "\"Fue una copita\": lo que dijo Diego Aguirre sobre la Copa AUF Uruguay de Peñarol en 2025, que este año conquistó Nacional, y que generó risas en conferencia",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQVGRkZm1LdlRvOXc3RnB3YVkwc2xSMDNlYnJkZVpndGN3NEI4bmxSODRqczJpai1KQ2oxanQ0TU9Hek9sQ09kekt1WjBDZ3JHemVUd0RxV1dmVWVXR2I2aDVnS3I5dUxCQm1BMGdJem1lRWRZVUNtYXVEdlZubThlWUp3dkVQNTZxVTZadTlZRlVuNnRROUQyUmlVbnBNTmZ5c1o1NHZhVjFLdW5DMDlWMGNFU2NzZDVVc3pmY2xJbWROX20zZFpDT2tqY2xuWkZLVFZ6T2UwSDZuY0RjbFIxbzlHejdUUjZjbFA5WmZ4V3hqN2lzb3diVnhJaXJLdExkMjFPamtTdGd1ajF0MkJqUVUwNU4tT3fSAZwCQVVfeXFMTkY4Tzd0UVhFcnd2enlmSDlUM1kzdU5aYTh1MVRuLVFEWmVXXzhDWm9leGd2QXlpR2kzWGhpU2VmR1c4ZmpSUTNyakxwTDBLc09zRFBvZnRGUmxlYWlmQ2p4c3RzbXhsTmMtV0dfSDhzM2xacFQ3eVh6MWY1R1MxMXV2N1Rfa0xqN2Zfd0F1Q3ZmYnV1aHpxSHhZV2tXQjBBY2FsYnlPMkZTYWN4eDhidU1qak0yZU8tbV93aGphcjktZWZOY1JpOEJ3YXBLREtqOHMxT0drSjFjemlyMDVsTnBfUEt0d09Hc3YzUThBWmYxaE5CS0syUHY1YTVlRGk4SUtqQmNuUEtmWDEyb005ZG1hdU5vWnh2TVhtVGM?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 07:53 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "07/12/2026 07:53",
+      "fecha_iso": "2026-12-07T07:53:00-03:00",
+      "fecha_raw": "07/12/2026 07:53 hs",
+      "antiguedad_horas": 10.4,
+      "timestamp": 1796640780.0,
       "peso": 1.25
     },
     {
@@ -121,7 +157,7 @@
       "fecha": "07/12/2026 07:31",
       "fecha_iso": "2026-12-07T07:31:21-03:00",
       "fecha_raw": "07/12/2026 07:31 hs",
-      "antiguedad_horas": 10.2,
+      "antiguedad_horas": 10.7,
       "timestamp": 1796639481.0,
       "peso": 1.25
     },
@@ -133,45 +169,9 @@
       "fecha": "07/12/2026 07:00",
       "fecha_iso": "2026-12-07T07:00:00-03:00",
       "fecha_raw": "07/12/2026 07:00 hs",
-      "antiguedad_horas": 10.8,
+      "antiguedad_horas": 11.3,
       "timestamp": 1796637600.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Campeón a lo Peñarol: los siete momentos que marcaron un año de altibajos que terminó con festejos",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORVpfT3hkdF83elZBTnNfai03WE5JcTlvNU9ZQzBQZGg3U21zcm9qNXlBY01NcnBRVFhSbE0wZmxINjFCMGZFUVZYT19WMGNteXpTZUg0LXpnZFhLZExyOHItZGQ2aTFzTjZqTFk1WWl2NWFqTlhVZFRKUjcyMlRjLUs2TWpwNlM3S3VUQnhCQ2xDb2d5cEsyR1IyZmllUWMtcnI4ak5kekQ3eWhaYTh1a1RNcFJZd2VvelAxSndtRzdGTDZyT3ctWmhrcC0xdDVMUHZJcg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 07/12/2026 a las 03:31 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "07/12/2026 03:31",
-      "fecha_iso": "2026-12-07T03:31:07-03:00",
-      "fecha_raw": "07/12/2026 03:31 hs",
-      "antiguedad_horas": 14.2,
-      "timestamp": 1796625067.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol, campeón: una temporada construida desde la Tabla Anual",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTRNTGlqcVBrZnd3dG5GbHdaZllia0V2Y0E2ODYxcDYtdVZUV3gwNWF2Q1JacHFDSGxZZWNhcnk5aGxqQkM3Y05UTFFEaWd1UjFxdUZyWE5QcXdQRHRwd1M4MWhGX3A5bDc0OTlXMDl2cVZUYXpGaEotdzFfbVp4cDRWakxPcE0ycldjcm11ZEduYjBRRWNPMC1RRktFNzE1SmtmaHZlMEzSAa4BQVVfeXFMT0otb3JRWGJWMjMwYUNSN1lfcHlFTzdFallNelhiNDBUX25PYnlRZ0UwNkd3NndEOTJTMUZIYnlEd0l4d29jTl9BN0pOWGdDY0NZR2RyM0kzNHcwNUNhQzl6aEFWTVFzTVlZWTVReEtSZjhfLVZiVDRIWHhjVG13V2d1dWdPUHRSR0NvQU1Nc1M0cTZpWWR2WjltOUxmYlNfanlZYWUzTzM0NUNWNWFB?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Caras y Caretas el 06/12/2026 a las 23:41 hs.",
-      "fuente": "Caras y Caretas",
-      "fecha": "06/12/2026 23:41",
-      "fecha_iso": "2026-12-06T23:41:00-03:00",
-      "fecha_raw": "06/12/2026 23:41 hs",
-      "antiguedad_horas": 18.1,
-      "timestamp": 1796611260.0,
-      "peso": 1.05
-    },
-    {
-      "titulo": "Peñarol gana el campeonato uruguayo 2026 - VS Sports",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlJMeXcyQVlkRHdyQjhRVXRCMjFJTHpsNVBsaTZPUVlQcGozdEhJN3preXh2QzV4TVZUbUNERzhnNGVFWFhRQUEydnRwM0I2UG9LMGs3ODJGZURtSTVjdFVBQS1vYTRsY1Rackw3SXZVdkZKQ2U5ZTlIVGtxa29LbTRxckNpV1FvYWRXTnpYRQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 06/12/2026 a las 22:32 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "06/12/2026 22:32",
-      "fecha_iso": "2026-12-06T22:32:58-03:00",
-      "fecha_raw": "06/12/2026 22:32 hs",
-      "antiguedad_horas": 19.2,
-      "timestamp": 1796607178.0,
-      "peso": 1.05
     }
   ]
 }
