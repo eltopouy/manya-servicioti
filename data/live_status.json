@@ -1,10 +1,10 @@
 {
-  "actualizado": "06/12/2026 23:45",
+  "actualizado": "07/12/2026 00:05",
   "schema_version": "11.0",
   "fase_partido": "POST_PARTIDO",
   "estado_ciclo_vida": "POST_48H",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 2.8,
+  "horas_desde_ultimo_partido": 3.1,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
@@ -23,8 +23,8 @@
       "semifinal": "Racing (Campeón Apertura) vs Liverpool (Campeón Clausura)",
       "fecha_semifinal": "Domingo 29/11/2026",
       "semifinal_espn_event_id": "",
-      "ganador_semifinal": "Liverpool",
-      "finales": "Peñarol (Campeón Tabla Anual) vs Liverpool — Ida: Jueves 3/12 • Vuelta: Domingo 6/12"
+      "ganador_semifinal": "",
+      "finales": "Peñarol (Campeón Tabla Anual) vs Ganador Semifinal — Ida: Jueves 3/12 • Vuelta: Domingo 6/12"
     }
   },
   "partido_activo": {
@@ -83,7 +83,7 @@
     "event_id": "uf2026_final_ida",
     "es_partido_oficial_espn": false,
     "es_definicion_final": true,
-    "nombre": "Peñarol vs Liverpool",
+    "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
     "fecha_iso": "2026-12-03T20:00:00-03:00",
     "fecha_legible": "Jueves 03/12/2026 • Horario a confirmar AUF",
     "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
@@ -98,9 +98,9 @@
     },
     "visitante": {
       "id": "tbd",
-      "nombre": "Liverpool",
-      "abreviatura": "LIV",
-      "escudo": "assets/img/escudos/escudo_liverpool.webp",
+      "nombre": "Ganador Racing / Liverpool",
+      "abreviatura": "SEM",
+      "escudo": "assets/img/escudos/escudo_auf.svg",
       "goles": "-",
       "es_penarol": false
     },
@@ -108,7 +108,7 @@
     "completado": false,
     "state": "pre",
     "es_hoy": false,
-    "nota_definicion": "Peñarol conquistó la Tabla Anual con 69 puntos, aseguró fase de grupos de Copa Libertadores 2027 y disputará la Gran Final del Uruguayo frente a Liverpool.",
+    "nota_definicion": "Peñarol conquistó la Tabla Anual con 69 puntos, aseguró fase de grupos de Copa Libertadores 2027 y disputará la Gran Final del Uruguayo frente a el ganador de Racing vs Liverpool.",
     "semifinal": {
       "detectada_espn": false,
       "event_id": "",
@@ -119,7 +119,7 @@
       "state": "pre",
       "completado": false,
       "marcador": "",
-      "ganador": "Liverpool",
+      "ganador": "",
       "contexto": "Campeón Apertura (Racing) vs Campeón Clausura (Liverpool)"
     }
   },
@@ -158,7 +158,7 @@
     "completado": true,
     "state": "post",
     "tv": "VTV Plus / Disney+ Premium",
-    "es_hoy": true
+    "es_hoy": false
   },
   "ultimos_resultados": [
     {
@@ -196,7 +196,7 @@
       "completado": true,
       "state": "post",
       "tv": "VTV Plus / Disney+ Premium",
-      "es_hoy": true
+      "es_hoy": false
     },
     {
       "event_id": "401936535",
@@ -352,7 +352,7 @@
       "event_id": "uf2026_final_ida",
       "es_partido_oficial_espn": false,
       "es_definicion_final": true,
-      "nombre": "Peñarol vs Liverpool",
+      "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
       "fecha_iso": "2026-12-03T20:00:00-03:00",
       "fecha_legible": "Jueves 03/12/2026 • Horario a confirmar AUF",
       "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
@@ -367,9 +367,9 @@
       },
       "visitante": {
         "id": "tbd",
-        "nombre": "Liverpool",
-        "abreviatura": "LIV",
-        "escudo": "assets/img/escudos/escudo_liverpool.webp",
+        "nombre": "Ganador Racing / Liverpool",
+        "abreviatura": "SEM",
+        "escudo": "assets/img/escudos/escudo_auf.svg",
         "goles": "-",
         "es_penarol": false
       },
@@ -377,7 +377,7 @@
       "completado": false,
       "state": "pre",
       "es_hoy": false,
-      "nota_definicion": "Peñarol conquistó la Tabla Anual con 69 puntos, aseguró fase de grupos de Copa Libertadores 2027 y disputará la Gran Final del Uruguayo frente a Liverpool.",
+      "nota_definicion": "Peñarol conquistó la Tabla Anual con 69 puntos, aseguró fase de grupos de Copa Libertadores 2027 y disputará la Gran Final del Uruguayo frente a el ganador de Racing vs Liverpool.",
       "semifinal": {
         "detectada_espn": false,
         "event_id": "",
@@ -388,7 +388,7 @@
         "state": "pre",
         "completado": false,
         "marcador": "",
-        "ganador": "Liverpool",
+        "ganador": "",
         "contexto": "Campeón Apertura (Racing) vs Campeón Clausura (Liverpool)"
       }
     }
@@ -1710,16 +1710,16 @@
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
     "temperatura_c": 18.5,
-    "sensacion_c": 21.4,
-    "viento_kmh": 0.4,
-    "humedad_pct": 97,
+    "sensacion_c": 21.0,
+    "viento_kmh": 2.8,
+    "humedad_pct": 98,
     "weather_code": 51,
     "condicion": "Garúa leve en el Campeón del Siglo",
     "recomendacion_hincha": "Posible llovizna en Bañados de Carrasco: llevar rompevientos impermeable.",
     "pronostico_partido": {
       "disponible": false
     },
-    "actualizado": "06/12/2026 23:45"
+    "actualizado": "07/12/2026 00:05"
   },
   "minuto_a_minuto": [
     {
