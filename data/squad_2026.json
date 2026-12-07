@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 21:15",
+  "actualizado": "06/12/2026 21:45",
   "schema_version": "11.0",
   "fuente": "ESPN Official Roster API + 1891 BD (Estadísticas 2026, DOB verificadas y Último 11 oficial)",
   "director_tecnico": {
@@ -8,19 +8,7 @@
     "esquema_preferido": "4-2-3-1",
     "hitos": "Campeón de América como jugador (1987, gol en el min. 120), finalista de América (2011), semifinalista (2024) y Campeón de la Tabla Anual 2026."
   },
-  "ultimo_once_1891": [
-    "Washington Aguerre",
-    "Ignacio Alegre",
-    "Nahuel Herrera",
-    "Germán Pezzella",
-    "Maximiliano Olivera",
-    "Eric Remedi",
-    "Nicolás Fernández",
-    "Eduardo Darias",
-    "Leonel Jaime",
-    "Leandro Umpiérrez",
-    "Matías Arezo"
-  ],
+  "ultimo_once_1891": [],
   "jugadores": [
     {
       "id": "washington_aguerre",
@@ -29,14 +17,14 @@
       "posicion": "ARQ",
       "linea": "portero",
       "titular": true,
-      "titular_ultimo_1891": true,
+      "titular_ultimo_1891": false,
       "edad": 33,
       "fecha_nacimiento": "1993-03-23",
       "pj_2026": 33,
       "minutos_2026": 2970,
       "goles_2026": 0,
-      "estatus": "Titular último 11",
-      "rating": 8.3
+      "estatus": "Referente del plantel",
+      "rating": 8.0
     },
     {
       "id": "ignacio_alegre",
@@ -45,14 +33,14 @@
       "posicion": "LD",
       "linea": "defensa",
       "titular": true,
-      "titular_ultimo_1891": true,
+      "titular_ultimo_1891": false,
       "edad": 20,
       "fecha_nacimiento": "2006-06-07",
       "pj_2026": 12,
       "minutos_2026": 509,
       "goles_2026": 0,
-      "estatus": "Titular último 11",
-      "rating": 7.5
+      "estatus": "Referente del plantel",
+      "rating": 7.3
     },
     {
       "id": "german_pezzella",
@@ -61,14 +49,14 @@
       "posicion": "DFC",
       "linea": "defensa",
       "titular": true,
-      "titular_ultimo_1891": true,
+      "titular_ultimo_1891": false,
       "edad": 35,
       "fecha_nacimiento": "1991-06-27",
       "pj_2026": 12,
       "minutos_2026": 893,
       "goles_2026": 0,
-      "estatus": "Titular último 11",
-      "rating": 7.6
+      "estatus": "Referente del plantel",
+      "rating": 7.4
     },
     {
       "id": "nahuel_herrera",
@@ -77,14 +65,14 @@
       "posicion": "DFC",
       "linea": "defensa",
       "titular": true,
-      "titular_ultimo_1891": true,
+      "titular_ultimo_1891": false,
       "edad": 22,
       "fecha_nacimiento": "2004-12-01",
       "pj_2026": 14,
       "minutos_2026": 933,
       "goles_2026": 1,
-      "estatus": "Titular último 11",
-      "rating": 7.7
+      "estatus": "Referente del plantel",
+      "rating": 7.5
     },
     {
       "id": "maximiliano_olivera",
@@ -93,14 +81,14 @@
       "posicion": "LI",
       "linea": "defensa",
       "titular": true,
-      "titular_ultimo_1891": true,
+      "titular_ultimo_1891": false,
       "edad": 34,
       "fecha_nacimiento": "1992-03-05",
       "pj_2026": 22,
       "minutos_2026": 1495,
       "goles_2026": 3,
-      "estatus": "Titular último 11",
-      "rating": 8.1
+      "estatus": "Referente del plantel",
+      "rating": 7.8
     },
     {
       "id": "eric_remedi",
@@ -109,14 +97,14 @@
       "posicion": "MCD",
       "linea": "volante",
       "titular": true,
-      "titular_ultimo_1891": true,
+      "titular_ultimo_1891": false,
       "edad": 31,
       "fecha_nacimiento": "1995-06-04",
       "pj_2026": 30,
       "minutos_2026": 2292,
       "goles_2026": 1,
-      "estatus": "Titular último 11",
-      "rating": 8.2
+      "estatus": "Referente del plantel",
+      "rating": 7.9
     },
     {
       "id": "eduardo_darias",
@@ -125,14 +113,14 @@
       "posicion": "MC",
       "linea": "volante",
       "titular": true,
-      "titular_ultimo_1891": true,
+      "titular_ultimo_1891": false,
       "edad": 28,
       "fecha_nacimiento": "1998-02-28",
       "pj_2026": 22,
       "minutos_2026": 1619,
       "goles_2026": 2,
-      "estatus": "Titular último 11",
-      "rating": 8.0
+      "estatus": "Referente del plantel",
+      "rating": 7.8
     },
     {
       "id": "javier_cabrera",
@@ -173,14 +161,14 @@
       "posicion": "EI",
       "linea": "ataque",
       "titular": true,
-      "titular_ultimo_1891": true,
+      "titular_ultimo_1891": false,
       "edad": 20,
       "fecha_nacimiento": "2006-07-14",
       "pj_2026": 20,
       "minutos_2026": 1601,
       "goles_2026": 5,
-      "estatus": "Titular último 11",
-      "rating": 8.1
+      "estatus": "Referente del plantel",
+      "rating": 7.8
     },
     {
       "id": "matias_arezo",
@@ -189,14 +177,14 @@
       "posicion": "DC",
       "linea": "ataque",
       "titular": true,
-      "titular_ultimo_1891": true,
+      "titular_ultimo_1891": false,
       "edad": 24,
       "fecha_nacimiento": "2002-11-21",
       "pj_2026": 35,
       "minutos_2026": 2703,
       "goles_2026": 16,
-      "estatus": "Titular último 11",
-      "rating": 8.8
+      "estatus": "Referente del plantel",
+      "rating": 8.6
     },
     {
       "id": "sebastian_britos",
@@ -317,14 +305,14 @@
       "posicion": "MC",
       "linea": "volante",
       "titular": false,
-      "titular_ultimo_1891": true,
+      "titular_ultimo_1891": false,
       "edad": 28,
       "fecha_nacimiento": "1998-03-02",
       "pj_2026": 33,
       "minutos_2026": 2515,
       "goles_2026": 4,
-      "estatus": "Titular último 11",
-      "rating": 8.3
+      "estatus": "Referente del plantel",
+      "rating": 8.0
     },
     {
       "id": "leandro_umpierrez",
@@ -333,14 +321,14 @@
       "posicion": "MCO",
       "linea": "ataque",
       "titular": false,
-      "titular_ultimo_1891": true,
+      "titular_ultimo_1891": false,
       "edad": 22,
       "fecha_nacimiento": "2004-03-20",
       "pj_2026": 32,
       "minutos_2026": 2279,
       "goles_2026": 5,
-      "estatus": "Titular último 11",
-      "rating": 8.1
+      "estatus": "Referente del plantel",
+      "rating": 7.8
     },
     {
       "id": "luis_miguel_angulo",

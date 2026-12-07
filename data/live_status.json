@@ -1,14 +1,14 @@
 {
-  "actualizado": "06/12/2026 21:15",
+  "actualizado": "06/12/2026 21:45",
   "schema_version": "11.0",
-  "fase_partido": "PREVIA",
-  "estado_ciclo_vida": "PREVIA",
+  "fase_partido": "POST_PARTIDO",
+  "estado_ciclo_vida": "POST_48H",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 71.3,
+  "horas_desde_ultimo_partido": 0.8,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
-  "alerta_banner": "🏆 ¡PEÑAROL CAMPEÓN DE LA TABLA ANUAL (69 PTS)! Clasificado directo a la Gran Final del Uruguayo 2026 (rival: Liverpool).",
+  "alerta_banner": "🏁 FINALIZADO: Peñarol 1 - 0 Liverpool (69 pts)",
   "resumen_temporada": {
     "penarol_anual_pts": 69,
     "penarol_anual_pos": 1,
@@ -28,50 +28,56 @@
     }
   },
   "partido_activo": {
-    "event_id": "uf2026_final_ida",
-    "es_partido_oficial_espn": false,
-    "es_definicion_final": true,
+    "event_id": "401936534",
+    "es_partido_oficial_espn": true,
     "nombre": "Peñarol vs Liverpool",
-    "fecha_iso": "2026-12-03T20:00:00-03:00",
-    "fecha_legible": "Jueves 03/12/2026 • Horario a confirmar AUF",
-    "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
-    "estadio": "Estadio Campeón del Siglo / Sede a sortear",
+    "fecha_iso": "2026-12-06T19:00:00-03:00",
+    "fecha_legible": "Domingo 06/12/2026 19:00 hs",
+    "torneo": "Campeonato Uruguayo • Championship Playoff Finals",
+    "estadio": "Estadio Campeón del Siglo",
     "local": {
       "id": "2683",
       "nombre": "Peñarol",
-      "abreviatura": "CAP",
+      "abreviatura": "PEN",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
       "escudo": "assets/img/escudos/escudo_penarol.webp",
-      "goles": "-",
-      "es_penarol": true
+      "goles": "1",
+      "es_penarol": true,
+      "winner": true,
+      "shootout_score": null
     },
     "visitante": {
-      "id": "tbd",
+      "id": "5492",
       "nombre": "Liverpool",
       "abreviatura": "LIV",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
       "escudo": "assets/img/escudos/escudo_liverpool.webp",
-      "goles": "-",
-      "es_penarol": false
+      "goles": "0",
+      "es_penarol": false,
+      "winner": false,
+      "shootout_score": null
     },
+    "minuto_reloj": "90'+6'",
+    "tiempo_periodo": 2,
+    "completado": true,
+    "state": "post",
     "tv": "VTV Plus / Disney+ Premium",
-    "completado": false,
-    "state": "pre",
     "es_hoy": false,
-    "nota_definicion": "Peñarol conquistó la Tabla Anual con 69 puntos, aseguró fase de grupos de Copa Libertadores 2027 y disputará la Gran Final del Uruguayo frente a Liverpool.",
-    "semifinal": {
-      "detectada_espn": false,
-      "event_id": "",
-      "equipos": "Racing vs Liverpool",
-      "fecha_tentativa": "Domingo 29/11/2026",
-      "fecha_iso": "",
-      "estadio": "Estadio Centenario (a confirmar AUF)",
-      "state": "pre",
-      "completado": false,
-      "marcador": "",
-      "ganador": "Liverpool",
-      "contexto": "Campeón Apertura (Racing) vs Campeón Clausura (Liverpool)"
-    },
-    "fase": "PREVIA",
-    "detalles_avanzados": {}
+    "fase": "POST_PARTIDO",
+    "detalles_avanzados": {
+      "goles": [
+        {
+          "minuto": "9'",
+          "texto": "Matías Arezo (Peñarol) Gol a los 9'",
+          "equipo": "Peñarol"
+        }
+      ],
+      "tarjetas": [],
+      "estadisticas": {},
+      "titulares_penarol": [],
+      "suplentes_penarol": [],
+      "titulares_rival": []
+    }
   },
   "proximo_partido": {
     "event_id": "uf2026_final_ida",
@@ -118,25 +124,14 @@
     }
   },
   "ultimo_partido": {
-    "event_id": "401936535",
+    "event_id": "401936534",
     "es_partido_oficial_espn": true,
-    "nombre": "Liverpool vs Peñarol",
-    "fecha_iso": "2026-12-03T20:00:00-03:00",
-    "fecha_legible": "Jueves 03/12/2026 20:00 hs",
+    "nombre": "Peñarol vs Liverpool",
+    "fecha_iso": "2026-12-06T19:00:00-03:00",
+    "fecha_legible": "Domingo 06/12/2026 19:00 hs",
     "torneo": "Campeonato Uruguayo • Championship Playoff Finals",
-    "estadio": "Parque Alfredo Víctor Viera",
+    "estadio": "Estadio Campeón del Siglo",
     "local": {
-      "id": "5492",
-      "nombre": "Liverpool",
-      "abreviatura": "LIV",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
-      "escudo": "assets/img/escudos/escudo_liverpool.webp",
-      "goles": "1",
-      "es_penarol": false,
-      "winner": false,
-      "shootout_score": null
-    },
-    "visitante": {
       "id": "2683",
       "nombre": "Peñarol",
       "abreviatura": "PEN",
@@ -144,65 +139,65 @@
       "escudo": "assets/img/escudos/escudo_penarol.webp",
       "goles": "1",
       "es_penarol": true,
+      "winner": true,
+      "shootout_score": null
+    },
+    "visitante": {
+      "id": "5492",
+      "nombre": "Liverpool",
+      "abreviatura": "LIV",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
+      "escudo": "assets/img/escudos/escudo_liverpool.webp",
+      "goles": "0",
+      "es_penarol": false,
       "winner": false,
       "shootout_score": null
     },
-    "minuto_reloj": "90'+7'",
+    "minuto_reloj": "90'+6'",
     "tiempo_periodo": 2,
     "completado": true,
     "state": "post",
     "tv": "VTV Plus / Disney+ Premium",
-    "es_hoy": false,
-    "id_1891": 54195,
-    "fase_1891": "Final",
-    "juez": "Andrés Matonte",
-    "goles_texto": "Rubén Bentancourt 44' y Matías Arezo 52'",
-    "observacion_oficial": "",
-    "dt_rival": "Jorge Fossati",
-    "video_youtube_id": "EOh5YmG_68A",
-    "video_youtube_url": "https://www.youtube.com/watch?v=EOh5YmG_68A",
-    "alineacion_1891": [
-      "Washington Aguerre",
-      "Ignacio Alegre",
-      "Nahuel Herrera",
-      "Germán Pezzella",
-      "Maximiliano Olivera",
-      "Eric Remedi",
-      "Nicolás Fernández",
-      "Eduardo Darias",
-      "Leonel Jaime",
-      "Leandro Umpiérrez",
-      "Matías Arezo"
-    ],
-    "cambios_1891": [
-      {
-        "minuto": "46'",
-        "entra": "Thiago Espinosa",
-        "sale": "Ignacio Alegre"
-      },
-      {
-        "minuto": "46'",
-        "entra": "Lucas Ferreira",
-        "sale": "Nahuel Herrera"
-      },
-      {
-        "minuto": "74'",
-        "entra": "Luis Angulo",
-        "sale": "Maximiliano Olivera"
-      },
-      {
-        "minuto": "74'",
-        "entra": "Franco González",
-        "sale": "Leonel Jaime"
-      },
-      {
-        "minuto": "80'",
-        "entra": "Abel Hernández",
-        "sale": "Matías Arezo"
-      }
-    ]
+    "es_hoy": true
   },
   "ultimos_resultados": [
+    {
+      "event_id": "401936534",
+      "es_partido_oficial_espn": true,
+      "nombre": "Peñarol vs Liverpool",
+      "fecha_iso": "2026-12-06T19:00:00-03:00",
+      "fecha_legible": "Domingo 06/12/2026 19:00 hs",
+      "torneo": "Campeonato Uruguayo • Championship Playoff Finals",
+      "estadio": "Estadio Campeón del Siglo",
+      "local": {
+        "id": "2683",
+        "nombre": "Peñarol",
+        "abreviatura": "PEN",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
+        "escudo": "assets/img/escudos/escudo_penarol.webp",
+        "goles": "1",
+        "es_penarol": true,
+        "winner": true,
+        "shootout_score": null
+      },
+      "visitante": {
+        "id": "5492",
+        "nombre": "Liverpool",
+        "abreviatura": "LIV",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
+        "escudo": "assets/img/escudos/escudo_liverpool.webp",
+        "goles": "0",
+        "es_penarol": false,
+        "winner": false,
+        "shootout_score": null
+      },
+      "minuto_reloj": "90'+6'",
+      "tiempo_periodo": 2,
+      "completado": true,
+      "state": "post",
+      "tv": "VTV Plus / Disney+ Premium",
+      "es_hoy": true
+    },
     {
       "event_id": "401936535",
       "es_partido_oficial_espn": true,
@@ -238,55 +233,7 @@
       "completado": true,
       "state": "post",
       "tv": "VTV Plus / Disney+ Premium",
-      "es_hoy": false,
-      "id_1891": 54195,
-      "fase_1891": "Final",
-      "juez": "Andrés Matonte",
-      "goles_texto": "Rubén Bentancourt 44' y Matías Arezo 52'",
-      "observacion_oficial": "",
-      "dt_rival": "Jorge Fossati",
-      "video_youtube_id": "EOh5YmG_68A",
-      "video_youtube_url": "https://www.youtube.com/watch?v=EOh5YmG_68A",
-      "alineacion_1891": [
-        "Washington Aguerre",
-        "Ignacio Alegre",
-        "Nahuel Herrera",
-        "Germán Pezzella",
-        "Maximiliano Olivera",
-        "Eric Remedi",
-        "Nicolás Fernández",
-        "Eduardo Darias",
-        "Leonel Jaime",
-        "Leandro Umpiérrez",
-        "Matías Arezo"
-      ],
-      "cambios_1891": [
-        {
-          "minuto": "46'",
-          "entra": "Thiago Espinosa",
-          "sale": "Ignacio Alegre"
-        },
-        {
-          "minuto": "46'",
-          "entra": "Lucas Ferreira",
-          "sale": "Nahuel Herrera"
-        },
-        {
-          "minuto": "74'",
-          "entra": "Luis Angulo",
-          "sale": "Maximiliano Olivera"
-        },
-        {
-          "minuto": "74'",
-          "entra": "Franco González",
-          "sale": "Leonel Jaime"
-        },
-        {
-          "minuto": "80'",
-          "entra": "Abel Hernández",
-          "sale": "Matías Arezo"
-        }
-      ]
+      "es_hoy": false
     },
     {
       "event_id": "401934686",
@@ -393,43 +340,6 @@
         "shootout_score": null
       },
       "minuto_reloj": "90'+8'",
-      "tiempo_periodo": 2,
-      "completado": true,
-      "state": "post",
-      "tv": "VTV Plus / Disney+ Premium",
-      "es_hoy": false
-    },
-    {
-      "event_id": "401930317",
-      "es_partido_oficial_espn": true,
-      "nombre": "Juventud vs Peñarol",
-      "fecha_iso": "2026-10-23T20:00:00-03:00",
-      "fecha_legible": "Viernes 23/10/2026 20:00 hs",
-      "torneo": "Campeonato Uruguayo • Torneo Clausura",
-      "estadio": "Estadio Centenario",
-      "local": {
-        "id": "8416",
-        "nombre": "Juventud",
-        "abreviatura": "JUV",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8416.png",
-        "escudo": "assets/img/escudos/escudo_juventud.webp",
-        "goles": "0",
-        "es_penarol": false,
-        "winner": false,
-        "shootout_score": null
-      },
-      "visitante": {
-        "id": "2683",
-        "nombre": "Peñarol",
-        "abreviatura": "PEN",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
-        "escudo": "assets/img/escudos/escudo_penarol.webp",
-        "goles": "0",
-        "es_penarol": true,
-        "winner": false,
-        "shootout_score": null
-      },
-      "minuto_reloj": "90'+6'",
       "tiempo_periodo": 2,
       "completado": true,
       "state": "post",
@@ -1799,83 +1709,41 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 20.1,
-    "sensacion_c": 21.8,
-    "viento_kmh": 4.7,
-    "humedad_pct": 81,
+    "temperatura_c": 19.6,
+    "sensacion_c": 21.6,
+    "viento_kmh": 1.7,
+    "humedad_pct": 83,
     "weather_code": 1,
     "condicion": "Mayormente despejado en el Campeón del Siglo",
     "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
     "pronostico_partido": {
       "disponible": false
     },
-    "actualizado": "06/12/2026 21:15"
+    "actualizado": "06/12/2026 21:45"
   },
   "minuto_a_minuto": [
     {
       "minuto": "1'",
       "icono": "🟢",
       "tipo": "inicio",
-      "titulo": "Comenzó el partido en Parque Alfredo Víctor Viera",
-      "descripcion": "Rueda la pelota para Liverpool vs Peñarol por Campeonato Uruguayo • Championship Playoff Finals (Árbitro: Andrés Matonte)."
+      "titulo": "Comenzó el partido en Estadio Campeón del Siglo",
+      "descripcion": "Rueda la pelota para Peñarol vs Liverpool por Campeonato Uruguayo • Championship Playoff Finals."
     },
     {
-      "minuto": "44'",
-      "icono": "⚽",
-      "tipo": "gol_rival",
-      "titulo": "Gol de Liverpool",
-      "descripcion": "Rubén Betancourt (Liverpool) Gol a los 44'"
-    },
-    {
-      "minuto": "46'",
-      "icono": "🔄",
-      "tipo": "cambio",
-      "titulo": "Variante en Peñarol",
-      "descripcion": "Ingresó Thiago Espinosa en lugar de Ignacio Alegre."
-    },
-    {
-      "minuto": "46'",
-      "icono": "🔄",
-      "tipo": "cambio",
-      "titulo": "Variante en Peñarol",
-      "descripcion": "Ingresó Lucas Ferreira en lugar de Nahuel Herrera."
-    },
-    {
-      "minuto": "53'",
+      "minuto": "9'",
       "icono": "⚽",
       "tipo": "gol_penarol",
       "titulo": "¡GOOOL DE PEÑAROL!",
-      "descripcion": "Matías Arezo (Peñarol) Gol a los 53'"
-    },
-    {
-      "minuto": "74'",
-      "icono": "🔄",
-      "tipo": "cambio",
-      "titulo": "Variante en Peñarol",
-      "descripcion": "Ingresó Luis Angulo en lugar de Maximiliano Olivera."
-    },
-    {
-      "minuto": "74'",
-      "icono": "🔄",
-      "tipo": "cambio",
-      "titulo": "Variante en Peñarol",
-      "descripcion": "Ingresó Franco González en lugar de Leonel Jaime."
-    },
-    {
-      "minuto": "80'",
-      "icono": "🔄",
-      "tipo": "cambio",
-      "titulo": "Variante en Peñarol",
-      "descripcion": "Ingresó Abel Hernández en lugar de Matías Arezo."
+      "descripcion": "Matías Arezo (Peñarol) Gol a los 9'"
     },
     {
       "minuto": "90'",
       "icono": "🏁",
       "tipo": "final",
-      "titulo": "Final del partido: Liverpool 1 - 1 Peñarol",
-      "descripcion": "Pitazo final en Parque Alfredo Víctor Viera. Resultado definitivo: Liverpool 1 - 1 Peñarol."
+      "titulo": "Final del partido: Peñarol 1 - 0 Liverpool",
+      "descripcion": "Pitazo final en Estadio Campeón del Siglo. Resultado definitivo: Peñarol 1 - 0 Liverpool."
     }
   ],
-  "minuto_a_minuto_event_id": "401936535",
+  "minuto_a_minuto_event_id": "401936534",
   "blogger_live_url": "https://www.servicioti.com.uy/p/penarol-proximo-partido-radiografia.html"
 }

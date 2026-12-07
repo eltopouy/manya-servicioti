@@ -1,58 +1,70 @@
 {
-  "actualizado": "06/12/2026 21:15",
+  "actualizado": "06/12/2026 21:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
-  "fase_publicacion": "PREVIA",
-  "partido_id": "uf2026_final_ida",
+  "fase_publicacion": "CRONICA_POST_PARTIDO",
+  "partido_id": "401936534",
   "penarol_anual_pts": 69,
   "partido_nombre": "Peñarol vs Liverpool",
   "blogger_post_url": "https://www.servicioti.com.uy/2026/11/penarol-en-vivo-la-previa-paciencia-de.html",
-  "titular_dia": "La hora de la verdad: Peñarol define el Campeonato Uruguayo ante Liverpool con plantel confirmado y el regreso de Leonardo Fernández",
-  "bajada_seo": "Previa de la gran final de la Liga AUF Uruguaya entre Peñarol y Liverpool en el Estadio Campeón del Siglo. El equipo de Diego Aguirre busca coronar una temporada de 69 puntos en la Tabla Anual.",
-  "epigrafe_estilo": "Concentración máxima en Los Aromos: el Carbonero ultima detalles tácticos para disputar la finalísima con la mira puesta en la consagración.",
+  "titular_dia": "Peñarol Campeón Uruguayo 2026: el gol tempranero de Arezo desató la fiesta en el Campeón del Siglo",
+  "bajada_seo": "El Carbonero derrotó 1-0 a Liverpool con tanto de Matías Arezo en la finalísima y conquistó el Campeonato Uruguayo 2026, sellando una campaña de 69 puntos en la Anual.",
+  "epigrafe_estilo": "Grito de desahogo y gloria: Matías Arezo festeja el gol que coronó a Peñarol ante un Campeón del Siglo colmado.",
   "claves_60_segundos": [
-    "Sustento de la regularidad: Peñarol encara esta instancia decisiva respaldado por los 69 puntos conseguidos en la Tabla Anual.",
-    "Retorno de jerarquía: Leonardo Fernández integra la nómina de 22 futbolistas disponibles tras ocho meses de recuperación física.",
-    "Plan de Diego Aguirre: El cuerpo técnico prepara una propuesta de presión asfixiante y protagonismo absoluto desde el pitazo inicial.",
-    "Rival exigente: Liverpool llega a la definición como un conjunto ordenado tácticamente y con transiciones rápidas de temer."
+    "Golpe letal de entrada: Matías Arezo madrugó a la zaga negriazul y marcó el 1-0 definitivo en el arranque del partido.",
+    "Solidez defensiva: Peñarol cerró los caminos, neutralizó las intenciones de Liverpool y custodió la ventaja con autoridad.",
+    "Respaldo de jerarquía: El regreso de Leonardo Fernández a la convocatoria aportó peso táctico y anímico en el tramo decisivo.",
+    "Campañón consagrado: La victoria ratificó el dominio aurinegro a lo largo de la temporada, rubricado con 69 unidades en la Tabla Anual."
   ],
   "prismas_analisis": [
-    "Control territorial y circulación: La posesión en campo rival será determinante para abrir los cerrojos defensivos que suele plantear el elenco negriazul.",
-    "Impacto de la pelota quieta: Con el retorno de Leonardo Fernández, la pegada a balón parado recupera un valor estratégico incalculable.",
-    "Transición defensiva: Mantener el equilibrio en el retroceso evitará que Liverpool explote las espaldas de los laterales aurinegros.",
-    "Temple en instancias límite: La gestión de la ansiedad y el empuje de las tribunas en el Campeón del Siglo marcarán el pulso anímico de la definición."
+    "Golpe táctico prematuro: El tanto de Arezo desarmó cualquier libreto de espera y obligó a Liverpool a adelantar líneas sin claridad ante un Peñarol bien plantado.",
+    "Oficio para aguantar la ventaja: Sin lucimientos excesivos, el equipo administró el reloj, cortó circuitos en la mitad de la cancha y respondió con solvencia aérea.",
+    "El Campeón del Siglo como fortaleza: Con un terreno presentado en condiciones excelentes y tribunas desbordadas, la localía inclinó la balanza en los momentos de mayor roce.",
+    "Premio a la regularidad: Los 69 puntos acumulados en la Anual justifican el desenlace de un plantel que supo competir y ganar los duelos directos clave."
   ],
   "articulo_principal": {
     "parrafos": [
-      "El desenlace de la temporada sitúa a Peñarol frente a su desafío más determinante. Con la solidez estadística que significó liderar la Tabla Anual gracias a una cosecha de 69 unidades, la escuadra conducida por Diego Aguirre se dispone a saltar a la cancha del Estadio Campeón del Siglo para medirse contra Liverpool. No hay margen para especulaciones: la planificación semanal estuvo enfocada en imponer condiciones desde la intensidad física y el rigor táctico.",
-      "La principal noticia en la antesala de este choque radica en la conformación de la lista de 22 concentrados, donde sobresale la reaparición de Leonardo Fernández. Tras dejar atrás una inactividad de ocho meses, el volante ofensivo representa un recurso cualitativo fundamental para destrabar cotejos cerrados, ya sea mediante su panorama en los metros finales o a través de su precisión quirúrgica en los tiros libres.",
-      "Por su parte, Liverpool asume el rol de examinador implacable con un libreto estructurado sobre el orden de sus líneas y la velocidad de contragolpe. Ante este escenario, Peñarol precisa mantener la lucidez en la gestación y evitar pérdidas no forzadas en zona media. La consagración exige una versión contundente del Carbonero, resuelto a refrendar en el marcador la superioridad numérica y futbolística trazada a lo largo del año."
+      "La copa se queda en casa. En una finalísima disputada con los dientes apretados y el pulso firme, Peñarol venció 1-0 a Liverpool en el Estadio Campeón del Siglo y se consagró Campeón Uruguayo 2026. Apenas rodó la pelota, Matías Arezo apareció en el área para clavar la apertura y desatar el delirio en las cuatro tribunas, marcando el rumbo de una tarde que pedía carácter y templanza.",
+      "Con la ventaja en el bolsillo, el Carbonero ejecutó un plan práctico y riguroso. Liverpool intentó adueñarse de la pelota pero chocó de frente contra una estructura aurinegra que no concedió fisuras en el fondo. El retorno de Leonardo Fernández entre los convocados le otorgó al cuerpo técnico una variante de jerarquía latente, mientras en el campo los once leones de amarillo y negro desgastaban al rival con presión escalonada y anticipos certeros.",
+      "El pitazo final desató la fiesta interminable en el Campeón del Siglo. Este título es la coronación indiscutible para un Peñarol que gobernó el año, sumó 69 puntos en la Tabla Anual y dio la cara cuando la gloria estaba en juego. La vuelta olímpica premia la entrega de un grupo que entendió cómo se defienden estos colores en las citas que marcan la historia."
     ]
   },
   "portada_visual": {
-    "titular_portada": "⚡ La Previa Aurinegra: Peñarol vs Liverpool en Estadio Campeón del Siglo / Sede a sortear • Camino al Título 2026",
-    "bajada_portada": "Peñarol prepara el duelo Peñarol vs Liverpool (Jueves 03/12/2026 • Horario a confirmar AUF) en Estadio Campeón del Siglo / Sede a sortear por Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta). Tabla Anual: 69 pts (+25 DG). TV: VTV Plus / Disney+ Premium.",
+    "titular_portada": "🏆 PEÑAROL 1 - 0 LIVERPOOL • PEÑAROL (69 PTS)",
+    "bajada_portada": "Peñarol venció 1 - 0 a Liverpool en Estadio Campeón del Siglo. Tabla Anual: 69 pts (+25 DG).",
     "cuenta": "@oficialcap",
-    "ubicacion": "📍 Estadio Campeón del Siglo / Sede a sortear",
+    "ubicacion": "📍 Estadio Campeón del Siglo • Montevideo",
     "categoria": "partidos 1891",
     "imagen_webp": "assets/gallery/1891_liverpool_54195_01.webp",
     "imagen_jpg": "assets/gallery/1891_liverpool_54195_01.jpg"
   },
   "preguntas_frecuentes": [
     {
-      "pregunta": "¿Dónde se disputa el choque decisivo entre Peñarol y Liverpool?",
-      "respuesta": "El encuentro por la definición del Campeonato Uruguayo tiene como escenario el Estadio Campeón del Siglo."
+      "pregunta": "¿Cómo salió la final del Campeonato Uruguayo 2026 entre Peñarol y Liverpool?",
+      "respuesta": "Peñarol se consagró campeón uruguayo tras vencer 1-0 a Liverpool en el Estadio Campeón del Siglo."
     },
     {
-      "pregunta": "¿Qué marca previa respalda a Peñarol en esta definición?",
-      "respuesta": "El conjunto aurinegro arriba a este compromiso tras consagrarse vencedor de la Tabla Anual con un total de 69 puntos."
+      "pregunta": "¿Quién anotó el gol decisivo para Peñarol?",
+      "respuesta": "El único gol de la final lo convirtió Matías Arezo en el amanecer del partido."
     },
     {
-      "pregunta": "¿Cuál es la principal novedad en la convocatoria aurinegra?",
-      "respuesta": "La inclusión de Leonardo Fernández en la nómina de 22 futbolistas luego de ocho meses al margen de las canchas."
+      "pregunta": "¿Cuántos puntos cosechó Peñarol en la Tabla Anual de la temporada?",
+      "respuesta": "El conjunto aurinegro cerró el año con 69 puntos en la Tabla Anual, consolidándose como el equipo más regular del certamen."
     }
   ],
   "noticias_fuentes": [
+    {
+      "titulo": "Peñarol gana el campeonato uruguayo 2026 - VS Sports",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlJMeXcyQVlkRHdyQjhRVXRCMjFJTHpsNVBsaTZPUVlQcGozdEhJN3preXh2QzV4TVZUbUNERzhnNGVFWFhRQUEydnRwM0I2UG9LMGs3ODJGZURtSTVjdFVBQS1vYTRsY1Rackw3SXZVdkZKQ2U5ZTlIVGtxa29LbTRxckNpV1FvYWRXTnpYRQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 06/12/2026 a las 21:33 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "06/12/2026 21:33",
+      "fecha_iso": "2026-12-06T21:33:33-03:00",
+      "fecha_raw": "06/12/2026 21:33 hs",
+      "antiguedad_horas": 0.2,
+      "timestamp": 1796603613.0,
+      "peso": 1.05
+    },
     {
       "titulo": "Peñarol es campeón uruguayo 2026 tras ganarle 1-0 a Liverpool en el Campeón del Siglo",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUVZPeDRRZ05qRFY3UE9SQzZSMFVMZjFXcEtrNDBiUmpPMmNJYkJ0d3J6OENEM3c1TDJCU1lnbXcza1ZKcUpKV0tNNHA1c2E4Z3haZ0RnNVNMeHlBNmRlOElpb1pvUUdxZXFEQnIzckZhVEtZSUVfQjNmaV84QjExWHdzWVUwVEJIMlFYUWtjXzltNzlfN3N2djhxOENiUERQajNjeEVBc3lGczM0djdnLXllSdIBuAFBVV95cUxQN3NSdE94TVlVaWRWcWFaWFpfX3FSNlUzZGRyYjJkdEl0dHhzYjF2WXh1SDc4ckY2YmpLaEE2a0NZY2VhNWZfTVBySnptZElmX1oxNXBjcV9CWUxsMDhDc3RoVS1FcnY5bm90Mm5oSUJyNzF5dTdfTzVaSzg1TVRuLVRJa0RMNmZlbUNhQjZ2Qlh4MlYwV2g1VTlLamFBUW9POVpiS2FYTG02bGVxNVhMcDJ5aFFzNEh0?oc=5",
@@ -61,7 +73,7 @@
       "fecha": "06/12/2026 20:54",
       "fecha_iso": "2026-12-06T20:54:00-03:00",
       "fecha_raw": "06/12/2026 20:54 hs",
-      "antiguedad_horas": 0.4,
+      "antiguedad_horas": 0.9,
       "timestamp": 1796601240.0,
       "peso": 1.1
     },
@@ -73,21 +85,9 @@
       "fecha": "06/12/2026 20:06",
       "fecha_iso": "2026-12-06T20:06:39-03:00",
       "fecha_raw": "06/12/2026 20:06 hs",
-      "antiguedad_horas": 1.1,
+      "antiguedad_horas": 1.6,
       "timestamp": 1796598399.0,
       "peso": 1.1
-    },
-    {
-      "titulo": "Peñarol vs Liverpool FC: Resultado EN VIVO y minuto a minuto del gran final - 365Scores",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByU1pFQ05tM0lyTnN4M0NhLWl0UlUzMTd5aWVpRWtTa2RQMGY3MHY2RkpLOXZCTjJUcjJfeDdicHFwNnRTaXd4aVR3VzEyMjhtWjJZMnVZa1d3cWFya2l3Tl9Wb2hzaUlmcndvbERqTXZVbmZRNnhVZ1NaOA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 06/12/2026 a las 19:10 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "06/12/2026 19:10",
-      "fecha_iso": "2026-12-06T19:10:00-03:00",
-      "fecha_raw": "06/12/2026 19:10 hs",
-      "antiguedad_horas": 2.1,
-      "timestamp": 1796595000.0,
-      "peso": 1.05
     },
     {
       "titulo": "Peñarol vs Liverpool: a qué hora juega hoy y dónde ver la finalísima de la Liga AUF Uruguaya 2026",
@@ -97,7 +97,7 @@
       "fecha": "06/12/2026 18:03",
       "fecha_iso": "2026-12-06T18:03:00-03:00",
       "fecha_raw": "06/12/2026 18:03 hs",
-      "antiguedad_horas": 3.2,
+      "antiguedad_horas": 3.7,
       "timestamp": 1796590980.0,
       "peso": 1.25
     },
@@ -109,33 +109,21 @@
       "fecha": "06/12/2026 15:49",
       "fecha_iso": "2026-12-06T15:49:28-03:00",
       "fecha_raw": "06/12/2026 15:49 hs",
-      "antiguedad_horas": 5.4,
+      "antiguedad_horas": 5.9,
       "timestamp": 1796582968.0,
       "peso": 1.25
     },
     {
-      "titulo": "Peñarol tiene a sus 22 elegidos para la final ante Liverpool por la Liga AUF Uruguaya, con el regreso de Leonardo Fernández tras ocho meses",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYnI4ZHV4dnZCbWRGbnBZWlF5blFGM3JWblVjMDlHNUV4UFRJTm9lRGc2YkhmNW9NdnZRVmZFSXB0NlQ1dlRzY08tbHgwaHE3TEZkN1R5ZEhKNUJwaFd6OVZvM0Z0VGt6R0ExN0x4c2ZPQzJJQXRNS2VVXzQzaWZ4YlBUNmt3aTBmYUZ4SmtXZzFYek16Wm9Qb2xlMDI4RDBsbWpZUlllc3NLQzhSTWZEZWRMZ3pGZkx2QVJzS3lOdUgyTDh3TnZOel9pQ0J5aFFGbEJJRHo0Rjc5ZmQzbWI4R3dOZ0NWMzBzMm1VM2Jfc9IB9AFBVV95cUxPaDhRdm52a3BNXzlia0ZZaEJxYmQtMnNZQU1kVVh6eVJHNHdmZFFEc3gyZ3hLYllGT3REdXVURFNmSjE1NkJCbnhpNHlLdXBHOGNZVzVJZmRoOHh5c25pV0ZRd25wMFhUZHlxWWQzZzE2Wl95T0lEUGUxM2lOM1VpY1BJdUNQM1VXX3pWdmFydFhyS2N3aS1UbklMdEJIb2Y2d2NMWlcyUWNuUjBBeV9yMVZvS3BqY3NRbEV3TUFJeXo5Unc2Q08yU2lqRndvdk1COFo1ZXlJNl9jYW9PanNEZEs0RkdVQ0txOWdXdEVFM3NMLWRP?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 13:19 hs.",
+      "titulo": "Una alfombra para la gran final de la Liga AUF Uruguaya entre Peñarol vs Liverpool: el video de Emiliano Albín mostrando la puesta a punto del Campeón del Siglo",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxORURvQTFEdEcwdFY3M0xhNXdUMmZxb2RZbWdudkNORlg2a3hEcWdhamJtbnVyaFcyaDdkRE83dHNkYkx3NVVWTm53NDlyeW9CenA1ZThMeG9pY2s3RVB4aHhrWHV3Zi1YcVl5ajFfRWlhRGYwMnNNQ1A1Nk1rQmxPbVJTOW9yaVY0UjN6VkRWQ3JKRzU5RmpMUHRILUpTVGdtZWN3T0RIeWdKb01fbG4xLVJlTWZaQkZuMFNBUlpPaEpCaGd5T20tS2JWLW9UYVNTejdqNjY1N2hwVDRTTlJFSTlteFh6U3BMYnFHdklYSUc5OVlEMEo1VDFVN2ItN1pmTGJEcmxFSHBSLVctczJ6Y3pOa0pGZU3SAZwCQVVfeXFMUGJlWEFIVlZMY0taeWYzVmxDM19HekxURTlnblVTMkVCS0IzRERSRUVEN0pyOWl2OHBjaVo4cjBUcWpNV080M3VqQ1BhRGxrVXRQSjZadzh4UlQ0VWNLLWtOZDZtenZiN185QnZnb0pLR0plWURaX2ZoZXhqb2RyUTFtUmxUVEp6Ti1wT05WY0tnZVFkNmR4RzVPR2xUNENvazNERDFwVFFMd3pwTlNBV0x4bVV6eVEwMkY0UUZZUjRQYmE5QzRId2hGdWI2Q0QtQXg5MXhfaW1tS0hoenVlSDNyWFVOQWFiV2ZHd1BKYUdsemo3Wk9tLTR1dWFqOHBxdVhCVTNVOExqTEFVSklHTENiYzJ6UU9mQndYT0o?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 15:00 hs.",
       "fuente": "Referí (El Observador)",
-      "fecha": "06/12/2026 13:19",
-      "fecha_iso": "2026-12-06T13:19:00-03:00",
-      "fecha_raw": "06/12/2026 13:19 hs",
-      "antiguedad_horas": 7.9,
-      "timestamp": 1796573940.0,
+      "fecha": "06/12/2026 15:00",
+      "fecha_iso": "2026-12-06T15:00:00-03:00",
+      "fecha_raw": "06/12/2026 15:00 hs",
+      "antiguedad_horas": 6.8,
+      "timestamp": 1796580000.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "“Merece ser campeón”: el mensaje de Barrera por el “último baile” de Aguirre en Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc0Y0SjRodGtYZF94Yk84dWxHTFRGV0NkVTNrczhXaVhMaGVISlVuQkVzMTR3OUI2V1FMUmtFVWlKQWJMUTViOWtFXzFyMHVpaFBGRV9MeEtKOWtpNE9ING5FTndUS0ljZzI5SEVTdVNxdkszNTFvc0lIeVFoWXFQUlFhbXFfRUhMR3RJNnh6NlphcUlFRTlKVFpTYUxBTG5VOG92a3pGU2E4RlBnVV9fM0ZvMjRjeWo1WFBrb3hrcDkyLVE3TjhFQlc1akE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 06/12/2026 a las 13:11 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "06/12/2026 13:11",
-      "fecha_iso": "2026-12-06T13:11:00-03:00",
-      "fecha_raw": "06/12/2026 13:11 hs",
-      "antiguedad_horas": 8.1,
-      "timestamp": 1796573460.0,
-      "peso": 1.2
     },
     {
       "titulo": "Freddy García prometió que “Sergio Ramos jugará en Peñarol” si es electo presidente",
@@ -145,7 +133,7 @@
       "fecha": "06/12/2026 11:33",
       "fecha_iso": "2026-12-06T11:33:00-03:00",
       "fecha_raw": "06/12/2026 11:33 hs",
-      "antiguedad_horas": 9.7,
+      "antiguedad_horas": 10.2,
       "timestamp": 1796567580.0,
       "peso": 1.2
     },
@@ -157,7 +145,7 @@
       "fecha": "06/12/2026 11:05",
       "fecha_iso": "2026-12-06T11:05:00-03:00",
       "fecha_raw": "06/12/2026 11:05 hs",
-      "antiguedad_horas": 10.2,
+      "antiguedad_horas": 10.7,
       "timestamp": 1796565900.0,
       "peso": 1.1
     },
@@ -169,9 +157,21 @@
       "fecha": "06/12/2026 11:05",
       "fecha_iso": "2026-12-06T11:05:00-03:00",
       "fecha_raw": "06/12/2026 11:05 hs",
-      "antiguedad_horas": 10.2,
+      "antiguedad_horas": 10.7,
       "timestamp": 1796565900.0,
       "peso": 1.1
+    },
+    {
+      "titulo": "La sorpresa de Peñarol en el equipo de Diego Aguirre para enfrentar a Liverpool en la final de la Liga AUF Uruguaya, además de lo que suceda con Leonardo Fernández",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMTRBeWRrbXQyclZtUXBiOURrc08zYm1fZ3ZhVkd1YklBVno0TzZtVkV3QUpIaDdvaVRmU2VZNWRLR3hHbzlmamlhNUdWTkc2V1FSZlJsWU5YM1JmVEFqR2pXNk5jaF9JbTY1cTBlUUJrajV3RWU5Z0lpbmppLWhzVHU4NDZuMjFqVlFuWEFQalh4aE9YcHBnV1NRdFhDZWxyOFhtR09vRERFME5OT25fT0NpekZTQUxsMWNhU3prd1AzaWszZUJUX2c5N0hQZ0dldWNkX2xzQzhjVFVqZ0x2UjFyS0FaRDBrdks3VFYyQlNsRldEMkxIeEVmYkY0cVlXSXhMVlJLclNfZHBVUkHSAZMCQVVfeXFMTlVKXy1CR3VIMld5cGFOWm5TWFYyeEMtQXVjOG9vMXFsZXFIc1dMRHB4eW05QXVGSHRoNmllWlNveUhmNlRTNk8yc0lTbldRUEZMTXZQcWRaYy1vaHFFT2lXZVB6TjN3Y2RQVTdjVHhmWXhHUjB2YVAzWENuNFU5ZkszYVA0OHE1OEg4SXBWaWtqTzJQaWVIV3ZzUXVkY1BYd1ZVX2lDUmZnblc4S2FCQ1VBcFJTbE1MNVNhSmZZRzZXMElGRnlpQXY0YVdPOHNWLUVIUGYtSmdSQXJ0TkRkZGh6OFFnUEJLTjJVb2l6aXpZVllTM0R1QVo5cWpWTG5EVmZnLUEzRVNJekIza05PRzZxcTA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 10:39 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "06/12/2026 10:39",
+      "fecha_iso": "2026-12-06T10:39:00-03:00",
+      "fecha_raw": "06/12/2026 10:39 hs",
+      "antiguedad_horas": 11.1,
+      "timestamp": 1796564340.0,
+      "peso": 1.25
     }
   ]
 }
