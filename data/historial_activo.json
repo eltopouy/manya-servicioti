@@ -6,17 +6,24 @@
   "escudo_rival": "assets/img/escudos/escudo_liverpool.webp",
   "fuente_oficial": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
   "resumen": {
-    "partidos_jugados": 242,
-    "ganados_penarol": 161,
+    "partidos_jugados": 243,
+    "ganados_penarol": 162,
     "empatados": 45,
     "perdidos_penarol": 36,
-    "goles_penarol": 547,
+    "goles_penarol": 548,
     "goles_rival": 227,
-    "diferencia_goles": "+320",
-    "ventaja_victorias": "+125 partidos a favor del Decano",
-    "efectividad_pct": "72.7%"
+    "diferencia_goles": "+321",
+    "ventaja_victorias": "+126 partidos a favor del Decano",
+    "efectividad_pct": "72.8%"
   },
   "ultimos_enfrentamientos": [
+    {
+      "fecha": "2026-12-06",
+      "marcador": "Peñarol 1 - 0 Liverpool",
+      "estadio": "Campeón del Siglo",
+      "torneo": "Campeonato Uruguayo",
+      "incidencias": "Matías Arezo (P) 8'"
+    },
     {
       "fecha": "2026-12-03",
       "marcador": "Peñarol 1 - 1 Liverpool",
@@ -44,13 +51,6 @@
       "estadio": "Campeón del Siglo",
       "torneo": "Torneo Apertura",
       "incidencias": "Ruben Bentancourt (L) 5' y Martín Rabuñal (L) 41'"
-    },
-    {
-      "fecha": "2025-11-16",
-      "marcador": "Peñarol 2 - 1 Liverpool",
-      "estadio": "Centenario",
-      "torneo": "Campeonato Uruguayo",
-      "incidencias": "Abel Hernández (L) 92', Diego García (P) 103' y Leonardo Fernández (P) 115' de penal"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generado_el": "07/12/2026 10:15",
+  "generado_el": "07/12/2026 10:40",
   "fase_contexto": "POST_PARTIDO",
   "rival_nombre": "Liverpool Fútbol Club",
   "rival_corto": "Liverpool",
@@ -13,14 +13,14 @@
     "web_oficial": "https://liverpoolfc.com.uy/"
   },
   "scouting_tactico": {
-    "entrenador": "Joaquín Papa",
+    "entrenador": "Jorge Fossati",
     "esquema_base": "4-3-3 dinámico con presión alta y amplitud ofensiva",
-    "propuesta_juego": "Liverpool Fútbol Club, conducido por Joaquín Papa, despliega un esquema 4-3-3 dinámico con presión alta y amplitud ofensiva con foco en orden defensivo, intensidad en mediocampo y transiciones rápidas. Peñarol buscará imponerse con la pegada de Leo Fernández, el desequilibrio de Leonel Jaime y la contundencia de Matías Arezo.",
+    "propuesta_juego": "Liverpool Fútbol Club, conducido por Jorge Fossati, despliega un esquema 4-3-3 dinámico con presión alta y amplitud ofensiva con foco en orden defensivo, intensidad en mediocampo y transiciones rápidas. Peñarol buscará imponerse con la pegada de Leo Fernández, el desequilibrio de Leonel Jaime y la contundencia de Matías Arezo.",
     "figuras_a_seguir": [
       {
         "nombre": "Eje del Mediocampo de Liverpool",
         "rol": "Volantes",
-        "analisis": "Organización, recuperación y ritmo táctico según el plan de Joaquín Papa."
+        "analisis": "Organización, recuperación y ritmo táctico según el plan de Jorge Fossati."
       },
       {
         "nombre": "Frente Ofensivo de Liverpool",
@@ -52,7 +52,7 @@
         "jugador": "Eje Central de Liverpool",
         "dorsal": "5 / 8",
         "rol": "Volantes de Contención",
-        "atributos_clave": "Orden táctico, cierre de líneas de pase y presión escalonada planteada por Joaquín Papa."
+        "atributos_clave": "Orden táctico, cierre de líneas de pase y presión escalonada planteada por Jorge Fossati."
       },
       "clave_del_duelo": "Si Peñarol logra girar a espaldas del doble cinco de Liverpool, desarticula el bloque rival y genera situaciones claras de gol."
     },
@@ -112,15 +112,15 @@
     }
   ],
   "historial_certificacion_1891": {
-    "partidos_jugados": 242,
-    "ganados_penarol": 161,
+    "partidos_jugados": 243,
+    "ganados_penarol": 162,
     "empatados": 45,
     "perdidos_penarol": 36,
-    "goles_penarol": 547,
+    "goles_penarol": 548,
     "goles_rival": 227,
-    "ventaja_victorias": "+125 partidos a favor del Decano",
-    "diferencia_goles": "+320",
-    "efectividad_pct": "72.7%"
+    "ventaja_victorias": "+126 partidos a favor del Decano",
+    "diferencia_goles": "+321",
+    "efectividad_pct": "72.8%"
   },
   "fuentes_consultadas": [
     "AUF - Asociación Uruguaya de Fútbol (auf.org.uy)",

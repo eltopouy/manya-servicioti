@@ -1,14 +1,14 @@
 {
-  "actualizado": "07/12/2026 10:15",
+  "actualizado": "07/12/2026 10:40",
   "schema_version": "11.0",
   "fase_partido": "POST_PARTIDO",
   "estado_ciclo_vida": "POST_48H",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 13.3,
+  "horas_desde_ultimo_partido": 13.7,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
-  "alerta_banner": "🏁 FINALIZADO: Peñarol 1 - 0 Liverpool (69 pts)",
+  "alerta_banner": "🏁 FINALIZADO: Peñarol 1 - 0 Liverpool (69 pts) • ⚽ Matías Arezo 8'",
   "resumen_temporada": {
     "penarol_anual_pts": 69,
     "penarol_anual_pos": 1,
@@ -63,6 +63,54 @@
     "state": "post",
     "tv": "VTV Plus / Disney+ Premium",
     "es_hoy": false,
+    "id_1891": 54194,
+    "fase_1891": "Final",
+    "juez": "Esteban Ostojich",
+    "goles_texto": "Matías Arezo 8'",
+    "observacion_oficial": "",
+    "dt_rival": "Jorge Fossati",
+    "video_youtube_id": "UBt7N0SHLbo",
+    "video_youtube_url": "https://www.youtube.com/watch?v=UBt7N0SHLbo",
+    "alineacion_1891": [
+      "Washington Aguerre",
+      "Nicolás Fernández",
+      "Nahuel Herrera",
+      "Germán Pezzella",
+      "Maximiliano Olivera",
+      "Eric Remedi",
+      "Eduardo Darias",
+      "Javier Cabrera",
+      "Leonel Jaime",
+      "Leandro Umpiérrez",
+      "Matías Arezo"
+    ],
+    "cambios_1891": [
+      {
+        "minuto": "68'",
+        "entra": "Ignacio Alegre",
+        "sale": "Nicolás Fernández"
+      },
+      {
+        "minuto": "46'",
+        "entra": "Lucas Ferreira",
+        "sale": "Germán Pezzella"
+      },
+      {
+        "minuto": "86'",
+        "entra": "Jesús Trindade",
+        "sale": "Maximiliano Olivera"
+      },
+      {
+        "minuto": "44'",
+        "entra": "Thiago Espinosa",
+        "sale": "Javier Cabrera"
+      },
+      {
+        "minuto": "68'",
+        "entra": "Franco González",
+        "sale": "Leonel Jaime"
+      }
+    ],
     "fase": "POST_PARTIDO",
     "detalles_avanzados": {
       "goles": [
@@ -158,7 +206,55 @@
     "completado": true,
     "state": "post",
     "tv": "VTV Plus / Disney+ Premium",
-    "es_hoy": false
+    "es_hoy": false,
+    "id_1891": 54194,
+    "fase_1891": "Final",
+    "juez": "Esteban Ostojich",
+    "goles_texto": "Matías Arezo 8'",
+    "observacion_oficial": "",
+    "dt_rival": "Jorge Fossati",
+    "video_youtube_id": "UBt7N0SHLbo",
+    "video_youtube_url": "https://www.youtube.com/watch?v=UBt7N0SHLbo",
+    "alineacion_1891": [
+      "Washington Aguerre",
+      "Nicolás Fernández",
+      "Nahuel Herrera",
+      "Germán Pezzella",
+      "Maximiliano Olivera",
+      "Eric Remedi",
+      "Eduardo Darias",
+      "Javier Cabrera",
+      "Leonel Jaime",
+      "Leandro Umpiérrez",
+      "Matías Arezo"
+    ],
+    "cambios_1891": [
+      {
+        "minuto": "68'",
+        "entra": "Ignacio Alegre",
+        "sale": "Nicolás Fernández"
+      },
+      {
+        "minuto": "46'",
+        "entra": "Lucas Ferreira",
+        "sale": "Germán Pezzella"
+      },
+      {
+        "minuto": "86'",
+        "entra": "Jesús Trindade",
+        "sale": "Maximiliano Olivera"
+      },
+      {
+        "minuto": "44'",
+        "entra": "Thiago Espinosa",
+        "sale": "Javier Cabrera"
+      },
+      {
+        "minuto": "68'",
+        "entra": "Franco González",
+        "sale": "Leonel Jaime"
+      }
+    ]
   },
   "ultimos_resultados": [
     {
@@ -196,7 +292,55 @@
       "completado": true,
       "state": "post",
       "tv": "VTV Plus / Disney+ Premium",
-      "es_hoy": false
+      "es_hoy": false,
+      "id_1891": 54194,
+      "fase_1891": "Final",
+      "juez": "Esteban Ostojich",
+      "goles_texto": "Matías Arezo 8'",
+      "observacion_oficial": "",
+      "dt_rival": "Jorge Fossati",
+      "video_youtube_id": "UBt7N0SHLbo",
+      "video_youtube_url": "https://www.youtube.com/watch?v=UBt7N0SHLbo",
+      "alineacion_1891": [
+        "Washington Aguerre",
+        "Nicolás Fernández",
+        "Nahuel Herrera",
+        "Germán Pezzella",
+        "Maximiliano Olivera",
+        "Eric Remedi",
+        "Eduardo Darias",
+        "Javier Cabrera",
+        "Leonel Jaime",
+        "Leandro Umpiérrez",
+        "Matías Arezo"
+      ],
+      "cambios_1891": [
+        {
+          "minuto": "68'",
+          "entra": "Ignacio Alegre",
+          "sale": "Nicolás Fernández"
+        },
+        {
+          "minuto": "46'",
+          "entra": "Lucas Ferreira",
+          "sale": "Germán Pezzella"
+        },
+        {
+          "minuto": "86'",
+          "entra": "Jesús Trindade",
+          "sale": "Maximiliano Olivera"
+        },
+        {
+          "minuto": "44'",
+          "entra": "Thiago Espinosa",
+          "sale": "Javier Cabrera"
+        },
+        {
+          "minuto": "68'",
+          "entra": "Franco González",
+          "sale": "Leonel Jaime"
+        }
+      ]
     },
     {
       "event_id": "401936535",
@@ -1709,17 +1853,17 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 25.2,
-    "sensacion_c": 26.5,
-    "viento_kmh": 17.1,
-    "humedad_pct": 58,
+    "temperatura_c": 25.4,
+    "sensacion_c": 26.8,
+    "viento_kmh": 16.7,
+    "humedad_pct": 55,
     "weather_code": 1,
     "condicion": "Mayormente despejado en el Campeón del Siglo",
     "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
     "pronostico_partido": {
       "disponible": false
     },
-    "actualizado": "07/12/2026 10:15"
+    "actualizado": "07/12/2026 10:40"
   },
   "minuto_a_minuto": [
     {
@@ -1727,7 +1871,7 @@
       "icono": "🟢",
       "tipo": "inicio",
       "titulo": "Comenzó el partido en Estadio Campeón del Siglo",
-      "descripcion": "Rueda la pelota para Peñarol vs Liverpool por Campeonato Uruguayo • Championship Playoff Finals."
+      "descripcion": "Rueda la pelota para Peñarol vs Liverpool por Campeonato Uruguayo • Championship Playoff Finals (Árbitro: Esteban Ostojich)."
     },
     {
       "minuto": "9'",
@@ -1735,6 +1879,41 @@
       "tipo": "gol_penarol",
       "titulo": "¡GOOOL DE PEÑAROL!",
       "descripcion": "Matías Arezo (Peñarol) Gol a los 9'"
+    },
+    {
+      "minuto": "44'",
+      "icono": "🔄",
+      "tipo": "cambio",
+      "titulo": "Variante en Peñarol",
+      "descripcion": "Ingresó Thiago Espinosa en lugar de Javier Cabrera."
+    },
+    {
+      "minuto": "46'",
+      "icono": "🔄",
+      "tipo": "cambio",
+      "titulo": "Variante en Peñarol",
+      "descripcion": "Ingresó Lucas Ferreira en lugar de Germán Pezzella."
+    },
+    {
+      "minuto": "68'",
+      "icono": "🔄",
+      "tipo": "cambio",
+      "titulo": "Variante en Peñarol",
+      "descripcion": "Ingresó Ignacio Alegre en lugar de Nicolás Fernández."
+    },
+    {
+      "minuto": "68'",
+      "icono": "🔄",
+      "tipo": "cambio",
+      "titulo": "Variante en Peñarol",
+      "descripcion": "Ingresó Franco González en lugar de Leonel Jaime."
+    },
+    {
+      "minuto": "86'",
+      "icono": "🔄",
+      "tipo": "cambio",
+      "titulo": "Variante en Peñarol",
+      "descripcion": "Ingresó Jesús Trindade en lugar de Maximiliano Olivera."
     },
     {
       "minuto": "90'",
