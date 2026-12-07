@@ -1,5 +1,5 @@
 {
-  "actualizado": "07/12/2026 04:15",
+  "actualizado": "07/12/2026 04:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "07/12/2026 03:21",
       "fecha_iso": "2026-12-07T03:21:40-03:00",
       "fecha_raw": "07/12/2026 03:21 hs",
-      "antiguedad_horas": 0.9,
+      "antiguedad_horas": 1.4,
       "timestamp": 1796624500.0,
       "peso": 1.25
     },
@@ -73,7 +73,7 @@
       "fecha": "06/12/2026 23:41",
       "fecha_iso": "2026-12-06T23:41:00-03:00",
       "fecha_raw": "06/12/2026 23:41 hs",
-      "antiguedad_horas": 4.6,
+      "antiguedad_horas": 5.1,
       "timestamp": 1796611260.0,
       "peso": 1.05
     },
@@ -85,7 +85,7 @@
       "fecha": "06/12/2026 23:02",
       "fecha_iso": "2026-12-06T23:02:00-03:00",
       "fecha_raw": "06/12/2026 23:02 hs",
-      "antiguedad_horas": 5.2,
+      "antiguedad_horas": 5.7,
       "timestamp": 1796608920.0,
       "peso": 1.2
     },
@@ -97,7 +97,7 @@
       "fecha": "06/12/2026 22:32",
       "fecha_iso": "2026-12-06T22:32:58-03:00",
       "fecha_raw": "06/12/2026 22:32 hs",
-      "antiguedad_horas": 5.7,
+      "antiguedad_horas": 6.2,
       "timestamp": 1796607178.0,
       "peso": 1.05
     },
@@ -109,7 +109,7 @@
       "fecha": "06/12/2026 22:27",
       "fecha_iso": "2026-12-06T22:27:46-03:00",
       "fecha_raw": "06/12/2026 22:27 hs",
-      "antiguedad_horas": 5.8,
+      "antiguedad_horas": 6.3,
       "timestamp": 1796606866.0,
       "peso": 1.05
     },
@@ -121,21 +121,9 @@
       "fecha": "06/12/2026 22:20",
       "fecha_iso": "2026-12-06T22:20:00-03:00",
       "fecha_raw": "06/12/2026 22:20 hs",
-      "antiguedad_horas": 5.9,
+      "antiguedad_horas": 6.4,
       "timestamp": 1796606400.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Historia grande de Peñarol: Diego Aguirre sumó su decimotercer título como entrenador, su cuarto Uruguayo",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQelltcjdKQnhYWUFnQWFkdmNPY09OandxWFNtMUpXT3pjMjRIOUlFZ1ZzdnJxT3Fad3d2SzQ3WkZwdVg5MGx5UG9nX3RuYUpNTmVGNDlEc29CeWNzaU5lSnRKdGRtSzN0cWM2TS1mYUo4Tkd2RGZ0UDR0NmVJMkNLNWlxY3JKX1NxM3I4ZGhjMWtyV0llUkx0VWg5cUc3WHZBeW93bmZ4UjlZRGdLVnZGRzk4MkVGT1dPemZSUGN1YXd5VGxPN3pKZ3QyVEFQSkFpdWJaY0JWOWpvSjhL?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 06/12/2026 a las 22:09 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "06/12/2026 22:09",
-      "fecha_iso": "2026-12-06T22:09:54-03:00",
-      "fecha_raw": "06/12/2026 22:09 hs",
-      "antiguedad_horas": 6.1,
-      "timestamp": 1796605794.0,
-      "peso": 1.25
     },
     {
       "titulo": "La emoción de Diego Aguirre al ganar su cuarta Liga AUF Uruguaya con Peñarol, en finales ante Liverpool: \"Esta fue la que más disfruté\"",
@@ -145,7 +133,7 @@
       "fecha": "06/12/2026 21:54",
       "fecha_iso": "2026-12-06T21:54:00-03:00",
       "fecha_raw": "06/12/2026 21:54 hs",
-      "antiguedad_horas": 6.4,
+      "antiguedad_horas": 6.9,
       "timestamp": 1796604840.0,
       "peso": 1.25
     },
@@ -157,7 +145,7 @@
       "fecha": "06/12/2026 21:48",
       "fecha_iso": "2026-12-06T21:48:00-03:00",
       "fecha_raw": "06/12/2026 21:48 hs",
-      "antiguedad_horas": 6.5,
+      "antiguedad_horas": 7.0,
       "timestamp": 1796604480.0,
       "peso": 1.25
     },
@@ -169,9 +157,21 @@
       "fecha": "06/12/2026 20:57",
       "fecha_iso": "2026-12-06T20:57:16-03:00",
       "fecha_raw": "06/12/2026 20:57 hs",
-      "antiguedad_horas": 7.3,
+      "antiguedad_horas": 7.8,
       "timestamp": 1796601436.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol es campeón uruguayo 2026 tras ganarle 1-0 a Liverpool en el Campeón del Siglo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUVZPeDRRZ05qRFY3UE9SQzZSMFVMZjFXcEtrNDBiUmpPMmNJYkJ0d3J6OENEM3c1TDJCU1lnbXcza1ZKcUpKV0tNNHA1c2E4Z3haZ0RnNVNMeHlBNmRlOElpb1pvUUdxZXFEQnIzckZhVEtZSUVfQjNmaV84QjExWHdzWVUwVEJIMlFYUWtjXzltNzlfN3N2djhxOENiUERQajNjeEVBc3lGczM0djdnLXllSdIBuAFBVV95cUxQN3NSdE94TVlVaWRWcWFaWFpfX3FSNlUzZGRyYjJkdEl0dHhzYjF2WXh1SDc4ckY2YmpLaEE2a0NZY2VhNWZfTVBySnptZElmX1oxNXBjcV9CWUxsMDhDc3RoVS1FcnY5bm90Mm5oSUJyNzF5dTdfTzVaSzg1TVRuLVRJa0RMNmZlbUNhQjZ2Qlh4MlYwV2g1VTlLamFBUW9POVpiS2FYTG02bGVxNVhMcDJ5aFFzNEh0?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 06/12/2026 a las 20:54 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "06/12/2026 20:54",
+      "fecha_iso": "2026-12-06T20:54:00-03:00",
+      "fecha_raw": "06/12/2026 20:54 hs",
+      "antiguedad_horas": 7.9,
+      "timestamp": 1796601240.0,
+      "peso": 1.1
     }
   ]
 }
