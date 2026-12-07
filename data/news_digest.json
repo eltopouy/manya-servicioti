@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 22:45",
+  "actualizado": "06/12/2026 23:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "06/12/2026 22:27",
       "fecha_iso": "2026-12-06T22:27:46-03:00",
       "fecha_raw": "06/12/2026 22:27 hs",
-      "antiguedad_horas": 0.3,
+      "antiguedad_horas": 0.8,
       "timestamp": 1796606866.0,
       "peso": 1.05
     },
@@ -73,7 +73,7 @@
       "fecha": "06/12/2026 21:33",
       "fecha_iso": "2026-12-06T21:33:33-03:00",
       "fecha_raw": "06/12/2026 21:33 hs",
-      "antiguedad_horas": 1.2,
+      "antiguedad_horas": 1.7,
       "timestamp": 1796603613.0,
       "peso": 1.05
     },
@@ -85,7 +85,7 @@
       "fecha": "06/12/2026 20:57",
       "fecha_iso": "2026-12-06T20:57:16-03:00",
       "fecha_raw": "06/12/2026 20:57 hs",
-      "antiguedad_horas": 1.8,
+      "antiguedad_horas": 2.3,
       "timestamp": 1796601436.0,
       "peso": 1.25
     },
@@ -97,7 +97,7 @@
       "fecha": "06/12/2026 20:54",
       "fecha_iso": "2026-12-06T20:54:00-03:00",
       "fecha_raw": "06/12/2026 20:54 hs",
-      "antiguedad_horas": 1.9,
+      "antiguedad_horas": 2.4,
       "timestamp": 1796601240.0,
       "peso": 1.1
     },
@@ -109,21 +109,9 @@
       "fecha": "06/12/2026 20:53",
       "fecha_iso": "2026-12-06T20:53:00-03:00",
       "fecha_raw": "06/12/2026 20:53 hs",
-      "antiguedad_horas": 1.9,
+      "antiguedad_horas": 2.4,
       "timestamp": 1796601180.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "El gol de Matías Arezo en la final de la Liga Uruguaya 2026: mirá los errores de Liverpool y la calidad y potencia del goleador de Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdjFHX2oyMzNudE4xX0hyY1Q4Vkc1YWJOdEhFQzNPNkJyWElQVmFMRWpabDNFckFnZnJieDVFY2FabDdTYkJRU3RsNUhtVXpsa1VQdEhZVWptc0pKNk9GUDluOGN3OWpFVlJPLTJEaVY2OU9OY2JjeXVrRHRCTHBEZHA2eklocXZGZHNCYVhvWndHc1VhbEFCajJ5ajFRdTV2aVJhNk1HRU13d3FOUURnclgwRXdDOGg2ZjJPSHdUMWxvX2w3MmdfVWtsXzJCSmpyNkJCMUtqWUMybGZYOThXYWZ6SE1BemE4aW9WekNqQjRNWnEwUThqYkZNZUN5eFE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 20:36 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "06/12/2026 20:36",
-      "fecha_iso": "2026-12-06T20:36:00-03:00",
-      "fecha_raw": "06/12/2026 20:36 hs",
-      "antiguedad_horas": 2.2,
-      "timestamp": 1796600160.0,
-      "peso": 1.25
     },
     {
       "titulo": "Final del Uruguayo: Matías Arezo anotó en el inicio del partido y Peñarol le gana 1-0 a Liverpool",
@@ -133,9 +121,21 @@
       "fecha": "06/12/2026 20:06",
       "fecha_iso": "2026-12-06T20:06:39-03:00",
       "fecha_raw": "06/12/2026 20:06 hs",
-      "antiguedad_horas": 2.6,
+      "antiguedad_horas": 3.1,
       "timestamp": 1796598399.0,
       "peso": 1.1
+    },
+    {
+      "titulo": "El uno por uno de Liverpool ante Peñarol en la finalísima de la Liga Uruguaya: Bernatene, la gran figura, y algunas pinceladas de De Gregorio y Lewis",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNW5PbGFTWDllY1VZako1T1R1a2R3WnZxc25BNzFSUncteWkwNndhSFVHNzhJTW5NV2VhcDVoUUJHQ3M2MGJIMVBXN3dMN2JremdnUDJhT1Q1MVphaVFPZzRpQmNrV25lQ0RrNXlQZFd3U1RhQU5tRkd4UFM5dEN0b0gwS0N6dFNoUzNGUGVITXBhelVjMGdNSHoyOUhzNkZKclNUZmdEdGNHZ1nSAbABQVVfeXFMUGVUX2F0bURNbUtDVFlmNkVSakxwQ1QzT1NieWJnODhVVUhEamJJazZfenhNVzMwV1k0OGN0RkYxYzBQX0dKaG9MUkpjODlfMFpVNm53VXhWLS1Xd1otSHZJbnNGdUR4Z2Q3ckFWN0hKaDJKUmdJWXUtMXVXbFE0RXBIUnhSeDRnV3NDWXdfbTVJMWxFUXUwUmtNVXlQaXpZY1dxaFJneThoenRackU2eVA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 19:58 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "06/12/2026 19:58",
+      "fecha_iso": "2026-12-06T19:58:00-03:00",
+      "fecha_raw": "06/12/2026 19:58 hs",
+      "antiguedad_horas": 3.3,
+      "timestamp": 1796597880.0,
+      "peso": 1.25
     },
     {
       "titulo": "El 1x1 de Peñarol en el primer tiempo de la final de la Liga AUF Uruguaya ante Liverpool: Arezo es la figura Mirasol",
@@ -145,8 +145,20 @@
       "fecha": "06/12/2026 19:47",
       "fecha_iso": "2026-12-06T19:47:28-03:00",
       "fecha_raw": "06/12/2026 19:47 hs",
-      "antiguedad_horas": 3.0,
+      "antiguedad_horas": 3.5,
       "timestamp": 1796597248.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol vs Liverpool: a qué hora juega hoy y dónde ver la finalísima de la Liga AUF Uruguaya 2026",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSnNpeHgxaTNxMTl1RXNMVU1CLVE1b3VIMkJySU5lOXctTWpzVklCS3BJQng4d2pycWhqWWtXNUFSX3hNTHFtNmlNRnpldUhfXzRqdzFrWnB2SmJ0Z3lrX2dzbl90WE9XSDVjemRNb0ladHFlSTJ0cWZkM0xiWW0zR1M4SmpwdWRiaHp5MXRPbVJvRi1wSXF3V3lqNUR4WGV4cllfZ09QeHBnVVpBdFZsOHlyYUotTl9xTkNJcjJSRGdrb3FFRGdmRtIBzgFBVV95cUxPQ0ZKWXVPNGkxQTNZejB2NzQ1QUpZVm9JcjZIMkVjeWJCQ3d2anFtOEJNMmxYTWctc3NRa19HSVNuUDNFWDdaTHBRQVd2QTVieVZNYTl0aUtpb1hONmJ0NUlDdHNKUmFnNkxTODZjN1otb0w5NUZ3T0VQY3hzcnJpc0pDanlEV1ZUUW03MDFyUDFjX3BXRzg1N2xLMVRnS0tGSURVampGOVQwc0hVWXZyLXcwM0JsUFMxNmxodkdKRUZkVnpjWUNDand4MHJEUQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 18:03 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "06/12/2026 18:03",
+      "fecha_iso": "2026-12-06T18:03:00-03:00",
+      "fecha_raw": "06/12/2026 18:03 hs",
+      "antiguedad_horas": 5.2,
+      "timestamp": 1796590980.0,
       "peso": 1.25
     },
     {
@@ -157,20 +169,8 @@
       "fecha": "06/12/2026 15:49",
       "fecha_iso": "2026-12-06T15:49:28-03:00",
       "fecha_raw": "06/12/2026 15:49 hs",
-      "antiguedad_horas": 6.9,
+      "antiguedad_horas": 7.4,
       "timestamp": 1796582968.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Una alfombra para la gran final de la Liga AUF Uruguaya entre Peñarol vs Liverpool: el video de Emiliano Albín mostrando la puesta a punto del Campeón del Siglo",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxORURvQTFEdEcwdFY3M0xhNXdUMmZxb2RZbWdudkNORlg2a3hEcWdhamJtbnVyaFcyaDdkRE83dHNkYkx3NVVWTm53NDlyeW9CenA1ZThMeG9pY2s3RVB4aHhrWHV3Zi1YcVl5ajFfRWlhRGYwMnNNQ1A1Nk1rQmxPbVJTOW9yaVY0UjN6VkRWQ3JKRzU5RmpMUHRILUpTVGdtZWN3T0RIeWdKb01fbG4xLVJlTWZaQkZuMFNBUlpPaEpCaGd5T20tS2JWLW9UYVNTejdqNjY1N2hwVDRTTlJFSTlteFh6U3BMYnFHdklYSUc5OVlEMEo1VDFVN2ItN1pmTGJEcmxFSHBSLVctczJ6Y3pOa0pGZU3SAZwCQVVfeXFMUGJlWEFIVlZMY0taeWYzVmxDM19HekxURTlnblVTMkVCS0IzRERSRUVEN0pyOWl2OHBjaVo4cjBUcWpNV080M3VqQ1BhRGxrVXRQSjZadzh4UlQ0VWNLLWtOZDZtenZiN185QnZnb0pLR0plWURaX2ZoZXhqb2RyUTFtUmxUVEp6Ti1wT05WY0tnZVFkNmR4RzVPR2xUNENvazNERDFwVFFMd3pwTlNBV0x4bVV6eVEwMkY0UUZZUjRQYmE5QzRId2hGdWI2Q0QtQXg5MXhfaW1tS0hoenVlSDNyWFVOQWFiV2ZHd1BKYUdsemo3Wk9tLTR1dWFqOHBxdVhCVTNVOExqTEFVSklHTENiYzJ6UU9mQndYT0o?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 15:00 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "06/12/2026 15:00",
-      "fecha_iso": "2026-12-06T15:00:00-03:00",
-      "fecha_raw": "06/12/2026 15:00 hs",
-      "antiguedad_horas": 7.8,
-      "timestamp": 1796580000.0,
       "peso": 1.25
     }
   ]
