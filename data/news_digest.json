@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 22:15",
+  "actualizado": "06/12/2026 22:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -54,6 +54,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Peñarol vs Liverpool: quién salió campeón del Campeonato Uruguayo - 365Scores",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM25ERTJMUlJTVUVCbVNXMjY2dnE4UmQtNEdrS3NGUDExRHktbjJMTzRxZWdkWExxS25QdVlra0VOTll5UVJ1NFI4Q3pBM2RvdWFDM09SVTc3d1hkaG9aQWNsalpYYW83TFItWWdqVjFGUnFsZWJWTV9halZkSy1laQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 06/12/2026 a las 22:27 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "06/12/2026 22:27",
+      "fecha_iso": "2026-12-06T22:27:46-03:00",
+      "fecha_raw": "06/12/2026 22:27 hs",
+      "antiguedad_horas": 0.3,
+      "timestamp": 1796606866.0,
+      "peso": 1.05
+    },
+    {
       "titulo": "Peñarol gana el campeonato uruguayo 2026 - VS Sports",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlJMeXcyQVlkRHdyQjhRVXRCMjFJTHpsNVBsaTZPUVlQcGozdEhJN3preXh2QzV4TVZUbUNERzhnNGVFWFhRQUEydnRwM0I2UG9LMGs3ODJGZURtSTVjdFVBQS1vYTRsY1Rackw3SXZVdkZKQ2U5ZTlIVGtxa29LbTRxckNpV1FvYWRXTnpYRQ?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 06/12/2026 a las 21:33 hs.",
@@ -61,7 +73,7 @@
       "fecha": "06/12/2026 21:33",
       "fecha_iso": "2026-12-06T21:33:33-03:00",
       "fecha_raw": "06/12/2026 21:33 hs",
-      "antiguedad_horas": 0.7,
+      "antiguedad_horas": 1.2,
       "timestamp": 1796603613.0,
       "peso": 1.05
     },
@@ -73,7 +85,7 @@
       "fecha": "06/12/2026 20:57",
       "fecha_iso": "2026-12-06T20:57:16-03:00",
       "fecha_raw": "06/12/2026 20:57 hs",
-      "antiguedad_horas": 1.3,
+      "antiguedad_horas": 1.8,
       "timestamp": 1796601436.0,
       "peso": 1.25
     },
@@ -85,9 +97,33 @@
       "fecha": "06/12/2026 20:54",
       "fecha_iso": "2026-12-06T20:54:00-03:00",
       "fecha_raw": "06/12/2026 20:54 hs",
-      "antiguedad_horas": 1.4,
+      "antiguedad_horas": 1.9,
       "timestamp": 1796601240.0,
       "peso": 1.1
+    },
+    {
+      "titulo": "Uruguayo: Peñarol se consagró campeón luego de vencer 1-0 a Liverpool en el CDS",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdDZ2Rlp2VFY2SUhjWFhiRkljdVU4enFmdFZMMjZRUzFYOS1kbmFVRGZ6OU1RYTVxd0kzN1hXOXB1ZXFpWkJqeVdfWVlfWmZiQWFvWExteVVzWTFobEZiSXh0dDVHMlhRUWljTm5fejhabEgxV2VNd0FDX2w4aURacXkwU2ZBaWhDYk52blFfd0JPQkZ1Y0FzYjJZa2tYSDZnM1FfT3lMM1JTSmtEeElRajVwQWtDVGQ5dlVpV1U5RUlia3Bh?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 06/12/2026 a las 20:53 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "06/12/2026 20:53",
+      "fecha_iso": "2026-12-06T20:53:00-03:00",
+      "fecha_raw": "06/12/2026 20:53 hs",
+      "antiguedad_horas": 1.9,
+      "timestamp": 1796601180.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "El gol de Matías Arezo en la final de la Liga Uruguaya 2026: mirá los errores de Liverpool y la calidad y potencia del goleador de Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdjFHX2oyMzNudE4xX0hyY1Q4Vkc1YWJOdEhFQzNPNkJyWElQVmFMRWpabDNFckFnZnJieDVFY2FabDdTYkJRU3RsNUhtVXpsa1VQdEhZVWptc0pKNk9GUDluOGN3OWpFVlJPLTJEaVY2OU9OY2JjeXVrRHRCTHBEZHA2eklocXZGZHNCYVhvWndHc1VhbEFCajJ5ajFRdTV2aVJhNk1HRU13d3FOUURnclgwRXdDOGg2ZjJPSHdUMWxvX2w3MmdfVWtsXzJCSmpyNkJCMUtqWUMybGZYOThXYWZ6SE1BemE4aW9WekNqQjRNWnEwUThqYkZNZUN5eFE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 20:36 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "06/12/2026 20:36",
+      "fecha_iso": "2026-12-06T20:36:00-03:00",
+      "fecha_raw": "06/12/2026 20:36 hs",
+      "antiguedad_horas": 2.2,
+      "timestamp": 1796600160.0,
+      "peso": 1.25
     },
     {
       "titulo": "Final del Uruguayo: Matías Arezo anotó en el inicio del partido y Peñarol le gana 1-0 a Liverpool",
@@ -97,7 +133,7 @@
       "fecha": "06/12/2026 20:06",
       "fecha_iso": "2026-12-06T20:06:39-03:00",
       "fecha_raw": "06/12/2026 20:06 hs",
-      "antiguedad_horas": 2.1,
+      "antiguedad_horas": 2.6,
       "timestamp": 1796598399.0,
       "peso": 1.1
     },
@@ -109,20 +145,8 @@
       "fecha": "06/12/2026 19:47",
       "fecha_iso": "2026-12-06T19:47:28-03:00",
       "fecha_raw": "06/12/2026 19:47 hs",
-      "antiguedad_horas": 2.5,
+      "antiguedad_horas": 3.0,
       "timestamp": 1796597248.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol vs Liverpool: a qué hora juega hoy y dónde ver la finalísima de la Liga AUF Uruguaya 2026",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSnNpeHgxaTNxMTl1RXNMVU1CLVE1b3VIMkJySU5lOXctTWpzVklCS3BJQng4d2pycWhqWWtXNUFSX3hNTHFtNmlNRnpldUhfXzRqdzFrWnB2SmJ0Z3lrX2dzbl90WE9XSDVjemRNb0ladHFlSTJ0cWZkM0xiWW0zR1M4SmpwdWRiaHp5MXRPbVJvRi1wSXF3V3lqNUR4WGV4cllfZ09QeHBnVVpBdFZsOHlyYUotTl9xTkNJcjJSRGdrb3FFRGdmRtIBzgFBVV95cUxPQ0ZKWXVPNGkxQTNZejB2NzQ1QUpZVm9JcjZIMkVjeWJCQ3d2anFtOEJNMmxYTWctc3NRa19HSVNuUDNFWDdaTHBRQVd2QTVieVZNYTl0aUtpb1hONmJ0NUlDdHNKUmFnNkxTODZjN1otb0w5NUZ3T0VQY3hzcnJpc0pDanlEV1ZUUW03MDFyUDFjX3BXRzg1N2xLMVRnS0tGSURVampGOVQwc0hVWXZyLXcwM0JsUFMxNmxodkdKRUZkVnpjWUNDand4MHJEUQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 18:03 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "06/12/2026 18:03",
-      "fecha_iso": "2026-12-06T18:03:00-03:00",
-      "fecha_raw": "06/12/2026 18:03 hs",
-      "antiguedad_horas": 4.2,
-      "timestamp": 1796590980.0,
       "peso": 1.25
     },
     {
@@ -133,45 +157,21 @@
       "fecha": "06/12/2026 15:49",
       "fecha_iso": "2026-12-06T15:49:28-03:00",
       "fecha_raw": "06/12/2026 15:49 hs",
-      "antiguedad_horas": 6.4,
+      "antiguedad_horas": 6.9,
       "timestamp": 1796582968.0,
       "peso": 1.25
     },
     {
-      "titulo": "Peñarol tiene a sus 22 elegidos para la final ante Liverpool por la Liga AUF Uruguaya, con el regreso de Leonardo Fernández tras ocho meses",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYnI4ZHV4dnZCbWRGbnBZWlF5blFGM3JWblVjMDlHNUV4UFRJTm9lRGc2YkhmNW9NdnZRVmZFSXB0NlQ1dlRzY08tbHgwaHE3TEZkN1R5ZEhKNUJwaFd6OVZvM0Z0VGt6R0ExN0x4c2ZPQzJJQXRNS2VVXzQzaWZ4YlBUNmt3aTBmYUZ4SmtXZzFYek16Wm9Qb2xlMDI4RDBsbWpZUlllc3NLQzhSTWZEZWRMZ3pGZkx2QVJzS3lOdUgyTDh3TnZOel9pQ0J5aFFGbEJJRHo0Rjc5ZmQzbWI4R3dOZ0NWMzBzMm1VM2Jfc9IB9AFBVV95cUxPaDhRdm52a3BNXzlia0ZZaEJxYmQtMnNZQU1kVVh6eVJHNHdmZFFEc3gyZ3hLYllGT3REdXVURFNmSjE1NkJCbnhpNHlLdXBHOGNZVzVJZmRoOHh5c25pV0ZRd25wMFhUZHlxWWQzZzE2Wl95T0lEUGUxM2lOM1VpY1BJdUNQM1VXX3pWdmFydFhyS2N3aS1UbklMdEJIb2Y2d2NMWlcyUWNuUjBBeV9yMVZvS3BqY3NRbEV3TUFJeXo5Unc2Q08yU2lqRndvdk1COFo1ZXlJNl9jYW9PanNEZEs0RkdVQ0txOWdXdEVFM3NMLWRP?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 13:19 hs.",
+      "titulo": "Una alfombra para la gran final de la Liga AUF Uruguaya entre Peñarol vs Liverpool: el video de Emiliano Albín mostrando la puesta a punto del Campeón del Siglo",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxORURvQTFEdEcwdFY3M0xhNXdUMmZxb2RZbWdudkNORlg2a3hEcWdhamJtbnVyaFcyaDdkRE83dHNkYkx3NVVWTm53NDlyeW9CenA1ZThMeG9pY2s3RVB4aHhrWHV3Zi1YcVl5ajFfRWlhRGYwMnNNQ1A1Nk1rQmxPbVJTOW9yaVY0UjN6VkRWQ3JKRzU5RmpMUHRILUpTVGdtZWN3T0RIeWdKb01fbG4xLVJlTWZaQkZuMFNBUlpPaEpCaGd5T20tS2JWLW9UYVNTejdqNjY1N2hwVDRTTlJFSTlteFh6U3BMYnFHdklYSUc5OVlEMEo1VDFVN2ItN1pmTGJEcmxFSHBSLVctczJ6Y3pOa0pGZU3SAZwCQVVfeXFMUGJlWEFIVlZMY0taeWYzVmxDM19HekxURTlnblVTMkVCS0IzRERSRUVEN0pyOWl2OHBjaVo4cjBUcWpNV080M3VqQ1BhRGxrVXRQSjZadzh4UlQ0VWNLLWtOZDZtenZiN185QnZnb0pLR0plWURaX2ZoZXhqb2RyUTFtUmxUVEp6Ti1wT05WY0tnZVFkNmR4RzVPR2xUNENvazNERDFwVFFMd3pwTlNBV0x4bVV6eVEwMkY0UUZZUjRQYmE5QzRId2hGdWI2Q0QtQXg5MXhfaW1tS0hoenVlSDNyWFVOQWFiV2ZHd1BKYUdsemo3Wk9tLTR1dWFqOHBxdVhCVTNVOExqTEFVSklHTENiYzJ6UU9mQndYT0o?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 15:00 hs.",
       "fuente": "Referí (El Observador)",
-      "fecha": "06/12/2026 13:19",
-      "fecha_iso": "2026-12-06T13:19:00-03:00",
-      "fecha_raw": "06/12/2026 13:19 hs",
-      "antiguedad_horas": 8.9,
-      "timestamp": 1796573940.0,
+      "fecha": "06/12/2026 15:00",
+      "fecha_iso": "2026-12-06T15:00:00-03:00",
+      "fecha_raw": "06/12/2026 15:00 hs",
+      "antiguedad_horas": 7.8,
+      "timestamp": 1796580000.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "“Merece ser campeón”: el mensaje de Barrera por el “último baile” de Aguirre en Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc0Y0SjRodGtYZF94Yk84dWxHTFRGV0NkVTNrczhXaVhMaGVISlVuQkVzMTR3OUI2V1FMUmtFVWlKQWJMUTViOWtFXzFyMHVpaFBGRV9MeEtKOWtpNE9ING5FTndUS0ljZzI5SEVTdVNxdkszNTFvc0lIeVFoWXFQUlFhbXFfRUhMR3RJNnh6NlphcUlFRTlKVFpTYUxBTG5VOG92a3pGU2E4RlBnVV9fM0ZvMjRjeWo1WFBrb3hrcDkyLVE3TjhFQlc1akE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 06/12/2026 a las 13:11 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "06/12/2026 13:11",
-      "fecha_iso": "2026-12-06T13:11:00-03:00",
-      "fecha_raw": "06/12/2026 13:11 hs",
-      "antiguedad_horas": 9.1,
-      "timestamp": 1796573460.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Freddy García prometió que “Sergio Ramos jugará en Peñarol” si es electo presidente",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlZ0UXQ3em13bXVFejlHRHFCMHk2VmtQOXpLS2J4X2pJc241MXVWQ2YyTHN6bGNPVld2MnpnMXhMQlgxd0Y2MzVUdzh1Q2E3U2ExME5hck1obXpEZjljd3d2MVdWSzF0ZnhyUWhMZUZtVGZqbW13MXY1VnJHSTEtS1gwVlFuV0RGbXItaTFmaFE4NWpQN2E2eGdLZWRJcWU1R1NPUUx6a18zX1lVRTFWU2Q3MmdqZzU0VHRqWElaSkxKa1BIVVJRNtIB7AFBVV95cUxQS1ZFUWdLMEcyemxydFZ1WWRTcEZGdjFrVEFyVVZYNzVqUlVJb2pSRzFVLTJxTWFBMnBIMTFQWVgtcnMzR09CbHBBMGE0SnJEWl8xRDNSczNVWWxmN1VzaEtRYU9oMTdqdmpYSUFJb1JsR1VFaGVOWF9LWDdCZjVkV0E2V19pQTVRTV8yanJYN2duanNmZHdRSWFGdE1wSkJZd0M5OUZrbE1YbTN4UFNENENoc1ByVHp1SG9jZUo3bTRRcGpOQXJjWU1wbmJoYUF1YUFHMlA5cmk5R3NhcW5YdGlVN08zVEkxdmJCcA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 06/12/2026 a las 11:33 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "06/12/2026 11:33",
-      "fecha_iso": "2026-12-06T11:33:00-03:00",
-      "fecha_raw": "06/12/2026 11:33 hs",
-      "antiguedad_horas": 10.7,
-      "timestamp": 1796567580.0,
-      "peso": 1.2
     }
   ]
 }
