@@ -1,5 +1,5 @@
 {
-  "actualizado": "07/12/2026 09:45",
+  "actualizado": "07/12/2026 10:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "07/12/2026 08:58",
       "fecha_iso": "2026-12-07T08:58:26-03:00",
       "fecha_raw": "07/12/2026 08:58 hs",
-      "antiguedad_horas": 0.8,
+      "antiguedad_horas": 1.3,
       "timestamp": 1796644706.0,
       "peso": 1.25
     },
@@ -73,9 +73,21 @@
       "fecha": "07/12/2026 08:58",
       "fecha_iso": "2026-12-07T08:58:03-03:00",
       "fecha_raw": "07/12/2026 08:58 hs",
-      "antiguedad_horas": 0.8,
+      "antiguedad_horas": 1.3,
       "timestamp": 1796644683.0,
       "peso": 1.1
+    },
+    {
+      "titulo": "\"Fue una copita\": lo que dijo Diego Aguirre al recordar la Copa AUF Uruguay de Peñarol en 2025, que este año conquistó Nacional, y que generó risas en conferencia",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQVGRkZm1LdlRvOXc3RnB3YVkwc2xSMDNlYnJkZVpndGN3NEI4bmxSODRqczJpai1KQ2oxanQ0TU9Hek9sQ09kekt1WjBDZ3JHemVUd0RxV1dmVWVXR2I2aDVnS3I5dUxCQm1BMGdJem1lRWRZVUNtYXVEdlZubThlWUp3dkVQNTZxVTZadTlZRlVuNnRROUQyUmlVbnBNTmZ5c1o1NHZhVjFLdW5DMDlWMGNFU2NzZDVVc3pmY2xJbWROX20zZFpDT2tqY2xuWkZLVFZ6T2UwSDZuY0RjbFIxbzlHejdUUjZjbFA5WmZ4V3hqN2lzb3diVnhJaXJLdExkMjFPamtTdGd1ajF0MkJqUVUwNU4tT3fSAZwCQVVfeXFMTkY4Tzd0UVhFcnd2enlmSDlUM1kzdU5aYTh1MVRuLVFEWmVXXzhDWm9leGd2QXlpR2kzWGhpU2VmR1c4ZmpSUTNyakxwTDBLc09zRFBvZnRGUmxlYWlmQ2p4c3RzbXhsTmMtV0dfSDhzM2xacFQ3eVh6MWY1R1MxMXV2N1Rfa0xqN2Zfd0F1Q3ZmYnV1aHpxSHhZV2tXQjBBY2FsYnlPMkZTYWN4eDhidU1qak0yZU8tbV93aGphcjktZWZOY1JpOEJ3YXBLREtqOHMxT0drSjFjemlyMDVsTnBfUEt0d09Hc3YzUThBWmYxaE5CS0syUHY1YTVlRGk4SUtqQmNuUEtmWDEyb005ZG1hdU5vWnh2TVhtVGM?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 07:53 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "07/12/2026 07:53",
+      "fecha_iso": "2026-12-07T07:53:00-03:00",
+      "fecha_raw": "07/12/2026 07:53 hs",
+      "antiguedad_horas": 2.4,
+      "timestamp": 1796640780.0,
+      "peso": 1.25
     },
     {
       "titulo": "Mirá En Clave País, el streaming de El País, en vivo: Peñarol campeón uruguayo y entrevista a Mario Bidegain",
@@ -85,9 +97,21 @@
       "fecha": "07/12/2026 07:31",
       "fecha_iso": "2026-12-07T07:31:21-03:00",
       "fecha_raw": "07/12/2026 07:31 hs",
-      "antiguedad_horas": 2.2,
+      "antiguedad_horas": 2.7,
       "timestamp": 1796639481.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "“No sé qué más quieren de un club”: ¿Qué dijo Ignacio Ruglio tras el título de Peñarol?",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcVAwT19jQ3hrNktMMV9RbE43UDRIUmtocFNxcjRadXNwejF1SFd1NnA3WVRnSFA5c3JXeTE5SGF1Mm1wTHBmZ0pOalhVZ216QTZQX1lua2FKNjdBVFVkOXo0ajZYYWtvRXg2RVFObzBIX0Y1VDY1RzJWSUtIVFhMclphWnhqWFBmOWxMTkpJMjk4bzlOYkRqN29IRnBlRVNuZUNVR1RzRHZBeWJ5MEFuWFJGbTNUWnZIdzJPN2dLRG5rVTB1RkN5ZVktdnR0Z9IB8gFBVV95cUxQSjJvMlU1MC1fZUNHRzk3TlE1bl9CWkY5cFJIRFhCN2tTakNPZlFELWRYZDJ3VlRaNU93TnY2RmZuSWw5b3d6bVMxREw1QTY0bklDS2ZNMi1EaWVIR091QzMwSXptSnFmYTh1UWNBWGRyOS1IdW9ueTRObVBUdFk0TkhxalkxYWdkR3FBb3hIbnlPOGx4SU1XaFNtZF8yakFuMGxHaVh0V0xMQTE1Yy1aZVVwMmNQallOYnRKUXowdmN2UXJIdUktZ0RsTEVZMFBVX1dmUnRkRDFqLU5mVm9IODZDemdEVGQ3dHJfT0FXRk5IUQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 07:00 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "07/12/2026 07:00",
+      "fecha_iso": "2026-12-07T07:00:00-03:00",
+      "fecha_raw": "07/12/2026 07:00 hs",
+      "antiguedad_horas": 3.3,
+      "timestamp": 1796637600.0,
+      "peso": 1.2
     },
     {
       "titulo": "Campeón a lo Peñarol: los siete momentos que marcaron un año de altibajos que terminó con festejos",
@@ -97,7 +121,7 @@
       "fecha": "07/12/2026 03:31",
       "fecha_iso": "2026-12-07T03:31:07-03:00",
       "fecha_raw": "07/12/2026 03:31 hs",
-      "antiguedad_horas": 6.2,
+      "antiguedad_horas": 6.7,
       "timestamp": 1796625067.0,
       "peso": 1.25
     },
@@ -109,9 +133,21 @@
       "fecha": "06/12/2026 23:41",
       "fecha_iso": "2026-12-06T23:41:00-03:00",
       "fecha_raw": "06/12/2026 23:41 hs",
-      "antiguedad_horas": 10.1,
+      "antiguedad_horas": 10.6,
       "timestamp": 1796611260.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "Aguirre: el título de Peñarol, la “puerta grande” y el “excelente balance” de tres años",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONldhM2lMcGkyUE9lM2c4cEp2NGZ6WUM0VjZJb3dvWGhMeEpZSUJDNEJveHZVVXlGT1gzcXAyUWYydVZnREVSQnlBNnBPdFRmMVU4NUdVOWNnNFJFYXljb3ZOLW03QnduMDNFbWFJMFZYenBodkYtVnhfenNUVGhGWWJVd0o0UGZPamcteUNuQVhGVlJWak1oeVdLM1pwWmRsaGxuQm82bVB0d1BtTzI3Y29JbEF5VWxrbHQwMU55ZW1PR3U2Y1V6dtIB7AFBVV95cUxObzZEYzVSUlk5MTg3R2xOUXJ3MjBhOU1GQTJZbzFkakw0MFh0WC1TcnRKWi1xMEJpTDJHQ3BSTTVGRG9RRWV6bm1OZk8tNTNEZDV4Umw1RUg2NC1pQlM3TElqY2Z0VWEyQkxUcTNwZm9XOVMxZndTZ3RybUYzYWQ5cEJyUmN5N08xdnhyakg0T3ZaRTB1ZkFsNUlveFpzR0xETF9Famh1U2ZtRDNJRVVpZVJVQjZJbjR6RjdZMXpvaUJoWDJndGprUzFjcml3dDducDRoRFU5OWVaZkN1LWFOVFNwVFRub1VBWDd5Rw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 06/12/2026 a las 23:02 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "06/12/2026 23:02",
+      "fecha_iso": "2026-12-06T23:02:00-03:00",
+      "fecha_raw": "06/12/2026 23:02 hs",
+      "antiguedad_horas": 11.2,
+      "timestamp": 1796608920.0,
+      "peso": 1.2
     },
     {
       "titulo": "Peñarol gana el campeonato uruguayo 2026 - VS Sports",
@@ -121,7 +157,7 @@
       "fecha": "06/12/2026 22:32",
       "fecha_iso": "2026-12-06T22:32:58-03:00",
       "fecha_raw": "06/12/2026 22:32 hs",
-      "antiguedad_horas": 11.2,
+      "antiguedad_horas": 11.7,
       "timestamp": 1796607178.0,
       "peso": 1.05
     },
@@ -133,45 +169,9 @@
       "fecha": "06/12/2026 22:27",
       "fecha_iso": "2026-12-06T22:27:46-03:00",
       "fecha_raw": "06/12/2026 22:27 hs",
-      "antiguedad_horas": 11.3,
+      "antiguedad_horas": 11.8,
       "timestamp": 1796606866.0,
       "peso": 1.05
-    },
-    {
-      "titulo": "La emoción de Diego Aguirre al ganar su cuarta Liga AUF Uruguaya con Peñarol, en finales ante Liverpool: \"Esta fue la que más disfruté\"",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZVZEdm5VelhTZzBVNTlUZElZUmVicUpZbDNGekxQYXAwNEVkQXJqTUp2WXlrRFZka0h1enNFWEJwUnZYdXo0M3VZb05jNzNaNXRCbWN6TkxFRWdqMkVSNTgtQWlmd3k2ZlFUWlhFYllEN3Q0bU91V0NoUWNLT0loRlY3SlR6TGlfWFo1NkNOZFJHQnA4NEJQcEJFUmN5eXVrOHpuU01BdGhYVmpabTJuR0FmN1ZST0VyeFR0a2wtMEhua3hJeHhoNnR1SnRfNDhvWkxacFpISVBTb3NTZ2xSVFVEeXJSOEE5ZWlId0NtM1Rjd1pWVEtF0gH8AUFVX3lxTE96bngySnV6eG1jRGUxVk9aY2QtOEZDZXd2WE1QR1hMQkNWRHRVWldqUkRuempjSi1VUnBGVkt3YXU4VWlZZ1dPVllEV21CSFBKYW83cDhLUjBEODRtbDJjNGxSWk1JYkU1a0t2d20zbXJ0TXdEeDhGRmxlTXd0ZmR3eUVIRFlyN0xaTDNSQ3lPbkhGVGlsQ2lPQVRSU0tCc2d5MVBBOVp0M2VSZ3Nncks5UlJiU1pXOEVTX0dhT1hHLXRHWlZDd3VaX29jQm1SVEE5MHlZM2U5M1lORWtQMzBFTUFwYS1lRkdwWTYwT2gtX21hRlIzOEJPOUxHdw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 21:54 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "06/12/2026 21:54",
-      "fecha_iso": "2026-12-06T21:54:00-03:00",
-      "fecha_raw": "06/12/2026 21:54 hs",
-      "antiguedad_horas": 11.9,
-      "timestamp": 1796604840.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "El camino del Peñarol campeón de Liga AUF: sin Apertura ni Clausura, pero con una Anual clave para el título",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYVV2V0toZW02TWV6NWlKc0hkVER6eEpIdE1BYzNUbjBDVTVtemFOWWtBOS1NUnFOU3VDQW90Y3lJMmVEaEFuZXktYzdiMnkzbFB5aFZsZURFX3FoQ2MwcmdKUF9NTTk4WlpVZHFMSERCTjRRdld1eW5mc2JNMXN5VXpRZENXdkJtdXRXUzg1VFQyYXBGVlAzMURiamhRUWxlME1hV0JYeEt6S2ZidzJJZExPQzFLODZqb1ctYW00bUJOSU9lQW12ZUxfMG5rNUxxcHF1Q2dUSHdXTExyUjJVRw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 06/12/2026 a las 20:57 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "06/12/2026 20:57",
-      "fecha_iso": "2026-12-06T20:57:16-03:00",
-      "fecha_raw": "06/12/2026 20:57 hs",
-      "antiguedad_horas": 12.8,
-      "timestamp": 1796601436.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol es campeón uruguayo 2026 tras ganarle 1-0 a Liverpool en el Campeón del Siglo",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUVZPeDRRZ05qRFY3UE9SQzZSMFVMZjFXcEtrNDBiUmpPMmNJYkJ0d3J6OENEM3c1TDJCU1lnbXcza1ZKcUpKV0tNNHA1c2E4Z3haZ0RnNVNMeHlBNmRlOElpb1pvUUdxZXFEQnIzckZhVEtZSUVfQjNmaV84QjExWHdzWVUwVEJIMlFYUWtjXzltNzlfN3N2djhxOENiUERQajNjeEVBc3lGczM0djdnLXllSdIBuAFBVV95cUxQN3NSdE94TVlVaWRWcWFaWFpfX3FSNlUzZGRyYjJkdEl0dHhzYjF2WXh1SDc4ckY2YmpLaEE2a0NZY2VhNWZfTVBySnptZElmX1oxNXBjcV9CWUxsMDhDc3RoVS1FcnY5bm90Mm5oSUJyNzF5dTdfTzVaSzg1TVRuLVRJa0RMNmZlbUNhQjZ2Qlh4MlYwV2g1VTlLamFBUW9POVpiS2FYTG02bGVxNVhMcDJ5aFFzNEh0?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 06/12/2026 a las 20:54 hs.",
-      "fuente": "Subrayado Deportes",
-      "fecha": "06/12/2026 20:54",
-      "fecha_iso": "2026-12-06T20:54:00-03:00",
-      "fecha_raw": "06/12/2026 20:54 hs",
-      "antiguedad_horas": 12.9,
-      "timestamp": 1796601240.0,
-      "peso": 1.1
     }
   ]
 }
