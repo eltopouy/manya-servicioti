@@ -1,5 +1,5 @@
 {
-  "actualizado": "07/12/2026 14:15",
+  "actualizado": "07/12/2026 14:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -54,6 +54,30 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "La fiesta del campeón 2026, en fotos: así celebró Peñarol su nuevo Campeonato Uruguayo",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSkRDTGo5OUd3R1hyUmt0Y0h5R2pHb2hnWUhKX1o3SHcxQVhXUC1PMnZHRXZTckhKa2lJcnE5c3kyRFFFMEJWUWl3Tkd0NzIyYjFIUGdRTEx0QUFwcGVNa3RSNHd2bHpXWmlYTnBpUE5ETnlxNXNQb0ZoM0RndmdaSHRZUWo4R3FKcXVVWVgzZ3ZnYi1KS1dYaE1ieW8xcGV3NnRWYlYyRmhjQ2RyVmswNXdVc3Y2UG1oSmdVRE9wVlbSAcABQVVfeXFMUEpEQ0xqOTlHd0dYclJrdGNIeUdqR29oZ1lISl9aN0h3MUFYV1AtTzJ2R0V2U3JISmtpSXJxOXN5MkRRRTBCVlFpd05HdDcyMmIxSFBnUUxMdEFBcHBlTWt0UjR3dmx6V1ppWE5waVBORE55cTVzUG9GaDNEZ3ZnWkh0WVFqOEdxSnF1VVlYM2d2Z2ItSktXWGhNYnlvMXBldzZ0VmJWMkZoY0NkclZrMDV3VXN2NlBtaEpnVURPcFZW?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 07/12/2026 a las 11:40 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "07/12/2026 11:40",
+      "fecha_iso": "2026-12-07T11:40:19-03:00",
+      "fecha_raw": "07/12/2026 11:40 hs",
+      "antiguedad_horas": 3.1,
+      "timestamp": 1796654419.0,
+      "peso": 1.1
+    },
+    {
+      "titulo": "¿Por qué no estuvo Nacho Alonso en la premiación de Peñarol como campeón uruguayo?",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbnZRT1lZbUlJb3hkTlMyNUVSVWkxWGZ5Q29BVF8xUWxwSi10bW5EZ0NIUm1KZG1WU0RWLWxNWUwxNHl2Wmw0bEFiS2NBU2JteE9UN0tSWnpxQXNJMjdFckdEbEJfYk51Uk9VelJ2Ul90RDAyWjMxRU04ZnhRRGJUWGliMko3ZUw4UnpNX0JjQ2pSc0JMOWxUa0FVdGdOcEo3eFRDWHRSZEtDV0FLeHpnOWRPaUlaVks0Z1d4YnBhbzVVNFFmd1R4ZjhR0gHuAUFVX3lxTE5QZUxDMkxtRWJvTzdXbk5QV1N4TVV4M2NTc2dzNWF6M2lDVHRVQkp2VnhWY3FPQmtmZzRhVExQM1V5Z1dTeE03MWk1MFJ4aVJHcFZfTjR4MkFEOW5CUzhad3RRMmN2c1lWck95UGxBczI0aE5lM1A0MHZXbVpBc1JOSVVGcnZ2aUZOczBBOVN5MTdPU2ZLQW91VWRpT2w4bXg0RXhCYkxGMHlYMFpEZEhzU3BtS08ybTdEWVZGcDhuZm9VMzhLX2dLUnRSeVpZQ1RkZExUUWtNTzJ5cWRGYm5sNDJTWnpnNjdpTmFpd0E?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 11:11 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "07/12/2026 11:11",
+      "fecha_iso": "2026-12-07T11:11:00-03:00",
+      "fecha_raw": "07/12/2026 11:11 hs",
+      "antiguedad_horas": 3.6,
+      "timestamp": 1796652660.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "Tras la nueva consagración de Peñarol, así quedó la tabla de campeonatos uruguayos en el Siglo XXI: Nacional mantiene el liderato",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeVU4R1Q4N2ZlLTVza3JhZEdzZ05jRDBudFR5ZERQeHZZZXdKVXZZeGRVMEJoRHVpblB4NC1OQWNfeHZnbUhIRDJyZXRheVdGQ1Ztd2tpRl8zaF9UWHFZVnFlOTlRQmFfNnBqUUltaERGb3NNTTFqemFEZGhtdjY3WDVNTTliYjJncGMyMUVCX1QxNklQbktmVnUzSFYwa3AtV2lqUi1QdWg3eWdnakFFN2RaSV9CekFOUWtjWnlXNGVVSVhhd1pQNmZuLWVRX3A3V1BjQ3N2cHVIaEZySWFITWVtTTA1bFAyOE9FajJzY2pCRmRUcTV0WHRR0gH_AUFVX3lxTFBEaHlBNEN2cTdsZTc4R1Q0em1PMFRCUlBZRXZ4ZEpXWHBPTm40TFhuOF9hZFQ3dDFPSXkyUGZmSk9ET2VQRnByMzctRE10T0tiOTFQUzNiZ29BOVlGUDMxZ2MzVW93OFhVdmJ3YkFVZ3U1Y3hJMFF2U1pVNUZIZ2RaZHF2ZFJ5NTItdFp5bkwtUTRDamVTSmx5eGxsVzR5SFdZdWJHa1Zjd2JTbGNhWkxObkxwRkptVDZGZlJoNGZFNGFUUEUwUFAyaXg3Z29Ca2ZWTk0xX1hoZFJsems4Si16c0ZqdmFnZkwxLWJRb2NtZjJXSUlLdDRBMWg1WThQNA?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 09:04 hs.",
@@ -61,21 +85,9 @@
       "fecha": "07/12/2026 09:04",
       "fecha_iso": "2026-12-07T09:04:00-03:00",
       "fecha_raw": "07/12/2026 09:04 hs",
-      "antiguedad_horas": 5.2,
+      "antiguedad_horas": 5.7,
       "timestamp": 1796645040.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "La fiesta del campeón, en fotos: así celebró Peñarol su nuevo Campeonato Uruguayo",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZHdHYmNmTjJzRzI0SFBFUEN4c1BNVU5aaVZteUFFRmxpR0V2V3JsSUwwLUtUa3M1dUUyMEpMTFJndkhpTTFVZXpBU2dIZUdiUHFrSVRQVzRXNnhBZnYxT1cwUW9GcmFJUE40UVZIZVF0cy1yOFRIazNUTW5iQ0dsX01IeENWc0dCSHV1bTFFYU1DenZrZVN1aS0wX1dxd2NxU0FGSFM2U1k0eTJvem44RVZCUmfSAboBQVVfeXFMTWtLNkZ2V1dYUml5WFVjakVvR0p0OUhxb242V3hvNW5vMjZXeF9DWERWbVZCWUxJSV9CSWZHd3FvSW9hYnFWWDRfVnQyMUV1M0dIaEdhZEE1VFlRVm8tSVZEZzZ0Z3c4bVRtdDhYS2J2VTBKZ3p0ZmVwR2hUN1FJdFFuTzY0MEJLZWlSbG5GaUNCbXo0YzFIbFpac1pTYlV1bnZpc283eHEzX2RNTkdmOEppeFI4S0hhdnZR?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 07/12/2026 a las 08:58 hs.",
-      "fuente": "Subrayado Deportes",
-      "fecha": "07/12/2026 08:58",
-      "fecha_iso": "2026-12-07T08:58:03-03:00",
-      "fecha_raw": "07/12/2026 08:58 hs",
-      "antiguedad_horas": 5.3,
-      "timestamp": 1796644683.0,
-      "peso": 1.1
     },
     {
       "titulo": "\"Fue una copita\": lo que dijo Diego Aguirre sobre la Copa AUF Uruguay de Peñarol en 2025, que este año conquistó Nacional, y que generó risas en conferencia",
@@ -85,7 +97,7 @@
       "fecha": "07/12/2026 07:53",
       "fecha_iso": "2026-12-07T07:53:00-03:00",
       "fecha_raw": "07/12/2026 07:53 hs",
-      "antiguedad_horas": 6.4,
+      "antiguedad_horas": 6.9,
       "timestamp": 1796640780.0,
       "peso": 1.25
     },
@@ -97,7 +109,7 @@
       "fecha": "07/12/2026 07:31",
       "fecha_iso": "2026-12-07T07:31:21-03:00",
       "fecha_raw": "07/12/2026 07:31 hs",
-      "antiguedad_horas": 6.7,
+      "antiguedad_horas": 7.2,
       "timestamp": 1796639481.0,
       "peso": 1.25
     },
@@ -109,7 +121,7 @@
       "fecha": "07/12/2026 07:00",
       "fecha_iso": "2026-12-07T07:00:00-03:00",
       "fecha_raw": "07/12/2026 07:00 hs",
-      "antiguedad_horas": 7.3,
+      "antiguedad_horas": 7.8,
       "timestamp": 1796637600.0,
       "peso": 1.2
     },
@@ -121,7 +133,7 @@
       "fecha": "07/12/2026 03:31",
       "fecha_iso": "2026-12-07T03:31:07-03:00",
       "fecha_raw": "07/12/2026 03:31 hs",
-      "antiguedad_horas": 10.7,
+      "antiguedad_horas": 11.2,
       "timestamp": 1796625067.0,
       "peso": 1.25
     },
@@ -133,7 +145,7 @@
       "fecha": "06/12/2026 23:41",
       "fecha_iso": "2026-12-06T23:41:00-03:00",
       "fecha_raw": "06/12/2026 23:41 hs",
-      "antiguedad_horas": 14.6,
+      "antiguedad_horas": 15.1,
       "timestamp": 1796611260.0,
       "peso": 1.05
     },
@@ -145,7 +157,7 @@
       "fecha": "06/12/2026 23:02",
       "fecha_iso": "2026-12-06T23:02:00-03:00",
       "fecha_raw": "06/12/2026 23:02 hs",
-      "antiguedad_horas": 15.2,
+      "antiguedad_horas": 15.7,
       "timestamp": 1796608920.0,
       "peso": 1.2
     },
@@ -157,20 +169,8 @@
       "fecha": "06/12/2026 22:32",
       "fecha_iso": "2026-12-06T22:32:58-03:00",
       "fecha_raw": "06/12/2026 22:32 hs",
-      "antiguedad_horas": 15.7,
+      "antiguedad_horas": 16.2,
       "timestamp": 1796607178.0,
-      "peso": 1.05
-    },
-    {
-      "titulo": "Peñarol vs Liverpool: quién salió campeón del Campeonato Uruguayo - 365Scores",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM25ERTJMUlJTVUVCbVNXMjY2dnE4UmQtNEdrS3NGUDExRHktbjJMTzRxZWdkWExxS25QdVlra0VOTll5UVJ1NFI4Q3pBM2RvdWFDM09SVTc3d1hkaG9aQWNsalpYYW83TFItWWdqVjFGUnFsZWJWTV9halZkSy1laQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 06/12/2026 a las 22:27 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "06/12/2026 22:27",
-      "fecha_iso": "2026-12-06T22:27:46-03:00",
-      "fecha_raw": "06/12/2026 22:27 hs",
-      "antiguedad_horas": 15.8,
-      "timestamp": 1796606866.0,
       "peso": 1.05
     }
   ]
