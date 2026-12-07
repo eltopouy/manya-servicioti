@@ -1,5 +1,5 @@
 {
-  "actualizado": "07/12/2026 18:45",
+  "actualizado": "07/12/2026 19:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -56,14 +56,26 @@
     {
       "titulo": "Se terminó el ciclo de Diego Aguirre en Peñarol: el entrenador no continuará en el club tras ser campeón uruguayo",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcnJTRjJ6Z1VFQUt1bjc2U0M3UWl4OGJIOGtnMThvSFRRZlRHYkYxUjN2eVFhNnVxZ3JVTEZyek5TWHVlRXNnOVVLbkpMOVlzekUyTFdVbjNIVHRFX1gwQmZPNUZ3TlA5ZnNNR0tfYVRLWUpSalVkZi1WTUZXMlBEV3A1WTBTOFBmWVB5NmRUUGoyOWtBN0NwVFNweUEtWUt1b09rN0RIQ05FLW03ZlFHbVVVWDFVNmtkeXlFa2xESGMzZWEzVW05SFVfbmpRSWlxTS12cEVzcG54N3g1RVFBMkFLZklyUzNu?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 07/12/2026 a las 15:43 hs.",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 07/12/2026 a las 18:34 hs.",
       "fuente": "Ovación Digital (El País)",
-      "fecha": "07/12/2026 15:43",
-      "fecha_iso": "2026-12-07T15:43:44-03:00",
-      "fecha_raw": "07/12/2026 15:43 hs",
-      "antiguedad_horas": 3.0,
-      "timestamp": 1796669024.0,
+      "fecha": "07/12/2026 18:34",
+      "fecha_iso": "2026-12-07T18:34:25-03:00",
+      "fecha_raw": "07/12/2026 18:34 hs",
+      "antiguedad_horas": 0.7,
+      "timestamp": 1796679265.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol: las dos dedicatorias especiales de Aguirre tras el título de campeón uruguayo",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdXNfTG1pX1IwMkVNS24xalJqVVBGQXVsZjFGYmlzVERFUV82RTcybEdMLWdnclhoU09FV29FRWVQei1ucGRZSDNJTTZfQ0Q3UEYySVIzZ3JLR1U3NVlaT2dfaTZFaEgtc19FTVhoYUZnM3ljYm0zSl9rd2FZUW1xUGZ4LUlyekFmMkpXZHVONE5fTlZ5S09GY0p0elowa2lxY1owejlCb3g4NW1rb1hCdTRBNWNseTF6Q0ZLbDM5akJTekROYXc1WmdaWGhIZ9IB8gFBVV95cUxNZ3NDZFdpc2tiRjdfODhxZFRvX1RpdEE1bnRzdjhlZEs5ekgwNm1BNlBqSVl2SDNUVzd2bWdmWGIxOVJHWFA4SDBkX2NxNkJvT1Fpa1pVb1d2b1l5R1pMOUl4U1dGMHR3cVpaRjQ0V2lzckhIRE1lTThWMExpQmZ0U0RYdlQxWnNCMFg0SExSWFlmOWFvVkpSYmNMbldPRElzWEVBcThPQWF6eFVuZ2k3NnlwcU9jSElQQ2RBVzF2Zm9FZEFXWTJFZjgxTXJGbC15RmUwRDIzVjcwWmQ4OF9oTTRaX0Q1a09CdWRSNUN0YmR2dw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 15:54 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "07/12/2026 15:54",
+      "fecha_iso": "2026-12-07T15:54:00-03:00",
+      "fecha_raw": "07/12/2026 15:54 hs",
+      "antiguedad_horas": 3.4,
+      "timestamp": 1796669640.0,
+      "peso": 1.2
     },
     {
       "titulo": "La comparación de las campañas de Nacional y Peñarol en la Liga AUF Uruguaya 2026: el manya salió campeón con 7 puntos más que el bolso, que terminó sexto",
@@ -73,7 +85,7 @@
       "fecha": "07/12/2026 15:18",
       "fecha_iso": "2026-12-07T15:18:00-03:00",
       "fecha_raw": "07/12/2026 15:18 hs",
-      "antiguedad_horas": 3.5,
+      "antiguedad_horas": 4.0,
       "timestamp": 1796667480.0,
       "peso": 1.25
     },
@@ -85,7 +97,7 @@
       "fecha": "07/12/2026 15:17",
       "fecha_iso": "2026-12-07T15:17:00-03:00",
       "fecha_raw": "07/12/2026 15:17 hs",
-      "antiguedad_horas": 3.5,
+      "antiguedad_horas": 4.0,
       "timestamp": 1796667420.0,
       "peso": 1.2
     },
@@ -97,7 +109,7 @@
       "fecha": "07/12/2026 14:30",
       "fecha_iso": "2026-12-07T14:30:00-03:00",
       "fecha_raw": "07/12/2026 14:30 hs",
-      "antiguedad_horas": 4.3,
+      "antiguedad_horas": 4.8,
       "timestamp": 1796664600.0,
       "peso": 1.25
     },
@@ -109,7 +121,7 @@
       "fecha": "07/12/2026 12:45",
       "fecha_iso": "2026-12-07T12:45:00-03:00",
       "fecha_raw": "07/12/2026 12:45 hs",
-      "antiguedad_horas": 6.0,
+      "antiguedad_horas": 6.5,
       "timestamp": 1796658300.0,
       "peso": 1.2
     },
@@ -121,7 +133,7 @@
       "fecha": "07/12/2026 12:01",
       "fecha_iso": "2026-12-07T12:01:00-03:00",
       "fecha_raw": "07/12/2026 12:01 hs",
-      "antiguedad_horas": 6.7,
+      "antiguedad_horas": 7.2,
       "timestamp": 1796655660.0,
       "peso": 1.25
     },
@@ -133,9 +145,21 @@
       "fecha": "07/12/2026 11:40",
       "fecha_iso": "2026-12-07T11:40:19-03:00",
       "fecha_raw": "07/12/2026 11:40 hs",
-      "antiguedad_horas": 7.1,
+      "antiguedad_horas": 7.6,
       "timestamp": 1796654419.0,
       "peso": 1.1
+    },
+    {
+      "titulo": "Peñarol y las ausencias que acompañan",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmY1dG5EWjBRd0h2bU81MG1vWTktcGl5Wm1IYmdJUjBWQ3FaQTVzLXZEbVN4SXBfdmtvQmk5VThDaGZGR2pSNW9XdmJ0UU82ZElKNHBLRjV2S0oxM0JZX0Y2eUxhQ05qTWVkN216WEFWSm9NWkJwVEU2UE9EZHk2ZjdPdlVEMWJLcklwSXdvVQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 11:22 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "07/12/2026 11:22",
+      "fecha_iso": "2026-12-07T11:22:00-03:00",
+      "fecha_raw": "07/12/2026 11:22 hs",
+      "antiguedad_horas": 7.9,
+      "timestamp": 1796653320.0,
+      "peso": 1.25
     },
     {
       "titulo": "Leo Fernández tras el título de Peñarol: “No me voy a ningún lado” y “estaba para entrar”",
@@ -145,33 +169,9 @@
       "fecha": "07/12/2026 09:55",
       "fecha_iso": "2026-12-07T09:55:00-03:00",
       "fecha_raw": "07/12/2026 09:55 hs",
-      "antiguedad_horas": 8.8,
+      "antiguedad_horas": 9.3,
       "timestamp": 1796648100.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Tras la nueva consagración de Peñarol, así quedó la tabla de campeonatos uruguayos en el Siglo XXI: Nacional mantiene el liderato",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeVU4R1Q4N2ZlLTVza3JhZEdzZ05jRDBudFR5ZERQeHZZZXdKVXZZeGRVMEJoRHVpblB4NC1OQWNfeHZnbUhIRDJyZXRheVdGQ1Ztd2tpRl8zaF9UWHFZVnFlOTlRQmFfNnBqUUltaERGb3NNTTFqemFEZGhtdjY3WDVNTTliYjJncGMyMUVCX1QxNklQbktmVnUzSFYwa3AtV2lqUi1QdWg3eWdnakFFN2RaSV9CekFOUWtjWnlXNGVVSVhhd1pQNmZuLWVRX3A3V1BjQ3N2cHVIaEZySWFITWVtTTA1bFAyOE9FajJzY2pCRmRUcTV0WHRR0gH_AUFVX3lxTFBEaHlBNEN2cTdsZTc4R1Q0em1PMFRCUlBZRXZ4ZEpXWHBPTm40TFhuOF9hZFQ3dDFPSXkyUGZmSk9ET2VQRnByMzctRE10T0tiOTFQUzNiZ29BOVlGUDMxZ2MzVW93OFhVdmJ3YkFVZ3U1Y3hJMFF2U1pVNUZIZ2RaZHF2ZFJ5NTItdFp5bkwtUTRDamVTSmx5eGxsVzR5SFdZdWJHa1Zjd2JTbGNhWkxObkxwRkptVDZGZlJoNGZFNGFUUEUwUFAyaXg3Z29Ca2ZWTk0xX1hoZFJsems4Si16c0ZqdmFnZkwxLWJRb2NtZjJXSUlLdDRBMWg1WThQNA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 09:04 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "07/12/2026 09:04",
-      "fecha_iso": "2026-12-07T09:04:00-03:00",
-      "fecha_raw": "07/12/2026 09:04 hs",
-      "antiguedad_horas": 9.7,
-      "timestamp": 1796645040.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "\"Fue una copita\": lo que dijo Diego Aguirre sobre la Copa AUF Uruguay de Peñarol en 2025, que este año conquistó Nacional, y que generó risas en conferencia",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQVGRkZm1LdlRvOXc3RnB3YVkwc2xSMDNlYnJkZVpndGN3NEI4bmxSODRqczJpai1KQ2oxanQ0TU9Hek9sQ09kekt1WjBDZ3JHemVUd0RxV1dmVWVXR2I2aDVnS3I5dUxCQm1BMGdJem1lRWRZVUNtYXVEdlZubThlWUp3dkVQNTZxVTZadTlZRlVuNnRROUQyUmlVbnBNTmZ5c1o1NHZhVjFLdW5DMDlWMGNFU2NzZDVVc3pmY2xJbWROX20zZFpDT2tqY2xuWkZLVFZ6T2UwSDZuY0RjbFIxbzlHejdUUjZjbFA5WmZ4V3hqN2lzb3diVnhJaXJLdExkMjFPamtTdGd1ajF0MkJqUVUwNU4tT3fSAZwCQVVfeXFMTkY4Tzd0UVhFcnd2enlmSDlUM1kzdU5aYTh1MVRuLVFEWmVXXzhDWm9leGd2QXlpR2kzWGhpU2VmR1c4ZmpSUTNyakxwTDBLc09zRFBvZnRGUmxlYWlmQ2p4c3RzbXhsTmMtV0dfSDhzM2xacFQ3eVh6MWY1R1MxMXV2N1Rfa0xqN2Zfd0F1Q3ZmYnV1aHpxSHhZV2tXQjBBY2FsYnlPMkZTYWN4eDhidU1qak0yZU8tbV93aGphcjktZWZOY1JpOEJ3YXBLREtqOHMxT0drSjFjemlyMDVsTnBfUEt0d09Hc3YzUThBWmYxaE5CS0syUHY1YTVlRGk4SUtqQmNuUEtmWDEyb005ZG1hdU5vWnh2TVhtVGM?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 07:53 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "07/12/2026 07:53",
-      "fecha_iso": "2026-12-07T07:53:00-03:00",
-      "fecha_raw": "07/12/2026 07:53 hs",
-      "antiguedad_horas": 10.9,
-      "timestamp": 1796640780.0,
-      "peso": 1.25
     }
   ]
 }
