@@ -1,5 +1,5 @@
 {
-  "actualizado": "07/12/2026 17:15",
+  "actualizado": "07/12/2026 17:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -61,7 +61,7 @@
       "fecha": "07/12/2026 15:43",
       "fecha_iso": "2026-12-07T15:43:44-03:00",
       "fecha_raw": "07/12/2026 15:43 hs",
-      "antiguedad_horas": 1.5,
+      "antiguedad_horas": 2.0,
       "timestamp": 1796669024.0,
       "peso": 1.25
     },
@@ -73,7 +73,7 @@
       "fecha": "07/12/2026 12:45",
       "fecha_iso": "2026-12-07T12:45:00-03:00",
       "fecha_raw": "07/12/2026 12:45 hs",
-      "antiguedad_horas": 4.5,
+      "antiguedad_horas": 5.0,
       "timestamp": 1796658300.0,
       "peso": 1.2
     },
@@ -85,21 +85,9 @@
       "fecha": "07/12/2026 11:40",
       "fecha_iso": "2026-12-07T11:40:19-03:00",
       "fecha_raw": "07/12/2026 11:40 hs",
-      "antiguedad_horas": 5.6,
+      "antiguedad_horas": 6.1,
       "timestamp": 1796654419.0,
       "peso": 1.1
-    },
-    {
-      "titulo": "Peñarol y las ausencias que acompañan",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmY1dG5EWjBRd0h2bU81MG1vWTktcGl5Wm1IYmdJUjBWQ3FaQTVzLXZEbVN4SXBfdmtvQmk5VThDaGZGR2pSNW9XdmJ0UU82ZElKNHBLRjV2S0oxM0JZX0Y2eUxhQ05qTWVkN216WEFWSm9NWkJwVEU2UE9EZHk2ZjdPdlVEMWJLcklwSXdvVQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 11:22 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "07/12/2026 11:22",
-      "fecha_iso": "2026-12-07T11:22:00-03:00",
-      "fecha_raw": "07/12/2026 11:22 hs",
-      "antiguedad_horas": 5.9,
-      "timestamp": 1796653320.0,
-      "peso": 1.25
     },
     {
       "titulo": "Leo Fernández tras el título de Peñarol: “No me voy a ningún lado” y “estaba para entrar”",
@@ -109,7 +97,7 @@
       "fecha": "07/12/2026 09:55",
       "fecha_iso": "2026-12-07T09:55:00-03:00",
       "fecha_raw": "07/12/2026 09:55 hs",
-      "antiguedad_horas": 7.3,
+      "antiguedad_horas": 7.8,
       "timestamp": 1796648100.0,
       "peso": 1.2
     },
@@ -121,7 +109,7 @@
       "fecha": "07/12/2026 09:04",
       "fecha_iso": "2026-12-07T09:04:00-03:00",
       "fecha_raw": "07/12/2026 09:04 hs",
-      "antiguedad_horas": 8.2,
+      "antiguedad_horas": 8.7,
       "timestamp": 1796645040.0,
       "peso": 1.25
     },
@@ -133,7 +121,7 @@
       "fecha": "07/12/2026 07:31",
       "fecha_iso": "2026-12-07T07:31:21-03:00",
       "fecha_raw": "07/12/2026 07:31 hs",
-      "antiguedad_horas": 9.7,
+      "antiguedad_horas": 10.2,
       "timestamp": 1796639481.0,
       "peso": 1.25
     },
@@ -145,7 +133,7 @@
       "fecha": "07/12/2026 07:00",
       "fecha_iso": "2026-12-07T07:00:00-03:00",
       "fecha_raw": "07/12/2026 07:00 hs",
-      "antiguedad_horas": 10.3,
+      "antiguedad_horas": 10.8,
       "timestamp": 1796637600.0,
       "peso": 1.2
     },
@@ -157,7 +145,7 @@
       "fecha": "07/12/2026 03:31",
       "fecha_iso": "2026-12-07T03:31:07-03:00",
       "fecha_raw": "07/12/2026 03:31 hs",
-      "antiguedad_horas": 13.7,
+      "antiguedad_horas": 14.2,
       "timestamp": 1796625067.0,
       "peso": 1.25
     },
@@ -169,8 +157,20 @@
       "fecha": "06/12/2026 23:41",
       "fecha_iso": "2026-12-06T23:41:00-03:00",
       "fecha_raw": "06/12/2026 23:41 hs",
-      "antiguedad_horas": 17.6,
+      "antiguedad_horas": 18.1,
       "timestamp": 1796611260.0,
+      "peso": 1.05
+    },
+    {
+      "titulo": "Peñarol gana el campeonato uruguayo 2026 - VS Sports",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlJMeXcyQVlkRHdyQjhRVXRCMjFJTHpsNVBsaTZPUVlQcGozdEhJN3preXh2QzV4TVZUbUNERzhnNGVFWFhRQUEydnRwM0I2UG9LMGs3ODJGZURtSTVjdFVBQS1vYTRsY1Rackw3SXZVdkZKQ2U5ZTlIVGtxa29LbTRxckNpV1FvYWRXTnpYRQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 06/12/2026 a las 22:32 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "06/12/2026 22:32",
+      "fecha_iso": "2026-12-06T22:32:58-03:00",
+      "fecha_raw": "06/12/2026 22:32 hs",
+      "antiguedad_horas": 19.2,
+      "timestamp": 1796607178.0,
       "peso": 1.05
     }
   ]
