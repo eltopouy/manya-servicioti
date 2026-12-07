@@ -1,5 +1,5 @@
 {
-  "actualizado": "07/12/2026 02:15",
+  "actualizado": "07/12/2026 02:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -54,18 +54,6 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Peñarol, campeón: una temporada construida desde la Tabla Anual",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTRNTGlqcVBrZnd3dG5GbHdaZllia0V2Y0E2ODYxcDYtdVZUV3gwNWF2Q1JacHFDSGxZZWNhcnk5aGxqQkM3Y05UTFFEaWd1UjFxdUZyWE5QcXdQRHRwd1M4MWhGX3A5bDc0OTlXMDl2cVZUYXpGaEotdzFfbVp4cDRWakxPcE0ycldjcm11ZEduYjBRRWNPMC1RRktFNzE1SmtmaHZlMEzSAa4BQVVfeXFMT0otb3JRWGJWMjMwYUNSN1lfcHlFTzdFallNelhiNDBUX25PYnlRZ0UwNkd3NndEOTJTMUZIYnlEd0l4d29jTl9BN0pOWGdDY0NZR2RyM0kzNHcwNUNhQzl6aEFWTVFzTVlZWTVReEtSZjhfLVZiVDRIWHhjVG13V2d1dWdPUHRSR0NvQU1Nc1M0cTZpWWR2WjltOUxmYlNfanlZYWUzTzM0NUNWNWFB?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Caras y Caretas el 06/12/2026 a las 23:41 hs.",
-      "fuente": "Caras y Caretas",
-      "fecha": "06/12/2026 23:41",
-      "fecha_iso": "2026-12-06T23:41:00-03:00",
-      "fecha_raw": "06/12/2026 23:41 hs",
-      "antiguedad_horas": 2.6,
-      "timestamp": 1796611260.0,
-      "peso": 1.05
-    },
-    {
       "titulo": "Peñarol gana el campeonato uruguayo 2026 - VS Sports",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlJMeXcyQVlkRHdyQjhRVXRCMjFJTHpsNVBsaTZPUVlQcGozdEhJN3preXh2QzV4TVZUbUNERzhnNGVFWFhRQUEydnRwM0I2UG9LMGs3ODJGZURtSTVjdFVBQS1vYTRsY1Rackw3SXZVdkZKQ2U5ZTlIVGtxa29LbTRxckNpV1FvYWRXTnpYRQ?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 06/12/2026 a las 22:32 hs.",
@@ -73,7 +61,7 @@
       "fecha": "06/12/2026 22:32",
       "fecha_iso": "2026-12-06T22:32:58-03:00",
       "fecha_raw": "06/12/2026 22:32 hs",
-      "antiguedad_horas": 3.7,
+      "antiguedad_horas": 4.2,
       "timestamp": 1796607178.0,
       "peso": 1.05
     },
@@ -85,9 +73,21 @@
       "fecha": "06/12/2026 22:27",
       "fecha_iso": "2026-12-06T22:27:46-03:00",
       "fecha_raw": "06/12/2026 22:27 hs",
-      "antiguedad_horas": 3.8,
+      "antiguedad_horas": 4.3,
       "timestamp": 1796606866.0,
       "peso": 1.05
+    },
+    {
+      "titulo": "El cruce de Aguirre con el periodismo tras el título de Peñarol: “los voy a escuchar”",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSVF2OTJoVXFxT0RLY1NUcjMzS0JNTVZPSVpwS2pmbFNkcDJ5Q2Z1ZGN4YTZIZzdHNDZ6QlVwQVVkNFcyX1J1ZFJSaTNBRGVoc3VIbExFVXFUQVd0X2FsLUFXN3pFODFEblRTMlQyVHlfMTJBa1Y0UE5sa3pxbEdUUFE5aFVycC1pZDQ3MzNfNzlaUUp4TnJSVVVoUHFLaWJSRGhwMDdJT01EMVo4YTRqME9rdHJGNjdSLVlvYU1NNXZpNGE0N21Nd1BuM3rSAfABQVVfeXFMTkk0V2FWZFI3RGZxMGVHRjdnUEE3UEhiaEJRTXIyLXV0S2V6U3ZLX0JqOHBad0pUYTh6WFFtemF4YVI5NzV3VlFBNDdCeUVZcmQyZDBfZU11ZG5tczQzU2VWNEFMQl9iMHREeFQ1YXBNT2dpMFM5dmxBTlNjTXlHbVB0N1ZDd0FxbC1qX1VhNXV1SnhhYUlYUUFTTnU0cmdxaEJqSi1JREFORWx0Y0RGa1JSRlE2cU5rMVVwdTdiaTJYSFhzRDA3SE5EbGNEenFoYmlGYlJFZFcza3FySFlqY1U4Z0pPbERSTXB6MWRwczJB?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 06/12/2026 a las 22:20 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "06/12/2026 22:20",
+      "fecha_iso": "2026-12-06T22:20:00-03:00",
+      "fecha_raw": "06/12/2026 22:20 hs",
+      "antiguedad_horas": 4.4,
+      "timestamp": 1796606400.0,
+      "peso": 1.2
     },
     {
       "titulo": "Historia grande de Peñarol: Diego Aguirre sumó su decimotercer título como entrenador, su cuarto Uruguayo",
@@ -97,20 +97,8 @@
       "fecha": "06/12/2026 22:09",
       "fecha_iso": "2026-12-06T22:09:54-03:00",
       "fecha_raw": "06/12/2026 22:09 hs",
-      "antiguedad_horas": 4.1,
+      "antiguedad_horas": 4.6,
       "timestamp": 1796605794.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol campeón de la Liga AUF Uruguaya 2026: tres títulos en el año, el mejor de la Anual, los goles de Arezo y las manos de Aguerre",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQa3g2bk1TbEozYkpIRUdBdTJYQmVmS2lMb2dZNEJkdnhscmdBM2QxazRGa3FNUEpnci1NaENzTFJhRU9QQmNMakhTRlZhY0dYRTlhcjN0bE15dkd6QndpUmwxN2k1M1ota0R5aXFaSE5yb3c1Q3A5TE9fUDJseTM0bXBaeVFQeTRtRzFmNzVMYWxDaVdGdGItM3I1WUlJdG8wU3RVQVU2aUxmR2lXUl91bEZRdTJLRk5jcWtfLUwxU2wzSVN3bnhSSkJiNThyZXdQUzZZT2I5QlY3UnJoS05aRjB5dmxONG13Q3ZYTzVxcnZtQWdLd2fSAfsBQVVfeXFMTkIyVnBkdmxUYXBKM3l5UVdoWTNBT1NnWm12YU41aE4xZVYxbFBKRXBiZkFramJKclZkcm1iTlJYYlR1MllQWXY4SGxSM0p3dUF1djRqSlRUeDB4NDlJajBhbWNOcndtcGFMZVFpSmdJbndYWHFOcDhrSFlEb2h4TGl0eC1hS2RVSmhFaUhPRUV3blV1RXBZSzM2aElydDd2SHAyTnZ5UzdlVkFEVHY3ZG5UcnBEaEM4NWhxdll3RGxXQzFoRmFkQS12dXhfMG9IQ1hyUTMzS1VKN3EyemRmd1ZEeHdBTHNVOFVNeDZfYmNyNlV3cDc2YS1yNVk?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 06/12/2026 a las 21:48 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "06/12/2026 21:48",
-      "fecha_iso": "2026-12-06T21:48:00-03:00",
-      "fecha_raw": "06/12/2026 21:48 hs",
-      "antiguedad_horas": 4.5,
-      "timestamp": 1796604480.0,
       "peso": 1.25
     },
     {
@@ -121,7 +109,7 @@
       "fecha": "06/12/2026 20:57",
       "fecha_iso": "2026-12-06T20:57:16-03:00",
       "fecha_raw": "06/12/2026 20:57 hs",
-      "antiguedad_horas": 5.3,
+      "antiguedad_horas": 5.8,
       "timestamp": 1796601436.0,
       "peso": 1.25
     },
@@ -133,7 +121,7 @@
       "fecha": "06/12/2026 20:54",
       "fecha_iso": "2026-12-06T20:54:00-03:00",
       "fecha_raw": "06/12/2026 20:54 hs",
-      "antiguedad_horas": 5.4,
+      "antiguedad_horas": 5.9,
       "timestamp": 1796601240.0,
       "peso": 1.1
     },
@@ -145,7 +133,7 @@
       "fecha": "06/12/2026 20:53",
       "fecha_iso": "2026-12-06T20:53:00-03:00",
       "fecha_raw": "06/12/2026 20:53 hs",
-      "antiguedad_horas": 5.4,
+      "antiguedad_horas": 5.9,
       "timestamp": 1796601180.0,
       "peso": 1.2
     },
@@ -157,7 +145,7 @@
       "fecha": "06/12/2026 20:06",
       "fecha_iso": "2026-12-06T20:06:39-03:00",
       "fecha_raw": "06/12/2026 20:06 hs",
-      "antiguedad_horas": 6.1,
+      "antiguedad_horas": 6.6,
       "timestamp": 1796598399.0,
       "peso": 1.1
     },
@@ -169,8 +157,20 @@
       "fecha": "06/12/2026 19:58",
       "fecha_iso": "2026-12-06T19:58:00-03:00",
       "fecha_raw": "06/12/2026 19:58 hs",
-      "antiguedad_horas": 6.3,
+      "antiguedad_horas": 6.8,
       "timestamp": 1796597880.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "El 1x1 de Liverpool frente a Peñarol por la segunda final: Degregorio el mejor en una discreta última noche",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM3VKVThxcndLTVQycDlIdmZpWUFmZ0tDYUdtTDVuZzhxVDU2cTE5TGtzZkxnOWMxXzltYkxKcHByS2h0Z2RKSEI3aHN4dGhSX0w1bXczcmlLNHpZYWhSQl9ucktCYi1iRVJlNGw5b0ZVcDQwbUNZbGFCWmhneEZMVlN0U2N0bW52NEw4NVloUnNObXFsNDljZ2Ftc0NrR0hoYk9BMlVpZUMzODBWXy14eFEwNFJuV25Vc2tqT1hTRmFyOEdzcFNFUnFrZkVDU2tMMmNSZWVCZEZ4QXQ0djM2bkJ0ejdPOWQ0?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 06/12/2026 a las 19:47 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "06/12/2026 19:47",
+      "fecha_iso": "2026-12-06T19:47:35-03:00",
+      "fecha_raw": "06/12/2026 19:47 hs",
+      "antiguedad_horas": 7.0,
+      "timestamp": 1796597255.0,
       "peso": 1.25
     }
   ]
