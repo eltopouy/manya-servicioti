@@ -1,5 +1,5 @@
 {
-  "actualizado": "08/12/2026 06:45",
+  "actualizado": "08/12/2026 07:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -97,9 +97,21 @@
       "fecha": "07/12/2026 22:19",
       "fecha_iso": "2026-12-07T22:19:00-03:00",
       "fecha_raw": "07/12/2026 22:19 hs",
-      "antiguedad_horas": 8.4,
+      "antiguedad_horas": 8.9,
       "timestamp": 1796692740.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Los números del Peñarol campeón uruguayo: Arezo y Aguerre entre los destacados",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOREFKOHloQmZsbUc2VHNTQlo2T2ZjQktaS0JyckFwZ1BzU2dBZEZWSjJiYmhQem1YNnM4OERJR3pIM0VxMzl3ODM4WlJ4RWNHemZ4aE00aVNoSXg2b2JRcFNZemRWb2Y2Sm10Z0RUOUN4YnIzRlJmVHRlRXFWOUdzWl8zc1Fycmc2dDFCTlcwSGlVZlc5amVNcGFRYXRXTWJmWkE1dnlnR0hKalVLbVFJZ0xaX2xsV0JHTEozRlRFRmtMcDjSAecBQVVfeXFMTjNISzR5OHZsQjQ2ejNtNThRT0FRQlZ3bDEyUHFRdm1uRTlNYXozTmZEcGhOc19sdFBRZkVWZi1tNnZRajJsTXZ1MFpxREdZX3hsWGxWM0hnaU1pRDJpa0hkVjRqUnVmdl9MRFV5RjY0VXVESEJqOU9wdHdNQkNSLUgxTzdLaG5DU1EzYUJMU0d4VHhkTGdzbTR2Q2V2eU9pOGNzRkFwYTRUbURpem1KVGdibUdYN1AzMzZZVW5EcHFJa1VLOUNSM0h4WUhpMVJlUllTdzF4a09hTjczRGU3bnc3NlJ1NFlv?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 20:54 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "07/12/2026 20:54",
+      "fecha_iso": "2026-12-07T20:54:00-03:00",
+      "fecha_raw": "07/12/2026 20:54 hs",
+      "antiguedad_horas": 10.4,
+      "timestamp": 1796687640.0,
+      "peso": 1.2
     },
     {
       "titulo": "Leonel Jaime: el título con Peñarol y los elogios a Leo Fernández, “un animal”",
@@ -109,7 +121,7 @@
       "fecha": "07/12/2026 16:52",
       "fecha_iso": "2026-12-07T16:52:00-03:00",
       "fecha_raw": "07/12/2026 16:52 hs",
-      "antiguedad_horas": 13.9,
+      "antiguedad_horas": 14.4,
       "timestamp": 1796673120.0,
       "peso": 1.2
     },
@@ -121,7 +133,7 @@
       "fecha": "07/12/2026 15:54",
       "fecha_iso": "2026-12-07T15:54:00-03:00",
       "fecha_raw": "07/12/2026 15:54 hs",
-      "antiguedad_horas": 14.9,
+      "antiguedad_horas": 15.4,
       "timestamp": 1796669640.0,
       "peso": 1.2
     },
@@ -133,7 +145,7 @@
       "fecha": "07/12/2026 15:43",
       "fecha_iso": "2026-12-07T15:43:44-03:00",
       "fecha_raw": "07/12/2026 15:43 hs",
-      "antiguedad_horas": 15.0,
+      "antiguedad_horas": 15.5,
       "timestamp": 1796669024.0,
       "peso": 1.25
     },
@@ -145,7 +157,7 @@
       "fecha": "07/12/2026 15:18",
       "fecha_iso": "2026-12-07T15:18:00-03:00",
       "fecha_raw": "07/12/2026 15:18 hs",
-      "antiguedad_horas": 15.5,
+      "antiguedad_horas": 16.0,
       "timestamp": 1796667480.0,
       "peso": 1.25
     },
@@ -157,7 +169,7 @@
       "fecha": "07/12/2026 14:30",
       "fecha_iso": "2026-12-07T14:30:00-03:00",
       "fecha_raw": "07/12/2026 14:30 hs",
-      "antiguedad_horas": 16.3,
+      "antiguedad_horas": 16.8,
       "timestamp": 1796664600.0,
       "peso": 1.25
     },
@@ -169,7 +181,7 @@
       "fecha": "07/12/2026 12:45",
       "fecha_iso": "2026-12-07T12:45:00-03:00",
       "fecha_raw": "07/12/2026 12:45 hs",
-      "antiguedad_horas": 18.0,
+      "antiguedad_horas": 18.5,
       "timestamp": 1796658300.0,
       "peso": 1.2
     },
@@ -181,21 +193,9 @@
       "fecha": "07/12/2026 12:01",
       "fecha_iso": "2026-12-07T12:01:00-03:00",
       "fecha_raw": "07/12/2026 12:01 hs",
-      "antiguedad_horas": 18.7,
+      "antiguedad_horas": 19.2,
       "timestamp": 1796655660.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "La fiesta del campeón 2026, en fotos: así celebró Peñarol su nuevo Campeonato Uruguayo",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSkRDTGo5OUd3R1hyUmt0Y0h5R2pHb2hnWUhKX1o3SHcxQVhXUC1PMnZHRXZTckhKa2lJcnE5c3kyRFFFMEJWUWl3Tkd0NzIyYjFIUGdRTEx0QUFwcGVNa3RSNHd2bHpXWmlYTnBpUE5ETnlxNXNQb0ZoM0RndmdaSHRZUWo4R3FKcXVVWVgzZ3ZnYi1KS1dYaE1ieW8xcGV3NnRWYlYyRmhjQ2RyVmswNXdVc3Y2UG1oSmdVRE9wVlbSAcABQVVfeXFMUEpEQ0xqOTlHd0dYclJrdGNIeUdqR29oZ1lISl9aN0h3MUFYV1AtTzJ2R0V2U3JISmtpSXJxOXN5MkRRRTBCVlFpd05HdDcyMmIxSFBnUUxMdEFBcHBlTWt0UjR3dmx6V1ppWE5waVBORE55cTVzUG9GaDNEZ3ZnWkh0WVFqOEdxSnF1VVlYM2d2Z2ItSktXWGhNYnlvMXBldzZ0VmJWMkZoY0NkclZrMDV3VXN2NlBtaEpnVURPcFZW?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 07/12/2026 a las 11:40 hs.",
-      "fuente": "Subrayado Deportes",
-      "fecha": "07/12/2026 11:40",
-      "fecha_iso": "2026-12-07T11:40:19-03:00",
-      "fecha_raw": "07/12/2026 11:40 hs",
-      "antiguedad_horas": 19.1,
-      "timestamp": 1796654419.0,
-      "peso": 1.1
     },
     {
       "titulo": "¿Por qué no estuvo Nacho Alonso en la premiación de Peñarol como campeón uruguayo?",
@@ -205,7 +205,7 @@
       "fecha": "07/12/2026 11:11",
       "fecha_iso": "2026-12-07T11:11:00-03:00",
       "fecha_raw": "07/12/2026 11:11 hs",
-      "antiguedad_horas": 19.6,
+      "antiguedad_horas": 20.1,
       "timestamp": 1796652660.0,
       "peso": 1.2
     }

@@ -1,10 +1,10 @@
 {
-  "actualizado": "08/12/2026 06:45",
+  "actualizado": "08/12/2026 07:15",
   "schema_version": "11.0",
   "fase_partido": "POST_PARTIDO",
   "estado_ciclo_vida": "POST_48H",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 33.8,
+  "horas_desde_ultimo_partido": 34.3,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
@@ -132,7 +132,7 @@
     "es_partido_oficial_espn": false,
     "es_definicion_final": true,
     "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
-    "fecha_iso": "2026-12-15T06:45:02.480824-03:00",
+    "fecha_iso": "2026-12-15T07:15:02.557651-03:00",
     "fecha_legible": "Martes 15/12/2026 • Horario a confirmar AUF",
     "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
     "estadio": "Estadio Campeón del Siglo / Sede a sortear",
@@ -497,7 +497,7 @@
       "es_partido_oficial_espn": false,
       "es_definicion_final": true,
       "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
-      "fecha_iso": "2026-12-15T06:45:02.480824-03:00",
+      "fecha_iso": "2026-12-15T07:15:02.557651-03:00",
       "fecha_legible": "Martes 15/12/2026 • Horario a confirmar AUF",
       "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
       "estadio": "Estadio Campeón del Siglo / Sede a sortear",
@@ -1853,17 +1853,17 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 15.7,
-    "sensacion_c": 15.5,
-    "viento_kmh": 8.7,
-    "humedad_pct": 87,
+    "temperatura_c": 16.6,
+    "sensacion_c": 16.3,
+    "viento_kmh": 9.0,
+    "humedad_pct": 81,
     "weather_code": 3,
     "condicion": "Cielo cubierto sobre la Catedral Aurinegra",
     "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
     "pronostico_partido": {
       "disponible": false
     },
-    "actualizado": "08/12/2026 06:45"
+    "actualizado": "08/12/2026 07:15"
   },
   "minuto_a_minuto": [
     {
