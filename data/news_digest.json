@@ -1,5 +1,5 @@
 {
-  "actualizado": "08/12/2026 14:15",
+  "actualizado": "08/12/2026 14:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -90,6 +90,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "“No descarto poder jugar con la Celeste”: el sorpresivo comentario de Leonel Jaime",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZzFZQTdKUVdsSG9CeU9YUm9ZTmZnVFVFVnlkVHpDNkNLSl9leWJwbXRIcDFKNmtDX0l4YzMwdE5sUTQxVVM1Sk5LU0FLYlNCNFFEX2pqWklidEdDS0dKdDBXTWVwWTZwdEVBM0lLcVA3bkt2Mm5wejNpeUdtUDUyUkxtc2ZocnA1VmN4cF81X09NSUsxUVhBV0kzNGRmaDVpTmV6NEtZQ094a1VXOWZiNGswTkIyUUxxOXREVW0zT3k0cXQ0d3g3b9IB7AFBVV95cUxQYlVoRlVTZ2ZQaEM4V0VuRXlPWDlQZUpvVWhKRW1rVVdBbEFGc2lWY0Jjcm1GNFRiaWgtZDhINkJoQWdfbWI1eFVSOFhqb0hqSHljSS1qY1N1MGNUd1VlSUVxX0VmWGJHZGRDSVJkQlRoZnNmOG5FaVkzSmhwN0FZZi05TTYxTnVEZVRHMmxRckxnamw4MmtPT21ZbjVnbHBQNXJteHAyMWZ6ZFBBODVnZmh1SkJ6amdQb1lObkhDd2h4T3hOSHc2RFZqV1RaNGdxY0U5OTNGakRZVDh1OUNibHp0TUpMRFFxTWh2WA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 08/12/2026 a las 11:40 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "08/12/2026 11:40",
+      "fecha_iso": "2026-12-08T11:40:00-03:00",
+      "fecha_raw": "08/12/2026 11:40 hs",
+      "antiguedad_horas": 3.1,
+      "timestamp": 1796740800.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "Peñarol celebró el título de campeón con festejo íntimo y jugadores se animaron a cantar",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNTBhYnZoc3dsNGV0OFlOUlJsd1JYU3J0bThLdW9pVkp3QzJBYllZZDVacC1zWU1QdnZubld2SEptWmhlWDFOR1EtQzZkeG1pNXlIX09Ia3BqbHZyRUEyNS1ma3JpMV94WjNYUnRBRGI3WHhaV3MxcHRadlcwMnlrRFh3VnpBelgyckZ6YWR0M3NJLVZ3X3gzT050T1M4UTYxN1hGUU80cUR6VnRZclU3MGt1S2VGczRhSkVTTlNhNXhhS0JlNUh4RElnb0JkV1o3QUE?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 08/12/2026 a las 10:03 hs.",
@@ -97,7 +109,7 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 4.2,
+      "antiguedad_horas": 4.7,
       "timestamp": 1796734980.0,
       "peso": 1.2
     },
@@ -109,7 +121,7 @@
       "fecha": "08/12/2026 09:25",
       "fecha_iso": "2026-12-08T09:25:18-03:00",
       "fecha_raw": "08/12/2026 09:25 hs",
-      "antiguedad_horas": 4.8,
+      "antiguedad_horas": 5.3,
       "timestamp": 1796732718.0,
       "peso": 1.25
     },
@@ -121,7 +133,7 @@
       "fecha": "08/12/2026 09:10",
       "fecha_iso": "2026-12-08T09:10:10-03:00",
       "fecha_raw": "08/12/2026 09:10 hs",
-      "antiguedad_horas": 5.1,
+      "antiguedad_horas": 5.6,
       "timestamp": 1796731810.0,
       "peso": 1.25
     },
@@ -133,7 +145,7 @@
       "fecha": "08/12/2026 08:30",
       "fecha_iso": "2026-12-08T08:30:00-03:00",
       "fecha_raw": "08/12/2026 08:30 hs",
-      "antiguedad_horas": 5.8,
+      "antiguedad_horas": 6.3,
       "timestamp": 1796729400.0,
       "peso": 1.1
     },
@@ -145,7 +157,7 @@
       "fecha": "07/12/2026 22:19",
       "fecha_iso": "2026-12-07T22:19:00-03:00",
       "fecha_raw": "07/12/2026 22:19 hs",
-      "antiguedad_horas": 15.9,
+      "antiguedad_horas": 16.4,
       "timestamp": 1796692740.0,
       "peso": 1.25
     },
@@ -157,7 +169,7 @@
       "fecha": "07/12/2026 20:54",
       "fecha_iso": "2026-12-07T20:54:00-03:00",
       "fecha_raw": "07/12/2026 20:54 hs",
-      "antiguedad_horas": 17.4,
+      "antiguedad_horas": 17.9,
       "timestamp": 1796687640.0,
       "peso": 1.2
     },
@@ -169,7 +181,7 @@
       "fecha": "07/12/2026 15:54",
       "fecha_iso": "2026-12-07T15:54:00-03:00",
       "fecha_raw": "07/12/2026 15:54 hs",
-      "antiguedad_horas": 22.4,
+      "antiguedad_horas": 22.9,
       "timestamp": 1796669640.0,
       "peso": 1.2
     },
@@ -181,7 +193,7 @@
       "fecha": "07/12/2026 15:43",
       "fecha_iso": "2026-12-07T15:43:44-03:00",
       "fecha_raw": "07/12/2026 15:43 hs",
-      "antiguedad_horas": 22.5,
+      "antiguedad_horas": 23.0,
       "timestamp": 1796669024.0,
       "peso": 1.25
     },
@@ -193,20 +205,8 @@
       "fecha": "07/12/2026 15:18",
       "fecha_iso": "2026-12-07T15:18:00-03:00",
       "fecha_raw": "07/12/2026 15:18 hs",
-      "antiguedad_horas": 23.0,
+      "antiguedad_horas": 23.5,
       "timestamp": 1796667480.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Los 43 campeones de Peñarol en la Liga AUF Uruguaya 2026; repasá todos los futbolistas que utilizó Diego Aguirre en la temporada",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQeWpJUEM2YW9BV3BpQndhV3RKTUhPa1BQVDRRem9qR3FDV1FERExjUFhEalRVY181MzZBaEZ1M3ktdE1FMFVQZ3JIekZURWZLV2labEJZRTMwOFhHUm5HaTl1NU9UZkExcE81WEk3V0ZRS0tEUXVrRnpSdllmMnlYUHo3WlNGRGUtWENnY21oS3FFbFZIQ0NwNF9YSGVPNWJhVkE4aFRkY3lFcEMxWDJwTWZuQy1MTU9UUlIzQXAzS0dKQTBrQVRFaHppNFo1Skw4SWR1amRXVkZlbU1uNTdadXAtdzNTSWx1S2tRWW85UDBlMC05UDB1UkFR0gH_AUFVX3lxTE9oZHloSDI3WWo0d1BlVXgwcDZxb3A4QV96YjlVYnJtc0tZV3VicTY5cHBoVXlQcWxLMmk0WU5ZemNQbTZuQjdUZGN5ZERMaHVRNnI4SW9oNV8xTFgyM0gtc0RDbXYwbmMzcGs0TExBWFV4YTlWcXphM2VuSlBDaHVucy1IbVBfZTBpS09tQmxSdlNGZEUyd3VvZnYwTERlN0VEOGR2aWNYbndTR3Vrc3RYWkpNRDg1bm5DSkoyLTdsOHJGYnlRczU3d2padElLX3NtR2NCRFh3VVQ3ZDE1dDVrTzVyQkk1ZHA0Z1BJSlZ1b2VOMmV5Q0dBbFpUWmozTQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 14:30 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "07/12/2026 14:30",
-      "fecha_iso": "2026-12-07T14:30:00-03:00",
-      "fecha_raw": "07/12/2026 14:30 hs",
-      "antiguedad_horas": 23.8,
-      "timestamp": 1796664600.0,
       "peso": 1.25
     }
   ]
