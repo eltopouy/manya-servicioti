@@ -1,5 +1,5 @@
 {
-  "actualizado": "08/12/2026 05:15",
+  "actualizado": "08/12/2026 05:40",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -97,7 +97,7 @@
       "fecha": "07/12/2026 22:19",
       "fecha_iso": "2026-12-07T22:19:00-03:00",
       "fecha_raw": "07/12/2026 22:19 hs",
-      "antiguedad_horas": 6.9,
+      "antiguedad_horas": 7.4,
       "timestamp": 1796692740.0,
       "peso": 1.25
     },
@@ -109,7 +109,7 @@
       "fecha": "07/12/2026 16:52",
       "fecha_iso": "2026-12-07T16:52:00-03:00",
       "fecha_raw": "07/12/2026 16:52 hs",
-      "antiguedad_horas": 12.4,
+      "antiguedad_horas": 12.8,
       "timestamp": 1796673120.0,
       "peso": 1.2
     },
@@ -121,9 +121,21 @@
       "fecha": "07/12/2026 15:54",
       "fecha_iso": "2026-12-07T15:54:00-03:00",
       "fecha_raw": "07/12/2026 15:54 hs",
-      "antiguedad_horas": 13.4,
+      "antiguedad_horas": 13.8,
       "timestamp": 1796669640.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Se terminó el ciclo de Diego Aguirre en Peñarol: el entrenador no continuará en el club tras ser campeón uruguayo",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcnJTRjJ6Z1VFQUt1bjc2U0M3UWl4OGJIOGtnMThvSFRRZlRHYkYxUjN2eVFhNnVxZ3JVTEZyek5TWHVlRXNnOVVLbkpMOVlzekUyTFdVbjNIVHRFX1gwQmZPNUZ3TlA5ZnNNR0tfYVRLWUpSalVkZi1WTUZXMlBEV3A1WTBTOFBmWVB5NmRUUGoyOWtBN0NwVFNweUEtWUt1b09rN0RIQ05FLW03ZlFHbVVVWDFVNmtkeXlFa2xESGMzZWEzVW05SFVfbmpRSWlxTS12cEVzcG54N3g1RVFBMkFLZklyUzNu?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 07/12/2026 a las 15:43 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "07/12/2026 15:43",
+      "fecha_iso": "2026-12-07T15:43:44-03:00",
+      "fecha_raw": "07/12/2026 15:43 hs",
+      "antiguedad_horas": 13.9,
+      "timestamp": 1796669024.0,
+      "peso": 1.25
     },
     {
       "titulo": "La comparación de las campañas de Nacional y Peñarol en la Liga AUF Uruguaya 2026: el manya salió campeón con 7 puntos más que el bolso, que terminó sexto",
@@ -133,9 +145,21 @@
       "fecha": "07/12/2026 15:18",
       "fecha_iso": "2026-12-07T15:18:00-03:00",
       "fecha_raw": "07/12/2026 15:18 hs",
-      "antiguedad_horas": 14.0,
+      "antiguedad_horas": 14.4,
       "timestamp": 1796667480.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "El posteo del Dibu Martínez a Pezzella por su título con Peñarol y la emoción del zaguero",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVHU0QzhmMHVDSV9WYWRFUFVXTnJGZmF2RHpVQ1RKVlV4Vkx2LVN6WkNzMlJpX1FEV1VCeGZnWmREZ3NsTmpaUHVBSkRlaWxRQTlXUG9OVEFSVnZnazd6eWZsdFdBWU8tUnZVNHRLeXFVWUFSSEVmUDR5ZXFHLUtvZWVvUjdrR1VMNTVDbmY0aldvSUF1T29BSThhb0VxMW5mTnBIdzFPRHExZlhMeERFeC1pVlYzRkg5ZFRDcUE4MTNQNHY1dDB4Y21xRjNPZ3k5NWlz?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 15:17 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "07/12/2026 15:17",
+      "fecha_iso": "2026-12-07T15:17:00-03:00",
+      "fecha_raw": "07/12/2026 15:17 hs",
+      "antiguedad_horas": 14.4,
+      "timestamp": 1796667420.0,
+      "peso": 1.2
     },
     {
       "titulo": "Los 43 campeones de Peñarol en la Liga AUF Uruguaya 2026; repasá todos los futbolistas que utilizó Diego Aguirre en la temporada",
@@ -145,7 +169,7 @@
       "fecha": "07/12/2026 14:30",
       "fecha_iso": "2026-12-07T14:30:00-03:00",
       "fecha_raw": "07/12/2026 14:30 hs",
-      "antiguedad_horas": 14.8,
+      "antiguedad_horas": 15.2,
       "timestamp": 1796664600.0,
       "peso": 1.25
     },
@@ -157,7 +181,7 @@
       "fecha": "07/12/2026 12:45",
       "fecha_iso": "2026-12-07T12:45:00-03:00",
       "fecha_raw": "07/12/2026 12:45 hs",
-      "antiguedad_horas": 16.5,
+      "antiguedad_horas": 16.9,
       "timestamp": 1796658300.0,
       "peso": 1.2
     },
@@ -169,7 +193,7 @@
       "fecha": "07/12/2026 12:01",
       "fecha_iso": "2026-12-07T12:01:00-03:00",
       "fecha_raw": "07/12/2026 12:01 hs",
-      "antiguedad_horas": 17.2,
+      "antiguedad_horas": 17.7,
       "timestamp": 1796655660.0,
       "peso": 1.25
     },
@@ -181,33 +205,9 @@
       "fecha": "07/12/2026 11:40",
       "fecha_iso": "2026-12-07T11:40:19-03:00",
       "fecha_raw": "07/12/2026 11:40 hs",
-      "antiguedad_horas": 17.6,
+      "antiguedad_horas": 18.0,
       "timestamp": 1796654419.0,
       "peso": 1.1
-    },
-    {
-      "titulo": "¿Por qué no estuvo Nacho Alonso en la premiación de Peñarol como campeón uruguayo?",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbnZRT1lZbUlJb3hkTlMyNUVSVWkxWGZ5Q29BVF8xUWxwSi10bW5EZ0NIUm1KZG1WU0RWLWxNWUwxNHl2Wmw0bEFiS2NBU2JteE9UN0tSWnpxQXNJMjdFckdEbEJfYk51Uk9VelJ2Ul90RDAyWjMxRU04ZnhRRGJUWGliMko3ZUw4UnpNX0JjQ2pSc0JMOWxUa0FVdGdOcEo3eFRDWHRSZEtDV0FLeHpnOWRPaUlaVks0Z1d4YnBhbzVVNFFmd1R4ZjhR0gHuAUFVX3lxTE5QZUxDMkxtRWJvTzdXbk5QV1N4TVV4M2NTc2dzNWF6M2lDVHRVQkp2VnhWY3FPQmtmZzRhVExQM1V5Z1dTeE03MWk1MFJ4aVJHcFZfTjR4MkFEOW5CUzhad3RRMmN2c1lWck95UGxBczI0aE5lM1A0MHZXbVpBc1JOSVVGcnZ2aUZOczBBOVN5MTdPU2ZLQW91VWRpT2w4bXg0RXhCYkxGMHlYMFpEZEhzU3BtS08ybTdEWVZGcDhuZm9VMzhLX2dLUnRSeVpZQ1RkZExUUWtNTzJ5cWRGYm5sNDJTWnpnNjdpTmFpd0E?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 11:11 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "07/12/2026 11:11",
-      "fecha_iso": "2026-12-07T11:11:00-03:00",
-      "fecha_raw": "07/12/2026 11:11 hs",
-      "antiguedad_horas": 18.1,
-      "timestamp": 1796652660.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Leo Fernández tras el título de Peñarol: “No me voy a ningún lado” y “estaba para entrar”",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOE9kU0MwZjBTRG5WRGhjY0FUcVMzUHpHanpiQW9yTmFaS3piM195YUxXSXVYbVl6UGhJclpCUDE0aW5rWXRMQ2IzREdLamhKX2FkYXZQZ0FmTjJ5OXhYNkMtcjJ4S2Fpc082a0ZwbXA3cVVKd25LWGxmZEozRWxSM1UzMlRQQXEtSWphTnV5bWdtM2ZKMEstbTFvN2NpNFctWGZ5elhSUjdrd01rRXBlbTVvaHBYY201Yld2SDhRN0lDWVMwY19Kal9rblNIc2_SAfMBQVVfeXFMTWpZTnZ0a0pxeTZsQlZVa05DR1Q0TTYxckozM1pQNmF0ZkFGT3pMVE1Pb2lCckllR1ZHanJ6VmRFZHktb2Z6dzhJU1BMN19uXzkyLWw5cVFuVFBaY0RDRTV2WWFRRmdGYjBZV1hVb1YzWlJ5ck1hWUl2cHlhbTk4Wm1WYjFrSUFHMUxqdl9TUkNvaFVBbTQ5a29kZnZ4M29YdlFZd1FFUDhqYjJQQllncE9sNURWZzRudk05ZVFVLVprN1Q2YkdubnJlb2dCWGpZa2xJUjJQTkx4QTUxaVdFRTBCc0VpbkpqV3ZNNkxjZU5saEVF?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 09:55 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "07/12/2026 09:55",
-      "fecha_iso": "2026-12-07T09:55:00-03:00",
-      "fecha_raw": "07/12/2026 09:55 hs",
-      "antiguedad_horas": 19.3,
-      "timestamp": 1796648100.0,
-      "peso": 1.2
     }
   ]
 }
