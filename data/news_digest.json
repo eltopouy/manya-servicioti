@@ -1,5 +1,5 @@
 {
-  "actualizado": "08/12/2026 03:45",
+  "actualizado": "08/12/2026 04:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -90,6 +90,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Los nombres para la estructura deportiva de Peñarol que manejan los cinco candidatos a presidente",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTUlkODB3QjcwZG5kYzVyU2V1M3dMeXF6THdoaGlLbDJxbnN3VjQ0VVVsUy1CWWprRDRuRTlQajYyMGtIRXB4TjZwZHo1SmM1Y3k5NVVNdUItQVZtM2xNMnlDN1FzX1FFb3VOSmstWEh4QmJYUkRHYko4RXVPb0NrS1lYZnFpNDN1VDVEMVQtREhMZHZ6UUZ4QUF0UDdvV0ktekJPencxUm56RW5wRXpLRjRxTktLb0k5MEVnRDJYbmNGbjVXS01vVzZDZnBXblVJTnREeA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 08/12/2026 a las 03:31 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "08/12/2026 03:31",
+      "fecha_iso": "2026-12-08T03:31:26-03:00",
+      "fecha_raw": "08/12/2026 03:31 hs",
+      "antiguedad_horas": 0.7,
+      "timestamp": 1796711486.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "La invasión de los hinchas en la premiación de Peñarol en la Liga AUF Uruguaya y las razones de la ausencia de Ignacio Alonso",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSlZrSzJPWTN4WWRIb1h4RThGYW4wWTFubmRGanJ4THUyNmZtcFU0STg3U29MTmNYVTJkcUlhTk5SZkZNLWtvWmRybWNmWXBsVm56VDIwTlBnV0MxSlh0WlBlanJxaTM0UUJQaDF1QXhkWDZMenpZb0dsd2NLRXh0VTRfMDZnbHc1VGlPLWp0Y1FmakJvdk9BZGJJb3RoUGRQYnRuNUlEZlJkeUlGOF83V0E5VXJQcGU3SHB6enlPTVRhbXh2R0pJakF3dk9uZkxVNER6TW1wUndEWkE5dC1LQjdVanN6YnJWMHdJ0gHwAUFVX3lxTE9nbW1MMnlveFZXY0huYXhubmpNY2dmS3ZFb185UzRxVDNBNWVXTTQ5LUhmakdGS3h3bkZxN3pIUlhTeXl1a2FsSlFhdlprVF9WT19WdzVvY1htZWNYdzdnSW54RmdHQ0ZVbThTRDNSZ25OQjFkVEZHRGZycHB6SVJUajZzaFZhbVcxZTRTMlFVWncteVlCRTdPNmx6TjI2cGRqRjE0TzI3U3dKLWFLTm1KMV9aMGdDeXczNTZqVHhkZk13SDlDLXM3V3UyYkktVHdXTnYzQmY1aDNWVzB6dm1icUJlWmhBeFJyVDdwYmNfSg?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 22:19 hs.",
@@ -97,7 +109,7 @@
       "fecha": "07/12/2026 22:19",
       "fecha_iso": "2026-12-07T22:19:00-03:00",
       "fecha_raw": "07/12/2026 22:19 hs",
-      "antiguedad_horas": 5.4,
+      "antiguedad_horas": 5.9,
       "timestamp": 1796692740.0,
       "peso": 1.25
     },
@@ -109,7 +121,7 @@
       "fecha": "07/12/2026 16:52",
       "fecha_iso": "2026-12-07T16:52:00-03:00",
       "fecha_raw": "07/12/2026 16:52 hs",
-      "antiguedad_horas": 10.9,
+      "antiguedad_horas": 11.4,
       "timestamp": 1796673120.0,
       "peso": 1.2
     },
@@ -121,7 +133,7 @@
       "fecha": "07/12/2026 15:54",
       "fecha_iso": "2026-12-07T15:54:00-03:00",
       "fecha_raw": "07/12/2026 15:54 hs",
-      "antiguedad_horas": 11.9,
+      "antiguedad_horas": 12.4,
       "timestamp": 1796669640.0,
       "peso": 1.2
     },
@@ -133,7 +145,7 @@
       "fecha": "07/12/2026 15:43",
       "fecha_iso": "2026-12-07T15:43:44-03:00",
       "fecha_raw": "07/12/2026 15:43 hs",
-      "antiguedad_horas": 12.0,
+      "antiguedad_horas": 12.5,
       "timestamp": 1796669024.0,
       "peso": 1.25
     },
@@ -145,7 +157,7 @@
       "fecha": "07/12/2026 15:18",
       "fecha_iso": "2026-12-07T15:18:00-03:00",
       "fecha_raw": "07/12/2026 15:18 hs",
-      "antiguedad_horas": 12.5,
+      "antiguedad_horas": 13.0,
       "timestamp": 1796667480.0,
       "peso": 1.25
     },
@@ -157,7 +169,7 @@
       "fecha": "07/12/2026 14:30",
       "fecha_iso": "2026-12-07T14:30:00-03:00",
       "fecha_raw": "07/12/2026 14:30 hs",
-      "antiguedad_horas": 13.3,
+      "antiguedad_horas": 13.8,
       "timestamp": 1796664600.0,
       "peso": 1.25
     },
@@ -169,7 +181,7 @@
       "fecha": "07/12/2026 12:45",
       "fecha_iso": "2026-12-07T12:45:00-03:00",
       "fecha_raw": "07/12/2026 12:45 hs",
-      "antiguedad_horas": 15.0,
+      "antiguedad_horas": 15.5,
       "timestamp": 1796658300.0,
       "peso": 1.2
     },
@@ -181,7 +193,7 @@
       "fecha": "07/12/2026 12:01",
       "fecha_iso": "2026-12-07T12:01:00-03:00",
       "fecha_raw": "07/12/2026 12:01 hs",
-      "antiguedad_horas": 15.7,
+      "antiguedad_horas": 16.2,
       "timestamp": 1796655660.0,
       "peso": 1.25
     },
@@ -193,21 +205,9 @@
       "fecha": "07/12/2026 11:40",
       "fecha_iso": "2026-12-07T11:40:19-03:00",
       "fecha_raw": "07/12/2026 11:40 hs",
-      "antiguedad_horas": 16.1,
+      "antiguedad_horas": 16.6,
       "timestamp": 1796654419.0,
       "peso": 1.1
-    },
-    {
-      "titulo": "¿Por qué no estuvo Nacho Alonso en la premiación de Peñarol como campeón uruguayo?",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbnZRT1lZbUlJb3hkTlMyNUVSVWkxWGZ5Q29BVF8xUWxwSi10bW5EZ0NIUm1KZG1WU0RWLWxNWUwxNHl2Wmw0bEFiS2NBU2JteE9UN0tSWnpxQXNJMjdFckdEbEJfYk51Uk9VelJ2Ul90RDAyWjMxRU04ZnhRRGJUWGliMko3ZUw4UnpNX0JjQ2pSc0JMOWxUa0FVdGdOcEo3eFRDWHRSZEtDV0FLeHpnOWRPaUlaVks0Z1d4YnBhbzVVNFFmd1R4ZjhR0gHuAUFVX3lxTE5QZUxDMkxtRWJvTzdXbk5QV1N4TVV4M2NTc2dzNWF6M2lDVHRVQkp2VnhWY3FPQmtmZzRhVExQM1V5Z1dTeE03MWk1MFJ4aVJHcFZfTjR4MkFEOW5CUzhad3RRMmN2c1lWck95UGxBczI0aE5lM1A0MHZXbVpBc1JOSVVGcnZ2aUZOczBBOVN5MTdPU2ZLQW91VWRpT2w4bXg0RXhCYkxGMHlYMFpEZEhzU3BtS08ybTdEWVZGcDhuZm9VMzhLX2dLUnRSeVpZQ1RkZExUUWtNTzJ5cWRGYm5sNDJTWnpnNjdpTmFpd0E?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 11:11 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "07/12/2026 11:11",
-      "fecha_iso": "2026-12-07T11:11:00-03:00",
-      "fecha_raw": "07/12/2026 11:11 hs",
-      "antiguedad_horas": 16.6,
-      "timestamp": 1796652660.0,
-      "peso": 1.2
     }
   ]
 }
