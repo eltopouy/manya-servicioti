@@ -1,5 +1,5 @@
 {
-  "actualizado": "08/12/2026 10:15",
+  "actualizado": "08/12/2026 10:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -97,7 +97,7 @@
       "fecha": "08/12/2026 09:25",
       "fecha_iso": "2026-12-08T09:25:18-03:00",
       "fecha_raw": "08/12/2026 09:25 hs",
-      "antiguedad_horas": 0.8,
+      "antiguedad_horas": 1.3,
       "timestamp": 1796732718.0,
       "peso": 1.25
     },
@@ -109,7 +109,7 @@
       "fecha": "08/12/2026 09:10",
       "fecha_iso": "2026-12-08T09:10:10-03:00",
       "fecha_raw": "08/12/2026 09:10 hs",
-      "antiguedad_horas": 1.1,
+      "antiguedad_horas": 1.6,
       "timestamp": 1796731810.0,
       "peso": 1.25
     },
@@ -121,7 +121,7 @@
       "fecha": "08/12/2026 08:30",
       "fecha_iso": "2026-12-08T08:30:00-03:00",
       "fecha_raw": "08/12/2026 08:30 hs",
-      "antiguedad_horas": 1.8,
+      "antiguedad_horas": 2.3,
       "timestamp": 1796729400.0,
       "peso": 1.1
     },
@@ -133,7 +133,7 @@
       "fecha": "08/12/2026 08:25",
       "fecha_iso": "2026-12-08T08:25:32-03:00",
       "fecha_raw": "08/12/2026 08:25 hs",
-      "antiguedad_horas": 1.8,
+      "antiguedad_horas": 2.3,
       "timestamp": 1796729132.0,
       "peso": 1.25
     },
@@ -145,45 +145,9 @@
       "fecha": "07/12/2026 22:19",
       "fecha_iso": "2026-12-07T22:19:00-03:00",
       "fecha_raw": "07/12/2026 22:19 hs",
-      "antiguedad_horas": 11.9,
+      "antiguedad_horas": 12.4,
       "timestamp": 1796692740.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Los números del Peñarol campeón uruguayo: Arezo y Aguerre entre los destacados",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOREFKOHloQmZsbUc2VHNTQlo2T2ZjQktaS0JyckFwZ1BzU2dBZEZWSjJiYmhQem1YNnM4OERJR3pIM0VxMzl3ODM4WlJ4RWNHemZ4aE00aVNoSXg2b2JRcFNZemRWb2Y2Sm10Z0RUOUN4YnIzRlJmVHRlRXFWOUdzWl8zc1Fycmc2dDFCTlcwSGlVZlc5amVNcGFRYXRXTWJmWkE1dnlnR0hKalVLbVFJZ0xaX2xsV0JHTEozRlRFRmtMcDjSAecBQVVfeXFMTjNISzR5OHZsQjQ2ejNtNThRT0FRQlZ3bDEyUHFRdm1uRTlNYXozTmZEcGhOc19sdFBRZkVWZi1tNnZRajJsTXZ1MFpxREdZX3hsWGxWM0hnaU1pRDJpa0hkVjRqUnVmdl9MRFV5RjY0VXVESEJqOU9wdHdNQkNSLUgxTzdLaG5DU1EzYUJMU0d4VHhkTGdzbTR2Q2V2eU9pOGNzRkFwYTRUbURpem1KVGdibUdYN1AzMzZZVW5EcHFJa1VLOUNSM0h4WUhpMVJlUllTdzF4a09hTjczRGU3bnc3NlJ1NFlv?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 20:54 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "07/12/2026 20:54",
-      "fecha_iso": "2026-12-07T20:54:00-03:00",
-      "fecha_raw": "07/12/2026 20:54 hs",
-      "antiguedad_horas": 13.4,
-      "timestamp": 1796687640.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Leonel Jaime: el título con Peñarol y los elogios a Leo Fernández, “un animal”",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQmU5ZUdCalF1V2xhYlFoNUNmWUp4WTJ5OC0xWWpmQ3QxRS1LMGVKeG9yZnBmNWZEWFBjd1BOU3FIXzExbWVPNFBiRV83bWVqRzFFLUF0N0tIcnpkZmxCTmU1Yk40VmwzcnJaYTkzTHZNcXRhczV5QnlNTW1oc0tvYWc5d3hfYnJTNEZ6SnBqbndvOWw0ajFLUnViR0RjU3BwVEJBeVk0RGdrbjVfRmpCWmUyeEdkY2xZTHdveGszTGpfUdIB5gFBVV95cUxPZmRrVnA1Z0xvdVIwLUh2ZnIwczNZLU1ndDgwU0VEaFBBVjhhLXVpNVdZNzcycDRwY3V3TTZwSHVybGRQejlGRGcyVU5qY2tLU2gwbklOZ1NKRlhfTFZPTmctM2R0dnExZVBHYWt4SGFFRTZrUFFZd05HRm5NaVFCLVprc0RJUl9BSFpCbTVXaHBjbzh3TGdzYU9wVF9sZGkxbVRwN3ZMWjE0UVE2TEdTN0ZlM2FVM0puUGVEMVJ0QTMteFdPTkpUQzFKYW1pRjdDNlk1S0VpbGszRkNiZGZoSEhaOEs2QQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 16:52 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "07/12/2026 16:52",
-      "fecha_iso": "2026-12-07T16:52:00-03:00",
-      "fecha_raw": "07/12/2026 16:52 hs",
-      "antiguedad_horas": 17.4,
-      "timestamp": 1796673120.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Peñarol: las dos dedicatorias especiales de Aguirre tras el título de campeón uruguayo",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdXNfTG1pX1IwMkVNS24xalJqVVBGQXVsZjFGYmlzVERFUV82RTcybEdMLWdnclhoU09FV29FRWVQei1ucGRZSDNJTTZfQ0Q3UEYySVIzZ3JLR1U3NVlaT2dfaTZFaEgtc19FTVhoYUZnM3ljYm0zSl9rd2FZUW1xUGZ4LUlyekFmMkpXZHVONE5fTlZ5S09GY0p0elowa2lxY1owejlCb3g4NW1rb1hCdTRBNWNseTF6Q0ZLbDM5akJTekROYXc1WmdaWGhIZ9IB8gFBVV95cUxNZ3NDZFdpc2tiRjdfODhxZFRvX1RpdEE1bnRzdjhlZEs5ekgwNm1BNlBqSVl2SDNUVzd2bWdmWGIxOVJHWFA4SDBkX2NxNkJvT1Fpa1pVb1d2b1l5R1pMOUl4U1dGMHR3cVpaRjQ0V2lzckhIRE1lTThWMExpQmZ0U0RYdlQxWnNCMFg0SExSWFlmOWFvVkpSYmNMbldPRElzWEVBcThPQWF6eFVuZ2k3NnlwcU9jSElQQ2RBVzF2Zm9FZEFXWTJFZjgxTXJGbC15RmUwRDIzVjcwWmQ4OF9oTTRaX0Q1a09CdWRSNUN0YmR2dw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 15:54 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "07/12/2026 15:54",
-      "fecha_iso": "2026-12-07T15:54:00-03:00",
-      "fecha_raw": "07/12/2026 15:54 hs",
-      "antiguedad_horas": 18.4,
-      "timestamp": 1796669640.0,
-      "peso": 1.2
     },
     {
       "titulo": "Se terminó el ciclo de Diego Aguirre en Peñarol: el entrenador no continuará en el club tras ser campeón uruguayo",
@@ -193,7 +157,7 @@
       "fecha": "07/12/2026 15:43",
       "fecha_iso": "2026-12-07T15:43:44-03:00",
       "fecha_raw": "07/12/2026 15:43 hs",
-      "antiguedad_horas": 18.5,
+      "antiguedad_horas": 19.0,
       "timestamp": 1796669024.0,
       "peso": 1.25
     },
@@ -205,8 +169,44 @@
       "fecha": "07/12/2026 15:18",
       "fecha_iso": "2026-12-07T15:18:00-03:00",
       "fecha_raw": "07/12/2026 15:18 hs",
-      "antiguedad_horas": 19.0,
+      "antiguedad_horas": 19.5,
       "timestamp": 1796667480.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Los 43 campeones de Peñarol en la Liga AUF Uruguaya 2026; repasá todos los futbolistas que utilizó Diego Aguirre en la temporada",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQeWpJUEM2YW9BV3BpQndhV3RKTUhPa1BQVDRRem9qR3FDV1FERExjUFhEalRVY181MzZBaEZ1M3ktdE1FMFVQZ3JIekZURWZLV2labEJZRTMwOFhHUm5HaTl1NU9UZkExcE81WEk3V0ZRS0tEUXVrRnpSdllmMnlYUHo3WlNGRGUtWENnY21oS3FFbFZIQ0NwNF9YSGVPNWJhVkE4aFRkY3lFcEMxWDJwTWZuQy1MTU9UUlIzQXAzS0dKQTBrQVRFaHppNFo1Skw4SWR1amRXVkZlbU1uNTdadXAtdzNTSWx1S2tRWW85UDBlMC05UDB1UkFR0gH_AUFVX3lxTE9oZHloSDI3WWo0d1BlVXgwcDZxb3A4QV96YjlVYnJtc0tZV3VicTY5cHBoVXlQcWxLMmk0WU5ZemNQbTZuQjdUZGN5ZERMaHVRNnI4SW9oNV8xTFgyM0gtc0RDbXYwbmMzcGs0TExBWFV4YTlWcXphM2VuSlBDaHVucy1IbVBfZTBpS09tQmxSdlNGZEUyd3VvZnYwTERlN0VEOGR2aWNYbndTR3Vrc3RYWkpNRDg1bm5DSkoyLTdsOHJGYnlRczU3d2padElLX3NtR2NCRFh3VVQ3ZDE1dDVrTzVyQkk1ZHA0Z1BJSlZ1b2VOMmV5Q0dBbFpUWmozTQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 14:30 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "07/12/2026 14:30",
+      "fecha_iso": "2026-12-07T14:30:00-03:00",
+      "fecha_raw": "07/12/2026 14:30 hs",
+      "antiguedad_horas": 20.3,
+      "timestamp": 1796664600.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "El mensaje de Matías Arezo dirigido a un ahora excandidato a la presidencia de Peñarol que cuestionó la celeridad de su fichaje y le exigió ser campeón",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPSkp2N2V5ZFJCWmE0WDM0OU9yckFIa0tFUnE2ZDBrVXNWSXhPT0tJZEVmTWUwbmJ6VElrX2lmWHRjcjlwUkU3ZDVEaVVZRXpnZ0s0RHpNZHNCUGppeWhLcXkyZGctWTVnMEFxU29RQjc0XzdxWHRXT04tbTBxbGhHRzhMVFd0YlF5dldIS1QwZXJVcjdCeWNyWFFDVVlzMWZMVF9nbFZobnVmZW5XMDI4Zjc0eUJNLWx6bDEwWHk4cjNoUHlmNllGdFA2R3lZWXpiQnZac1FjTUp5Z1VPMndsa3ZjZjVNWDFtaTNxSnZPeUtqLThNeU1OeV9sXzNwWW50X2l6LUJtbUp6UHh3bm83RFJ2X23SAZoCQVVfeXFMTkI1LU9sdkVRQ2ZVZHJtaVJ5enlaeGNqMlN2c1JhME5Pc19YOVlxU2lSb1owZTAweGpQeVlIQm81YTFkSU10dnFMMWx1NVdObkYtUlZuYjdRMjZIMkYxVmc4S3JjMEVINE1odVRxVXhJcUl0Q2NvV0Q3a3FGT0x4aTdwNlV1eW5JU0VWR3FONHBtQkMzeVNoZ05TWjAtMFBsV2RWQXVLU3k2RjNOY3FlTkYxaVlnM1Z4a28tSzczVFRwVFJRQkRsZzNWbUVjTGlUZDJxZ1RfU2RNM3BKSW5PcENxUUhKTnByVGdLa1VfUDhXOGhKdGl2c3plZ2RpbDVNRjRUZHFsVjFmNzZjN045TGh1R1p4T1NhdWt3?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 12:01 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "07/12/2026 12:01",
+      "fecha_iso": "2026-12-07T12:01:00-03:00",
+      "fecha_raw": "07/12/2026 12:01 hs",
+      "antiguedad_horas": 22.7,
+      "timestamp": 1796655660.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Tras la nueva consagración de Peñarol, así quedó la tabla de campeonatos uruguayos en el Siglo XXI: Nacional mantiene el liderato",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeVU4R1Q4N2ZlLTVza3JhZEdzZ05jRDBudFR5ZERQeHZZZXdKVXZZeGRVMEJoRHVpblB4NC1OQWNfeHZnbUhIRDJyZXRheVdGQ1Ztd2tpRl8zaF9UWHFZVnFlOTlRQmFfNnBqUUltaERGb3NNTTFqemFEZGhtdjY3WDVNTTliYjJncGMyMUVCX1QxNklQbktmVnUzSFYwa3AtV2lqUi1QdWg3eWdnakFFN2RaSV9CekFOUWtjWnlXNGVVSVhhd1pQNmZuLWVRX3A3V1BjQ3N2cHVIaEZySWFITWVtTTA1bFAyOE9FajJzY2pCRmRUcTV0WHRR0gH_AUFVX3lxTFBEaHlBNEN2cTdsZTc4R1Q0em1PMFRCUlBZRXZ4ZEpXWHBPTm40TFhuOF9hZFQ3dDFPSXkyUGZmSk9ET2VQRnByMzctRE10T0tiOTFQUzNiZ29BOVlGUDMxZ2MzVW93OFhVdmJ3YkFVZ3U1Y3hJMFF2U1pVNUZIZ2RaZHF2ZFJ5NTItdFp5bkwtUTRDamVTSmx5eGxsVzR5SFdZdWJHa1Zjd2JTbGNhWkxObkxwRkptVDZGZlJoNGZFNGFUUEUwUFAyaXg3Z29Ca2ZWTk0xX1hoZFJsems4Si16c0ZqdmFnZkwxLWJRb2NtZjJXSUlLdDRBMWg1WThQNA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 09:04 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "07/12/2026 09:04",
+      "fecha_iso": "2026-12-07T09:04:00-03:00",
+      "fecha_raw": "07/12/2026 09:04 hs",
+      "antiguedad_horas": 25.7,
+      "timestamp": 1796645040.0,
       "peso": 1.25
     }
   ]
