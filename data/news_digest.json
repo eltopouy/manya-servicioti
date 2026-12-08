@@ -1,5 +1,5 @@
 {
-  "actualizado": "08/12/2026 14:45",
+  "actualizado": "08/12/2026 15:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -97,7 +97,7 @@
       "fecha": "08/12/2026 11:40",
       "fecha_iso": "2026-12-08T11:40:00-03:00",
       "fecha_raw": "08/12/2026 11:40 hs",
-      "antiguedad_horas": 3.1,
+      "antiguedad_horas": 3.6,
       "timestamp": 1796740800.0,
       "peso": 1.2
     },
@@ -109,7 +109,7 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 4.7,
+      "antiguedad_horas": 5.2,
       "timestamp": 1796734980.0,
       "peso": 1.2
     },
@@ -121,7 +121,7 @@
       "fecha": "08/12/2026 09:25",
       "fecha_iso": "2026-12-08T09:25:18-03:00",
       "fecha_raw": "08/12/2026 09:25 hs",
-      "antiguedad_horas": 5.3,
+      "antiguedad_horas": 5.8,
       "timestamp": 1796732718.0,
       "peso": 1.25
     },
@@ -133,7 +133,7 @@
       "fecha": "08/12/2026 09:10",
       "fecha_iso": "2026-12-08T09:10:10-03:00",
       "fecha_raw": "08/12/2026 09:10 hs",
-      "antiguedad_horas": 5.6,
+      "antiguedad_horas": 6.1,
       "timestamp": 1796731810.0,
       "peso": 1.25
     },
@@ -145,9 +145,21 @@
       "fecha": "08/12/2026 08:30",
       "fecha_iso": "2026-12-08T08:30:00-03:00",
       "fecha_raw": "08/12/2026 08:30 hs",
-      "antiguedad_horas": 6.3,
+      "antiguedad_horas": 6.8,
       "timestamp": 1796729400.0,
       "peso": 1.1
+    },
+    {
+      "titulo": "El festejo íntimo de los jugadores de Peñarol en el Campeón del Siglo tras conquistar la Liga AUF Uruguaya",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTjg3MmduQ3dOQ0hJMFA4SVIxdjJQNmlGd2FyVzE5TTlvZF80b3dLeWh1Y3VTSUM1V0U1SFYzQkQ4aTZGV0hTbWROQTBaand2OVN1bHNraG1LTEZTbWtrTGZoRlNSMzFvZElBRXVEMWRLWmp5ZnBNUGFxTkRFVkFMMXIwUzY3OXJwOFZUaTU0cGNaby1YNmJLMld4MUJpRWk2TGQ1Q09RcWhvZ2g1bUxfLTV6UElkNUhuRmszVjdjS3lWd0RLOHZwc3k3d1VMT0pmbnA4OU82N0xVa3FMeDRkdw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 08/12/2026 a las 08:25 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "08/12/2026 08:25",
+      "fecha_iso": "2026-12-08T08:25:32-03:00",
+      "fecha_raw": "08/12/2026 08:25 hs",
+      "antiguedad_horas": 6.8,
+      "timestamp": 1796729132.0,
+      "peso": 1.25
     },
     {
       "titulo": "La invasión de los hinchas en la premiación de Peñarol en la Liga AUF Uruguaya y las razones de la ausencia de Ignacio Alonso",
@@ -157,7 +169,7 @@
       "fecha": "07/12/2026 22:19",
       "fecha_iso": "2026-12-07T22:19:00-03:00",
       "fecha_raw": "07/12/2026 22:19 hs",
-      "antiguedad_horas": 16.4,
+      "antiguedad_horas": 16.9,
       "timestamp": 1796692740.0,
       "peso": 1.25
     },
@@ -169,7 +181,7 @@
       "fecha": "07/12/2026 20:54",
       "fecha_iso": "2026-12-07T20:54:00-03:00",
       "fecha_raw": "07/12/2026 20:54 hs",
-      "antiguedad_horas": 17.9,
+      "antiguedad_horas": 18.4,
       "timestamp": 1796687640.0,
       "peso": 1.2
     },
@@ -181,7 +193,7 @@
       "fecha": "07/12/2026 15:54",
       "fecha_iso": "2026-12-07T15:54:00-03:00",
       "fecha_raw": "07/12/2026 15:54 hs",
-      "antiguedad_horas": 22.9,
+      "antiguedad_horas": 23.4,
       "timestamp": 1796669640.0,
       "peso": 1.2
     },
@@ -193,20 +205,8 @@
       "fecha": "07/12/2026 15:43",
       "fecha_iso": "2026-12-07T15:43:44-03:00",
       "fecha_raw": "07/12/2026 15:43 hs",
-      "antiguedad_horas": 23.0,
-      "timestamp": 1796669024.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "La comparación de las campañas de Nacional y Peñarol en la Liga AUF Uruguaya 2026: el manya salió campeón con 7 puntos más que el bolso, que terminó sexto",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUzhNOTI4MW51VVpMTjJmWHZReHowa3JLU2NkVm9uOUl4S3owT2dtMUg4WmRoVmkwdFV3cnRZeC1PSkppbVhocHA2LVRURDNoWFZBQklXRU5CYzhhSExoTnN5eWV5Vkk3SHplOE44S3ltMUhfdG8wdTdjejZMUzlHX1FpY0pPV0dXR2JrOVlKMVgxb1dtVmIyNldLSGFmOXR4Y2pZWTUzZFQ0WmFySEdGYWl3OVA0MFBCbE5JT080bXlucWY2c3FicEkzMUhmM3FXOUxKOHRiTGFsWFBKMEh3R1dZM3hZTjNsVTlNNXEtcTJRRHFGMGFDQVJCSVlqdVd3VGNiUklSRUpoNG5yYTJZZDZYeUV3UdIBmwJBVV95cUxNLUZEaVl0ZjJtNWlEYlpuaGFlc013aDNaMXFyZGFoR1FLWGd6bmtzbHBYMWJPMDF3SWRtN0xOQ1E3RXdsV19EWjVNN2h2SS1OQ3RtVTVjRjEtVW9CdFJIYmRqaVFFVDlJVG43djhoRGhIaUhHYV9CbklobFZwOUhyTllPRGl3eEt2LVRCNk9neUxjQzVRZk5MZzJHYjloVUIzbDhGS2RQNDFiN2RJbTRDbzFuU29RRWU4N0M5TDB0clM1MzhIR0dQOVpvaVNvZ0I5ZVVFVkRKLTRqdkoxQ2syRFVlRUV3TkxyVFB0NXQzSUk0Wld6cmxPWHFRRy0yRVR1R1huR1VGTjJLaGJGcXJwRnB5Vld3eXVRQkg0?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 15:18 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "07/12/2026 15:18",
-      "fecha_iso": "2026-12-07T15:18:00-03:00",
-      "fecha_raw": "07/12/2026 15:18 hs",
       "antiguedad_horas": 23.5,
-      "timestamp": 1796667480.0,
+      "timestamp": 1796669024.0,
       "peso": 1.25
     }
   ]
