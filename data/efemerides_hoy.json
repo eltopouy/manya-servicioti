@@ -2,104 +2,96 @@
   "fecha_consulta": "07/12/2026",
   "dia_mes": "7 de Diciembre",
   "fuente": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
-  "total_partidos_dia": 9,
+  "total_partidos_dia": 10,
   "partidos_historicos": [
     {
-      "fecha": "2021-12-07",
-      "ano": "2021",
-      "rival": "Plaza Colonia",
-      "goles_penarol": 1,
-      "goles_rival": 1,
-      "resultado": "Peñarol 1 - 1 Plaza Colonia",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Renzo López (Pl) 35' y Facundo Torres (Pe) 40'"
-    },
-    {
-      "fecha": "2013-12-07",
-      "ano": "2013",
-      "rival": "Liverpool",
-      "goles_penarol": 2,
-      "goles_rival": 0,
-      "resultado": "Peñarol 2 - 0 Liverpool",
-      "torneo": "Torneo Apertura",
-      "estadio": "Centenario",
-      "goles_detalle": "Luis Aguiar (P) 14' y Jonathan Rodríguez (P) 17'"
-    },
-    {
-      "fecha": "1985-12-07",
-      "ano": "1985",
+      "fecha": "1984-12-08",
+      "ano": "1984",
       "rival": "Danubio",
-      "goles_penarol": 4,
-      "goles_rival": 1,
-      "resultado": "Peñarol 4 - 1 Danubio",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Antonio Alzamendi (2) 23' y 55', Sergio Daniel Oddine 83' y Eliseo Rivero 86'"
-    },
-    {
-      "fecha": "1980-12-07",
-      "ano": "1980",
-      "rival": "Sud América",
-      "goles_penarol": 4,
-      "goles_rival": 1,
-      "resultado": "Peñarol 4 - 1 Sud América",
-      "torneo": "Torneo Montevideo",
-      "estadio": "Luis Alberto Tróccoli",
-      "goles_detalle": "Daniel Cáceres 29', Alberto Santelli (2) 68' y 87' y Alfredo Arias 82'"
-    },
-    {
-      "fecha": "1978-12-07",
-      "ano": "1978",
-      "rival": "Montevideo Wanderers",
-      "goles_penarol": 2,
-      "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 Montevideo Wanderers",
+      "goles_penarol": 1,
+      "goles_rival": 0,
+      "resultado": "Peñarol 1 - 0 Danubio",
       "torneo": "Torneo Liguilla Pre Libertadores",
       "estadio": "Centenario",
-      "goles_detalle": "Ildo Maneiro 16' y 27'"
+      "goles_detalle": "José Luis Zalazar 67'"
     },
     {
-      "fecha": "1969-12-07",
-      "ano": "1969",
-      "rival": "Sud América",
-      "goles_penarol": 6,
+      "fecha": "1977-12-08",
+      "ano": "1977",
+      "rival": "Montevideo Wanderers",
+      "goles_penarol": 1,
       "goles_rival": 0,
-      "resultado": "Peñarol 6 - 0 Sud América",
+      "resultado": "Peñarol 1 - 0 Montevideo Wanderers",
       "torneo": "Campeonato Uruguayo",
       "estadio": "Centenario",
-      "goles_detalle": "Pedro Rocha (3) 5' de penal, 8' y 45', Alberto Spencer 11', Julio Losada 19' y Milton Viera 78'"
+      "goles_detalle": "Fernando Morena 40'"
     },
     {
-      "fecha": "1961-12-07",
-      "ano": "1961",
-      "rival": "Boca Juniors",
+      "fecha": "1974-12-08",
+      "ano": "1974",
+      "rival": "Nacional",
       "goles_penarol": 3,
       "goles_rival": 0,
-      "resultado": "Peñarol 3 - 0 Boca Juniors",
-      "torneo": "Amistoso (internacional)",
-      "estadio": "Centenario",
-      "goles_detalle": "José Sasía (P) 52', Alberto Spencer (P) 58' y Luis Cubilla (P) 80'"
-    },
-    {
-      "fecha": "1952-12-07",
-      "ano": "1952",
-      "rival": "Sud América",
-      "goles_penarol": 4,
-      "goles_rival": 1,
-      "resultado": "Peñarol 4 - 1 Sud América",
+      "resultado": "Peñarol 3 - 0 Nacional",
       "torneo": "Campeonato Uruguayo",
       "estadio": "Centenario",
-      "goles_detalle": "Óscar Míguez (2) 6' y 46', Julio César Abbadie 22' y Juan Eduardo Hohberg 49'"
+      "goles_detalle": "Julio César Jiménez 18', Fernando Morena 47' y Daniel Quevedo 52'"
+    },
+    {
+      "fecha": "1968-12-08",
+      "ano": "1968",
+      "rival": "Nacional",
+      "goles_penarol": 1,
+      "goles_rival": 0,
+      "resultado": "Peñarol 1 - 0 Nacional",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Alberto Spencer 70'"
+    },
+    {
+      "fecha": "1964-12-08",
+      "ano": "1964",
+      "rival": "Independiente",
+      "goles_penarol": 3,
+      "goles_rival": 1,
+      "resultado": "Peñarol 3 - 1 Independiente",
+      "torneo": "Amistoso (internacional)",
+      "estadio": "Centenario",
+      "goles_detalle": "Pedro Rocha (2) 22' y 57' y José Sasía 25'"
+    },
+    {
+      "fecha": "1963-12-08",
+      "ano": "1963",
+      "rival": "Nacional",
+      "goles_penarol": 2,
+      "goles_rival": 1,
+      "resultado": "Peñarol 2 - 1 Nacional",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Alberto Spencer 55' y Pedro Rocha 57'"
+    },
+    {
+      "fecha": "1957-12-08",
+      "ano": "1957",
+      "rival": "Defensor",
+      "goles_penarol": 3,
+      "goles_rival": 1,
+      "resultado": "Peñarol 3 - 1 Defensor",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Elio Montaño (P) 12', Elio Montaño (P) 53' y Elio Montaño (P) 88'"
+    },
+    {
+      "fecha": "1954-12-08",
+      "ano": "1954",
+      "rival": "Albion F. C.",
+      "goles_penarol": 3,
+      "goles_rival": 0,
+      "resultado": "Peñarol 3 - 0 Albion F. C.",
+      "torneo": "Copa Roland Moor – Henry Lichtemberger",
+      "estadio": "Parque Palermo",
+      "goles_detalle": "Juan Carlos González Plada 20', Ernesto Ledesma 75' y Luis Bayón 82'"
     }
   ],
-  "cumpleanos_glorias": [
-    {
-      "nombre": "Raúl Schiaffino",
-      "fecha_nacimiento": "1923-12-07T00:00:00.000Z",
-      "partidos": null,
-      "goles": null,
-      "titulos": 0
-    }
-  ]
+  "cumpleanos_glorias": []
 }
