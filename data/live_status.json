@@ -1,10 +1,10 @@
 {
-  "actualizado": "08/12/2026 04:45",
+  "actualizado": "08/12/2026 05:15",
   "schema_version": "11.0",
   "fase_partido": "POST_PARTIDO",
   "estado_ciclo_vida": "POST_48H",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 31.8,
+  "horas_desde_ultimo_partido": 32.3,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
@@ -132,7 +132,7 @@
     "es_partido_oficial_espn": false,
     "es_definicion_final": true,
     "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
-    "fecha_iso": "2026-12-15T04:45:02.452865-03:00",
+    "fecha_iso": "2026-12-15T05:15:02.432179-03:00",
     "fecha_legible": "Martes 15/12/2026 • Horario a confirmar AUF",
     "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
     "estadio": "Estadio Campeón del Siglo / Sede a sortear",
@@ -497,7 +497,7 @@
       "es_partido_oficial_espn": false,
       "es_definicion_final": true,
       "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
-      "fecha_iso": "2026-12-15T04:45:02.452865-03:00",
+      "fecha_iso": "2026-12-15T05:15:02.432179-03:00",
       "fecha_legible": "Martes 15/12/2026 • Horario a confirmar AUF",
       "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
       "estadio": "Estadio Campeón del Siglo / Sede a sortear",
@@ -1855,7 +1855,7 @@
     "coordenadas": "-34.7969, -56.0672",
     "temperatura_c": 14.1,
     "sensacion_c": 13.7,
-    "viento_kmh": 8.9,
+    "viento_kmh": 9.3,
     "humedad_pct": 94,
     "weather_code": 2,
     "condicion": "Parcialmente nublado en Ruta 102",
@@ -1863,7 +1863,7 @@
     "pronostico_partido": {
       "disponible": false
     },
-    "actualizado": "08/12/2026 04:45"
+    "actualizado": "08/12/2026 05:15"
   },
   "minuto_a_minuto": [
     {
