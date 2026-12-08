@@ -1,5 +1,5 @@
 {
-  "actualizado": "08/12/2026 08:15",
+  "actualizado": "08/12/2026 08:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -97,7 +97,7 @@
       "fecha": "07/12/2026 16:52",
       "fecha_iso": "2026-12-07T16:52:00-03:00",
       "fecha_raw": "07/12/2026 16:52 hs",
-      "antiguedad_horas": 15.4,
+      "antiguedad_horas": 15.9,
       "timestamp": 1796673120.0,
       "peso": 1.2
     },
@@ -109,7 +109,7 @@
       "fecha": "07/12/2026 15:54",
       "fecha_iso": "2026-12-07T15:54:00-03:00",
       "fecha_raw": "07/12/2026 15:54 hs",
-      "antiguedad_horas": 16.4,
+      "antiguedad_horas": 16.9,
       "timestamp": 1796669640.0,
       "peso": 1.2
     },
@@ -121,9 +121,21 @@
       "fecha": "07/12/2026 15:43",
       "fecha_iso": "2026-12-07T15:43:44-03:00",
       "fecha_raw": "07/12/2026 15:43 hs",
-      "antiguedad_horas": 16.5,
+      "antiguedad_horas": 17.0,
       "timestamp": 1796669024.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "El posteo del Dibu Martínez a Pezzella por su título con Peñarol y la emoción del zaguero",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVHU0QzhmMHVDSV9WYWRFUFVXTnJGZmF2RHpVQ1RKVlV4Vkx2LVN6WkNzMlJpX1FEV1VCeGZnWmREZ3NsTmpaUHVBSkRlaWxRQTlXUG9OVEFSVnZnazd6eWZsdFdBWU8tUnZVNHRLeXFVWUFSSEVmUDR5ZXFHLUtvZWVvUjdrR1VMNTVDbmY0aldvSUF1T29BSThhb0VxMW5mTnBIdzFPRHExZlhMeERFeC1pVlYzRkg5ZFRDcUE4MTNQNHY1dDB4Y21xRjNPZ3k5NWlz?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 15:17 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "07/12/2026 15:17",
+      "fecha_iso": "2026-12-07T15:17:00-03:00",
+      "fecha_raw": "07/12/2026 15:17 hs",
+      "antiguedad_horas": 17.5,
+      "timestamp": 1796667420.0,
+      "peso": 1.2
     },
     {
       "titulo": "Peñarol: los posteos de los jugadores por el título y otra chicana para Maxi Silvera",
@@ -133,7 +145,7 @@
       "fecha": "07/12/2026 12:45",
       "fecha_iso": "2026-12-07T12:45:00-03:00",
       "fecha_raw": "07/12/2026 12:45 hs",
-      "antiguedad_horas": 19.5,
+      "antiguedad_horas": 20.0,
       "timestamp": 1796658300.0,
       "peso": 1.2
     },
@@ -145,7 +157,7 @@
       "fecha": "07/12/2026 12:01",
       "fecha_iso": "2026-12-07T12:01:00-03:00",
       "fecha_raw": "07/12/2026 12:01 hs",
-      "antiguedad_horas": 20.2,
+      "antiguedad_horas": 20.7,
       "timestamp": 1796655660.0,
       "peso": 1.25
     },
@@ -157,7 +169,7 @@
       "fecha": "07/12/2026 11:40",
       "fecha_iso": "2026-12-07T11:40:19-03:00",
       "fecha_raw": "07/12/2026 11:40 hs",
-      "antiguedad_horas": 20.6,
+      "antiguedad_horas": 21.1,
       "timestamp": 1796654419.0,
       "peso": 1.1
     },
@@ -169,7 +181,7 @@
       "fecha": "07/12/2026 11:11",
       "fecha_iso": "2026-12-07T11:11:00-03:00",
       "fecha_raw": "07/12/2026 11:11 hs",
-      "antiguedad_horas": 21.1,
+      "antiguedad_horas": 21.6,
       "timestamp": 1796652660.0,
       "peso": 1.2
     },
@@ -181,7 +193,7 @@
       "fecha": "07/12/2026 09:55",
       "fecha_iso": "2026-12-07T09:55:00-03:00",
       "fecha_raw": "07/12/2026 09:55 hs",
-      "antiguedad_horas": 22.3,
+      "antiguedad_horas": 22.8,
       "timestamp": 1796648100.0,
       "peso": 1.2
     },
@@ -193,21 +205,9 @@
       "fecha": "07/12/2026 09:17",
       "fecha_iso": "2026-12-07T09:17:00-03:00",
       "fecha_raw": "07/12/2026 09:17 hs",
-      "antiguedad_horas": 23.0,
+      "antiguedad_horas": 23.5,
       "timestamp": 1796645820.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Tras la nueva consagración de Peñarol, así quedó la tabla de campeonatos uruguayos en el Siglo XXI: Nacional mantiene el liderato",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeVU4R1Q4N2ZlLTVza3JhZEdzZ05jRDBudFR5ZERQeHZZZXdKVXZZeGRVMEJoRHVpblB4NC1OQWNfeHZnbUhIRDJyZXRheVdGQ1Ztd2tpRl8zaF9UWHFZVnFlOTlRQmFfNnBqUUltaERGb3NNTTFqemFEZGhtdjY3WDVNTTliYjJncGMyMUVCX1QxNklQbktmVnUzSFYwa3AtV2lqUi1QdWg3eWdnakFFN2RaSV9CekFOUWtjWnlXNGVVSVhhd1pQNmZuLWVRX3A3V1BjQ3N2cHVIaEZySWFITWVtTTA1bFAyOE9FajJzY2pCRmRUcTV0WHRR0gH_AUFVX3lxTFBEaHlBNEN2cTdsZTc4R1Q0em1PMFRCUlBZRXZ4ZEpXWHBPTm40TFhuOF9hZFQ3dDFPSXkyUGZmSk9ET2VQRnByMzctRE10T0tiOTFQUzNiZ29BOVlGUDMxZ2MzVW93OFhVdmJ3YkFVZ3U1Y3hJMFF2U1pVNUZIZ2RaZHF2ZFJ5NTItdFp5bkwtUTRDamVTSmx5eGxsVzR5SFdZdWJHa1Zjd2JTbGNhWkxObkxwRkptVDZGZlJoNGZFNGFUUEUwUFAyaXg3Z29Ca2ZWTk0xX1hoZFJsems4Si16c0ZqdmFnZkwxLWJRb2NtZjJXSUlLdDRBMWg1WThQNA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 09:04 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "07/12/2026 09:04",
-      "fecha_iso": "2026-12-07T09:04:00-03:00",
-      "fecha_raw": "07/12/2026 09:04 hs",
-      "antiguedad_horas": 23.2,
-      "timestamp": 1796645040.0,
-      "peso": 1.25
     }
   ]
 }
