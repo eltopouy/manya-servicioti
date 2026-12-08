@@ -1,5 +1,5 @@
 {
-  "actualizado": "08/12/2026 18:45",
+  "actualizado": "08/12/2026 19:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "CRONICA_POST_PARTIDO",
@@ -97,7 +97,7 @@
       "fecha": "08/12/2026 11:40",
       "fecha_iso": "2026-12-08T11:40:00-03:00",
       "fecha_raw": "08/12/2026 11:40 hs",
-      "antiguedad_horas": 7.1,
+      "antiguedad_horas": 7.6,
       "timestamp": 1796740800.0,
       "peso": 1.2
     },
@@ -109,7 +109,7 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 8.7,
+      "antiguedad_horas": 9.2,
       "timestamp": 1796734980.0,
       "peso": 1.2
     },
@@ -121,7 +121,7 @@
       "fecha": "08/12/2026 09:25",
       "fecha_iso": "2026-12-08T09:25:18-03:00",
       "fecha_raw": "08/12/2026 09:25 hs",
-      "antiguedad_horas": 9.3,
+      "antiguedad_horas": 9.8,
       "timestamp": 1796732718.0,
       "peso": 1.25
     },
@@ -133,7 +133,7 @@
       "fecha": "08/12/2026 09:10",
       "fecha_iso": "2026-12-08T09:10:10-03:00",
       "fecha_raw": "08/12/2026 09:10 hs",
-      "antiguedad_horas": 9.6,
+      "antiguedad_horas": 10.1,
       "timestamp": 1796731810.0,
       "peso": 1.25
     },
@@ -145,7 +145,7 @@
       "fecha": "08/12/2026 08:30",
       "fecha_iso": "2026-12-08T08:30:00-03:00",
       "fecha_raw": "08/12/2026 08:30 hs",
-      "antiguedad_horas": 10.3,
+      "antiguedad_horas": 10.8,
       "timestamp": 1796729400.0,
       "peso": 1.1
     },
@@ -157,7 +157,7 @@
       "fecha": "07/12/2026 22:19",
       "fecha_iso": "2026-12-07T22:19:00-03:00",
       "fecha_raw": "07/12/2026 22:19 hs",
-      "antiguedad_horas": 20.4,
+      "antiguedad_horas": 20.9,
       "timestamp": 1796692740.0,
       "peso": 1.25
     },
@@ -169,7 +169,7 @@
       "fecha": "07/12/2026 20:54",
       "fecha_iso": "2026-12-07T20:54:00-03:00",
       "fecha_raw": "07/12/2026 20:54 hs",
-      "antiguedad_horas": 21.9,
+      "antiguedad_horas": 22.4,
       "timestamp": 1796687640.0,
       "peso": 1.2
     },
@@ -181,20 +181,8 @@
       "fecha": "07/12/2026 19:01",
       "fecha_iso": "2026-12-07T19:01:00-03:00",
       "fecha_raw": "07/12/2026 19:01 hs",
-      "antiguedad_horas": 23.7,
+      "antiguedad_horas": 24.2,
       "timestamp": 1796680860.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Leonel Jaime: el título con Peñarol y los elogios a Leo Fernández, “un animal”",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQmU5ZUdCalF1V2xhYlFoNUNmWUp4WTJ5OC0xWWpmQ3QxRS1LMGVKeG9yZnBmNWZEWFBjd1BOU3FIXzExbWVPNFBiRV83bWVqRzFFLUF0N0tIcnpkZmxCTmU1Yk40VmwzcnJaYTkzTHZNcXRhczV5QnlNTW1oc0tvYWc5d3hfYnJTNEZ6SnBqbndvOWw0ajFLUnViR0RjU3BwVEJBeVk0RGdrbjVfRmpCWmUyeEdkY2xZTHdveGszTGpfUdIB5gFBVV95cUxPZmRrVnA1Z0xvdVIwLUh2ZnIwczNZLU1ndDgwU0VEaFBBVjhhLXVpNVdZNzcycDRwY3V3TTZwSHVybGRQejlGRGcyVU5qY2tLU2gwbklOZ1NKRlhfTFZPTmctM2R0dnExZVBHYWt4SGFFRTZrUFFZd05HRm5NaVFCLVprc0RJUl9BSFpCbTVXaHBjbzh3TGdzYU9wVF9sZGkxbVRwN3ZMWjE0UVE2TEdTN0ZlM2FVM0puUGVEMVJ0QTMteFdPTkpUQzFKYW1pRjdDNlk1S0VpbGszRkNiZGZoSEhaOEs2QQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 16:52 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "07/12/2026 16:52",
-      "fecha_iso": "2026-12-07T16:52:00-03:00",
-      "fecha_raw": "07/12/2026 16:52 hs",
-      "antiguedad_horas": 25.9,
-      "timestamp": 1796673120.0,
       "peso": 1.2
     },
     {
@@ -205,9 +193,21 @@
       "fecha": "07/12/2026 15:54",
       "fecha_iso": "2026-12-07T15:54:00-03:00",
       "fecha_raw": "07/12/2026 15:54 hs",
-      "antiguedad_horas": 26.9,
+      "antiguedad_horas": 27.4,
       "timestamp": 1796669640.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Se terminó el ciclo de Diego Aguirre en Peñarol: el entrenador no continuará en el club tras ser campeón uruguayo",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcnJTRjJ6Z1VFQUt1bjc2U0M3UWl4OGJIOGtnMThvSFRRZlRHYkYxUjN2eVFhNnVxZ3JVTEZyek5TWHVlRXNnOVVLbkpMOVlzekUyTFdVbjNIVHRFX1gwQmZPNUZ3TlA5ZnNNR0tfYVRLWUpSalVkZi1WTUZXMlBEV3A1WTBTOFBmWVB5NmRUUGoyOWtBN0NwVFNweUEtWUt1b09rN0RIQ05FLW03ZlFHbVVVWDFVNmtkeXlFa2xESGMzZWEzVW05SFVfbmpRSWlxTS12cEVzcG54N3g1RVFBMkFLZklyUzNu?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 07/12/2026 a las 15:43 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "07/12/2026 15:43",
+      "fecha_iso": "2026-12-07T15:43:44-03:00",
+      "fecha_raw": "07/12/2026 15:43 hs",
+      "antiguedad_horas": 27.5,
+      "timestamp": 1796669024.0,
+      "peso": 1.25
     }
   ]
 }
