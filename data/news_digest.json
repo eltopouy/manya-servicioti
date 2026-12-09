@@ -1,5 +1,5 @@
 {
-  "actualizado": "09/12/2026 13:15",
+  "actualizado": "09/12/2026 13:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -54,6 +54,30 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Tres jugadores de Peñarol viajaron en bicicleta hasta San Cono para cumplir una promesa tras ser campeones",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdENwYU9UaHB3YmJNbmFIdnV2S1UwOEpoTFpQYk5uWW9FOXo4bkgtamtqakVfNjNVLVpGWU1VOHpNM2NuV2Q0bllLdmJuQzM1Z1N0RE9VQlRwb3NFX1lFTXI1aGg1NHNZVzZEcDBtb2tib2dFZk9SMzNKQ0xKei1HSGRIY3M0dGJwbHU4NWNNVmJHaURsS3kwOFJwR0JieVZRVmVLZkFBeEY4R0lSRXVxVTdHTUxpdS1aWmRpLTJUSdIBxAFBVV95cUxNZmgyRWszQ0NMOUxGV0NLVHRVZXIxeW52cEFGcXZYT0Q0ZTBDeUt2YzVkY092VlBZYWE5VTVScW1xbEwtRVZ6RkpYQUdXSng5cVBPSWhoWDlwaGVFNUtBN1pybGFmd0NpNHVkeE1hZVpGMUNqbEdOOVozaVo3SjZyN2pESjYtRjJmRDBCNno3Rms0Y0FBVkZNT3FNdVRaNFhleU9YODdIZ244YnotMlV6TTBVSjRlWm9Va3JqMUxfYmF6VnEz?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 09/12/2026 a las 12:53 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "09/12/2026 12:53",
+      "fecha_iso": "2026-12-09T12:53:00-03:00",
+      "fecha_raw": "09/12/2026 12:53 hs",
+      "antiguedad_horas": 0.9,
+      "timestamp": 1796831580.0,
+      "peso": 1.1
+    },
+    {
+      "titulo": "Jugadores de Peñarol cumplieron promesa de ir en bici hasta San Cono por ser campeones",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcGQ4NFZ0MDNBbE4tVTZnVThmM09BQ2RCejg2NE12Z2JGNG9QYXFFLV9xY0IxZ0FDSmJpaXFxQ1hLd3hQblpfWFVnbmcwaXdlY2xRQlJKdld2N2JBV2ZCU1NsQk1LWWYyUWRhMWFkMXNqNWp4ekZyelFwOHVDQ0F3cG02NU5HcTZReVpiQnhqeUJmcVZuOVlCMW1qbkRZS3IteFk2NlBrSEpUcGFPVUtNU0hha3Rnb2xfcTNySFJZSzFUclQwR2FLSlZrb1ZkaEXSAfMBQVVfeXFMTmlBeUI3c0tHU1ppb0JxdHpfTFFNM2NWdHpJakVrdDNubmFVOTYtY2kyLXVjOGJhRDAwcWEzZkx6T2UyeUVQX1VlNndvdkY0ZVd1c0ZqX3MyUGVRWFNVVUxVR3c2QWpsMlc2VUJLVUo4QXk1Vm5ORHlzTnl2T1ZQRWoxd3UxQUV0cF9hWWNSVXlFUENzVFZPenY2UFFKbHRIMkR4MUs4Qk43TUNMcEZKYnM3RWE2REp2czJzTjUtREduYlhFNDJvb0VLckVlZ1FuMHFZSmR5MDl4UmlDdTJwZ1lPanhWZUVoY184OWFEV04wbWx3?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 09/12/2026 a las 10:29 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "09/12/2026 10:29",
+      "fecha_iso": "2026-12-09T10:29:00-03:00",
+      "fecha_raw": "09/12/2026 10:29 hs",
+      "antiguedad_horas": 3.3,
+      "timestamp": 1796822940.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "Ferro vs. Peñarol por la Basketball Champions League Americas: hora y dónde ver el debut del Carbonero",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcXZqUTFLRzJvTnR0R1d4STRiUFBsNGFZcmhkaTUyazZqTmtJbFJhRG52WHNqYnhwc1hIWFhIYUhJdVdGS0xGV1J4SEFVZHM1eWctV0tVc1E4eXZhb1VfQ05OYjdWRjdLc3ltazhjZGU0RGlPTk56dG54YUI5dmx5UFI5bThORHBDVFpVOHU2Wmx6b2pWS2ZUazRIeUZ0Mzhya3Y2VEhPcjUzTmk5WjZXN2JVZG52SmE2WFpDM1lhMVlNVE54c2t4YkN0dDJVZTlkaDVzeW9pT1NRZ29nRVE?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 09/12/2026 a las 04:32 hs.",
@@ -61,7 +85,7 @@
       "fecha": "09/12/2026 04:32",
       "fecha_iso": "2026-12-09T04:32:27-03:00",
       "fecha_raw": "09/12/2026 04:32 hs",
-      "antiguedad_horas": 8.7,
+      "antiguedad_horas": 9.2,
       "timestamp": 1796801547.0,
       "peso": 1.25
     },
@@ -73,20 +97,8 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 16.2,
+      "antiguedad_horas": 16.7,
       "timestamp": 1796774464.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Juan Pedro Damiani en el cierre de su campaña para las elecciones de Peñarol: \"Soy el candidato más grande, con más años, del club más grande y con más años\"",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVEtsNVM3SEU3ajA2YmljZFhpVG5ULVB5djN3cWlBNWFYaFZjcmNjaFFVTlBZMGtIYWcxcG9wZXhqTHlvNkxRd3RycUhZSlc2MC1tSlV2c2dyZkFDdWk2SkVmcHEtd3FvNzJRSFhYOS1nQUpxS3hUNlZZZy16ejlmU1h1aDZGUVRNenR2R0ZoNDNwOHRCaFF4c2lkZ0o3ejVyYmJEbzRwdUNJLVIxT3hVWHM4azJwMFBMOGJxYXJQRDF6ZUJsNlRMbVdpQ1JxMjQzYk85TUZJY1ZYdHlIaUdQQkF4aV9YdnhCQW9F0gHwAUFVX3lxTFBONnd4bHNuSklaN3BwRjVid2JFaFMyNzlWb3RsYWgzQXdFY2UzM1h4UDRWWXlEWnMzVlo2bTQzcVNoRDFvMnNxbG5XbjducGZqM3dpMlJQZ2NKNXpjNnJlZVU1dk1IOWJHVThxQmFyaU8xTjhocVdiM1VVQU1acWpLTi1oSFFHWTZQT1VsZTgwZW1GSVNJN25zRzZaZ3YzTDQ2UEY0b2RPUjM2U2E0SzhEMEpaQlBTVDZURnNCdFktNVZsbEZ1bF84TTg4aG9wYWlfdkVVUTVYbjc4MFpDZzBobWgzZkd6a2RadUs5WWp0LQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 08/12/2026 a las 19:44 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "08/12/2026 19:44",
-      "fecha_iso": "2026-12-08T19:44:52-03:00",
-      "fecha_raw": "08/12/2026 19:44 hs",
-      "antiguedad_horas": 17.5,
-      "timestamp": 1796769892.0,
       "peso": 1.25
     },
     {
@@ -97,7 +109,7 @@
       "fecha": "08/12/2026 15:50",
       "fecha_iso": "2026-12-08T15:50:00-03:00",
       "fecha_raw": "08/12/2026 15:50 hs",
-      "antiguedad_horas": 21.4,
+      "antiguedad_horas": 21.9,
       "timestamp": 1796755800.0,
       "peso": 1.2
     },
@@ -109,7 +121,7 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 27.2,
+      "antiguedad_horas": 27.7,
       "timestamp": 1796734980.0,
       "peso": 1.2
     },
@@ -121,7 +133,7 @@
       "fecha": "08/12/2026 09:25",
       "fecha_iso": "2026-12-08T09:25:18-03:00",
       "fecha_raw": "08/12/2026 09:25 hs",
-      "antiguedad_horas": 27.8,
+      "antiguedad_horas": 28.3,
       "timestamp": 1796732718.0,
       "peso": 1.25
     },
@@ -133,7 +145,7 @@
       "fecha": "08/12/2026 09:10",
       "fecha_iso": "2026-12-08T09:10:10-03:00",
       "fecha_raw": "08/12/2026 09:10 hs",
-      "antiguedad_horas": 28.1,
+      "antiguedad_horas": 28.6,
       "timestamp": 1796731810.0,
       "peso": 1.25
     },
@@ -145,7 +157,7 @@
       "fecha": "08/12/2026 08:30",
       "fecha_iso": "2026-12-08T08:30:00-03:00",
       "fecha_raw": "08/12/2026 08:30 hs",
-      "antiguedad_horas": 28.8,
+      "antiguedad_horas": 29.3,
       "timestamp": 1796729400.0,
       "peso": 1.1
     },
@@ -157,20 +169,8 @@
       "fecha": "07/12/2026 22:19",
       "fecha_iso": "2026-12-07T22:19:00-03:00",
       "fecha_raw": "07/12/2026 22:19 hs",
-      "antiguedad_horas": 38.9,
+      "antiguedad_horas": 39.4,
       "timestamp": 1796692740.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "La comparación de las campañas de Nacional y Peñarol en la Liga AUF Uruguaya 2026: el manya salió campeón con 7 puntos más que el bolso, que terminó sexto",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUzhNOTI4MW51VVpMTjJmWHZReHowa3JLU2NkVm9uOUl4S3owT2dtMUg4WmRoVmkwdFV3cnRZeC1PSkppbVhocHA2LVRURDNoWFZBQklXRU5CYzhhSExoTnN5eWV5Vkk3SHplOE44S3ltMUhfdG8wdTdjejZMUzlHX1FpY0pPV0dXR2JrOVlKMVgxb1dtVmIyNldLSGFmOXR4Y2pZWTUzZFQ0WmFySEdGYWl3OVA0MFBCbE5JT080bXlucWY2c3FicEkzMUhmM3FXOUxKOHRiTGFsWFBKMEh3R1dZM3hZTjNsVTlNNXEtcTJRRHFGMGFDQVJCSVlqdVd3VGNiUklSRUpoNG5yYTJZZDZYeUV3UdIBmwJBVV95cUxNLUZEaVl0ZjJtNWlEYlpuaGFlc013aDNaMXFyZGFoR1FLWGd6bmtzbHBYMWJPMDF3SWRtN0xOQ1E3RXdsV19EWjVNN2h2SS1OQ3RtVTVjRjEtVW9CdFJIYmRqaVFFVDlJVG43djhoRGhIaUhHYV9CbklobFZwOUhyTllPRGl3eEt2LVRCNk9neUxjQzVRZk5MZzJHYjloVUIzbDhGS2RQNDFiN2RJbTRDbzFuU29RRWU4N0M5TDB0clM1MzhIR0dQOVpvaVNvZ0I5ZVVFVkRKLTRqdkoxQ2syRFVlRUV3TkxyVFB0NXQzSUk0Wld6cmxPWHFRRy0yRVR1R1huR1VGTjJLaGJGcXJwRnB5Vld3eXVRQkg0?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 15:18 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "07/12/2026 15:18",
-      "fecha_iso": "2026-12-07T15:18:00-03:00",
-      "fecha_raw": "07/12/2026 15:18 hs",
-      "antiguedad_horas": 46.0,
-      "timestamp": 1796667480.0,
       "peso": 1.25
     }
   ]
