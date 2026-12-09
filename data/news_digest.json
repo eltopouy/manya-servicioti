@@ -1,5 +1,5 @@
 {
-  "actualizado": "09/12/2026 01:45",
+  "actualizado": "09/12/2026 01:55",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -61,7 +61,7 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 4.7,
+      "antiguedad_horas": 4.9,
       "timestamp": 1796774464.0,
       "peso": 1.25
     },
@@ -73,7 +73,7 @@
       "fecha": "08/12/2026 19:44",
       "fecha_iso": "2026-12-08T19:44:52-03:00",
       "fecha_raw": "08/12/2026 19:44 hs",
-      "antiguedad_horas": 6.0,
+      "antiguedad_horas": 6.2,
       "timestamp": 1796769892.0,
       "peso": 1.25
     },
@@ -85,7 +85,7 @@
       "fecha": "08/12/2026 15:50",
       "fecha_iso": "2026-12-08T15:50:00-03:00",
       "fecha_raw": "08/12/2026 15:50 hs",
-      "antiguedad_horas": 9.9,
+      "antiguedad_horas": 10.1,
       "timestamp": 1796755800.0,
       "peso": 1.2
     },
@@ -97,7 +97,7 @@
       "fecha": "08/12/2026 11:40",
       "fecha_iso": "2026-12-08T11:40:00-03:00",
       "fecha_raw": "08/12/2026 11:40 hs",
-      "antiguedad_horas": 14.1,
+      "antiguedad_horas": 14.2,
       "timestamp": 1796740800.0,
       "peso": 1.2
     },
@@ -109,7 +109,7 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 15.7,
+      "antiguedad_horas": 15.9,
       "timestamp": 1796734980.0,
       "peso": 1.2
     },
@@ -121,8 +121,20 @@
       "fecha": "08/12/2026 09:25",
       "fecha_iso": "2026-12-08T09:25:18-03:00",
       "fecha_raw": "08/12/2026 09:25 hs",
-      "antiguedad_horas": 16.3,
+      "antiguedad_horas": 16.5,
       "timestamp": 1796732718.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Los resultados de las últimas encuestas del oficialismo y Evaristo González de cara a las elecciones en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMWxxVG5wbDVMY18zNXVmM0dUTU9YSXFBdmk2X1ItSDZGZGhFc3FTZnpiWERNamdnRW41WVBHd2lJdHJTbDd3alB4T3ZLSTJac3VIcGZKR2RzcE5lTHlMNGhJdTFGNlM3djd0T3c3RV94c0k1OTJLLXBpdHJGS015YmNuTWIwSm9GbTNXMkRzUzlwbmQwcFBXSmwyWm5IeTFDWDN0X1NzRE8zWmVNenozR1g5SllpQXI4RlZmZWJGMkN6NEdtVzM3eDltYi1HUTJSZHBzamVickdVLXUyUHlGeTUwQVNyRlU?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 08/12/2026 a las 09:10 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "08/12/2026 09:10",
+      "fecha_iso": "2026-12-08T09:10:10-03:00",
+      "fecha_raw": "08/12/2026 09:10 hs",
+      "antiguedad_horas": 16.7,
+      "timestamp": 1796731810.0,
       "peso": 1.25
     },
     {
@@ -133,7 +145,7 @@
       "fecha": "08/12/2026 08:30",
       "fecha_iso": "2026-12-08T08:30:00-03:00",
       "fecha_raw": "08/12/2026 08:30 hs",
-      "antiguedad_horas": 17.3,
+      "antiguedad_horas": 17.4,
       "timestamp": 1796729400.0,
       "peso": 1.1
     },
@@ -145,7 +157,7 @@
       "fecha": "07/12/2026 22:19",
       "fecha_iso": "2026-12-07T22:19:00-03:00",
       "fecha_raw": "07/12/2026 22:19 hs",
-      "antiguedad_horas": 27.4,
+      "antiguedad_horas": 27.6,
       "timestamp": 1796692740.0,
       "peso": 1.25
     },
@@ -157,20 +169,8 @@
       "fecha": "07/12/2026 20:54",
       "fecha_iso": "2026-12-07T20:54:00-03:00",
       "fecha_raw": "07/12/2026 20:54 hs",
-      "antiguedad_horas": 28.9,
+      "antiguedad_horas": 29.0,
       "timestamp": 1796687640.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "“Aguantar a este tipo es...”: Arezo bromeó sobre Aguerre y apuntó a político de Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQam4wYzZmTm1SRlM2NThsZnRILWI1MG1KQ2l2bkd0RmV3OXpqa1pZUUlpaFlQem5oNGp3aFZ4VFZfSVRwMlNQZ1FzLVFwbzVBNFcyRFhUalZDWmVhektkOEZrVjI3Q09xZ2VTNG8xZEUxLU45SGVhMXlhcWtPSnJfMG9hZlVKazc3ZmxXYl9GNmotWVRtWlFpT1ZJTGpSbkhYNDU5TTRnTHhmRXN3aXlwbWRKRno5eVZxQ3g1bEUzYnlnZUZ0TWlKRHdzdFk?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 19:01 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "07/12/2026 19:01",
-      "fecha_iso": "2026-12-07T19:01:00-03:00",
-      "fecha_raw": "07/12/2026 19:01 hs",
-      "antiguedad_horas": 30.7,
-      "timestamp": 1796680860.0,
       "peso": 1.2
     }
   ]
