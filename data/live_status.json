@@ -1,10 +1,10 @@
 {
-  "actualizado": "09/12/2026 01:15",
+  "actualizado": "09/12/2026 01:45",
   "schema_version": "11.0",
   "fase_partido": "PREVIA",
   "estado_ciclo_vida": "PREVIA",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 52.3,
+  "horas_desde_ultimo_partido": 52.8,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
@@ -32,7 +32,7 @@
     "es_partido_oficial_espn": false,
     "es_definicion_final": true,
     "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
-    "fecha_iso": "2026-12-16T01:15:02.909363-03:00",
+    "fecha_iso": "2026-12-16T01:45:03.169439-03:00",
     "fecha_legible": "Miércoles 16/12/2026 • Horario a confirmar AUF",
     "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
     "estadio": "Estadio Campeón del Siglo / Sede a sortear",
@@ -78,7 +78,7 @@
     "es_partido_oficial_espn": false,
     "es_definicion_final": true,
     "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
-    "fecha_iso": "2026-12-16T01:15:02.909363-03:00",
+    "fecha_iso": "2026-12-16T01:45:03.169439-03:00",
     "fecha_legible": "Miércoles 16/12/2026 • Horario a confirmar AUF",
     "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
     "estadio": "Estadio Campeón del Siglo / Sede a sortear",
@@ -443,7 +443,7 @@
       "es_partido_oficial_espn": false,
       "es_definicion_final": true,
       "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
-      "fecha_iso": "2026-12-16T01:15:02.909363-03:00",
+      "fecha_iso": "2026-12-16T01:45:03.169439-03:00",
       "fecha_legible": "Miércoles 16/12/2026 • Horario a confirmar AUF",
       "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
       "estadio": "Estadio Campeón del Siglo / Sede a sortear",
@@ -1799,17 +1799,17 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 20.0,
-    "sensacion_c": 18.4,
-    "viento_kmh": 16.9,
-    "humedad_pct": 62,
+    "temperatura_c": 19.8,
+    "sensacion_c": 18.2,
+    "viento_kmh": 17.0,
+    "humedad_pct": 64,
     "weather_code": 3,
     "condicion": "Cielo cubierto sobre la Catedral Aurinegra",
     "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
     "pronostico_partido": {
       "disponible": false
     },
-    "actualizado": "09/12/2026 01:15"
+    "actualizado": "09/12/2026 01:45"
   },
   "minuto_a_minuto": [
     {
