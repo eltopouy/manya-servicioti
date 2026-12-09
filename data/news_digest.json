@@ -1,5 +1,5 @@
 {
-  "actualizado": "09/12/2026 11:15",
+  "actualizado": "09/12/2026 11:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -61,7 +61,7 @@
       "fecha": "09/12/2026 10:15",
       "fecha_iso": "2026-12-09T10:15:45-03:00",
       "fecha_raw": "09/12/2026 10:15 hs",
-      "antiguedad_horas": 1.0,
+      "antiguedad_horas": 1.5,
       "timestamp": 1796822145.0,
       "peso": 1.25
     },
@@ -73,7 +73,7 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 14.2,
+      "antiguedad_horas": 14.7,
       "timestamp": 1796774464.0,
       "peso": 1.25
     },
@@ -85,7 +85,7 @@
       "fecha": "08/12/2026 15:50",
       "fecha_iso": "2026-12-08T15:50:00-03:00",
       "fecha_raw": "08/12/2026 15:50 hs",
-      "antiguedad_horas": 19.4,
+      "antiguedad_horas": 19.9,
       "timestamp": 1796755800.0,
       "peso": 1.2
     },
@@ -97,7 +97,7 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 25.2,
+      "antiguedad_horas": 25.7,
       "timestamp": 1796734980.0,
       "peso": 1.2
     },
@@ -109,7 +109,7 @@
       "fecha": "08/12/2026 09:25",
       "fecha_iso": "2026-12-08T09:25:18-03:00",
       "fecha_raw": "08/12/2026 09:25 hs",
-      "antiguedad_horas": 25.8,
+      "antiguedad_horas": 26.3,
       "timestamp": 1796732718.0,
       "peso": 1.25
     },
@@ -121,9 +121,21 @@
       "fecha": "08/12/2026 09:10",
       "fecha_iso": "2026-12-08T09:10:10-03:00",
       "fecha_raw": "08/12/2026 09:10 hs",
-      "antiguedad_horas": 26.1,
+      "antiguedad_horas": 26.6,
       "timestamp": 1796731810.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Un niño de 10 años y un adolescente de 17 fueron baleados en ataque a tiros en el límite de Colón y Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUzkwT2E1SkxmczNCZGYwRXZtaTRFTzl4OGgtR0J1WUpZbmM4M3lLcHI2MS02b0RxcG5nVmRyMHQzUkE2bVZlbGthUnZ1YUlqX1NKb1BvUlRTa2QtcWJQRDlzeVhENUxEUGZJTEFGY2dDNXRQSk0zd2NkOThQeTZmV0p2QmNWM2FlaWcyVFhTdnRMZy1vdVh0cXhkX05TMUNFRGhoNVRBc3h0eVVQSkh4a0Fvb2loTE4xM3Q5eGJsWlZxNXQ5aVlz0gHMAUFVX3lxTE1YanF1Q2pyVWRTZHhNZkROeWhjZGdBT3pMSDFRaDFQaU1XbW03OGl0ekZCUGhING1OcUxVNmQ4TG1sbkhSS0NSbjNtRmxfdkpMQ1h1anh4cldUcVZZQ2dYV2FaTWtQVjYteWRCNUFnZmt6T3JwQzY1YTh3ckwyeFo3NWQ5dFVlOVZIdWJGLXlDWVFRYXRjLXZmZm9wVUkxbXlEZ3dhY0tQWkdmYjZyWWZaV2JVMUpGQUo0blZrQzA4UzdmekNwSXRJSU5Weg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 08/12/2026 a las 08:30 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "08/12/2026 08:30",
+      "fecha_iso": "2026-12-08T08:30:00-03:00",
+      "fecha_raw": "08/12/2026 08:30 hs",
+      "antiguedad_horas": 27.3,
+      "timestamp": 1796729400.0,
+      "peso": 1.1
     },
     {
       "titulo": "La invasión de los hinchas en la premiación de Peñarol en la Liga AUF Uruguaya y las razones de la ausencia de Ignacio Alonso",
@@ -133,7 +145,7 @@
       "fecha": "07/12/2026 22:19",
       "fecha_iso": "2026-12-07T22:19:00-03:00",
       "fecha_raw": "07/12/2026 22:19 hs",
-      "antiguedad_horas": 36.9,
+      "antiguedad_horas": 37.4,
       "timestamp": 1796692740.0,
       "peso": 1.25
     },
@@ -145,7 +157,7 @@
       "fecha": "07/12/2026 15:18",
       "fecha_iso": "2026-12-07T15:18:00-03:00",
       "fecha_raw": "07/12/2026 15:18 hs",
-      "antiguedad_horas": 44.0,
+      "antiguedad_horas": 44.5,
       "timestamp": 1796667480.0,
       "peso": 1.25
     },
@@ -157,20 +169,8 @@
       "fecha": "07/12/2026 14:30",
       "fecha_iso": "2026-12-07T14:30:00-03:00",
       "fecha_raw": "07/12/2026 14:30 hs",
-      "antiguedad_horas": 44.8,
+      "antiguedad_horas": 45.3,
       "timestamp": 1796664600.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol y las ausencias que acompañan",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmY1dG5EWjBRd0h2bU81MG1vWTktcGl5Wm1IYmdJUjBWQ3FaQTVzLXZEbVN4SXBfdmtvQmk5VThDaGZGR2pSNW9XdmJ0UU82ZElKNHBLRjV2S0oxM0JZX0Y2eUxhQ05qTWVkN216WEFWSm9NWkJwVEU2UE9EZHk2ZjdPdlVEMWJLcklwSXdvVQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 11:22 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "07/12/2026 11:22",
-      "fecha_iso": "2026-12-07T11:22:00-03:00",
-      "fecha_raw": "07/12/2026 11:22 hs",
-      "antiguedad_horas": 47.9,
-      "timestamp": 1796653320.0,
       "peso": 1.25
     }
   ]
