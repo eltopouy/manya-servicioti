@@ -1,10 +1,10 @@
 {
-  "actualizado": "09/12/2026 08:45",
+  "actualizado": "09/12/2026 09:15",
   "schema_version": "11.0",
   "fase_partido": "PREVIA",
   "estado_ciclo_vida": "PREVIA",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 59.8,
+  "horas_desde_ultimo_partido": 60.3,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
@@ -32,7 +32,7 @@
     "es_partido_oficial_espn": false,
     "es_definicion_final": true,
     "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
-    "fecha_iso": "2026-12-16T08:45:02.118679-03:00",
+    "fecha_iso": "2026-12-16T09:15:02.370651-03:00",
     "fecha_legible": "Miércoles 16/12/2026 • Horario a confirmar AUF",
     "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
     "estadio": "Estadio Campeón del Siglo / Sede a sortear",
@@ -78,7 +78,7 @@
     "es_partido_oficial_espn": false,
     "es_definicion_final": true,
     "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
-    "fecha_iso": "2026-12-16T08:45:02.118679-03:00",
+    "fecha_iso": "2026-12-16T09:15:02.370651-03:00",
     "fecha_legible": "Miércoles 16/12/2026 • Horario a confirmar AUF",
     "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
     "estadio": "Estadio Campeón del Siglo / Sede a sortear",
@@ -443,7 +443,7 @@
       "es_partido_oficial_espn": false,
       "es_definicion_final": true,
       "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
-      "fecha_iso": "2026-12-16T08:45:02.118679-03:00",
+      "fecha_iso": "2026-12-16T09:15:02.370651-03:00",
       "fecha_legible": "Miércoles 16/12/2026 • Horario a confirmar AUF",
       "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
       "estadio": "Estadio Campeón del Siglo / Sede a sortear",
@@ -1799,17 +1799,17 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 22.7,
-    "sensacion_c": 21.9,
-    "viento_kmh": 15.8,
-    "humedad_pct": 61,
+    "temperatura_c": 23.6,
+    "sensacion_c": 23.0,
+    "viento_kmh": 15.5,
+    "humedad_pct": 57,
     "weather_code": 1,
     "condicion": "Mayormente despejado en el Campeón del Siglo",
     "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
     "pronostico_partido": {
       "disponible": false
     },
-    "actualizado": "09/12/2026 08:45"
+    "actualizado": "09/12/2026 09:15"
   },
   "minuto_a_minuto": [
     {
