@@ -168,14 +168,14 @@
 </div>
 <!-- TICKER DINÁMICO -->
 <div class="manya-live-ticker" id="manya-live-ticker" style="display:flex;margin-bottom:16px;background:#09090b;border:2px solid #ffd100;border-radius:10px;padding:12px 18px;color:#ffffff;font-weight:800;font-size:14px;box-shadow:0 4px 20px rgba(255,209,0,0.22);align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
-<div id="ticker-text">🏁 FINALIZADO: Peñarol 1 - 0 Liverpool (69 pts) • ⚽ Matías Arezo 8'</div>
+<div id="ticker-text">🏆 ¡PEÑAROL CAMPEÓN DE LA TABLA ANUAL (69 PTS)! Clasificado directo a la Gran Final del Uruguayo 2026 (rival: ganador de Racing vs Liverpool).</div>
 <a class="dynamic-blogger-link" href="https://www.servicioti.com.uy/p/penarol-proximo-partido-radiografia.html" rel="noopener noreferrer" style="color:var(--manya-gold);font-weight:800;border:1px solid var(--manya-gold);background:rgba(255,209,0,0.12);padding:5px 12px;border-radius:6px;font-size:12px;text-decoration:none;white-space:nowrap;" target="_blank">📰 Crónica en ServicioTI ↗</a>
 </div>
 <!-- MÓDULO 1: MATCH CENTER EN VIVO / POST-PARTIDO / PREVIA -->
 <section aria-label="Centro de Partido del Club Atlético Peñarol" class="match-hero" id="match-center">
 <div class="match-hero-top">
-<span class="badge-gold" id="hero-match-badge" style="background:#10b981;color:#052e16;font-weight:900;">🏁 RESULTADO FINAL • CAMPEONATO URUGUAYO • CHAMPIONSHIP PLAYOFF FINALS</span>
-<span class="badge-weather" id="hero-weather">🌡️ Campeón del Siglo: 21.6°C • Cielo cubierto sobre la Catedral Aurinegra (Viento 12.4 km/h)</span>
+<span class="badge-gold" id="hero-match-badge" style="background:#10b981;color:#052e16;font-weight:900;">★ PRÓXIMO HORIZONTE • CAMPEONATO URUGUAYO 2026 • GRAN FINAL (IDA Y VUELTA)</span>
+<span class="badge-weather" id="hero-weather">🌡️ Campeón del Siglo: 21.6°C • Cielo cubierto sobre la Catedral Aurinegra (Viento 13.6 km/h)</span>
 </div>
 <div class="match-scoreboard">
 <div class="team-hero-side">
@@ -187,30 +187,30 @@
 </div>
 <div class="match-vs-box">
 <!-- Cuenta regresiva (visible en PREVIA) -->
-<div aria-label="Cuenta regresiva próximo partido" class="countdown-grid" id="hero-countdown-grid" style="display:none;">
+<div aria-label="Cuenta regresiva próximo partido" class="countdown-grid" id="hero-countdown-grid" style="display:grid;">
 <div class="cd-unit"><div class="cd-num" id="cd-days">00</div><div class="cd-lbl">Días</div></div>
 <div class="cd-unit"><div class="cd-num" id="cd-hours">00</div><div class="cd-lbl">Horas</div></div>
 <div class="cd-unit"><div class="cd-num" id="cd-mins">00</div><div class="cd-lbl">Min</div></div>
 <div class="cd-unit"><div class="cd-num" id="cd-secs">00</div><div class="cd-lbl">Seg</div></div>
 </div>
 <!-- Marcador En Vivo / Finalizado -->
-<div id="hero-live-score-container" style="display:flex;flex-direction:column;align-items:center;margin-bottom:8px;">
+<div id="hero-live-score-container" style="display:none;">
 <div id="hero-score-status-pill" style="display:inline-flex;align-items:center;gap:6px;background:rgba(16,185,129,0.2);border:1px solid #10b981;color:#6ee7b7;padding:4px 14px;border-radius:999px;font-size:11.5px;font-weight:900;letter-spacing:0.06em;margin-bottom:8px;">🏁 FINAL • CAMPEÓN ANUAL</div>
 <div style="display:flex;align-items:center;gap:16px;background:#000000;padding:8px 26px;border-radius:14px;border:2px solid #ffd100;box-shadow:0 0 25px rgba(255,209,0,0.25);">
-<span id="hero-live-score-home" style="font-size:44px;font-weight:900;color:var(--manya-gold);line-height:1;">1</span>
+<span id="hero-live-score-home" style="font-size:44px;font-weight:900;color:var(--manya-gold);line-height:1;">-</span>
 <span style="font-size:26px;font-weight:900;color:#71717a;">-</span>
-<span id="hero-live-score-away" style="font-size:44px;font-weight:900;color:#ffffff;line-height:1;">0</span>
+<span id="hero-live-score-away" style="font-size:44px;font-weight:900;color:#ffffff;line-height:1;">-</span>
 </div>
 </div>
-<div id="hero-match-date" style="font-size:13px;font-weight:800;color:#34d399;">🏁 FINALIZADO • Domingo 06/12/2026 19:00 hs • Campeonato Uruguayo • Championship Playoff Finals</div>
-<div id="hero-match-venue" style="font-size:12px;color:var(--text-secondary);margin-top:2px;">Estadio Campeón del Siglo</div>
-<div class="hero-scorers-strip" id="hero-scorers-strip" style="display:inline-flex;">⚽ Goles: Matías Arezo 8'</div>
+<div id="hero-match-date" style="font-size:13px;font-weight:800;color:#34d399;">★ PRÓXIMO HORIZONTE • Martes 15/12/2026 • Horario a confirmar AUF</div>
+<div id="hero-match-venue" style="font-size:12px;color:var(--text-secondary);margin-top:2px;">Estadio Campeón del Siglo / Sede a sortear</div>
+<div class="hero-scorers-strip" id="hero-scorers-strip" style="display:none;"></div>
 </div>
 <div class="team-hero-side">
 <div class="hero-crest-wrap is-rival" id="hero-away-crest-wrap">
-<img alt="Escudo Oficial de Liverpool" class="hero-crest-img" height="108" id="hero-away-crest" loading="eager" src="assets/img/escudos/escudo_liverpool.webp" width="86"/>
+<img alt="Escudo Oficial de Ganador Racing / Liverpool" class="hero-crest-img" height="108" id="hero-away-crest" loading="eager" src="assets/img/escudos/escudo_auf.svg" width="86"/>
 </div>
-<div class="match-team-name" id="hero-away-name">Liverpool</div>
+<div class="match-team-name" id="hero-away-name">Ganador Racing / Liverpool</div>
 <div class="match-team-tag" id="hero-away-tag">Visitante • Torneo Oficial AUF</div>
 </div>
 </div>
@@ -243,7 +243,7 @@
 <div aria-label="Informe Táctico y Scouting del Rival" class="rival-scout-card" id="rival-scout-box" style="margin-top:18px;">
 <div class="rival-scout-header">
 <div class="rival-scout-title">
-<span id="scout-rival-title">🧭 Radiografía Táctica del Último Rival: Liverpool Fútbol Club (DT Jorge Fossati)</span>
+<span id="scout-rival-title">🧭 Radiografía Táctica del Próximo Rival: Liverpool Fútbol Club (DT Joaquín Papa)</span>
 </div>
 <div class="rival-scout-badges">
 <span class="badge-gold">AUF Oficial</span>
@@ -254,7 +254,7 @@
 <div class="rival-col-card">
 <div class="rival-card-sub">🏛️ Ficha Institucional AUF &amp; DT</div>
 <ul class="rival-meta-list">
-<li><strong>Entrenador:</strong> <span id="scout-dt">Jorge Fossati</span></li>
+<li><strong>Entrenador:</strong> <span id="scout-dt">Joaquín Papa</span></li>
 <li><strong>Esquema Base:</strong> <span id="scout-esquema">4-3-3 dinámico con presión alta y amplitud ofensiva</span></li>
 <li><strong>Estadio Propio:</strong> <span id="scout-estadio">Estadio Belvedere (Montevideo)</span></li>
 <li><strong>Fundación:</strong> <span id="scout-fundacion">15 de febrero de 1915</span></li>
@@ -263,7 +263,7 @@
 </div>
 <div class="rival-col-card">
 <div class="rival-card-sub">⚡ Propuesta &amp; Fortalezas</div>
-<p id="scout-propuesta" style="font-size:12.5px;color:#d4d4d8;line-height:1.45;margin-bottom:8px;">Liverpool Fútbol Club, conducido por Jorge Fossati, despliega un esquema 4-3-3 dinámico con presión alta y amplitud ofensiva con foco en orden defensivo, intensidad en mediocampo y transiciones rápidas. Peñarol buscará imponerse con la pegada de Leo Fernández, el desequilibrio de Leonel Jaime y la contundencia de Matías Arezo.</p>
+<p id="scout-propuesta" style="font-size:12.5px;color:#d4d4d8;line-height:1.45;margin-bottom:8px;">Liverpool Fútbol Club, conducido por Joaquín Papa, despliega un esquema 4-3-3 dinámico con presión alta y amplitud ofensiva con foco en orden defensivo, intensidad en mediocampo y transiciones rápidas. Peñarol buscará imponerse con la pegada de Leo Fernández, el desequilibrio de Leonel Jaime y la contundencia de Matías Arezo.</p>
 <div class="scout-pill-group" id="scout-fortalezas"></div>
 </div>
 <div class="rival-col-card">
@@ -330,7 +330,7 @@
 <span class="ig-dot-separator">•</span>
 <span class="ig-post-time" id="hero-post-time">Actualizado Hoy</span>
 </div>
-<div class="ig-post-location" id="hero-post-location">📍 Estadio Campeón del Siglo • Montevideo</div>
+<div class="ig-post-location" id="hero-post-location">📍 Estadio Campeón del Siglo / Sede a sortear</div>
 </div>
 </div>
 <a class="ig-header-link" href="https://www.instagram.com/oficialcap/" id="hero-post-external-link" rel="noopener noreferrer" target="_blank">
@@ -338,7 +338,7 @@
           </a>
 </div>
 <div class="ig-post-media-wrap" id="hero-post-media" style="cursor:pointer;" title="Click para ampliar en alta definición">
-<img alt="🏆 PEÑAROL 1 - 0 LIVERPOOL • PEÑAROL (69 PTS)" fetchpriority="high" height="720" id="hero-post-img" src="assets/gallery/1891_liverpool_54194_01.webp" width="1280"/>
+<img alt="⚡ La Previa Aurinegra: Peñarol vs Ganador Semifinal (Racing / Liverpool) en Estadio Campeón del Siglo / Sede a sortear •" fetchpriority="high" height="720" id="hero-post-img" src="assets/gallery/1891_liverpool_54194_01.webp" width="1280"/>
 <span class="ig-media-badge" id="hero-post-badge">📸 PARTIDOS 1891 BD</span>
 <button aria-label="Ampliar fotografía" class="ig-expand-btn" id="hero-post-expand-btn" type="button">🔍</button>
 </div>
@@ -355,8 +355,8 @@
 <span class="ig-action-pill" id="hero-post-category-tag">⭐ @OFICIALCAP</span>
 </div>
 <div class="ig-post-caption-box">
-<h2 class="ig-post-headline" id="hero-post-headline">🏆 PEÑAROL 1 - 0 LIVERPOOL • PEÑAROL (69 PTS)</h2>
-<p class="ig-post-text" id="hero-post-text">Peñarol venció 1 - 0 a Liverpool en Estadio Campeón del Siglo con goles de Matías Arezo 8'. Tabla Anual: 69 pts (+25 DG).</p>
+<h2 class="ig-post-headline" id="hero-post-headline">⚡ La Previa Aurinegra: Peñarol vs Ganador Semifinal (Racing / Liverpool) en Estadio Campeón del Siglo / Sede a sortear • Camino al Título 2026</h2>
+<p class="ig-post-text" id="hero-post-text">Peñarol prepara el duelo Peñarol vs Ganador Semifinal (Racing / Liverpool) (Martes 15/12/2026 • Horario a confirmar AUF) en Estadio Campeón del Siglo / Sede a sortear por Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta). Tabla Anual: 69 pts (+25 DG). TV: VTV Plus / Disney+ Premium.</p>
 <div class="ig-post-footer-actions">
 <a class="btn-manya dynamic-blogger-link" href="https://www.servicioti.com.uy/p/penarol-proximo-partido-radiografia.html" id="hero-post-read-more" rel="noopener noreferrer" target="_blank">📰 Leer Cobertura en ServicioTI →</a>
 <button class="btn-outline-gold" id="hero-post-zoom-btn" type="button">🔍 Pantalla Completa (16:9 HD)</button>
@@ -384,13 +384,13 @@
 <div class="editorial-grid">
 <article class="editorial-lead-article">
 <div class="editorial-kicker">CRÓNICA TÁCTICA &amp; ACTUALIDAD OFICIAL</div>
-<h3 class="editorial-lead-headline" id="editorial-headline">¡CAMPEÓN DE LA ANUAL! Peñarol 1 - 0 Liverpool: Peñarol cerró con 69 puntos y espera en la Gran Final</h3>
+<h3 class="editorial-lead-headline" id="editorial-headline">Con la Anual en el bolsillo: Peñarol afina la mira a la espera del finalista y capea el frente político</h3>
 <div class="editorial-byline">Por <span class="author-name">Andrés Franchi Ugartemendía</span> • ServicioTI Uruguay</div>
 <div class="editorial-body">
-<p class="editorial-paragraph drop-cap" id="editorial-p1">Con carácter y jerarquía en Estadio Campeón del Siglo, Peñarol venció 1 - 0 a Liverpool por Campeonato Uruguayo • Championship Playoff Finals con arbitraje de Esteban Ostojich. Goles de Matías Arezo 8'. El Carbonero alcanza 69 puntos oficiales en la Tabla Anual (37 PJ, +25 DG).</p>
-<p class="editorial-paragraph" id="editorial-p2">En el pizarrón táctico, Diego Aguirre desactivó el planteo de Liverpool (DT: Jorge Fossati). El equipo formó con Washington Aguerre, Nicolás Fernández, Nahuel Herrera, Germán Pezzella, Maximiliano Olivera, Eric Remedi, Eduardo Darias, Javier Cabrera, Leonel Jaime, Leandro Umpiérrez, Matías Arezo, sosteniendo equilibrio en la medular y contundencia ofensiva.</p>
+<p class="editorial-paragraph drop-cap" id="editorial-p1">El cierre de la Tabla Anual con 69 unidades le otorgó a Peñarol el margen y la jerarquía necesarios para planificar la definición del Campeonato Uruguayo con temple. Haber alcanzado el primer lugar del acumulado no solo premió la constancia a lo largo de la temporada, sino que le concede al equipo de Diego Aguirre la tranquilidad táctica de esperar rival con doble oportunidad deportiva, aguardando el desenlace del duelo entre Racing y Liverpool para fijar la estrategia definitiva.</p>
+<p class="editorial-paragraph" id="editorial-p2">En el plano futbolístico, los trabajos en Los Aromos sostienen el ritmo competitivo apuntalados por rendimientos individuales determinantes. El liderazgo de Washington Aguerre bajo los tres palos y la pegada de Matías Arezo en ataque ratifican que el equipo cuenta con solidez en las dos áreas, aspecto innegociable a la hora de encarar partidos donde el margen de error queda reducido a la mínima expresión.</p>
 <blockquote class="editorial-pullquote">“Cumplimos el primer gran objetivo del año: ganar la Tabla Anual con autoridad y llegar enteros a las finales del Campeonato Uruguayo.”</blockquote>
-<p class="editorial-paragraph" id="editorial-p3">Con 69 unidades en la acumulada, el plantel concentra fuerzas en Los Aromos rumbo a la definición del Campeonato Uruguayo (Peñarol (Campeón Tabla Anual) vs Ganador Semifinal — Ida: Jueves 3/12 • Vuelta: Domingo 6/12; semifinal: Racing (Campeón Apertura) vs Liverpool (Campeón Clausura)).</p>
+<p class="editorial-paragraph" id="editorial-p3">La contracara de la serenidad deportiva transcurre en el terreno institucional. Las recientes declaraciones del presidente de la AUF, Ignacio Alonso, criticando duramente a la conducción aurinegra tras los incidentes en la premiación, coincidieron con la recta final de las encuestas rumbo al acto eleccionario del club. El desafío mayúsculo del cuerpo técnico consiste en mantener selladas las puertas de Los Aromos para que las disputas de escritorio no contaminen el objetivo supremo: levantar una nueva copa.</p>
 <div class="prensa-voces-panel" style="margin-top:22px;padding:18px;background:rgba(255,209,0,0.04);border:1px solid rgba(255,209,0,0.3);border-radius:12px;">
 <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;flex-wrap:wrap;gap:8px;">
 <span class="badge-gold" style="font-size:11px;padding:3px 10px;">⚡ LOS CUATRO PRISMAS PERIODÍSTICOS</span>
@@ -736,7 +736,7 @@
 <div>
 <div style="font-weight:900;color:var(--manya-gold);font-size:16px;margin-bottom:6px;">★ MANYA.SERVICIOTI.COM.UY — GLORIOSO PEÑAROL</div>
 <p>Desarrollado y dirigido por <strong>Andrés Franchi Ugartemendía</strong> • Ecosistema <a href="https://www.servicioti.com.uy/" rel="noopener noreferrer" target="_blank">ServicioTI Uruguay</a>.</p>
-<p id="footer-last-sync" style="font-size:12px;margin-top:4px;color:#34d399;font-weight:700;">Última sincronización automática: 08/12/2026 20:45 (UY)</p>
+<p id="footer-last-sync" style="font-size:12px;margin-top:4px;color:#34d399;font-weight:700;">Última sincronización automática: 08/12/2026 21:15 (UY)</p>
 </div>
 <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:center;">
 <a href="https://www.servicioti.com.uy/p/penarol-archivo-historico-de-analisis.html" rel="noopener noreferrer" style="color:var(--manya-gold);font-weight:700;" target="_blank">📜 Archivo Histórico</a>

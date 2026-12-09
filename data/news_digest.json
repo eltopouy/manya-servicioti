@@ -1,91 +1,55 @@
 {
-  "actualizado": "08/12/2026 20:45",
+  "actualizado": "08/12/2026 21:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
-  "fase_publicacion": "CRONICA_POST_PARTIDO",
-  "partido_id": "401936534",
+  "fase_publicacion": "PREVIA",
+  "partido_id": "uf2026_final_ida",
   "penarol_anual_pts": 69,
-  "partido_nombre": "Peñarol vs Liverpool",
+  "partido_nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
   "blogger_post_url": "https://www.servicioti.com.uy/2026/12/penarol-en-vivo-cronica-campeon-de-la.html",
-  "titular_dia": "¡CAMPEÓN DE LA ANUAL! Peñarol 1 - 0 Liverpool: Peñarol cerró con 69 puntos y espera en la Gran Final",
-  "bajada_seo": "Peñarol venció 1 - 0 a Liverpool en Estadio Campeón del Siglo con goles de Matías Arezo 8'. Tabla Anual: 69 pts (+25 DG).",
-  "epigrafe_estilo": "Análisis post-partido certificado • Peñarol 1 - 0 Liverpool • Tabla Anual: 69 pts",
+  "titular_dia": "Con la Anual en el bolsillo: Peñarol afina la mira a la espera del finalista y capea el frente político",
+  "bajada_seo": "El Carbonero capitalizó los 69 puntos en la Tabla Anual y aguarda la resolución entre Racing y Liverpool para disputar la definición del Campeonato Uruguayo.",
+  "epigrafe_estilo": "Concentración absoluta en Los Aromos: el plantel carbón trabaja con la ventaja deportiva asegurada mientras el club transita un clima dirigencial encendido.",
   "claves_60_segundos": [
-    {
-      "icono": "🏁",
-      "titulo": "Marcador: Peñarol 1 - 0 Liverpool",
-      "detalle": "Triunfo contundente en Estadio Campeón del Siglo (Matías Arezo 8')."
-    },
-    {
-      "icono": "🏆",
-      "titulo": "Tabla Anual: 69 Puntos",
-      "detalle": "Peñarol lidera con 37 PJ (+25 DG)."
-    },
-    {
-      "icono": "⚡",
-      "titulo": "Pizarrón de Aguirre",
-      "detalle": "Intensidad y orden ante el bloque de Liverpool (DT: Jorge Fossati)."
-    },
-    {
-      "icono": "📅",
-      "titulo": "Horizonte: Gran Final",
-      "detalle": "Definición del Uruguayo (Peñarol (Campeón Tabla Anual) vs Ganador Semifinal — Ida: Jueves 3/12 • Vuelta: Domingo 6/12)."
-    }
+    "Ventaja estratégica: Peñarol cerró la Tabla Anual con 69 puntos y aguarda en la definición con el beneficio reglamentario a su favor.",
+    "Rival en suspenso: El adversario saldrá del cruce semifinal entre Racing y Liverpool, obligando al cuerpo técnico a preparar dos planes tácticos distintos.",
+    "Columna vertebral firme: La solvencia de Washington Aguerre en el arco y la gravitación ofensiva de Matías Arezo se consolidan como los pilares del rendimiento colectivo.",
+    "Tensión institucional: El fuerte cruce entre Ignacio Alonso e Ignacio Ruglio sumado a la recta final de las encuestas electorales marcan la agenda fuera del verde."
   ],
-  "prismas_analisis": {
-    "epica_tribuna": {
-      "eje": "El Pulso de la Tribuna",
-      "subtitulo": "Fiesta en Estadio Campeón del Siglo",
-      "texto": "La parcialidad aurinegra vivió un 1 - 0 inapelable frente a Liverpool y celebró los 69 pts en la Anual."
-    },
-    "pizarron_tactico": {
-      "eje": "El Pizarrón de Aguirre",
-      "subtitulo": "Superioridad ante Liverpool",
-      "texto": "Bloque compacto y presión alta para neutralizar el plan de Jorge Fossati."
-    },
-    "trastienda_vestuario": {
-      "eje": "Vestuario y Plantel 2026",
-      "subtitulo": "Recuperación en Los Aromos",
-      "texto": "Columna vertebral firme (Washington Aguerre, Nicolás Fernández, Nahuel Herrera, Germán Pezzella) y variantes listas para el tramo decisivo."
-    },
-    "aritmetica_campeonato": {
-      "eje": "La Matemática del Título",
-      "subtitulo": "69 pts en la Anual",
-      "texto": "Con 69 unidades (+25 DG), Peñarol defiende la ventaja deportiva en la definición."
-    }
-  },
+  "prismas_analisis": [
+    "Deportivo: La correcta administración de cargas durante el parate resultará determinante para imponer la jerarquía física en los noventa minutos definitorios.",
+    "Táctico: La preparación bifurcada exige contemplar las transiciones rápidas de Liverpool frente al bloque defensivo y el contragolpe ordenado que propone Racing.",
+    "Institucional: Las declaraciones cruzadas con las autoridades de la AUF y el clima electoral polarizado no deben filtrarse al vestuario en la semana más crítica del año.",
+    "Anímico: El grupo evidenció una cohesión sólida en los festejos internos, factor clave para absorber las presiones externas antes de saltar a la cancha."
+  ],
   "articulo_principal": {
-    "titulo": "¡CAMPEÓN DE LA ANUAL! Peñarol 1 - 0 Liverpool: Peñarol cerró con 69 puntos y espera en la Gran Final",
-    "subtitulo": "Crónica táctica de Peñarol 1 - 0 Liverpool en Estadio Campeón del Siglo",
     "parrafos": [
-      "Con carácter y jerarquía en Estadio Campeón del Siglo, Peñarol venció 1 - 0 a Liverpool por Campeonato Uruguayo • Championship Playoff Finals con arbitraje de Esteban Ostojich. Goles de Matías Arezo 8'. El Carbonero alcanza 69 puntos oficiales en la Tabla Anual (37 PJ, +25 DG).",
-      "En el pizarrón táctico, Diego Aguirre desactivó el planteo de Liverpool (DT: Jorge Fossati). El equipo formó con Washington Aguerre, Nicolás Fernández, Nahuel Herrera, Germán Pezzella, Maximiliano Olivera, Eric Remedi, Eduardo Darias, Javier Cabrera, Leonel Jaime, Leandro Umpiérrez, Matías Arezo, sosteniendo equilibrio en la medular y contundencia ofensiva.",
-      "Con 69 unidades en la acumulada, el plantel concentra fuerzas en Los Aromos rumbo a la definición del Campeonato Uruguayo (Peñarol (Campeón Tabla Anual) vs Ganador Semifinal — Ida: Jueves 3/12 • Vuelta: Domingo 6/12; semifinal: Racing (Campeón Apertura) vs Liverpool (Campeón Clausura))."
-    ],
-    "cita_destacada": "El equipo dio la cara en Estadio Campeón del Siglo y llega entero a la definición del Campeonato Uruguayo.",
-    "autor_cita": "Balance Editorial • Manya ServicioTI"
+      "El cierre de la Tabla Anual con 69 unidades le otorgó a Peñarol el margen y la jerarquía necesarios para planificar la definición del Campeonato Uruguayo con temple. Haber alcanzado el primer lugar del acumulado no solo premió la constancia a lo largo de la temporada, sino que le concede al equipo de Diego Aguirre la tranquilidad táctica de esperar rival con doble oportunidad deportiva, aguardando el desenlace del duelo entre Racing y Liverpool para fijar la estrategia definitiva.",
+      "En el plano futbolístico, los trabajos en Los Aromos sostienen el ritmo competitivo apuntalados por rendimientos individuales determinantes. El liderazgo de Washington Aguerre bajo los tres palos y la pegada de Matías Arezo en ataque ratifican que el equipo cuenta con solidez en las dos áreas, aspecto innegociable a la hora de encarar partidos donde el margen de error queda reducido a la mínima expresión.",
+      "La contracara de la serenidad deportiva transcurre en el terreno institucional. Las recientes declaraciones del presidente de la AUF, Ignacio Alonso, criticando duramente a la conducción aurinegra tras los incidentes en la premiación, coincidieron con la recta final de las encuestas rumbo al acto eleccionario del club. El desafío mayúsculo del cuerpo técnico consiste en mantener selladas las puertas de Los Aromos para que las disputas de escritorio no contaminen el objetivo supremo: levantar una nueva copa."
+    ]
   },
   "portada_visual": {
-    "titular_portada": "🏆 PEÑAROL 1 - 0 LIVERPOOL • PEÑAROL (69 PTS)",
-    "bajada_portada": "Peñarol venció 1 - 0 a Liverpool en Estadio Campeón del Siglo con goles de Matías Arezo 8'. Tabla Anual: 69 pts (+25 DG).",
+    "titular_portada": "⚡ La Previa Aurinegra: Peñarol vs Ganador Semifinal (Racing / Liverpool) en Estadio Campeón del Siglo / Sede a sortear • Camino al Título 2026",
+    "bajada_portada": "Peñarol prepara el duelo Peñarol vs Ganador Semifinal (Racing / Liverpool) (Martes 15/12/2026 • Horario a confirmar AUF) en Estadio Campeón del Siglo / Sede a sortear por Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta). Tabla Anual: 69 pts (+25 DG). TV: VTV Plus / Disney+ Premium.",
     "cuenta": "@oficialcap",
-    "ubicacion": "📍 Estadio Campeón del Siglo • Montevideo",
+    "ubicacion": "📍 Estadio Campeón del Siglo / Sede a sortear",
     "categoria": "partidos 1891",
     "imagen_webp": "assets/gallery/1891_liverpool_54194_01.webp",
     "imagen_jpg": "assets/gallery/1891_liverpool_54194_01.jpg"
   },
   "preguntas_frecuentes": [
     {
-      "q": "¿Cómo salió Peñarol ante Liverpool?",
-      "a": "Peñarol venció 1 - 0 a Liverpool en Estadio Campeón del Siglo con goles de Matías Arezo 8'."
+      "pregunta": "¿Qué ventaja deportiva ostenta Peñarol tras adjudicarse la Tabla Anual?",
+      "respuesta": "Al terminar primero con 69 puntos, Peñarol aseguró su lugar en la definición final. Dispone de ventaja deportiva ante el ganador de la semifinal entre Racing y Liverpool."
     },
     {
-      "q": "¿Cómo quedó Peñarol en la Tabla Anual 2026?",
-      "a": "Peñarol suma 69 puntos (+25 DG) en la Tabla Anual oficial."
+      "pregunta": "¿Dónde y contra quién disputará Peñarol la final?",
+      "respuesta": "El Carbonero se medirá ante el vencedor del cruce entre Racing y Liverpool, con localía en el Estadio Campeón del Siglo o sede neutra a resolver según la reglamentación de la AUF."
     },
     {
-      "q": "¿Cuál es el próximo paso en el Uruguayo?",
-      "a": "Definición del Campeonato Uruguayo (Peñarol (Campeón Tabla Anual) vs Ganador Semifinal — Ida: Jueves 3/12 • Vuelta: Domingo 6/12)."
+      "pregunta": "¿Cómo repercute el cruce dirigencial y electoral en la concentración del plantel?",
+      "respuesta": "El cuerpo técnico blindó el complejo de Los Aromos para aislar a los futbolistas de la disputa Ruglio-Alonso y del clima preelectoral, enfocando las cargas puramente en lo táctico."
     }
   ],
   "noticias_fuentes": [
@@ -97,7 +61,7 @@
       "fecha": "08/12/2026 11:40",
       "fecha_iso": "2026-12-08T11:40:00-03:00",
       "fecha_raw": "08/12/2026 11:40 hs",
-      "antiguedad_horas": 9.1,
+      "antiguedad_horas": 9.6,
       "timestamp": 1796740800.0,
       "peso": 1.2
     },
@@ -109,7 +73,7 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 10.7,
+      "antiguedad_horas": 11.2,
       "timestamp": 1796734980.0,
       "peso": 1.2
     },
@@ -121,7 +85,7 @@
       "fecha": "08/12/2026 09:25",
       "fecha_iso": "2026-12-08T09:25:18-03:00",
       "fecha_raw": "08/12/2026 09:25 hs",
-      "antiguedad_horas": 11.3,
+      "antiguedad_horas": 11.8,
       "timestamp": 1796732718.0,
       "peso": 1.25
     },
@@ -133,7 +97,7 @@
       "fecha": "08/12/2026 09:10",
       "fecha_iso": "2026-12-08T09:10:10-03:00",
       "fecha_raw": "08/12/2026 09:10 hs",
-      "antiguedad_horas": 11.6,
+      "antiguedad_horas": 12.1,
       "timestamp": 1796731810.0,
       "peso": 1.25
     },
@@ -145,7 +109,7 @@
       "fecha": "08/12/2026 08:30",
       "fecha_iso": "2026-12-08T08:30:00-03:00",
       "fecha_raw": "08/12/2026 08:30 hs",
-      "antiguedad_horas": 12.3,
+      "antiguedad_horas": 12.8,
       "timestamp": 1796729400.0,
       "peso": 1.1
     },
@@ -157,7 +121,7 @@
       "fecha": "07/12/2026 22:19",
       "fecha_iso": "2026-12-07T22:19:00-03:00",
       "fecha_raw": "07/12/2026 22:19 hs",
-      "antiguedad_horas": 22.4,
+      "antiguedad_horas": 22.9,
       "timestamp": 1796692740.0,
       "peso": 1.25
     },
@@ -169,7 +133,7 @@
       "fecha": "07/12/2026 20:54",
       "fecha_iso": "2026-12-07T20:54:00-03:00",
       "fecha_raw": "07/12/2026 20:54 hs",
-      "antiguedad_horas": 23.9,
+      "antiguedad_horas": 24.4,
       "timestamp": 1796687640.0,
       "peso": 1.2
     },
@@ -181,7 +145,7 @@
       "fecha": "07/12/2026 19:01",
       "fecha_iso": "2026-12-07T19:01:00-03:00",
       "fecha_raw": "07/12/2026 19:01 hs",
-      "antiguedad_horas": 25.7,
+      "antiguedad_horas": 26.2,
       "timestamp": 1796680860.0,
       "peso": 1.2
     },
@@ -193,7 +157,7 @@
       "fecha": "07/12/2026 15:43",
       "fecha_iso": "2026-12-07T15:43:44-03:00",
       "fecha_raw": "07/12/2026 15:43 hs",
-      "antiguedad_horas": 29.0,
+      "antiguedad_horas": 29.5,
       "timestamp": 1796669024.0,
       "peso": 1.25
     },
@@ -205,7 +169,7 @@
       "fecha": "07/12/2026 15:18",
       "fecha_iso": "2026-12-07T15:18:00-03:00",
       "fecha_raw": "07/12/2026 15:18 hs",
-      "antiguedad_horas": 29.5,
+      "antiguedad_horas": 30.0,
       "timestamp": 1796667480.0,
       "peso": 1.25
     }
