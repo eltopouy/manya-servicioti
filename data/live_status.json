@@ -1,10 +1,10 @@
 {
-  "actualizado": "08/12/2026 23:45",
+  "actualizado": "09/12/2026 00:05",
   "schema_version": "11.0",
   "fase_partido": "PREVIA",
   "estado_ciclo_vida": "PREVIA",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 50.8,
+  "horas_desde_ultimo_partido": 51.1,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
@@ -32,8 +32,8 @@
     "es_partido_oficial_espn": false,
     "es_definicion_final": true,
     "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
-    "fecha_iso": "2026-12-15T23:45:02.932121-03:00",
-    "fecha_legible": "Martes 15/12/2026 • Horario a confirmar AUF",
+    "fecha_iso": "2026-12-16T00:05:01.992712-03:00",
+    "fecha_legible": "Miércoles 16/12/2026 • Horario a confirmar AUF",
     "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
     "estadio": "Estadio Campeón del Siglo / Sede a sortear",
     "local": {
@@ -78,8 +78,8 @@
     "es_partido_oficial_espn": false,
     "es_definicion_final": true,
     "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
-    "fecha_iso": "2026-12-15T23:45:02.932121-03:00",
-    "fecha_legible": "Martes 15/12/2026 • Horario a confirmar AUF",
+    "fecha_iso": "2026-12-16T00:05:01.992712-03:00",
+    "fecha_legible": "Miércoles 16/12/2026 • Horario a confirmar AUF",
     "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
     "estadio": "Estadio Campeón del Siglo / Sede a sortear",
     "local": {
@@ -443,8 +443,8 @@
       "es_partido_oficial_espn": false,
       "es_definicion_final": true,
       "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
-      "fecha_iso": "2026-12-15T23:45:02.932121-03:00",
-      "fecha_legible": "Martes 15/12/2026 • Horario a confirmar AUF",
+      "fecha_iso": "2026-12-16T00:05:01.992712-03:00",
+      "fecha_legible": "Miércoles 16/12/2026 • Horario a confirmar AUF",
       "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
       "estadio": "Estadio Campeón del Siglo / Sede a sortear",
       "local": {
@@ -1799,9 +1799,9 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 20.6,
-    "sensacion_c": 19.0,
-    "viento_kmh": 17.8,
+    "temperatura_c": 20.5,
+    "sensacion_c": 18.8,
+    "viento_kmh": 17.7,
     "humedad_pct": 62,
     "weather_code": 3,
     "condicion": "Cielo cubierto sobre la Catedral Aurinegra",
@@ -1809,7 +1809,7 @@
     "pronostico_partido": {
       "disponible": false
     },
-    "actualizado": "08/12/2026 23:45"
+    "actualizado": "09/12/2026 00:05"
   },
   "minuto_a_minuto": [
     {
