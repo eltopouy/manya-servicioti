@@ -1,5 +1,5 @@
 {
-  "actualizado": "09/12/2026 10:15",
+  "actualizado": "09/12/2026 10:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -56,13 +56,13 @@
     {
       "titulo": "Destino San Cono: jugadores campeones con Peñarol cambiaron los botines por bicicletas para cumplir una promesa",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM3k5TVhwNzdZNkpuQmdqTDdRTnR2eTlZM2lvMlBVVG8xd3A3RnN5RnRWTnhnVTBGRVJtTWs1TEpJQ2c1aXozZlRKaXhqdDZFTFhCRy1NMFJFRmZ3SHVLYktlRXNHUmVHQUdzYnItODlnMFY4TS10M1phbml6SkNfOE16d1luc3BzZXFkWkdlOEZZeXZlQ1kxUjVBTVJRUVU3Skx4QXZqZVU4bFgxLWxCOXdkMkVRTWJ4U09Tdl9WcWpObUJfeU1OUkRrQ3F5MU5FMXlQNTBmck83SlpzMkh5TFVtTG5LVm1T?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 09/12/2026 a las 08:54 hs.",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 09/12/2026 a las 10:15 hs.",
       "fuente": "Ovación Digital (El País)",
-      "fecha": "09/12/2026 08:54",
-      "fecha_iso": "2026-12-09T08:54:26-03:00",
-      "fecha_raw": "09/12/2026 08:54 hs",
-      "antiguedad_horas": 1.3,
-      "timestamp": 1796817266.0,
+      "fecha": "09/12/2026 10:15",
+      "fecha_iso": "2026-12-09T10:15:45-03:00",
+      "fecha_raw": "09/12/2026 10:15 hs",
+      "antiguedad_horas": 0.5,
+      "timestamp": 1796822145.0,
       "peso": 1.25
     },
     {
@@ -73,7 +73,7 @@
       "fecha": "09/12/2026 04:32",
       "fecha_iso": "2026-12-09T04:32:27-03:00",
       "fecha_raw": "09/12/2026 04:32 hs",
-      "antiguedad_horas": 5.7,
+      "antiguedad_horas": 6.2,
       "timestamp": 1796801547.0,
       "peso": 1.25
     },
@@ -85,8 +85,20 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 13.2,
+      "antiguedad_horas": 13.7,
       "timestamp": 1796774464.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Juan Pedro Damiani en el cierre de su campaña para las elecciones de Peñarol: \"Soy el candidato más grande, con más años, del club más grande y con más años\"",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVEtsNVM3SEU3ajA2YmljZFhpVG5ULVB5djN3cWlBNWFYaFZjcmNjaFFVTlBZMGtIYWcxcG9wZXhqTHlvNkxRd3RycUhZSlc2MC1tSlV2c2dyZkFDdWk2SkVmcHEtd3FvNzJRSFhYOS1nQUpxS3hUNlZZZy16ejlmU1h1aDZGUVRNenR2R0ZoNDNwOHRCaFF4c2lkZ0o3ejVyYmJEbzRwdUNJLVIxT3hVWHM4azJwMFBMOGJxYXJQRDF6ZUJsNlRMbVdpQ1JxMjQzYk85TUZJY1ZYdHlIaUdQQkF4aV9YdnhCQW9F0gHwAUFVX3lxTFBONnd4bHNuSklaN3BwRjVid2JFaFMyNzlWb3RsYWgzQXdFY2UzM1h4UDRWWXlEWnMzVlo2bTQzcVNoRDFvMnNxbG5XbjducGZqM3dpMlJQZ2NKNXpjNnJlZVU1dk1IOWJHVThxQmFyaU8xTjhocVdiM1VVQU1acWpLTi1oSFFHWTZQT1VsZTgwZW1GSVNJN25zRzZaZ3YzTDQ2UEY0b2RPUjM2U2E0SzhEMEpaQlBTVDZURnNCdFktNVZsbEZ1bF84TTg4aG9wYWlfdkVVUTVYbjc4MFpDZzBobWgzZkd6a2RadUs5WWp0LQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 08/12/2026 a las 19:44 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "08/12/2026 19:44",
+      "fecha_iso": "2026-12-08T19:44:52-03:00",
+      "fecha_raw": "08/12/2026 19:44 hs",
+      "antiguedad_horas": 15.0,
+      "timestamp": 1796769892.0,
       "peso": 1.25
     },
     {
@@ -97,7 +109,7 @@
       "fecha": "08/12/2026 15:50",
       "fecha_iso": "2026-12-08T15:50:00-03:00",
       "fecha_raw": "08/12/2026 15:50 hs",
-      "antiguedad_horas": 18.4,
+      "antiguedad_horas": 18.9,
       "timestamp": 1796755800.0,
       "peso": 1.2
     },
@@ -109,7 +121,7 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 24.2,
+      "antiguedad_horas": 24.7,
       "timestamp": 1796734980.0,
       "peso": 1.2
     },
@@ -121,7 +133,7 @@
       "fecha": "08/12/2026 09:25",
       "fecha_iso": "2026-12-08T09:25:18-03:00",
       "fecha_raw": "08/12/2026 09:25 hs",
-      "antiguedad_horas": 24.8,
+      "antiguedad_horas": 25.3,
       "timestamp": 1796732718.0,
       "peso": 1.25
     },
@@ -133,9 +145,21 @@
       "fecha": "08/12/2026 09:10",
       "fecha_iso": "2026-12-08T09:10:10-03:00",
       "fecha_raw": "08/12/2026 09:10 hs",
-      "antiguedad_horas": 25.1,
+      "antiguedad_horas": 25.6,
       "timestamp": 1796731810.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Un niño de 10 años y un adolescente de 17 fueron baleados en ataque a tiros en el límite de Colón y Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUzkwT2E1SkxmczNCZGYwRXZtaTRFTzl4OGgtR0J1WUpZbmM4M3lLcHI2MS02b0RxcG5nVmRyMHQzUkE2bVZlbGthUnZ1YUlqX1NKb1BvUlRTa2QtcWJQRDlzeVhENUxEUGZJTEFGY2dDNXRQSk0zd2NkOThQeTZmV0p2QmNWM2FlaWcyVFhTdnRMZy1vdVh0cXhkX05TMUNFRGhoNVRBc3h0eVVQSkh4a0Fvb2loTE4xM3Q5eGJsWlZxNXQ5aVlz0gHMAUFVX3lxTE1YanF1Q2pyVWRTZHhNZkROeWhjZGdBT3pMSDFRaDFQaU1XbW03OGl0ekZCUGhING1OcUxVNmQ4TG1sbkhSS0NSbjNtRmxfdkpMQ1h1anh4cldUcVZZQ2dYV2FaTWtQVjYteWRCNUFnZmt6T3JwQzY1YTh3ckwyeFo3NWQ5dFVlOVZIdWJGLXlDWVFRYXRjLXZmZm9wVUkxbXlEZ3dhY0tQWkdmYjZyWWZaV2JVMUpGQUo0blZrQzA4UzdmekNwSXRJSU5Weg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 08/12/2026 a las 08:30 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "08/12/2026 08:30",
+      "fecha_iso": "2026-12-08T08:30:00-03:00",
+      "fecha_raw": "08/12/2026 08:30 hs",
+      "antiguedad_horas": 26.3,
+      "timestamp": 1796729400.0,
+      "peso": 1.1
     },
     {
       "titulo": "La invasión de los hinchas en la premiación de Peñarol en la Liga AUF Uruguaya y las razones de la ausencia de Ignacio Alonso",
@@ -145,32 +169,8 @@
       "fecha": "07/12/2026 22:19",
       "fecha_iso": "2026-12-07T22:19:00-03:00",
       "fecha_raw": "07/12/2026 22:19 hs",
-      "antiguedad_horas": 35.9,
+      "antiguedad_horas": 36.4,
       "timestamp": 1796692740.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "“Aguantar a este tipo es...”: Arezo bromeó sobre Aguerre y apuntó a político de Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQam4wYzZmTm1SRlM2NThsZnRILWI1MG1KQ2l2bkd0RmV3OXpqa1pZUUlpaFlQem5oNGp3aFZ4VFZfSVRwMlNQZ1FzLVFwbzVBNFcyRFhUalZDWmVhektkOEZrVjI3Q09xZ2VTNG8xZEUxLU45SGVhMXlhcWtPSnJfMG9hZlVKazc3ZmxXYl9GNmotWVRtWlFpT1ZJTGpSbkhYNDU5TTRnTHhmRXN3aXlwbWRKRno5eVZxQ3g1bEUzYnlnZUZ0TWlKRHdzdFk?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 19:01 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "07/12/2026 19:01",
-      "fecha_iso": "2026-12-07T19:01:00-03:00",
-      "fecha_raw": "07/12/2026 19:01 hs",
-      "antiguedad_horas": 39.2,
-      "timestamp": 1796680860.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "La comparación de las campañas de Nacional y Peñarol en la Liga AUF Uruguaya 2026: el manya salió campeón con 7 puntos más que el bolso, que terminó sexto",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUzhNOTI4MW51VVpMTjJmWHZReHowa3JLU2NkVm9uOUl4S3owT2dtMUg4WmRoVmkwdFV3cnRZeC1PSkppbVhocHA2LVRURDNoWFZBQklXRU5CYzhhSExoTnN5eWV5Vkk3SHplOE44S3ltMUhfdG8wdTdjejZMUzlHX1FpY0pPV0dXR2JrOVlKMVgxb1dtVmIyNldLSGFmOXR4Y2pZWTUzZFQ0WmFySEdGYWl3OVA0MFBCbE5JT080bXlucWY2c3FicEkzMUhmM3FXOUxKOHRiTGFsWFBKMEh3R1dZM3hZTjNsVTlNNXEtcTJRRHFGMGFDQVJCSVlqdVd3VGNiUklSRUpoNG5yYTJZZDZYeUV3UdIBmwJBVV95cUxNLUZEaVl0ZjJtNWlEYlpuaGFlc013aDNaMXFyZGFoR1FLWGd6bmtzbHBYMWJPMDF3SWRtN0xOQ1E3RXdsV19EWjVNN2h2SS1OQ3RtVTVjRjEtVW9CdFJIYmRqaVFFVDlJVG43djhoRGhIaUhHYV9CbklobFZwOUhyTllPRGl3eEt2LVRCNk9neUxjQzVRZk5MZzJHYjloVUIzbDhGS2RQNDFiN2RJbTRDbzFuU29RRWU4N0M5TDB0clM1MzhIR0dQOVpvaVNvZ0I5ZVVFVkRKLTRqdkoxQ2syRFVlRUV3TkxyVFB0NXQzSUk0Wld6cmxPWHFRRy0yRVR1R1huR1VGTjJLaGJGcXJwRnB5Vld3eXVRQkg0?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 15:18 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "07/12/2026 15:18",
-      "fecha_iso": "2026-12-07T15:18:00-03:00",
-      "fecha_raw": "07/12/2026 15:18 hs",
-      "antiguedad_horas": 43.0,
-      "timestamp": 1796667480.0,
       "peso": 1.25
     }
   ]
