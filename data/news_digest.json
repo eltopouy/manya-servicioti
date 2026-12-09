@@ -1,5 +1,5 @@
 {
-  "actualizado": "08/12/2026 21:45",
+  "actualizado": "08/12/2026 22:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -61,8 +61,20 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 0.7,
+      "antiguedad_horas": 1.2,
       "timestamp": 1796774464.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Juan Pedro Damiani en el cierre de su campaña para las elecciones de Peñarol: \"Soy el candidato más grande, con más años, del club más grande y con más años\"",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVEtsNVM3SEU3ajA2YmljZFhpVG5ULVB5djN3cWlBNWFYaFZjcmNjaFFVTlBZMGtIYWcxcG9wZXhqTHlvNkxRd3RycUhZSlc2MC1tSlV2c2dyZkFDdWk2SkVmcHEtd3FvNzJRSFhYOS1nQUpxS3hUNlZZZy16ejlmU1h1aDZGUVRNenR2R0ZoNDNwOHRCaFF4c2lkZ0o3ejVyYmJEbzRwdUNJLVIxT3hVWHM4azJwMFBMOGJxYXJQRDF6ZUJsNlRMbVdpQ1JxMjQzYk85TUZJY1ZYdHlIaUdQQkF4aV9YdnhCQW9F0gHwAUFVX3lxTFBONnd4bHNuSklaN3BwRjVid2JFaFMyNzlWb3RsYWgzQXdFY2UzM1h4UDRWWXlEWnMzVlo2bTQzcVNoRDFvMnNxbG5XbjducGZqM3dpMlJQZ2NKNXpjNnJlZVU1dk1IOWJHVThxQmFyaU8xTjhocVdiM1VVQU1acWpLTi1oSFFHWTZQT1VsZTgwZW1GSVNJN25zRzZaZ3YzTDQ2UEY0b2RPUjM2U2E0SzhEMEpaQlBTVDZURnNCdFktNVZsbEZ1bF84TTg4aG9wYWlfdkVVUTVYbjc4MFpDZzBobWgzZkd6a2RadUs5WWp0LQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 08/12/2026 a las 19:44 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "08/12/2026 19:44",
+      "fecha_iso": "2026-12-08T19:44:52-03:00",
+      "fecha_raw": "08/12/2026 19:44 hs",
+      "antiguedad_horas": 2.5,
+      "timestamp": 1796769892.0,
       "peso": 1.25
     },
     {
@@ -73,7 +85,7 @@
       "fecha": "08/12/2026 11:40",
       "fecha_iso": "2026-12-08T11:40:00-03:00",
       "fecha_raw": "08/12/2026 11:40 hs",
-      "antiguedad_horas": 10.1,
+      "antiguedad_horas": 10.6,
       "timestamp": 1796740800.0,
       "peso": 1.2
     },
@@ -85,7 +97,7 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 11.7,
+      "antiguedad_horas": 12.2,
       "timestamp": 1796734980.0,
       "peso": 1.2
     },
@@ -97,7 +109,7 @@
       "fecha": "08/12/2026 09:25",
       "fecha_iso": "2026-12-08T09:25:18-03:00",
       "fecha_raw": "08/12/2026 09:25 hs",
-      "antiguedad_horas": 12.3,
+      "antiguedad_horas": 12.8,
       "timestamp": 1796732718.0,
       "peso": 1.25
     },
@@ -109,7 +121,7 @@
       "fecha": "08/12/2026 09:10",
       "fecha_iso": "2026-12-08T09:10:10-03:00",
       "fecha_raw": "08/12/2026 09:10 hs",
-      "antiguedad_horas": 12.6,
+      "antiguedad_horas": 13.1,
       "timestamp": 1796731810.0,
       "peso": 1.25
     },
@@ -121,7 +133,7 @@
       "fecha": "08/12/2026 08:30",
       "fecha_iso": "2026-12-08T08:30:00-03:00",
       "fecha_raw": "08/12/2026 08:30 hs",
-      "antiguedad_horas": 13.3,
+      "antiguedad_horas": 13.8,
       "timestamp": 1796729400.0,
       "peso": 1.1
     },
@@ -133,7 +145,7 @@
       "fecha": "07/12/2026 22:19",
       "fecha_iso": "2026-12-07T22:19:00-03:00",
       "fecha_raw": "07/12/2026 22:19 hs",
-      "antiguedad_horas": 23.4,
+      "antiguedad_horas": 23.9,
       "timestamp": 1796692740.0,
       "peso": 1.25
     },
@@ -145,7 +157,7 @@
       "fecha": "07/12/2026 20:54",
       "fecha_iso": "2026-12-07T20:54:00-03:00",
       "fecha_raw": "07/12/2026 20:54 hs",
-      "antiguedad_horas": 24.9,
+      "antiguedad_horas": 25.4,
       "timestamp": 1796687640.0,
       "peso": 1.2
     },
@@ -157,21 +169,9 @@
       "fecha": "07/12/2026 19:01",
       "fecha_iso": "2026-12-07T19:01:00-03:00",
       "fecha_raw": "07/12/2026 19:01 hs",
-      "antiguedad_horas": 26.7,
+      "antiguedad_horas": 27.2,
       "timestamp": 1796680860.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Se terminó el ciclo de Diego Aguirre en Peñarol: el entrenador no continuará en el club tras ser campeón uruguayo",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcnJTRjJ6Z1VFQUt1bjc2U0M3UWl4OGJIOGtnMThvSFRRZlRHYkYxUjN2eVFhNnVxZ3JVTEZyek5TWHVlRXNnOVVLbkpMOVlzekUyTFdVbjNIVHRFX1gwQmZPNUZ3TlA5ZnNNR0tfYVRLWUpSalVkZi1WTUZXMlBEV3A1WTBTOFBmWVB5NmRUUGoyOWtBN0NwVFNweUEtWUt1b09rN0RIQ05FLW03ZlFHbVVVWDFVNmtkeXlFa2xESGMzZWEzVW05SFVfbmpRSWlxTS12cEVzcG54N3g1RVFBMkFLZklyUzNu?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 07/12/2026 a las 15:43 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "07/12/2026 15:43",
-      "fecha_iso": "2026-12-07T15:43:44-03:00",
-      "fecha_raw": "07/12/2026 15:43 hs",
-      "antiguedad_horas": 30.0,
-      "timestamp": 1796669024.0,
-      "peso": 1.25
     }
   ]
 }
