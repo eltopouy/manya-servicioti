@@ -1,5 +1,5 @@
 {
-  "actualizado": "08/12/2026 21:15",
+  "actualizado": "08/12/2026 21:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -54,6 +54,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Ruglio acompañará a Solomita para \"armar el super equipo de Peñarol\": el plazo que definió y a qué jugadores apunta",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLTgtWUJPSnRHOXF3cmpMZE93cnRFbFdsenhBZENVaF9wQ3ZNRWc5RVVmdC1JUkRzSTd1VVhsc3ZDRXBvWnVsMlJiQ0ExMkw5a0xxeDhMQml5WndyQzUxbUlZdEQ4WFRvb1RrMW9wUEktaWl4c0pFYkl0ckt4THZSSmJ5R0FnOHQwWjR5TS1lckNRODk2RmlPSHR2OUpaTjRScjRJeDZyRnNHZUpMQ29PVi1ZdEdQaWhPYU1hMkFranhPa0RKWUEyUml4SWR2TTYwcTkyYWtIRF9EXzdvbjVWTFVGZWpLdjVT?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 08/12/2026 a las 21:01 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "08/12/2026 21:01",
+      "fecha_iso": "2026-12-08T21:01:04-03:00",
+      "fecha_raw": "08/12/2026 21:01 hs",
+      "antiguedad_horas": 0.7,
+      "timestamp": 1796774464.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "“No descarto poder jugar con la Celeste”: el sorpresivo comentario de Leonel Jaime",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZzFZQTdKUVdsSG9CeU9YUm9ZTmZnVFVFVnlkVHpDNkNLSl9leWJwbXRIcDFKNmtDX0l4YzMwdE5sUTQxVVM1Sk5LU0FLYlNCNFFEX2pqWklidEdDS0dKdDBXTWVwWTZwdEVBM0lLcVA3bkt2Mm5wejNpeUdtUDUyUkxtc2ZocnA1VmN4cF81X09NSUsxUVhBV0kzNGRmaDVpTmV6NEtZQ094a1VXOWZiNGswTkIyUUxxOXREVW0zT3k0cXQ0d3g3b9IB7AFBVV95cUxQYlVoRlVTZ2ZQaEM4V0VuRXlPWDlQZUpvVWhKRW1rVVdBbEFGc2lWY0Jjcm1GNFRiaWgtZDhINkJoQWdfbWI1eFVSOFhqb0hqSHljSS1qY1N1MGNUd1VlSUVxX0VmWGJHZGRDSVJkQlRoZnNmOG5FaVkzSmhwN0FZZi05TTYxTnVEZVRHMmxRckxnamw4MmtPT21ZbjVnbHBQNXJteHAyMWZ6ZFBBODVnZmh1SkJ6amdQb1lObkhDd2h4T3hOSHc2RFZqV1RaNGdxY0U5OTNGakRZVDh1OUNibHp0TUpMRFFxTWh2WA?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 08/12/2026 a las 11:40 hs.",
@@ -61,7 +73,7 @@
       "fecha": "08/12/2026 11:40",
       "fecha_iso": "2026-12-08T11:40:00-03:00",
       "fecha_raw": "08/12/2026 11:40 hs",
-      "antiguedad_horas": 9.6,
+      "antiguedad_horas": 10.1,
       "timestamp": 1796740800.0,
       "peso": 1.2
     },
@@ -73,7 +85,7 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 11.2,
+      "antiguedad_horas": 11.7,
       "timestamp": 1796734980.0,
       "peso": 1.2
     },
@@ -85,7 +97,7 @@
       "fecha": "08/12/2026 09:25",
       "fecha_iso": "2026-12-08T09:25:18-03:00",
       "fecha_raw": "08/12/2026 09:25 hs",
-      "antiguedad_horas": 11.8,
+      "antiguedad_horas": 12.3,
       "timestamp": 1796732718.0,
       "peso": 1.25
     },
@@ -97,7 +109,7 @@
       "fecha": "08/12/2026 09:10",
       "fecha_iso": "2026-12-08T09:10:10-03:00",
       "fecha_raw": "08/12/2026 09:10 hs",
-      "antiguedad_horas": 12.1,
+      "antiguedad_horas": 12.6,
       "timestamp": 1796731810.0,
       "peso": 1.25
     },
@@ -109,7 +121,7 @@
       "fecha": "08/12/2026 08:30",
       "fecha_iso": "2026-12-08T08:30:00-03:00",
       "fecha_raw": "08/12/2026 08:30 hs",
-      "antiguedad_horas": 12.8,
+      "antiguedad_horas": 13.3,
       "timestamp": 1796729400.0,
       "peso": 1.1
     },
@@ -121,7 +133,7 @@
       "fecha": "07/12/2026 22:19",
       "fecha_iso": "2026-12-07T22:19:00-03:00",
       "fecha_raw": "07/12/2026 22:19 hs",
-      "antiguedad_horas": 22.9,
+      "antiguedad_horas": 23.4,
       "timestamp": 1796692740.0,
       "peso": 1.25
     },
@@ -133,7 +145,7 @@
       "fecha": "07/12/2026 20:54",
       "fecha_iso": "2026-12-07T20:54:00-03:00",
       "fecha_raw": "07/12/2026 20:54 hs",
-      "antiguedad_horas": 24.4,
+      "antiguedad_horas": 24.9,
       "timestamp": 1796687640.0,
       "peso": 1.2
     },
@@ -145,7 +157,7 @@
       "fecha": "07/12/2026 19:01",
       "fecha_iso": "2026-12-07T19:01:00-03:00",
       "fecha_raw": "07/12/2026 19:01 hs",
-      "antiguedad_horas": 26.2,
+      "antiguedad_horas": 26.7,
       "timestamp": 1796680860.0,
       "peso": 1.2
     },
@@ -157,20 +169,8 @@
       "fecha": "07/12/2026 15:43",
       "fecha_iso": "2026-12-07T15:43:44-03:00",
       "fecha_raw": "07/12/2026 15:43 hs",
-      "antiguedad_horas": 29.5,
-      "timestamp": 1796669024.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "La comparación de las campañas de Nacional y Peñarol en la Liga AUF Uruguaya 2026: el manya salió campeón con 7 puntos más que el bolso, que terminó sexto",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUzhNOTI4MW51VVpMTjJmWHZReHowa3JLU2NkVm9uOUl4S3owT2dtMUg4WmRoVmkwdFV3cnRZeC1PSkppbVhocHA2LVRURDNoWFZBQklXRU5CYzhhSExoTnN5eWV5Vkk3SHplOE44S3ltMUhfdG8wdTdjejZMUzlHX1FpY0pPV0dXR2JrOVlKMVgxb1dtVmIyNldLSGFmOXR4Y2pZWTUzZFQ0WmFySEdGYWl3OVA0MFBCbE5JT080bXlucWY2c3FicEkzMUhmM3FXOUxKOHRiTGFsWFBKMEh3R1dZM3hZTjNsVTlNNXEtcTJRRHFGMGFDQVJCSVlqdVd3VGNiUklSRUpoNG5yYTJZZDZYeUV3UdIBmwJBVV95cUxNLUZEaVl0ZjJtNWlEYlpuaGFlc013aDNaMXFyZGFoR1FLWGd6bmtzbHBYMWJPMDF3SWRtN0xOQ1E3RXdsV19EWjVNN2h2SS1OQ3RtVTVjRjEtVW9CdFJIYmRqaVFFVDlJVG43djhoRGhIaUhHYV9CbklobFZwOUhyTllPRGl3eEt2LVRCNk9neUxjQzVRZk5MZzJHYjloVUIzbDhGS2RQNDFiN2RJbTRDbzFuU29RRWU4N0M5TDB0clM1MzhIR0dQOVpvaVNvZ0I5ZVVFVkRKLTRqdkoxQ2syRFVlRUV3TkxyVFB0NXQzSUk0Wld6cmxPWHFRRy0yRVR1R1huR1VGTjJLaGJGcXJwRnB5Vld3eXVRQkg0?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 15:18 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "07/12/2026 15:18",
-      "fecha_iso": "2026-12-07T15:18:00-03:00",
-      "fecha_raw": "07/12/2026 15:18 hs",
       "antiguedad_horas": 30.0,
-      "timestamp": 1796667480.0,
+      "timestamp": 1796669024.0,
       "peso": 1.25
     }
   ]
