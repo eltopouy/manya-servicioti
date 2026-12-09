@@ -1,5 +1,5 @@
 {
-  "actualizado": "09/12/2026 12:15",
+  "actualizado": "09/12/2026 12:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -54,15 +54,15 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Destino San Cono: jugadores campeones con Peñarol cambiaron los botines por bicicletas para cumplir una promesa",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM3k5TVhwNzdZNkpuQmdqTDdRTnR2eTlZM2lvMlBVVG8xd3A3RnN5RnRWTnhnVTBGRVJtTWs1TEpJQ2c1aXozZlRKaXhqdDZFTFhCRy1NMFJFRmZ3SHVLYktlRXNHUmVHQUdzYnItODlnMFY4TS10M1phbml6SkNfOE16d1luc3BzZXFkWkdlOEZZeXZlQ1kxUjVBTVJRUVU3Skx4QXZqZVU4bFgxLWxCOXdkMkVRTWJ4U09Tdl9WcWpObUJfeU1OUkRrQ3F5MU5FMXlQNTBmck83SlpzMkh5TFVtTG5LVm1T?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 09/12/2026 a las 08:54 hs.",
+      "titulo": "Ferro vs. Peñarol por la Basketball Champions League Americas: hora y dónde ver el debut del Carbonero",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcXZqUTFLRzJvTnR0R1d4STRiUFBsNGFZcmhkaTUyazZqTmtJbFJhRG52WHNqYnhwc1hIWFhIYUhJdVdGS0xGV1J4SEFVZHM1eWctV0tVc1E4eXZhb1VfQ05OYjdWRjdLc3ltazhjZGU0RGlPTk56dG54YUI5dmx5UFI5bThORHBDVFpVOHU2Wmx6b2pWS2ZUazRIeUZ0Mzhya3Y2VEhPcjUzTmk5WjZXN2JVZG52SmE2WFpDM1lhMVlNVE54c2t4YkN0dDJVZTlkaDVzeW9pT1NRZ29nRVE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 09/12/2026 a las 04:32 hs.",
       "fuente": "Ovación Digital (El País)",
-      "fecha": "09/12/2026 08:54",
-      "fecha_iso": "2026-12-09T08:54:26-03:00",
-      "fecha_raw": "09/12/2026 08:54 hs",
-      "antiguedad_horas": 3.3,
-      "timestamp": 1796817266.0,
+      "fecha": "09/12/2026 04:32",
+      "fecha_iso": "2026-12-09T04:32:27-03:00",
+      "fecha_raw": "09/12/2026 04:32 hs",
+      "antiguedad_horas": 8.2,
+      "timestamp": 1796801547.0,
       "peso": 1.25
     },
     {
@@ -73,8 +73,20 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 15.2,
+      "antiguedad_horas": 15.7,
       "timestamp": 1796774464.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Juan Pedro Damiani en el cierre de su campaña para las elecciones de Peñarol: \"Soy el candidato más grande, con más años, del club más grande y con más años\"",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVEtsNVM3SEU3ajA2YmljZFhpVG5ULVB5djN3cWlBNWFYaFZjcmNjaFFVTlBZMGtIYWcxcG9wZXhqTHlvNkxRd3RycUhZSlc2MC1tSlV2c2dyZkFDdWk2SkVmcHEtd3FvNzJRSFhYOS1nQUpxS3hUNlZZZy16ejlmU1h1aDZGUVRNenR2R0ZoNDNwOHRCaFF4c2lkZ0o3ejVyYmJEbzRwdUNJLVIxT3hVWHM4azJwMFBMOGJxYXJQRDF6ZUJsNlRMbVdpQ1JxMjQzYk85TUZJY1ZYdHlIaUdQQkF4aV9YdnhCQW9F0gHwAUFVX3lxTFBONnd4bHNuSklaN3BwRjVid2JFaFMyNzlWb3RsYWgzQXdFY2UzM1h4UDRWWXlEWnMzVlo2bTQzcVNoRDFvMnNxbG5XbjducGZqM3dpMlJQZ2NKNXpjNnJlZVU1dk1IOWJHVThxQmFyaU8xTjhocVdiM1VVQU1acWpLTi1oSFFHWTZQT1VsZTgwZW1GSVNJN25zRzZaZ3YzTDQ2UEY0b2RPUjM2U2E0SzhEMEpaQlBTVDZURnNCdFktNVZsbEZ1bF84TTg4aG9wYWlfdkVVUTVYbjc4MFpDZzBobWgzZkd6a2RadUs5WWp0LQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 08/12/2026 a las 19:44 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "08/12/2026 19:44",
+      "fecha_iso": "2026-12-08T19:44:52-03:00",
+      "fecha_raw": "08/12/2026 19:44 hs",
+      "antiguedad_horas": 17.0,
+      "timestamp": 1796769892.0,
       "peso": 1.25
     },
     {
@@ -85,7 +97,7 @@
       "fecha": "08/12/2026 15:50",
       "fecha_iso": "2026-12-08T15:50:00-03:00",
       "fecha_raw": "08/12/2026 15:50 hs",
-      "antiguedad_horas": 20.4,
+      "antiguedad_horas": 20.9,
       "timestamp": 1796755800.0,
       "peso": 1.2
     },
@@ -97,7 +109,7 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 26.2,
+      "antiguedad_horas": 26.7,
       "timestamp": 1796734980.0,
       "peso": 1.2
     },
@@ -109,7 +121,7 @@
       "fecha": "08/12/2026 09:25",
       "fecha_iso": "2026-12-08T09:25:18-03:00",
       "fecha_raw": "08/12/2026 09:25 hs",
-      "antiguedad_horas": 26.8,
+      "antiguedad_horas": 27.3,
       "timestamp": 1796732718.0,
       "peso": 1.25
     },
@@ -121,7 +133,7 @@
       "fecha": "08/12/2026 09:10",
       "fecha_iso": "2026-12-08T09:10:10-03:00",
       "fecha_raw": "08/12/2026 09:10 hs",
-      "antiguedad_horas": 27.1,
+      "antiguedad_horas": 27.6,
       "timestamp": 1796731810.0,
       "peso": 1.25
     },
@@ -133,7 +145,7 @@
       "fecha": "08/12/2026 08:30",
       "fecha_iso": "2026-12-08T08:30:00-03:00",
       "fecha_raw": "08/12/2026 08:30 hs",
-      "antiguedad_horas": 27.8,
+      "antiguedad_horas": 28.3,
       "timestamp": 1796729400.0,
       "peso": 1.1
     },
@@ -145,7 +157,7 @@
       "fecha": "07/12/2026 22:19",
       "fecha_iso": "2026-12-07T22:19:00-03:00",
       "fecha_raw": "07/12/2026 22:19 hs",
-      "antiguedad_horas": 37.9,
+      "antiguedad_horas": 38.4,
       "timestamp": 1796692740.0,
       "peso": 1.25
     },
@@ -157,21 +169,9 @@
       "fecha": "07/12/2026 15:18",
       "fecha_iso": "2026-12-07T15:18:00-03:00",
       "fecha_raw": "07/12/2026 15:18 hs",
-      "antiguedad_horas": 45.0,
+      "antiguedad_horas": 45.5,
       "timestamp": 1796667480.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "El posteo del Dibu Martínez a Pezzella por su título con Peñarol y la emoción del zaguero",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVHU0QzhmMHVDSV9WYWRFUFVXTnJGZmF2RHpVQ1RKVlV4Vkx2LVN6WkNzMlJpX1FEV1VCeGZnWmREZ3NsTmpaUHVBSkRlaWxRQTlXUG9OVEFSVnZnazd6eWZsdFdBWU8tUnZVNHRLeXFVWUFSSEVmUDR5ZXFHLUtvZWVvUjdrR1VMNTVDbmY0aldvSUF1T29BSThhb0VxMW5mTnBIdzFPRHExZlhMeERFeC1pVlYzRkg5ZFRDcUE4MTNQNHY1dDB4Y21xRjNPZ3k5NWlz?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 15:17 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "07/12/2026 15:17",
-      "fecha_iso": "2026-12-07T15:17:00-03:00",
-      "fecha_raw": "07/12/2026 15:17 hs",
-      "antiguedad_horas": 45.0,
-      "timestamp": 1796667420.0,
-      "peso": 1.2
     }
   ]
 }
