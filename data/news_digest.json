@@ -1,5 +1,5 @@
 {
-  "actualizado": "08/12/2026 22:45",
+  "actualizado": "08/12/2026 23:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -61,7 +61,7 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 1.7,
+      "antiguedad_horas": 2.2,
       "timestamp": 1796774464.0,
       "peso": 1.25
     },
@@ -73,9 +73,21 @@
       "fecha": "08/12/2026 19:44",
       "fecha_iso": "2026-12-08T19:44:52-03:00",
       "fecha_raw": "08/12/2026 19:44 hs",
-      "antiguedad_horas": 3.0,
+      "antiguedad_horas": 3.5,
       "timestamp": 1796769892.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "“Generando violencia como siempre”: Alonso duro con Ruglio por “declaraciones lamentables”",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZkQybjV6N3Q0ZEZQcUQwWHhqM2dkeDZvZDMzYTZzRlFlM0FlSExrcm9aeEZhRFB4MXdjSXpqV3BiSjg5dVBsNUJVc1BMU05TdzBoem5lTHlfRGlsNkdQV29rRlVWdzhuaEJxNTRoV2k4N1BYU1p1SkpjQVJFNzhIUEFKWHQ3QldEaE84a1pGNkp0VU9HdzROdDdranNYaGY2OHJidUNBUnN1cFItMXFoNGlySlloV0lpR2hMY2RYbXIxMFIyWHo5ZFRmN0ZJc3R6Unc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 08/12/2026 a las 15:50 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "08/12/2026 15:50",
+      "fecha_iso": "2026-12-08T15:50:00-03:00",
+      "fecha_raw": "08/12/2026 15:50 hs",
+      "antiguedad_horas": 7.4,
+      "timestamp": 1796755800.0,
+      "peso": 1.2
     },
     {
       "titulo": "“No descarto poder jugar con la Celeste”: el sorpresivo comentario de Leonel Jaime",
@@ -85,7 +97,7 @@
       "fecha": "08/12/2026 11:40",
       "fecha_iso": "2026-12-08T11:40:00-03:00",
       "fecha_raw": "08/12/2026 11:40 hs",
-      "antiguedad_horas": 11.1,
+      "antiguedad_horas": 11.6,
       "timestamp": 1796740800.0,
       "peso": 1.2
     },
@@ -97,7 +109,7 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 12.7,
+      "antiguedad_horas": 13.2,
       "timestamp": 1796734980.0,
       "peso": 1.2
     },
@@ -109,7 +121,7 @@
       "fecha": "08/12/2026 09:25",
       "fecha_iso": "2026-12-08T09:25:18-03:00",
       "fecha_raw": "08/12/2026 09:25 hs",
-      "antiguedad_horas": 13.3,
+      "antiguedad_horas": 13.8,
       "timestamp": 1796732718.0,
       "peso": 1.25
     },
@@ -121,7 +133,7 @@
       "fecha": "08/12/2026 09:10",
       "fecha_iso": "2026-12-08T09:10:10-03:00",
       "fecha_raw": "08/12/2026 09:10 hs",
-      "antiguedad_horas": 13.6,
+      "antiguedad_horas": 14.1,
       "timestamp": 1796731810.0,
       "peso": 1.25
     },
@@ -133,20 +145,20 @@
       "fecha": "08/12/2026 08:30",
       "fecha_iso": "2026-12-08T08:30:00-03:00",
       "fecha_raw": "08/12/2026 08:30 hs",
-      "antiguedad_horas": 14.3,
+      "antiguedad_horas": 14.8,
       "timestamp": 1796729400.0,
       "peso": 1.1
     },
     {
-      "titulo": "\"Te amo Peñarol\": el mensaje del \"Cepillo\" Franco González tras ser campeón y seguir \"sumando títulos\" con los carboneros",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMVlkdF84aGpnclluZWlUWDhMcjZXTktrajFXdGhrb0M5LXhhT1BNa25oWHNUTWhpU1M3WUFhQUltT1hiNFQwbmNJZGY0cmxiWl9VTllKd0xiVTNMRi1ES0I2UG1UdkY3VDZaVzF2eXhtTzNnZXJUNWFGWXJBS2U3T3E4VmpXdXBlR2pNcGJWcEFmaVJhcGZmcVJOc3U0WXZCWlNrdS1PVk0tSGtBV0thZ2hQYmEtczY5LTNLanEyVGR6OTgzd3pyVWJZVUF4Njk0NS1YQzZMdGZmS0JxODAxZUZ0VjNKYkNT0gHuAUFVX3lxTE1nUm5MVnhBNzhVclRqc2JtLVJvN2tIYVBDX1ZrZkpfOU5STHJXX2dqVHppQ0c5bHBtOHJkaWVtRnZoUm1ub0hkU2hkcGplZlpuRm5mVy14OUNoZXlMMVdaaXo3d3ZMYk9PVWFpMFNWazZfU1JUbldidzN4TFR0ZlR0VTFMeUZVMzgyaUZfTmFveGFDYmp3em03M1VjYkFfZGw3ZXltQkthMDdjNHBueUpudkstS3dLYjU5RG5XNlNYSDY5RjJxTnQ0VHNyTWl5eUJSRGxUdWthZmRQRmdEYWtUaG1DX0V1bnROR3RfQXc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 08/12/2026 a las 07:28 hs.",
+      "titulo": "La invasión de los hinchas en la premiación de Peñarol en la Liga AUF Uruguaya y las razones de la ausencia de Ignacio Alonso",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSlZrSzJPWTN4WWRIb1h4RThGYW4wWTFubmRGanJ4THUyNmZtcFU0STg3U29MTmNYVTJkcUlhTk5SZkZNLWtvWmRybWNmWXBsVm56VDIwTlBnV0MxSlh0WlBlanJxaTM0UUJQaDF1QXhkWDZMenpZb0dsd2NLRXh0VTRfMDZnbHc1VGlPLWp0Y1FmakJvdk9BZGJJb3RoUGRQYnRuNUlEZlJkeUlGOF83V0E5VXJQcGU3SHB6enlPTVRhbXh2R0pJakF3dk9uZkxVNER6TW1wUndEWkE5dC1LQjdVanN6YnJWMHdJ0gHwAUFVX3lxTE9nbW1MMnlveFZXY0huYXhubmpNY2dmS3ZFb185UzRxVDNBNWVXTTQ5LUhmakdGS3h3bkZxN3pIUlhTeXl1a2FsSlFhdlprVF9WT19WdzVvY1htZWNYdzdnSW54RmdHQ0ZVbThTRDNSZ25OQjFkVEZHRGZycHB6SVJUajZzaFZhbVcxZTRTMlFVWncteVlCRTdPNmx6TjI2cGRqRjE0TzI3U3dKLWFLTm1KMV9aMGdDeXczNTZqVHhkZk13SDlDLXM3V3UyYkktVHdXTnYzQmY1aDNWVzB6dm1icUJlWmhBeFJyVDdwYmNfSg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 22:19 hs.",
       "fuente": "Referí (El Observador)",
-      "fecha": "08/12/2026 07:28",
-      "fecha_iso": "2026-12-08T07:28:00-03:00",
-      "fecha_raw": "08/12/2026 07:28 hs",
-      "antiguedad_horas": 15.3,
-      "timestamp": 1796725680.0,
+      "fecha": "07/12/2026 22:19",
+      "fecha_iso": "2026-12-07T22:19:00-03:00",
+      "fecha_raw": "07/12/2026 22:19 hs",
+      "antiguedad_horas": 24.9,
+      "timestamp": 1796692740.0,
       "peso": 1.25
     },
     {
@@ -157,20 +169,8 @@
       "fecha": "07/12/2026 20:54",
       "fecha_iso": "2026-12-07T20:54:00-03:00",
       "fecha_raw": "07/12/2026 20:54 hs",
-      "antiguedad_horas": 25.9,
+      "antiguedad_horas": 26.4,
       "timestamp": 1796687640.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "“Aguantar a este tipo es...”: Arezo bromeó sobre Aguerre y apuntó a político de Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQam4wYzZmTm1SRlM2NThsZnRILWI1MG1KQ2l2bkd0RmV3OXpqa1pZUUlpaFlQem5oNGp3aFZ4VFZfSVRwMlNQZ1FzLVFwbzVBNFcyRFhUalZDWmVhektkOEZrVjI3Q09xZ2VTNG8xZEUxLU45SGVhMXlhcWtPSnJfMG9hZlVKazc3ZmxXYl9GNmotWVRtWlFpT1ZJTGpSbkhYNDU5TTRnTHhmRXN3aXlwbWRKRno5eVZxQ3g1bEUzYnlnZUZ0TWlKRHdzdFk?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 19:01 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "07/12/2026 19:01",
-      "fecha_iso": "2026-12-07T19:01:00-03:00",
-      "fecha_raw": "07/12/2026 19:01 hs",
-      "antiguedad_horas": 27.7,
-      "timestamp": 1796680860.0,
       "peso": 1.2
     }
   ]
