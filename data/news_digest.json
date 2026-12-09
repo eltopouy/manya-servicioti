@@ -1,5 +1,5 @@
 {
-  "actualizado": "09/12/2026 15:15",
+  "actualizado": "09/12/2026 15:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -61,7 +61,7 @@
       "fecha": "09/12/2026 12:53",
       "fecha_iso": "2026-12-09T12:53:00-03:00",
       "fecha_raw": "09/12/2026 12:53 hs",
-      "antiguedad_horas": 2.4,
+      "antiguedad_horas": 2.9,
       "timestamp": 1796831580.0,
       "peso": 1.1
     },
@@ -73,8 +73,20 @@
       "fecha": "09/12/2026 10:29",
       "fecha_iso": "2026-12-09T10:29:00-03:00",
       "fecha_raw": "09/12/2026 10:29 hs",
-      "antiguedad_horas": 4.8,
+      "antiguedad_horas": 5.3,
       "timestamp": 1796822940.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Freddy García sobre su candidatura a presidente de Peñarol: “Vamos a pegar una sorpresa”",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPak4yTDRsbzlOck83dWZSUGp5djUwbngyNjE0cU9EUGNMOFUxeHlHcFBHc2JHR2xsQi04am14dXA2R1hZUE1neFZ2Nk9fZXg0RzI0UUdFUXNYMVd0MEtvcFRndDNEVTA0Nl9ablJyakwwUWtrdU5kTEJvNnBHY0pfMGFKT0sxNVdKTjNMckV5NUhZcmw0aW9qYmhpTTg0ckplNHVod21BRVpaZ0x2ZFl6UDhlaEpROWptdWFSUzlnei1pRElGT2huNTZmS3NMaFZl0gH0AUFVX3lxTFB3N2haMHdOcjRydFlBQkU0SkRZNVVXbnMyVEZSM1RvLUZRaXIwblIyN1EtMm1weVlwWUtIZ1BkbWhmcmRKYnNmSlU1SmU0SFpoMG9kOVVqYXNUcjFMTGdWV3pYM2hTTnFZeXpRc1lNV2FxSjBKeDAtUGlCLW15MUtCTEdCTlNOamNHaGRMOEktUkpIZWJwc2k3anduMG5TT0w5QUhYNnFpRVhjWTFHMzJZMjhnQjFHanF4RjdLb2ZLWV9oOUpIVTFKNFQwNEdnMEtUVXFrUDR6V0N5UGJ2QVFEYnBUcXJWamFubkpRVjBIQ0NvWFc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 09/12/2026 a las 09:00 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "09/12/2026 09:00",
+      "fecha_iso": "2026-12-09T09:00:00-03:00",
+      "fecha_raw": "09/12/2026 09:00 hs",
+      "antiguedad_horas": 6.8,
+      "timestamp": 1796817600.0,
       "peso": 1.2
     },
     {
@@ -85,7 +97,7 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 18.2,
+      "antiguedad_horas": 18.7,
       "timestamp": 1796774464.0,
       "peso": 1.25
     },
@@ -97,7 +109,7 @@
       "fecha": "08/12/2026 19:44",
       "fecha_iso": "2026-12-08T19:44:52-03:00",
       "fecha_raw": "08/12/2026 19:44 hs",
-      "antiguedad_horas": 19.5,
+      "antiguedad_horas": 20.0,
       "timestamp": 1796769892.0,
       "peso": 1.25
     },
@@ -109,7 +121,7 @@
       "fecha": "08/12/2026 15:50",
       "fecha_iso": "2026-12-08T15:50:00-03:00",
       "fecha_raw": "08/12/2026 15:50 hs",
-      "antiguedad_horas": 23.4,
+      "antiguedad_horas": 23.9,
       "timestamp": 1796755800.0,
       "peso": 1.2
     },
@@ -121,7 +133,7 @@
       "fecha": "08/12/2026 11:40",
       "fecha_iso": "2026-12-08T11:40:00-03:00",
       "fecha_raw": "08/12/2026 11:40 hs",
-      "antiguedad_horas": 27.6,
+      "antiguedad_horas": 28.1,
       "timestamp": 1796740800.0,
       "peso": 1.2
     },
@@ -133,7 +145,7 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 29.2,
+      "antiguedad_horas": 29.7,
       "timestamp": 1796734980.0,
       "peso": 1.2
     },
@@ -145,7 +157,7 @@
       "fecha": "08/12/2026 09:25",
       "fecha_iso": "2026-12-08T09:25:18-03:00",
       "fecha_raw": "08/12/2026 09:25 hs",
-      "antiguedad_horas": 29.8,
+      "antiguedad_horas": 30.3,
       "timestamp": 1796732718.0,
       "peso": 1.25
     },
@@ -157,21 +169,9 @@
       "fecha": "08/12/2026 09:10",
       "fecha_iso": "2026-12-08T09:10:10-03:00",
       "fecha_raw": "08/12/2026 09:10 hs",
-      "antiguedad_horas": 30.1,
+      "antiguedad_horas": 30.6,
       "timestamp": 1796731810.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Un niño de 10 años y un adolescente de 17 fueron baleados en ataque a tiros en el límite de Colón y Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUzkwT2E1SkxmczNCZGYwRXZtaTRFTzl4OGgtR0J1WUpZbmM4M3lLcHI2MS02b0RxcG5nVmRyMHQzUkE2bVZlbGthUnZ1YUlqX1NKb1BvUlRTa2QtcWJQRDlzeVhENUxEUGZJTEFGY2dDNXRQSk0zd2NkOThQeTZmV0p2QmNWM2FlaWcyVFhTdnRMZy1vdVh0cXhkX05TMUNFRGhoNVRBc3h0eVVQSkh4a0Fvb2loTE4xM3Q5eGJsWlZxNXQ5aVlz0gHMAUFVX3lxTE1YanF1Q2pyVWRTZHhNZkROeWhjZGdBT3pMSDFRaDFQaU1XbW03OGl0ekZCUGhING1OcUxVNmQ4TG1sbkhSS0NSbjNtRmxfdkpMQ1h1anh4cldUcVZZQ2dYV2FaTWtQVjYteWRCNUFnZmt6T3JwQzY1YTh3ckwyeFo3NWQ5dFVlOVZIdWJGLXlDWVFRYXRjLXZmZm9wVUkxbXlEZ3dhY0tQWkdmYjZyWWZaV2JVMUpGQUo0blZrQzA4UzdmekNwSXRJSU5Weg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 08/12/2026 a las 08:30 hs.",
-      "fuente": "Subrayado Deportes",
-      "fecha": "08/12/2026 08:30",
-      "fecha_iso": "2026-12-08T08:30:00-03:00",
-      "fecha_raw": "08/12/2026 08:30 hs",
-      "antiguedad_horas": 30.8,
-      "timestamp": 1796729400.0,
-      "peso": 1.1
     }
   ]
 }
