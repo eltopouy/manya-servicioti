@@ -1,5 +1,5 @@
 {
-  "actualizado": "10/12/2026 02:15",
+  "actualizado": "10/12/2026 02:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -54,6 +54,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Ferro 81-91 Peñarol por la Basketball Champions League Americas: el Carbonero debutó con triunfo en Argentina",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNclZaQU1EUm5rX0UwSHM5QndmbnM5djJtbzFHRHJ3WXlzRlZMM3VJdldTSEJuTFVReThuZHlGb1VLY3FJVENjWlhaNjQ1NUJrSC1OTzJ3NmlFZTB2SUNqa3dCd2ROTnYtbnhyUWFzVzdnWFlBVXhTRGxQVTMyOXBPbFQ0cGlBRE5SQlJ0NGhPZ0M4MlcxalY5Z200TkRhbWJVRlAxbVQwbTREOElhT3c0Zkhrd1ZfeVZZOThSaFpmMzVGekVSbjJVYm40c3dhQzBXY3pHMmtWeWhySUpkajNZSUxaUGs?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 09/12/2026 a las 21:58 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "09/12/2026 21:58",
+      "fecha_iso": "2026-12-09T21:58:23-03:00",
+      "fecha_raw": "09/12/2026 21:58 hs",
+      "antiguedad_horas": 4.8,
+      "timestamp": 1796864303.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Aguirre se despidió de Peñarol: del “estoy un poco triste” a cómo vivió el cierre del año",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUUFGMzlFMlJrQzFXd0lJUV9uT0ZxZE9NR0I3YmYxRUl0MXVEVXJ3b1d6YlVVTVdOTDRGMEhmTFRWSGtsWXl5WHI5Q1JfWkVTbEZlUVFyS280V0Z6NDB6Vmgxb21xbVliYndkRm9FcndkVXJsaU9RM1JrY09uM1BYelJKWDlvaVczYW1BaXhEazQxbWxsYlNKekVPclpSMVNhWUhRUWJWaFpqYUVNR0ZpU1B6V2FpTjRLQ1YzLW0xTW5sRG9WU3lEUktMRFBxYjQ?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 09/12/2026 a las 14:20 hs.",
@@ -61,7 +73,7 @@
       "fecha": "09/12/2026 14:20",
       "fecha_iso": "2026-12-09T14:20:00-03:00",
       "fecha_raw": "09/12/2026 14:20 hs",
-      "antiguedad_horas": 11.9,
+      "antiguedad_horas": 12.4,
       "timestamp": 1796836800.0,
       "peso": 1.2
     },
@@ -73,7 +85,7 @@
       "fecha": "09/12/2026 13:43",
       "fecha_iso": "2026-12-09T13:43:00-03:00",
       "fecha_raw": "09/12/2026 13:43 hs",
-      "antiguedad_horas": 12.5,
+      "antiguedad_horas": 13.0,
       "timestamp": 1796834580.0,
       "peso": 1.2
     },
@@ -85,7 +97,7 @@
       "fecha": "09/12/2026 12:53",
       "fecha_iso": "2026-12-09T12:53:00-03:00",
       "fecha_raw": "09/12/2026 12:53 hs",
-      "antiguedad_horas": 13.4,
+      "antiguedad_horas": 13.9,
       "timestamp": 1796831580.0,
       "peso": 1.1
     },
@@ -97,21 +109,9 @@
       "fecha": "09/12/2026 10:29",
       "fecha_iso": "2026-12-09T10:29:00-03:00",
       "fecha_raw": "09/12/2026 10:29 hs",
-      "antiguedad_horas": 15.8,
+      "antiguedad_horas": 16.3,
       "timestamp": 1796822940.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Peñarol comienza este miércoles la Basketball Champions League Americas ante Ferro; mirá cuándo juegan Aguada y Biguá, días, horarios y TV",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOT0k0MFAwMmdzZTRhZ3BFdi1OY0ZqUHJWbWsxNkRjMEM2a0I4N0JhWkdMQmYxZDYzQXdsVXJvS2Y4dXViVzdzYmxtdnQtTmdwcjBCYnQ1eUpHUnpzVV96Zk5nb0dWOUthUjhPMWZwU3JpN3ZiVVc5T3JsbU9sQ2FVSmdMZHYzRzRyTzg1T3NSdFAyaFhmQXczYWFFSUV3YVF4azhKSzlud3kxSWdWV3ZCOEYwZHZyeU9pZ2R2UDF1X2NIbHZPRFZWLWNDUklHZmJtcnE4dHF1SF9rWWhqOXlhUVYtNHhkbU5pYkVISUtFejFlNkt2SmFpNG1DVEl6RnMzLUs4OU5OcjRjc3ZFZzRv0gGUAkFVX3lxTFBESFlWRjVlbFVWbzVwYzh2SGtzSllHZ2tGbUhCZGpmUHhUMl9ZNmtreVB0R0ZYNUtWY1pQOEtsdUtDWlRfZFNNNzZLMUVLdUM1eDVkb0FhWUNiQnktV2ZZSEs3VFFrU3hjUmNOVVNDQmZzQk5XazQtTkZlSUJVUUZXZWRGMk9xUHVydjQxRmtqZXZQTGVRbGtwUGZ4TVBVMXYzQ0NPOU5TNXhaN21pb012VWdyejVScnB3OE9TUGlMS3NPN2RhSFJtSmVFNVJOWHNfUWxCekFOMGQxN0FZNmVoODRjUFFGRWdpczBfbjR3Z09PX2ZabmpLa1RIRGxPWWZLbXRxMEFKRTE0R09aZUdpeGo0dQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 09/12/2026 a las 09:35 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "09/12/2026 09:35",
-      "fecha_iso": "2026-12-09T09:35:00-03:00",
-      "fecha_raw": "09/12/2026 09:35 hs",
-      "antiguedad_horas": 16.7,
-      "timestamp": 1796819700.0,
-      "peso": 1.25
     },
     {
       "titulo": "Freddy García sobre su candidatura a presidente de Peñarol: “Vamos a pegar una sorpresa”",
@@ -121,9 +121,21 @@
       "fecha": "09/12/2026 09:00",
       "fecha_iso": "2026-12-09T09:00:00-03:00",
       "fecha_raw": "09/12/2026 09:00 hs",
-      "antiguedad_horas": 17.3,
+      "antiguedad_horas": 17.8,
       "timestamp": 1796817600.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Ruglio acompañará a Solomita para \"armar el super equipo de Peñarol\": el plazo que definió y a qué jugadores apunta",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLTgtWUJPSnRHOXF3cmpMZE93cnRFbFdsenhBZENVaF9wQ3ZNRWc5RVVmdC1JUkRzSTd1VVhsc3ZDRXBvWnVsMlJiQ0ExMkw5a0xxeDhMQml5WndyQzUxbUlZdEQ4WFRvb1RrMW9wUEktaWl4c0pFYkl0ckt4THZSSmJ5R0FnOHQwWjR5TS1lckNRODk2RmlPSHR2OUpaTjRScjRJeDZyRnNHZUpMQ29PVi1ZdEdQaWhPYU1hMkFranhPa0RKWUEyUml4SWR2TTYwcTkyYWtIRF9EXzdvbjVWTFVGZWpLdjVT?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 08/12/2026 a las 21:01 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "08/12/2026 21:01",
+      "fecha_iso": "2026-12-08T21:01:04-03:00",
+      "fecha_raw": "08/12/2026 21:01 hs",
+      "antiguedad_horas": 29.7,
+      "timestamp": 1796774464.0,
+      "peso": 1.25
     },
     {
       "titulo": "Juan Pedro Damiani en el cierre de su campaña para las elecciones de Peñarol: \"Soy el candidato más grande, con más años, del club más grande y con más años\"",
@@ -133,7 +145,7 @@
       "fecha": "08/12/2026 19:44",
       "fecha_iso": "2026-12-08T19:44:52-03:00",
       "fecha_raw": "08/12/2026 19:44 hs",
-      "antiguedad_horas": 30.5,
+      "antiguedad_horas": 31.0,
       "timestamp": 1796769892.0,
       "peso": 1.25
     },
@@ -145,7 +157,7 @@
       "fecha": "08/12/2026 15:50",
       "fecha_iso": "2026-12-08T15:50:00-03:00",
       "fecha_raw": "08/12/2026 15:50 hs",
-      "antiguedad_horas": 34.4,
+      "antiguedad_horas": 34.9,
       "timestamp": 1796755800.0,
       "peso": 1.2
     },
@@ -157,21 +169,9 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 40.2,
+      "antiguedad_horas": 40.7,
       "timestamp": 1796734980.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Un niño de 10 años y un adolescente de 17 fueron baleados en ataque a tiros en el límite de Colón y Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUzkwT2E1SkxmczNCZGYwRXZtaTRFTzl4OGgtR0J1WUpZbmM4M3lLcHI2MS02b0RxcG5nVmRyMHQzUkE2bVZlbGthUnZ1YUlqX1NKb1BvUlRTa2QtcWJQRDlzeVhENUxEUGZJTEFGY2dDNXRQSk0zd2NkOThQeTZmV0p2QmNWM2FlaWcyVFhTdnRMZy1vdVh0cXhkX05TMUNFRGhoNVRBc3h0eVVQSkh4a0Fvb2loTE4xM3Q5eGJsWlZxNXQ5aVlz0gHMAUFVX3lxTE1YanF1Q2pyVWRTZHhNZkROeWhjZGdBT3pMSDFRaDFQaU1XbW03OGl0ekZCUGhING1OcUxVNmQ4TG1sbkhSS0NSbjNtRmxfdkpMQ1h1anh4cldUcVZZQ2dYV2FaTWtQVjYteWRCNUFnZmt6T3JwQzY1YTh3ckwyeFo3NWQ5dFVlOVZIdWJGLXlDWVFRYXRjLXZmZm9wVUkxbXlEZ3dhY0tQWkdmYjZyWWZaV2JVMUpGQUo0blZrQzA4UzdmekNwSXRJSU5Weg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 08/12/2026 a las 08:30 hs.",
-      "fuente": "Subrayado Deportes",
-      "fecha": "08/12/2026 08:30",
-      "fecha_iso": "2026-12-08T08:30:00-03:00",
-      "fecha_raw": "08/12/2026 08:30 hs",
-      "antiguedad_horas": 41.8,
-      "timestamp": 1796729400.0,
-      "peso": 1.1
     }
   ]
 }
