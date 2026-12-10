@@ -1,5 +1,5 @@
 {
-  "actualizado": "10/12/2026 09:09",
+  "actualizado": "10/12/2026 09:11",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -117,7 +117,7 @@
       "fecha": "09/12/2026 13:43",
       "fecha_iso": "2026-12-09T13:43:00-03:00",
       "fecha_raw": "09/12/2026 13:43 hs",
-      "antiguedad_horas": 19.4,
+      "antiguedad_horas": 19.5,
       "timestamp": 1796834580.0,
       "peso": 1.2
     },
@@ -165,7 +165,7 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 36.1,
+      "antiguedad_horas": 36.2,
       "timestamp": 1796774464.0,
       "peso": 1.25
     },
