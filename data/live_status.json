@@ -1,10 +1,10 @@
 {
-  "actualizado": "10/12/2026 05:15",
+  "actualizado": "10/12/2026 05:45",
   "schema_version": "11.0",
   "fase_partido": "PREVIA",
   "estado_ciclo_vida": "PREVIA",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 80.3,
+  "horas_desde_ultimo_partido": 80.8,
   "rival_activo_nombre": "Liverpool",
   "rival_activo_slug": "liverpool",
   "historial_file": "data/historial_activo.json",
@@ -32,7 +32,7 @@
     "es_partido_oficial_espn": false,
     "es_definicion_final": true,
     "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
-    "fecha_iso": "2026-12-17T05:15:02.360223-03:00",
+    "fecha_iso": "2026-12-17T05:45:02.418438-03:00",
     "fecha_legible": "Jueves 17/12/2026 • Horario a confirmar AUF",
     "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
     "estadio": "Estadio Campeón del Siglo / Sede a sortear",
@@ -78,7 +78,7 @@
     "es_partido_oficial_espn": false,
     "es_definicion_final": true,
     "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
-    "fecha_iso": "2026-12-17T05:15:02.360223-03:00",
+    "fecha_iso": "2026-12-17T05:45:02.418438-03:00",
     "fecha_legible": "Jueves 17/12/2026 • Horario a confirmar AUF",
     "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
     "estadio": "Estadio Campeón del Siglo / Sede a sortear",
@@ -443,7 +443,7 @@
       "es_partido_oficial_espn": false,
       "es_definicion_final": true,
       "nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
-      "fecha_iso": "2026-12-17T05:15:02.360223-03:00",
+      "fecha_iso": "2026-12-17T05:45:02.418438-03:00",
       "fecha_legible": "Jueves 17/12/2026 • Horario a confirmar AUF",
       "torneo": "Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta)",
       "estadio": "Estadio Campeón del Siglo / Sede a sortear",
@@ -1799,9 +1799,9 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 17.6,
-    "sensacion_c": 17.4,
-    "viento_kmh": 18.6,
+    "temperatura_c": 18.0,
+    "sensacion_c": 17.1,
+    "viento_kmh": 23.9,
     "humedad_pct": 97,
     "weather_code": 53,
     "condicion": "Llovizna moderada en Ruta 102",
@@ -1809,7 +1809,7 @@
     "pronostico_partido": {
       "disponible": false
     },
-    "actualizado": "10/12/2026 05:15"
+    "actualizado": "10/12/2026 05:45"
   },
   "minuto_a_minuto": [
     {
