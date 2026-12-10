@@ -1,5 +1,5 @@
 {
-  "actualizado": "10/12/2026 09:15",
+  "actualizado": "10/12/2026 09:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,7 +93,7 @@
       "fecha": "09/12/2026 21:58",
       "fecha_iso": "2026-12-09T21:58:23-03:00",
       "fecha_raw": "09/12/2026 21:58 hs",
-      "antiguedad_horas": 11.3,
+      "antiguedad_horas": 11.8,
       "timestamp": 1796864303.0,
       "peso": 1.25
     },
@@ -105,7 +105,7 @@
       "fecha": "09/12/2026 14:20",
       "fecha_iso": "2026-12-09T14:20:00-03:00",
       "fecha_raw": "09/12/2026 14:20 hs",
-      "antiguedad_horas": 18.9,
+      "antiguedad_horas": 19.4,
       "timestamp": 1796836800.0,
       "peso": 1.2
     },
@@ -117,7 +117,7 @@
       "fecha": "09/12/2026 13:43",
       "fecha_iso": "2026-12-09T13:43:00-03:00",
       "fecha_raw": "09/12/2026 13:43 hs",
-      "antiguedad_horas": 19.5,
+      "antiguedad_horas": 20.0,
       "timestamp": 1796834580.0,
       "peso": 1.2
     },
@@ -129,19 +129,19 @@
       "fecha": "09/12/2026 12:53",
       "fecha_iso": "2026-12-09T12:53:00-03:00",
       "fecha_raw": "09/12/2026 12:53 hs",
-      "antiguedad_horas": 20.4,
+      "antiguedad_horas": 20.9,
       "timestamp": 1796831580.0,
       "peso": 1.1
     },
     {
-      "titulo": "Jugadores de Peñarol cumplieron promesa de ir en bici hasta San Cono: las fotos y videos",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb0NyRDdCOHdUa3E2djVhRDNVeE5ZbVdqZnVuSWJqUWdlSnAyODl4Ny1mODJYQ0dxblM5RGdweVk1dDAzOWlPT0o5RzVod3luV0xIUDVNeWdDcUJWcVJBMXVFTWVka3BDVVNKTnVGYjRfQ3Joa0dxYnQ2RFBjZ0dEa2tpMWdaWko5RUdvRldkbVFnTTlJTmlHVG5HTF96NjRrVWRJZy1Id3lWX3N4UkdkN1o3ZjR6S3JUNGxSMkl6WGFpSGU2R1dfMDNScnFJc2U10gH0AUFVX3lxTE5yc1FTTU4xdE5LSDdCY2VqdjFRc20wdzExTVVQMFBYd0J1bF9XX1pTYlk3QmUtNjRkN3B5dVZpRUxDN1Y4ZE04VHhEZ2JwUGRPbG5ycVNXSFpFTmlrX0lrNnppa2xLQmFCSENnNjdQaF9RdXJGbzlQTk5xOTRVU0x1Z0dqMHhXWUYtU3p2bHdOLTFiWTFhVHZkamtZdWpBZVBaUlhDd2p6ZkNLZ3dXRW1WUG91VVFvUC1Ib3oxSzhGVkhKVTI0RHFMWkZVNzNwOHRLWUN1dExYd2dwbkZWQkNOcVEwVlpGcHpxSklSUC1ON3FNbV8?oc=5",
+      "titulo": "Jugadores de Peñarol cumplieron promesa de ir en bici hasta San Cono por ser campeones",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcGQ4NFZ0MDNBbE4tVTZnVThmM09BQ2RCejg2NE12Z2JGNG9QYXFFLV9xY0IxZ0FDSmJpaXFxQ1hLd3hQblpfWFVnbmcwaXdlY2xRQlJKdld2N2JBV2ZCU1NsQk1LWWYyUWRhMWFkMXNqNWp4ekZyelFwOHVDQ0F3cG02NU5HcTZReVpiQnhqeUJmcVZuOVlCMW1qbkRZS3IteFk2NlBrSEpUcGFPVUtNU0hha3Rnb2xfcTNySFJZSzFUclQwR2FLSlZrb1ZkaEXSAfMBQVVfeXFMTmlBeUI3c0tHU1ppb0JxdHpfTFFNM2NWdHpJakVrdDNubmFVOTYtY2kyLXVjOGJhRDAwcWEzZkx6T2UyeUVQX1VlNndvdkY0ZVd1c0ZqX3MyUGVRWFNVVUxVR3c2QWpsMlc2VUJLVUo4QXk1Vm5ORHlzTnl2T1ZQRWoxd3UxQUV0cF9hWWNSVXlFUENzVFZPenY2UFFKbHRIMkR4MUs4Qk43TUNMcEZKYnM3RWE2REp2czJzTjUtREduYlhFNDJvb0VLckVlZ1FuMHFZSmR5MDl4UmlDdTJwZ1lPanhWZUVoY184OWFEV04wbWx3?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 09/12/2026 a las 10:29 hs.",
       "fuente": "FútbolUy (Montevideo Portal)",
       "fecha": "09/12/2026 10:29",
       "fecha_iso": "2026-12-09T10:29:00-03:00",
       "fecha_raw": "09/12/2026 10:29 hs",
-      "antiguedad_horas": 22.8,
+      "antiguedad_horas": 23.3,
       "timestamp": 1796822940.0,
       "peso": 1.2
     },
@@ -153,7 +153,7 @@
       "fecha": "09/12/2026 09:00",
       "fecha_iso": "2026-12-09T09:00:00-03:00",
       "fecha_raw": "09/12/2026 09:00 hs",
-      "antiguedad_horas": 24.3,
+      "antiguedad_horas": 24.8,
       "timestamp": 1796817600.0,
       "peso": 1.2
     },
@@ -165,7 +165,7 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 36.2,
+      "antiguedad_horas": 36.7,
       "timestamp": 1796774464.0,
       "peso": 1.25
     },
@@ -177,7 +177,7 @@
       "fecha": "08/12/2026 19:44",
       "fecha_iso": "2026-12-08T19:44:52-03:00",
       "fecha_raw": "08/12/2026 19:44 hs",
-      "antiguedad_horas": 37.5,
+      "antiguedad_horas": 38.0,
       "timestamp": 1796769892.0,
       "peso": 1.25
     },
@@ -189,7 +189,7 @@
       "fecha": "08/12/2026 15:50",
       "fecha_iso": "2026-12-08T15:50:00-03:00",
       "fecha_raw": "08/12/2026 15:50 hs",
-      "antiguedad_horas": 41.4,
+      "antiguedad_horas": 41.9,
       "timestamp": 1796755800.0,
       "peso": 1.2
     },
@@ -201,7 +201,7 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 47.2,
+      "antiguedad_horas": 47.7,
       "timestamp": 1796734980.0,
       "peso": 1.2
     }
