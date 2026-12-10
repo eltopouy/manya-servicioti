@@ -1,5 +1,5 @@
 {
-  "actualizado": "09/12/2026 21:15",
+  "actualizado": "09/12/2026 21:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -61,7 +61,7 @@
       "fecha": "09/12/2026 17:34",
       "fecha_iso": "2026-12-09T17:34:12-03:00",
       "fecha_raw": "09/12/2026 17:34 hs",
-      "antiguedad_horas": 3.7,
+      "antiguedad_horas": 4.2,
       "timestamp": 1796848452.0,
       "peso": 1.25
     },
@@ -73,7 +73,7 @@
       "fecha": "09/12/2026 14:20",
       "fecha_iso": "2026-12-09T14:20:00-03:00",
       "fecha_raw": "09/12/2026 14:20 hs",
-      "antiguedad_horas": 6.9,
+      "antiguedad_horas": 7.4,
       "timestamp": 1796836800.0,
       "peso": 1.2
     },
@@ -85,7 +85,7 @@
       "fecha": "09/12/2026 13:43",
       "fecha_iso": "2026-12-09T13:43:00-03:00",
       "fecha_raw": "09/12/2026 13:43 hs",
-      "antiguedad_horas": 7.5,
+      "antiguedad_horas": 8.0,
       "timestamp": 1796834580.0,
       "peso": 1.2
     },
@@ -97,9 +97,21 @@
       "fecha": "09/12/2026 12:53",
       "fecha_iso": "2026-12-09T12:53:00-03:00",
       "fecha_raw": "09/12/2026 12:53 hs",
-      "antiguedad_horas": 8.4,
+      "antiguedad_horas": 8.9,
       "timestamp": 1796831580.0,
       "peso": 1.1
+    },
+    {
+      "titulo": "Jugadores de Peñarol cumplieron promesa de ir en bici hasta San Cono por ser campeones",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcGQ4NFZ0MDNBbE4tVTZnVThmM09BQ2RCejg2NE12Z2JGNG9QYXFFLV9xY0IxZ0FDSmJpaXFxQ1hLd3hQblpfWFVnbmcwaXdlY2xRQlJKdld2N2JBV2ZCU1NsQk1LWWYyUWRhMWFkMXNqNWp4ekZyelFwOHVDQ0F3cG02NU5HcTZReVpiQnhqeUJmcVZuOVlCMW1qbkRZS3IteFk2NlBrSEpUcGFPVUtNU0hha3Rnb2xfcTNySFJZSzFUclQwR2FLSlZrb1ZkaEXSAfMBQVVfeXFMTmlBeUI3c0tHU1ppb0JxdHpfTFFNM2NWdHpJakVrdDNubmFVOTYtY2kyLXVjOGJhRDAwcWEzZkx6T2UyeUVQX1VlNndvdkY0ZVd1c0ZqX3MyUGVRWFNVVUxVR3c2QWpsMlc2VUJLVUo4QXk1Vm5ORHlzTnl2T1ZQRWoxd3UxQUV0cF9hWWNSVXlFUENzVFZPenY2UFFKbHRIMkR4MUs4Qk43TUNMcEZKYnM3RWE2REp2czJzTjUtREduYlhFNDJvb0VLckVlZ1FuMHFZSmR5MDl4UmlDdTJwZ1lPanhWZUVoY184OWFEV04wbWx3?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 09/12/2026 a las 10:29 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "09/12/2026 10:29",
+      "fecha_iso": "2026-12-09T10:29:00-03:00",
+      "fecha_raw": "09/12/2026 10:29 hs",
+      "antiguedad_horas": 11.3,
+      "timestamp": 1796822940.0,
+      "peso": 1.2
     },
     {
       "titulo": "Freddy García sobre su candidatura a presidente de Peñarol: “Vamos a pegar una sorpresa”",
@@ -109,7 +121,7 @@
       "fecha": "09/12/2026 09:00",
       "fecha_iso": "2026-12-09T09:00:00-03:00",
       "fecha_raw": "09/12/2026 09:00 hs",
-      "antiguedad_horas": 12.3,
+      "antiguedad_horas": 12.8,
       "timestamp": 1796817600.0,
       "peso": 1.2
     },
@@ -121,8 +133,20 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 24.2,
+      "antiguedad_horas": 24.7,
       "timestamp": 1796774464.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Juan Pedro Damiani en el cierre de su campaña para las elecciones de Peñarol: \"Soy el candidato más grande, con más años, del club más grande y con más años\"",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVEtsNVM3SEU3ajA2YmljZFhpVG5ULVB5djN3cWlBNWFYaFZjcmNjaFFVTlBZMGtIYWcxcG9wZXhqTHlvNkxRd3RycUhZSlc2MC1tSlV2c2dyZkFDdWk2SkVmcHEtd3FvNzJRSFhYOS1nQUpxS3hUNlZZZy16ejlmU1h1aDZGUVRNenR2R0ZoNDNwOHRCaFF4c2lkZ0o3ejVyYmJEbzRwdUNJLVIxT3hVWHM4azJwMFBMOGJxYXJQRDF6ZUJsNlRMbVdpQ1JxMjQzYk85TUZJY1ZYdHlIaUdQQkF4aV9YdnhCQW9F0gHwAUFVX3lxTFBONnd4bHNuSklaN3BwRjVid2JFaFMyNzlWb3RsYWgzQXdFY2UzM1h4UDRWWXlEWnMzVlo2bTQzcVNoRDFvMnNxbG5XbjducGZqM3dpMlJQZ2NKNXpjNnJlZVU1dk1IOWJHVThxQmFyaU8xTjhocVdiM1VVQU1acWpLTi1oSFFHWTZQT1VsZTgwZW1GSVNJN25zRzZaZ3YzTDQ2UEY0b2RPUjM2U2E0SzhEMEpaQlBTVDZURnNCdFktNVZsbEZ1bF84TTg4aG9wYWlfdkVVUTVYbjc4MFpDZzBobWgzZkd6a2RadUs5WWp0LQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 08/12/2026 a las 19:44 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "08/12/2026 19:44",
+      "fecha_iso": "2026-12-08T19:44:52-03:00",
+      "fecha_raw": "08/12/2026 19:44 hs",
+      "antiguedad_horas": 26.0,
+      "timestamp": 1796769892.0,
       "peso": 1.25
     },
     {
@@ -133,7 +157,7 @@
       "fecha": "08/12/2026 15:50",
       "fecha_iso": "2026-12-08T15:50:00-03:00",
       "fecha_raw": "08/12/2026 15:50 hs",
-      "antiguedad_horas": 29.4,
+      "antiguedad_horas": 29.9,
       "timestamp": 1796755800.0,
       "peso": 1.2
     },
@@ -145,33 +169,9 @@
       "fecha": "08/12/2026 11:40",
       "fecha_iso": "2026-12-08T11:40:00-03:00",
       "fecha_raw": "08/12/2026 11:40 hs",
-      "antiguedad_horas": 33.6,
+      "antiguedad_horas": 34.1,
       "timestamp": 1796740800.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Peñarol celebró el título de campeón con festejo íntimo y jugadores se animaron a cantar",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNTBhYnZoc3dsNGV0OFlOUlJsd1JYU3J0bThLdW9pVkp3QzJBYllZZDVacC1zWU1QdnZubld2SEptWmhlWDFOR1EtQzZkeG1pNXlIX09Ia3BqbHZyRUEyNS1ma3JpMV94WjNYUnRBRGI3WHhaV3MxcHRadlcwMnlrRFh3VnpBelgyckZ6YWR0M3NJLVZ3X3gzT050T1M4UTYxN1hGUU80cUR6VnRZclU3MGt1S2VGczRhSkVTTlNhNXhhS0JlNUh4RElnb0JkV1o3QUE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 08/12/2026 a las 10:03 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "08/12/2026 10:03",
-      "fecha_iso": "2026-12-08T10:03:00-03:00",
-      "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 35.2,
-      "timestamp": 1796734980.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Alonso explicó por qué no entregó el trofeo a Peñarol y cargó contra Ruglio: \"Crea relatos, miente y genera violencia\"",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT1BXdE9wVExSTzNIQ0l1SkdNZmJRa3h1Q3gzTWVCY0xUSDlKNG9PUDluVEk0blNGWXZpaWtDVjBkbU0xNmVZcXZlajlkNGRMZzFjaU52TzBOWWZONXBRdXZpNDFhM0JmU0RXWWs3Z2JoT1BkdkJibDBzQW5tci1HM2hLQlpNejRIcUNsOEFWaTlaQlJUZDBKZ2trMU9KRmdkTi14RW1wNkloSFh5aVQ3dXZnbnVhQk91emphX1hxbUZfanhlTF9oNWFZbnhrVjc3azExLVRRRUo1QVZ6bFAxTzdRcHI4OUJQS0E?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 08/12/2026 a las 09:25 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "08/12/2026 09:25",
-      "fecha_iso": "2026-12-08T09:25:18-03:00",
-      "fecha_raw": "08/12/2026 09:25 hs",
-      "antiguedad_horas": 35.8,
-      "timestamp": 1796732718.0,
-      "peso": 1.25
     }
   ]
 }
