@@ -1,5 +1,5 @@
 {
-  "actualizado": "10/12/2026 13:45",
+  "actualizado": "10/12/2026 14:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -86,6 +86,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "\"Voten bien, no se coman el cuento\": Ruglio apuntó contra Damiani por sostener cargos tras \"dar manija a la gente\"",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUlN6UEE0SHNfU3FkcWM0QUpWVS1Td3kwekZQZFRxWjZqdEt2S3dpMXZtY09HX2VWc0FYelN1dGFpSTVqUzFlODAyNWhsZUZvOEhVU09KRk11N1ZWVmdtNXlWYWotZlpVS0dLNmpjUVpqZWlFcEZVMUlfU1dJci1oU2xxbDJOb3lQbVkxUUswRllTTFFFS05hbTAwN1JoakVSZGlNdjR3QWJVOTRpNUFVQjlyTkFpemhQWlVpaVE0VW94NVBuRWFhb1lGckpETTRYX3VoaXRVSWp6Q1htcGxfODk2QQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 13:34 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "10/12/2026 13:34",
+      "fecha_iso": "2026-12-10T13:34:13-03:00",
+      "fecha_raw": "10/12/2026 13:34 hs",
+      "antiguedad_horas": 0.7,
+      "timestamp": 1796920453.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Marcelo Rodríguez, director deportivo de Peñarol: \"Si los candidatos ya tienen DT, ¿a qué me voy a quedar?\"",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRmNKOV9JYWdadEN4UkdIcGl6WXlEdUJUOUctc2dILVlHZkhOdHJ4WFB1Zmp2RE1IVFBqV0xzSWhWZmNvX1A0aTJRazVkRU0xZUwxRDZPSVgxOHJpR2c3R1dvZTNLdW9zWXVKM3JqRUt1VHJVMV9aRGR1QVFtN1pxN3RwLURTTHlFckY2ZGktbFJ3WGVJS1M4a1ltZ2k4TGV5OFNPZzNWT1Z1YUR3ay1vRW1yN3dPckdJNVlUZkNKcE5zN0N2UUhLZXVZZG9Vc01kc2hqWVptRnk?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 11:55 hs.",
@@ -93,9 +105,21 @@
       "fecha": "10/12/2026 11:55",
       "fecha_iso": "2026-12-10T11:55:08-03:00",
       "fecha_raw": "10/12/2026 11:55 hs",
-      "antiguedad_horas": 1.8,
+      "antiguedad_horas": 2.3,
       "timestamp": 1796914508.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol: Marcelo Rodríguez habló de su incidente con familia de exjuvenil que se viralizó",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOVBXakMzRlZxZm0zQU12dy1TSldtTDFhM2dhS3YwR2Q0eUU3M0pYVkNaWm9nR2dpWU9zRmZ2WUtVb1pfQmJuR2gzSmVZWDhaQ1dnWm1zR0ltRVpmM3VsblRoWDhUSnNuZ0V2TmluaVc5NWNpX01DTkdZYXRXWFl3YUNEb3ZKTjlLemZWLVUyQWVqZ3N5dmR4RHRsOTVmUWl1dEJfOW11YUlmQW51VnFxSXVUaFo3RFdmTDNmTTFKaGlvWnhtV25OR2Z2Zjl2OFQ0Z1HSAfYBQVVfeXFMUDREcE04VEhWRGJQVDJTbWE5OVhXSkNkYmo1bkZkTlc4R0ZBYmx5LVgtUUNneTBDVVpka0Z2SFZPSEhHaW44WlVDc2xmcmlGcVh0YncxdlJsblNTVld2TTBYanNaNE5hRHN2ajRPTGt3M19qYm1abDREaFd3Q1JUanBUMldHb3pFZ2R4RkEtVE95QXZ6QUgxbDU5NFp3QlctVEQyb3JHZXM4TkZRU0cxaW5DUGwyZEZ2MGlvSDhTMzlKUW1Hb2xwUUEyakR6WTR3UndPa2VpWjN0Szh3cVZmNGQ2M3FaS2lITnI1TkFYcVc5dUV5OEd3?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 11:05 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "10/12/2026 11:05",
+      "fecha_iso": "2026-12-10T11:05:00-03:00",
+      "fecha_raw": "10/12/2026 11:05 hs",
+      "antiguedad_horas": 3.2,
+      "timestamp": 1796911500.0,
+      "peso": 1.2
     },
     {
       "titulo": "BCLA: pelea entre jugadores de Peñarol y Ferro terminó con incidentes entre hinchas",
@@ -105,7 +129,7 @@
       "fecha": "10/12/2026 08:22",
       "fecha_iso": "2026-12-10T08:22:00-03:00",
       "fecha_raw": "10/12/2026 08:22 hs",
-      "antiguedad_horas": 5.4,
+      "antiguedad_horas": 5.9,
       "timestamp": 1796901720.0,
       "peso": 1.2
     },
@@ -117,21 +141,9 @@
       "fecha": "09/12/2026 21:58",
       "fecha_iso": "2026-12-09T21:58:23-03:00",
       "fecha_raw": "09/12/2026 21:58 hs",
-      "antiguedad_horas": 15.8,
+      "antiguedad_horas": 16.3,
       "timestamp": 1796864303.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "“El mejor equipo del año”: Abel Hernández cumplió su promesa y vive “su sueño con Peñarol”",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZUE0QXZGQkx6ZE5hTGF5cC1BNTVXSmtmLWVvZTRWZUNkX2pYTVBGM3BZOXNUWmJ1UlJta0lBbjVvdXM2RFJQVWF2UjBJTkhVWHgzSHNlUEJRejloSGFNRTZuUnFDbm9RWjF2MXBrTFB1Rmlabm9kOHM0ejA5ZVJpTlhCby0tdlRrNjZSMmh3T1lyajlCNHU4dk9xbDVEcVBpMVhHSjhicWVKS0xnS3B5U29QbXhWbW5SLXhYd0NVdUotaFNITHNDcm5OQmozbTlfaVE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 09/12/2026 a las 18:36 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "09/12/2026 18:36",
-      "fecha_iso": "2026-12-09T18:36:00-03:00",
-      "fecha_raw": "09/12/2026 18:36 hs",
-      "antiguedad_horas": 19.2,
-      "timestamp": 1796852160.0,
-      "peso": 1.2
     },
     {
       "titulo": "Aguirre se despidió de Peñarol: del “estoy un poco triste” a cómo vivió el cierre del año",
@@ -141,7 +153,7 @@
       "fecha": "09/12/2026 14:20",
       "fecha_iso": "2026-12-09T14:20:00-03:00",
       "fecha_raw": "09/12/2026 14:20 hs",
-      "antiguedad_horas": 23.4,
+      "antiguedad_horas": 23.9,
       "timestamp": 1796836800.0,
       "peso": 1.2
     },
@@ -153,7 +165,7 @@
       "fecha": "09/12/2026 13:43",
       "fecha_iso": "2026-12-09T13:43:00-03:00",
       "fecha_raw": "09/12/2026 13:43 hs",
-      "antiguedad_horas": 24.0,
+      "antiguedad_horas": 24.5,
       "timestamp": 1796834580.0,
       "peso": 1.2
     },
@@ -165,20 +177,20 @@
       "fecha": "09/12/2026 12:53",
       "fecha_iso": "2026-12-09T12:53:00-03:00",
       "fecha_raw": "09/12/2026 12:53 hs",
-      "antiguedad_horas": 24.9,
+      "antiguedad_horas": 25.4,
       "timestamp": 1796831580.0,
       "peso": 1.1
     },
     {
-      "titulo": "Freddy García sobre su candidatura a presidente de Peñarol: “Vamos a pegar una sorpresa”",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPak4yTDRsbzlOck83dWZSUGp5djUwbngyNjE0cU9EUGNMOFUxeHlHcFBHc2JHR2xsQi04am14dXA2R1hZUE1neFZ2Nk9fZXg0RzI0UUdFUXNYMVd0MEtvcFRndDNEVTA0Nl9ablJyakwwUWtrdU5kTEJvNnBHY0pfMGFKT0sxNVdKTjNMckV5NUhZcmw0aW9qYmhpTTg0ckplNHVod21BRVpaZ0x2ZFl6UDhlaEpROWptdWFSUzlnei1pRElGT2huNTZmS3NMaFZl0gH0AUFVX3lxTFB3N2haMHdOcjRydFlBQkU0SkRZNVVXbnMyVEZSM1RvLUZRaXIwblIyN1EtMm1weVlwWUtIZ1BkbWhmcmRKYnNmSlU1SmU0SFpoMG9kOVVqYXNUcjFMTGdWV3pYM2hTTnFZeXpRc1lNV2FxSjBKeDAtUGlCLW15MUtCTEdCTlNOamNHaGRMOEktUkpIZWJwc2k3anduMG5TT0w5QUhYNnFpRVhjWTFHMzJZMjhnQjFHanF4RjdLb2ZLWV9oOUpIVTFKNFQwNEdnMEtUVXFrUDR6V0N5UGJ2QVFEYnBUcXJWamFubkpRVjBIQ0NvWFc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 09/12/2026 a las 09:00 hs.",
+      "titulo": "Jugadores de Peñarol cumplieron promesa de ir en bici hasta San Cono: las fotos y videos",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb0NyRDdCOHdUa3E2djVhRDNVeE5ZbVdqZnVuSWJqUWdlSnAyODl4Ny1mODJYQ0dxblM5RGdweVk1dDAzOWlPT0o5RzVod3luV0xIUDVNeWdDcUJWcVJBMXVFTWVka3BDVVNKTnVGYjRfQ3Joa0dxYnQ2RFBjZ0dEa2tpMWdaWko5RUdvRldkbVFnTTlJTmlHVG5HTF96NjRrVWRJZy1Id3lWX3N4UkdkN1o3ZjR6S3JUNGxSMkl6WGFpSGU2R1dfMDNScnFJc2U10gH0AUFVX3lxTE5yc1FTTU4xdE5LSDdCY2VqdjFRc20wdzExTVVQMFBYd0J1bF9XX1pTYlk3QmUtNjRkN3B5dVZpRUxDN1Y4ZE04VHhEZ2JwUGRPbG5ycVNXSFpFTmlrX0lrNnppa2xLQmFCSENnNjdQaF9RdXJGbzlQTk5xOTRVU0x1Z0dqMHhXWUYtU3p2bHdOLTFiWTFhVHZkamtZdWpBZVBaUlhDd2p6ZkNLZ3dXRW1WUG91VVFvUC1Ib3oxSzhGVkhKVTI0RHFMWkZVNzNwOHRLWUN1dExYd2dwbkZWQkNOcVEwVlpGcHpxSklSUC1ON3FNbV8?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 09/12/2026 a las 10:29 hs.",
       "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "09/12/2026 09:00",
-      "fecha_iso": "2026-12-09T09:00:00-03:00",
-      "fecha_raw": "09/12/2026 09:00 hs",
-      "antiguedad_horas": 28.8,
-      "timestamp": 1796817600.0,
+      "fecha": "09/12/2026 10:29",
+      "fecha_iso": "2026-12-09T10:29:00-03:00",
+      "fecha_raw": "09/12/2026 10:29 hs",
+      "antiguedad_horas": 27.8,
+      "timestamp": 1796822940.0,
       "peso": 1.2
     },
     {
@@ -189,20 +201,8 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 40.7,
+      "antiguedad_horas": 41.2,
       "timestamp": 1796774464.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Juan Pedro Damiani en el cierre de su campaña para las elecciones de Peñarol: \"Soy el candidato más grande, con más años, del club más grande y con más años\"",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVEtsNVM3SEU3ajA2YmljZFhpVG5ULVB5djN3cWlBNWFYaFZjcmNjaFFVTlBZMGtIYWcxcG9wZXhqTHlvNkxRd3RycUhZSlc2MC1tSlV2c2dyZkFDdWk2SkVmcHEtd3FvNzJRSFhYOS1nQUpxS3hUNlZZZy16ejlmU1h1aDZGUVRNenR2R0ZoNDNwOHRCaFF4c2lkZ0o3ejVyYmJEbzRwdUNJLVIxT3hVWHM4azJwMFBMOGJxYXJQRDF6ZUJsNlRMbVdpQ1JxMjQzYk85TUZJY1ZYdHlIaUdQQkF4aV9YdnhCQW9F0gHwAUFVX3lxTFBONnd4bHNuSklaN3BwRjVid2JFaFMyNzlWb3RsYWgzQXdFY2UzM1h4UDRWWXlEWnMzVlo2bTQzcVNoRDFvMnNxbG5XbjducGZqM3dpMlJQZ2NKNXpjNnJlZVU1dk1IOWJHVThxQmFyaU8xTjhocVdiM1VVQU1acWpLTi1oSFFHWTZQT1VsZTgwZW1GSVNJN25zRzZaZ3YzTDQ2UEY0b2RPUjM2U2E0SzhEMEpaQlBTVDZURnNCdFktNVZsbEZ1bF84TTg4aG9wYWlfdkVVUTVYbjc4MFpDZzBobWgzZkd6a2RadUs5WWp0LQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 08/12/2026 a las 19:44 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "08/12/2026 19:44",
-      "fecha_iso": "2026-12-08T19:44:52-03:00",
-      "fecha_raw": "08/12/2026 19:44 hs",
-      "antiguedad_horas": 42.0,
-      "timestamp": 1796769892.0,
       "peso": 1.25
     }
   ]
