@@ -1,5 +1,5 @@
 {
-  "actualizado": "09/12/2026 21:45",
+  "actualizado": "09/12/2026 22:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -54,18 +54,6 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Este jueves reclamá gratis tu póster gigante de Peñarol campeón de Liga AUF Uruguaya con el diario El País",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUlFGMGQyVlJTRTF0cGlsT3V5VERKdWtEZlJoM1Z4YmwtdUs0blN5N0RqOEVtdUZFc2hOZTNLRlNLLVhYN25maDU2M0tlTFZaSFpFSnVJWDlUWlJhS1d1T3IzNkR3bVdyV1ktQndzZWI5RjFmZ3hlRWhIbGJzTnRlSXpHS1JSbTh6bG5hQ2lnTEhWQzFyUEdzcVl4N0FYbDF0RXpFUkVZU3pWQmthUlJyRWYxTHNjTk94WEJveExnaDUzcjh3RklGVzZ6S2dteTBFeDNqbm5PZnREN2tGdUNwag?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 09/12/2026 a las 17:34 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "09/12/2026 17:34",
-      "fecha_iso": "2026-12-09T17:34:12-03:00",
-      "fecha_raw": "09/12/2026 17:34 hs",
-      "antiguedad_horas": 4.2,
-      "timestamp": 1796848452.0,
-      "peso": 1.25
-    },
-    {
       "titulo": "Aguirre se despidió de Peñarol: del “estoy un poco triste” a cómo vivió el cierre del año",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUUFGMzlFMlJrQzFXd0lJUV9uT0ZxZE9NR0I3YmYxRUl0MXVEVXJ3b1d6YlVVTVdOTDRGMEhmTFRWSGtsWXl5WHI5Q1JfWkVTbEZlUVFyS280V0Z6NDB6Vmgxb21xbVliYndkRm9FcndkVXJsaU9RM1JrY09uM1BYelJKWDlvaVczYW1BaXhEazQxbWxsYlNKekVPclpSMVNhWUhRUWJWaFpqYUVNR0ZpU1B6V2FpTjRLQ1YzLW0xTW5sRG9WU3lEUktMRFBxYjQ?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 09/12/2026 a las 14:20 hs.",
@@ -73,7 +61,7 @@
       "fecha": "09/12/2026 14:20",
       "fecha_iso": "2026-12-09T14:20:00-03:00",
       "fecha_raw": "09/12/2026 14:20 hs",
-      "antiguedad_horas": 7.4,
+      "antiguedad_horas": 7.9,
       "timestamp": 1796836800.0,
       "peso": 1.2
     },
@@ -85,7 +73,7 @@
       "fecha": "09/12/2026 13:43",
       "fecha_iso": "2026-12-09T13:43:00-03:00",
       "fecha_raw": "09/12/2026 13:43 hs",
-      "antiguedad_horas": 8.0,
+      "antiguedad_horas": 8.5,
       "timestamp": 1796834580.0,
       "peso": 1.2
     },
@@ -97,7 +85,7 @@
       "fecha": "09/12/2026 12:53",
       "fecha_iso": "2026-12-09T12:53:00-03:00",
       "fecha_raw": "09/12/2026 12:53 hs",
-      "antiguedad_horas": 8.9,
+      "antiguedad_horas": 9.4,
       "timestamp": 1796831580.0,
       "peso": 1.1
     },
@@ -109,7 +97,7 @@
       "fecha": "09/12/2026 10:29",
       "fecha_iso": "2026-12-09T10:29:00-03:00",
       "fecha_raw": "09/12/2026 10:29 hs",
-      "antiguedad_horas": 11.3,
+      "antiguedad_horas": 11.8,
       "timestamp": 1796822940.0,
       "peso": 1.2
     },
@@ -121,9 +109,21 @@
       "fecha": "09/12/2026 09:00",
       "fecha_iso": "2026-12-09T09:00:00-03:00",
       "fecha_raw": "09/12/2026 09:00 hs",
-      "antiguedad_horas": 12.8,
+      "antiguedad_horas": 13.3,
       "timestamp": 1796817600.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Ferro vs. Peñarol por la Basketball Champions League Americas: hora y dónde ver el debut del Carbonero",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcXZqUTFLRzJvTnR0R1d4STRiUFBsNGFZcmhkaTUyazZqTmtJbFJhRG52WHNqYnhwc1hIWFhIYUhJdVdGS0xGV1J4SEFVZHM1eWctV0tVc1E4eXZhb1VfQ05OYjdWRjdLc3ltazhjZGU0RGlPTk56dG54YUI5dmx5UFI5bThORHBDVFpVOHU2Wmx6b2pWS2ZUazRIeUZ0Mzhya3Y2VEhPcjUzTmk5WjZXN2JVZG52SmE2WFpDM1lhMVlNVE54c2t4YkN0dDJVZTlkaDVzeW9pT1NRZ29nRVE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 09/12/2026 a las 04:32 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "09/12/2026 04:32",
+      "fecha_iso": "2026-12-09T04:32:27-03:00",
+      "fecha_raw": "09/12/2026 04:32 hs",
+      "antiguedad_horas": 17.7,
+      "timestamp": 1796801547.0,
+      "peso": 1.25
     },
     {
       "titulo": "Ruglio acompañará a Solomita para \"armar el super equipo de Peñarol\": el plazo que definió y a qué jugadores apunta",
@@ -133,7 +133,7 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 24.7,
+      "antiguedad_horas": 25.2,
       "timestamp": 1796774464.0,
       "peso": 1.25
     },
@@ -145,7 +145,7 @@
       "fecha": "08/12/2026 19:44",
       "fecha_iso": "2026-12-08T19:44:52-03:00",
       "fecha_raw": "08/12/2026 19:44 hs",
-      "antiguedad_horas": 26.0,
+      "antiguedad_horas": 26.5,
       "timestamp": 1796769892.0,
       "peso": 1.25
     },
@@ -157,20 +157,20 @@
       "fecha": "08/12/2026 15:50",
       "fecha_iso": "2026-12-08T15:50:00-03:00",
       "fecha_raw": "08/12/2026 15:50 hs",
-      "antiguedad_horas": 29.9,
+      "antiguedad_horas": 30.4,
       "timestamp": 1796755800.0,
       "peso": 1.2
     },
     {
-      "titulo": "“No descarto poder jugar con la Celeste”: el sorpresivo comentario de Leonel Jaime",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZzFZQTdKUVdsSG9CeU9YUm9ZTmZnVFVFVnlkVHpDNkNLSl9leWJwbXRIcDFKNmtDX0l4YzMwdE5sUTQxVVM1Sk5LU0FLYlNCNFFEX2pqWklidEdDS0dKdDBXTWVwWTZwdEVBM0lLcVA3bkt2Mm5wejNpeUdtUDUyUkxtc2ZocnA1VmN4cF81X09NSUsxUVhBV0kzNGRmaDVpTmV6NEtZQ094a1VXOWZiNGswTkIyUUxxOXREVW0zT3k0cXQ0d3g3b9IB7AFBVV95cUxQYlVoRlVTZ2ZQaEM4V0VuRXlPWDlQZUpvVWhKRW1rVVdBbEFGc2lWY0Jjcm1GNFRiaWgtZDhINkJoQWdfbWI1eFVSOFhqb0hqSHljSS1qY1N1MGNUd1VlSUVxX0VmWGJHZGRDSVJkQlRoZnNmOG5FaVkzSmhwN0FZZi05TTYxTnVEZVRHMmxRckxnamw4MmtPT21ZbjVnbHBQNXJteHAyMWZ6ZFBBODVnZmh1SkJ6amdQb1lObkhDd2h4T3hOSHc2RFZqV1RaNGdxY0U5OTNGakRZVDh1OUNibHp0TUpMRFFxTWh2WA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 08/12/2026 a las 11:40 hs.",
+      "titulo": "Peñarol celebró el título de campeón con festejo íntimo y jugadores se animaron a cantar",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNTBhYnZoc3dsNGV0OFlOUlJsd1JYU3J0bThLdW9pVkp3QzJBYllZZDVacC1zWU1QdnZubld2SEptWmhlWDFOR1EtQzZkeG1pNXlIX09Ia3BqbHZyRUEyNS1ma3JpMV94WjNYUnRBRGI3WHhaV3MxcHRadlcwMnlrRFh3VnpBelgyckZ6YWR0M3NJLVZ3X3gzT050T1M4UTYxN1hGUU80cUR6VnRZclU3MGt1S2VGczRhSkVTTlNhNXhhS0JlNUh4RElnb0JkV1o3QUE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 08/12/2026 a las 10:03 hs.",
       "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "08/12/2026 11:40",
-      "fecha_iso": "2026-12-08T11:40:00-03:00",
-      "fecha_raw": "08/12/2026 11:40 hs",
-      "antiguedad_horas": 34.1,
-      "timestamp": 1796740800.0,
+      "fecha": "08/12/2026 10:03",
+      "fecha_iso": "2026-12-08T10:03:00-03:00",
+      "fecha_raw": "08/12/2026 10:03 hs",
+      "antiguedad_horas": 36.2,
+      "timestamp": 1796734980.0,
       "peso": 1.2
     }
   ]
