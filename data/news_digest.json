@@ -1,5 +1,5 @@
 {
-  "actualizado": "10/12/2026 12:45",
+  "actualizado": "10/12/2026 13:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -86,6 +86,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Marcelo Rodríguez, director deportivo de Peñarol: \"Si los candidatos ya tienen DT, ¿a qué me voy a quedar?\"",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRmNKOV9JYWdadEN4UkdIcGl6WXlEdUJUOUctc2dILVlHZkhOdHJ4WFB1Zmp2RE1IVFBqV0xzSWhWZmNvX1A0aTJRazVkRU0xZUwxRDZPSVgxOHJpR2c3R1dvZTNLdW9zWXVKM3JqRUt1VHJVMV9aRGR1QVFtN1pxN3RwLURTTHlFckY2ZGktbFJ3WGVJS1M4a1ltZ2k4TGV5OFNPZzNWT1Z1YUR3ay1vRW1yN3dPckdJNVlUZkNKcE5zN0N2UUhLZXVZZG9Vc01kc2hqWVptRnk?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 11:55 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "10/12/2026 11:55",
+      "fecha_iso": "2026-12-10T11:55:08-03:00",
+      "fecha_raw": "10/12/2026 11:55 hs",
+      "antiguedad_horas": 1.3,
+      "timestamp": 1796914508.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Ferro 81-91 Peñarol por la Basketball Champions League Americas: el Carbonero debutó con triunfo en Argentina",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNclZaQU1EUm5rX0UwSHM5QndmbnM5djJtbzFHRHJ3WXlzRlZMM3VJdldTSEJuTFVReThuZHlGb1VLY3FJVENjWlhaNjQ1NUJrSC1OTzJ3NmlFZTB2SUNqa3dCd2ROTnYtbnhyUWFzVzdnWFlBVXhTRGxQVTMyOXBPbFQ0cGlBRE5SQlJ0NGhPZ0M4MlcxalY5Z200TkRhbWJVRlAxbVQwbTREOElhT3c0Zkhrd1ZfeVZZOThSaFpmMzVGekVSbjJVYm40c3dhQzBXY3pHMmtWeWhySUpkajNZSUxaUGs?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 09/12/2026 a las 21:58 hs.",
@@ -93,7 +105,7 @@
       "fecha": "09/12/2026 21:58",
       "fecha_iso": "2026-12-09T21:58:23-03:00",
       "fecha_raw": "09/12/2026 21:58 hs",
-      "antiguedad_horas": 14.8,
+      "antiguedad_horas": 15.3,
       "timestamp": 1796864303.0,
       "peso": 1.25
     },
@@ -105,7 +117,7 @@
       "fecha": "09/12/2026 14:20",
       "fecha_iso": "2026-12-09T14:20:00-03:00",
       "fecha_raw": "09/12/2026 14:20 hs",
-      "antiguedad_horas": 22.4,
+      "antiguedad_horas": 22.9,
       "timestamp": 1796836800.0,
       "peso": 1.2
     },
@@ -117,9 +129,21 @@
       "fecha": "09/12/2026 13:43",
       "fecha_iso": "2026-12-09T13:43:00-03:00",
       "fecha_raw": "09/12/2026 13:43 hs",
-      "antiguedad_horas": 23.0,
+      "antiguedad_horas": 23.5,
       "timestamp": 1796834580.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Tres jugadores de Peñarol viajaron en bicicleta hasta San Cono para cumplir una promesa tras ser campeones",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdENwYU9UaHB3YmJNbmFIdnV2S1UwOEpoTFpQYk5uWW9FOXo4bkgtamtqakVfNjNVLVpGWU1VOHpNM2NuV2Q0bllLdmJuQzM1Z1N0RE9VQlRwb3NFX1lFTXI1aGg1NHNZVzZEcDBtb2tib2dFZk9SMzNKQ0xKei1HSGRIY3M0dGJwbHU4NWNNVmJHaURsS3kwOFJwR0JieVZRVmVLZkFBeEY4R0lSRXVxVTdHTUxpdS1aWmRpLTJUSdIBxAFBVV95cUxNZmgyRWszQ0NMOUxGV0NLVHRVZXIxeW52cEFGcXZYT0Q0ZTBDeUt2YzVkY092VlBZYWE5VTVScW1xbEwtRVZ6RkpYQUdXSng5cVBPSWhoWDlwaGVFNUtBN1pybGFmd0NpNHVkeE1hZVpGMUNqbEdOOVozaVo3SjZyN2pESjYtRjJmRDBCNno3Rms0Y0FBVkZNT3FNdVRaNFhleU9YODdIZ244YnotMlV6TTBVSjRlWm9Va3JqMUxfYmF6VnEz?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 09/12/2026 a las 12:53 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "09/12/2026 12:53",
+      "fecha_iso": "2026-12-09T12:53:00-03:00",
+      "fecha_raw": "09/12/2026 12:53 hs",
+      "antiguedad_horas": 24.4,
+      "timestamp": 1796831580.0,
+      "peso": 1.1
     },
     {
       "titulo": "Jugadores de Peñarol cumplieron promesa de ir en bici hasta San Cono por ser campeones",
@@ -129,7 +153,7 @@
       "fecha": "09/12/2026 10:29",
       "fecha_iso": "2026-12-09T10:29:00-03:00",
       "fecha_raw": "09/12/2026 10:29 hs",
-      "antiguedad_horas": 26.3,
+      "antiguedad_horas": 26.8,
       "timestamp": 1796822940.0,
       "peso": 1.2
     },
@@ -141,7 +165,7 @@
       "fecha": "09/12/2026 09:00",
       "fecha_iso": "2026-12-09T09:00:00-03:00",
       "fecha_raw": "09/12/2026 09:00 hs",
-      "antiguedad_horas": 27.8,
+      "antiguedad_horas": 28.3,
       "timestamp": 1796817600.0,
       "peso": 1.2
     },
@@ -153,7 +177,7 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 39.7,
+      "antiguedad_horas": 40.2,
       "timestamp": 1796774464.0,
       "peso": 1.25
     },
@@ -165,7 +189,7 @@
       "fecha": "08/12/2026 19:44",
       "fecha_iso": "2026-12-08T19:44:52-03:00",
       "fecha_raw": "08/12/2026 19:44 hs",
-      "antiguedad_horas": 41.0,
+      "antiguedad_horas": 41.5,
       "timestamp": 1796769892.0,
       "peso": 1.25
     },
@@ -177,33 +201,9 @@
       "fecha": "08/12/2026 15:50",
       "fecha_iso": "2026-12-08T15:50:00-03:00",
       "fecha_raw": "08/12/2026 15:50 hs",
-      "antiguedad_horas": 44.9,
+      "antiguedad_horas": 45.4,
       "timestamp": 1796755800.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Peñarol celebró el título de campeón con festejo íntimo y jugadores se animaron a cantar",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNTBhYnZoc3dsNGV0OFlOUlJsd1JYU3J0bThLdW9pVkp3QzJBYllZZDVacC1zWU1QdnZubld2SEptWmhlWDFOR1EtQzZkeG1pNXlIX09Ia3BqbHZyRUEyNS1ma3JpMV94WjNYUnRBRGI3WHhaV3MxcHRadlcwMnlrRFh3VnpBelgyckZ6YWR0M3NJLVZ3X3gzT050T1M4UTYxN1hGUU80cUR6VnRZclU3MGt1S2VGczRhSkVTTlNhNXhhS0JlNUh4RElnb0JkV1o3QUE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 08/12/2026 a las 10:03 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "08/12/2026 10:03",
-      "fecha_iso": "2026-12-08T10:03:00-03:00",
-      "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 50.7,
-      "timestamp": 1796734980.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Alonso explicó por qué no entregó el trofeo a Peñarol y cargó contra Ruglio: \"Crea relatos, miente y genera violencia\"",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT1BXdE9wVExSTzNIQ0l1SkdNZmJRa3h1Q3gzTWVCY0xUSDlKNG9PUDluVEk0blNGWXZpaWtDVjBkbU0xNmVZcXZlajlkNGRMZzFjaU52TzBOWWZONXBRdXZpNDFhM0JmU0RXWWs3Z2JoT1BkdkJibDBzQW5tci1HM2hLQlpNejRIcUNsOEFWaTlaQlJUZDBKZ2trMU9KRmdkTi14RW1wNkloSFh5aVQ3dXZnbnVhQk91emphX1hxbUZfanhlTF9oNWFZbnhrVjc3azExLVRRRUo1QVZ6bFAxTzdRcHI4OUJQS0E?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 08/12/2026 a las 09:25 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "08/12/2026 09:25",
-      "fecha_iso": "2026-12-08T09:25:18-03:00",
-      "fecha_raw": "08/12/2026 09:25 hs",
-      "antiguedad_horas": 51.3,
-      "timestamp": 1796732718.0,
-      "peso": 1.25
     }
   ]
 }
