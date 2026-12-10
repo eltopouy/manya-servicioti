@@ -1,5 +1,5 @@
 {
-  "actualizado": "09/12/2026 23:15",
+  "actualizado": "09/12/2026 23:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -56,13 +56,13 @@
     {
       "titulo": "Ferro vs. Peñarol por la Basketball Champions League Americas en vivo: seguí el minuto a minuto del partido",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNclZaQU1EUm5rX0UwSHM5QndmbnM5djJtbzFHRHJ3WXlzRlZMM3VJdldTSEJuTFVReThuZHlGb1VLY3FJVENjWlhaNjQ1NUJrSC1OTzJ3NmlFZTB2SUNqa3dCd2ROTnYtbnhyUWFzVzdnWFlBVXhTRGxQVTMyOXBPbFQ0cGlBRE5SQlJ0NGhPZ0M4MlcxalY5Z200TkRhbWJVRlAxbVQwbTREOElhT3c0Zkhrd1ZfeVZZOThSaFpmMzVGekVSbjJVYm40c3dhQzBXY3pHMmtWeWhySUpkajNZSUxaUGs?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 09/12/2026 a las 23:03 hs.",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 09/12/2026 a las 23:39 hs.",
       "fuente": "Ovación Digital (El País)",
-      "fecha": "09/12/2026 23:03",
-      "fecha_iso": "2026-12-09T23:03:03-03:00",
-      "fecha_raw": "09/12/2026 23:03 hs",
-      "antiguedad_horas": 0.2,
-      "timestamp": 1796868183.0,
+      "fecha": "09/12/2026 23:39",
+      "fecha_iso": "2026-12-09T23:39:44-03:00",
+      "fecha_raw": "09/12/2026 23:39 hs",
+      "antiguedad_horas": 0.1,
+      "timestamp": 1796870384.0,
       "peso": 1.25
     },
     {
@@ -73,7 +73,7 @@
       "fecha": "09/12/2026 14:20",
       "fecha_iso": "2026-12-09T14:20:00-03:00",
       "fecha_raw": "09/12/2026 14:20 hs",
-      "antiguedad_horas": 8.9,
+      "antiguedad_horas": 9.4,
       "timestamp": 1796836800.0,
       "peso": 1.2
     },
@@ -85,7 +85,7 @@
       "fecha": "09/12/2026 13:43",
       "fecha_iso": "2026-12-09T13:43:00-03:00",
       "fecha_raw": "09/12/2026 13:43 hs",
-      "antiguedad_horas": 9.5,
+      "antiguedad_horas": 10.0,
       "timestamp": 1796834580.0,
       "peso": 1.2
     },
@@ -97,7 +97,7 @@
       "fecha": "09/12/2026 12:53",
       "fecha_iso": "2026-12-09T12:53:00-03:00",
       "fecha_raw": "09/12/2026 12:53 hs",
-      "antiguedad_horas": 10.4,
+      "antiguedad_horas": 10.9,
       "timestamp": 1796831580.0,
       "peso": 1.1
     },
@@ -109,9 +109,21 @@
       "fecha": "09/12/2026 10:29",
       "fecha_iso": "2026-12-09T10:29:00-03:00",
       "fecha_raw": "09/12/2026 10:29 hs",
-      "antiguedad_horas": 12.8,
+      "antiguedad_horas": 13.3,
       "timestamp": 1796822940.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Peñarol comienza este miércoles la Basketball Champions League Americas ante Ferro; mirá cuándo juegan Aguada y Biguá, días, horarios y TV",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOT0k0MFAwMmdzZTRhZ3BFdi1OY0ZqUHJWbWsxNkRjMEM2a0I4N0JhWkdMQmYxZDYzQXdsVXJvS2Y4dXViVzdzYmxtdnQtTmdwcjBCYnQ1eUpHUnpzVV96Zk5nb0dWOUthUjhPMWZwU3JpN3ZiVVc5T3JsbU9sQ2FVSmdMZHYzRzRyTzg1T3NSdFAyaFhmQXczYWFFSUV3YVF4azhKSzlud3kxSWdWV3ZCOEYwZHZyeU9pZ2R2UDF1X2NIbHZPRFZWLWNDUklHZmJtcnE4dHF1SF9rWWhqOXlhUVYtNHhkbU5pYkVISUtFejFlNkt2SmFpNG1DVEl6RnMzLUs4OU5OcjRjc3ZFZzRv0gGUAkFVX3lxTFBESFlWRjVlbFVWbzVwYzh2SGtzSllHZ2tGbUhCZGpmUHhUMl9ZNmtreVB0R0ZYNUtWY1pQOEtsdUtDWlRfZFNNNzZLMUVLdUM1eDVkb0FhWUNiQnktV2ZZSEs3VFFrU3hjUmNOVVNDQmZzQk5XazQtTkZlSUJVUUZXZWRGMk9xUHVydjQxRmtqZXZQTGVRbGtwUGZ4TVBVMXYzQ0NPOU5TNXhaN21pb012VWdyejVScnB3OE9TUGlMS3NPN2RhSFJtSmVFNVJOWHNfUWxCekFOMGQxN0FZNmVoODRjUFFGRWdpczBfbjR3Z09PX2ZabmpLa1RIRGxPWWZLbXRxMEFKRTE0R09aZUdpeGo0dQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 09/12/2026 a las 09:35 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "09/12/2026 09:35",
+      "fecha_iso": "2026-12-09T09:35:00-03:00",
+      "fecha_raw": "09/12/2026 09:35 hs",
+      "antiguedad_horas": 14.2,
+      "timestamp": 1796819700.0,
+      "peso": 1.25
     },
     {
       "titulo": "Freddy García sobre su candidatura a presidente de Peñarol: “Vamos a pegar una sorpresa”",
@@ -121,7 +133,7 @@
       "fecha": "09/12/2026 09:00",
       "fecha_iso": "2026-12-09T09:00:00-03:00",
       "fecha_raw": "09/12/2026 09:00 hs",
-      "antiguedad_horas": 14.3,
+      "antiguedad_horas": 14.8,
       "timestamp": 1796817600.0,
       "peso": 1.2
     },
@@ -133,20 +145,8 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 26.2,
+      "antiguedad_horas": 26.7,
       "timestamp": 1796774464.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Juan Pedro Damiani en el cierre de su campaña para las elecciones de Peñarol: \"Soy el candidato más grande, con más años, del club más grande y con más años\"",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVEtsNVM3SEU3ajA2YmljZFhpVG5ULVB5djN3cWlBNWFYaFZjcmNjaFFVTlBZMGtIYWcxcG9wZXhqTHlvNkxRd3RycUhZSlc2MC1tSlV2c2dyZkFDdWk2SkVmcHEtd3FvNzJRSFhYOS1nQUpxS3hUNlZZZy16ejlmU1h1aDZGUVRNenR2R0ZoNDNwOHRCaFF4c2lkZ0o3ejVyYmJEbzRwdUNJLVIxT3hVWHM4azJwMFBMOGJxYXJQRDF6ZUJsNlRMbVdpQ1JxMjQzYk85TUZJY1ZYdHlIaUdQQkF4aV9YdnhCQW9F0gHwAUFVX3lxTFBONnd4bHNuSklaN3BwRjVid2JFaFMyNzlWb3RsYWgzQXdFY2UzM1h4UDRWWXlEWnMzVlo2bTQzcVNoRDFvMnNxbG5XbjducGZqM3dpMlJQZ2NKNXpjNnJlZVU1dk1IOWJHVThxQmFyaU8xTjhocVdiM1VVQU1acWpLTi1oSFFHWTZQT1VsZTgwZW1GSVNJN25zRzZaZ3YzTDQ2UEY0b2RPUjM2U2E0SzhEMEpaQlBTVDZURnNCdFktNVZsbEZ1bF84TTg4aG9wYWlfdkVVUTVYbjc4MFpDZzBobWgzZkd6a2RadUs5WWp0LQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 08/12/2026 a las 19:44 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "08/12/2026 19:44",
-      "fecha_iso": "2026-12-08T19:44:52-03:00",
-      "fecha_raw": "08/12/2026 19:44 hs",
-      "antiguedad_horas": 27.5,
-      "timestamp": 1796769892.0,
       "peso": 1.25
     },
     {
@@ -157,7 +157,7 @@
       "fecha": "08/12/2026 15:50",
       "fecha_iso": "2026-12-08T15:50:00-03:00",
       "fecha_raw": "08/12/2026 15:50 hs",
-      "antiguedad_horas": 31.4,
+      "antiguedad_horas": 31.9,
       "timestamp": 1796755800.0,
       "peso": 1.2
     },
@@ -169,7 +169,7 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 37.2,
+      "antiguedad_horas": 37.7,
       "timestamp": 1796734980.0,
       "peso": 1.2
     }
