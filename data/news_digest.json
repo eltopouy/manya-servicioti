@@ -1,5 +1,5 @@
 {
-  "actualizado": "10/12/2026 14:15",
+  "actualizado": "10/12/2026 14:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,20 +93,8 @@
       "fecha": "10/12/2026 13:34",
       "fecha_iso": "2026-12-10T13:34:13-03:00",
       "fecha_raw": "10/12/2026 13:34 hs",
-      "antiguedad_horas": 0.7,
+      "antiguedad_horas": 1.2,
       "timestamp": 1796920453.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Marcelo Rodríguez, director deportivo de Peñarol: \"Si los candidatos ya tienen DT, ¿a qué me voy a quedar?\"",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRmNKOV9JYWdadEN4UkdIcGl6WXlEdUJUOUctc2dILVlHZkhOdHJ4WFB1Zmp2RE1IVFBqV0xzSWhWZmNvX1A0aTJRazVkRU0xZUwxRDZPSVgxOHJpR2c3R1dvZTNLdW9zWXVKM3JqRUt1VHJVMV9aRGR1QVFtN1pxN3RwLURTTHlFckY2ZGktbFJ3WGVJS1M4a1ltZ2k4TGV5OFNPZzNWT1Z1YUR3ay1vRW1yN3dPckdJNVlUZkNKcE5zN0N2UUhLZXVZZG9Vc01kc2hqWVptRnk?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 11:55 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "10/12/2026 11:55",
-      "fecha_iso": "2026-12-10T11:55:08-03:00",
-      "fecha_raw": "10/12/2026 11:55 hs",
-      "antiguedad_horas": 2.3,
-      "timestamp": 1796914508.0,
       "peso": 1.25
     },
     {
@@ -117,7 +105,7 @@
       "fecha": "10/12/2026 11:05",
       "fecha_iso": "2026-12-10T11:05:00-03:00",
       "fecha_raw": "10/12/2026 11:05 hs",
-      "antiguedad_horas": 3.2,
+      "antiguedad_horas": 3.7,
       "timestamp": 1796911500.0,
       "peso": 1.2
     },
@@ -129,7 +117,7 @@
       "fecha": "10/12/2026 08:22",
       "fecha_iso": "2026-12-10T08:22:00-03:00",
       "fecha_raw": "10/12/2026 08:22 hs",
-      "antiguedad_horas": 5.9,
+      "antiguedad_horas": 6.4,
       "timestamp": 1796901720.0,
       "peso": 1.2
     },
@@ -141,7 +129,7 @@
       "fecha": "09/12/2026 21:58",
       "fecha_iso": "2026-12-09T21:58:23-03:00",
       "fecha_raw": "09/12/2026 21:58 hs",
-      "antiguedad_horas": 16.3,
+      "antiguedad_horas": 16.8,
       "timestamp": 1796864303.0,
       "peso": 1.25
     },
@@ -153,7 +141,7 @@
       "fecha": "09/12/2026 14:20",
       "fecha_iso": "2026-12-09T14:20:00-03:00",
       "fecha_raw": "09/12/2026 14:20 hs",
-      "antiguedad_horas": 23.9,
+      "antiguedad_horas": 24.4,
       "timestamp": 1796836800.0,
       "peso": 1.2
     },
@@ -165,7 +153,7 @@
       "fecha": "09/12/2026 13:43",
       "fecha_iso": "2026-12-09T13:43:00-03:00",
       "fecha_raw": "09/12/2026 13:43 hs",
-      "antiguedad_horas": 24.5,
+      "antiguedad_horas": 25.0,
       "timestamp": 1796834580.0,
       "peso": 1.2
     },
@@ -177,7 +165,7 @@
       "fecha": "09/12/2026 12:53",
       "fecha_iso": "2026-12-09T12:53:00-03:00",
       "fecha_raw": "09/12/2026 12:53 hs",
-      "antiguedad_horas": 25.4,
+      "antiguedad_horas": 25.9,
       "timestamp": 1796831580.0,
       "peso": 1.1
     },
@@ -189,7 +177,7 @@
       "fecha": "09/12/2026 10:29",
       "fecha_iso": "2026-12-09T10:29:00-03:00",
       "fecha_raw": "09/12/2026 10:29 hs",
-      "antiguedad_horas": 27.8,
+      "antiguedad_horas": 28.3,
       "timestamp": 1796822940.0,
       "peso": 1.2
     },
@@ -201,8 +189,20 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 41.2,
+      "antiguedad_horas": 41.7,
       "timestamp": 1796774464.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Juan Pedro Damiani en el cierre de su campaña para las elecciones de Peñarol: \"Soy el candidato más grande, con más años, del club más grande y con más años\"",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVEtsNVM3SEU3ajA2YmljZFhpVG5ULVB5djN3cWlBNWFYaFZjcmNjaFFVTlBZMGtIYWcxcG9wZXhqTHlvNkxRd3RycUhZSlc2MC1tSlV2c2dyZkFDdWk2SkVmcHEtd3FvNzJRSFhYOS1nQUpxS3hUNlZZZy16ejlmU1h1aDZGUVRNenR2R0ZoNDNwOHRCaFF4c2lkZ0o3ejVyYmJEbzRwdUNJLVIxT3hVWHM4azJwMFBMOGJxYXJQRDF6ZUJsNlRMbVdpQ1JxMjQzYk85TUZJY1ZYdHlIaUdQQkF4aV9YdnhCQW9F0gHwAUFVX3lxTFBONnd4bHNuSklaN3BwRjVid2JFaFMyNzlWb3RsYWgzQXdFY2UzM1h4UDRWWXlEWnMzVlo2bTQzcVNoRDFvMnNxbG5XbjducGZqM3dpMlJQZ2NKNXpjNnJlZVU1dk1IOWJHVThxQmFyaU8xTjhocVdiM1VVQU1acWpLTi1oSFFHWTZQT1VsZTgwZW1GSVNJN25zRzZaZ3YzTDQ2UEY0b2RPUjM2U2E0SzhEMEpaQlBTVDZURnNCdFktNVZsbEZ1bF84TTg4aG9wYWlfdkVVUTVYbjc4MFpDZzBobWgzZkd6a2RadUs5WWp0LQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 08/12/2026 a las 19:44 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "08/12/2026 19:44",
+      "fecha_iso": "2026-12-08T19:44:52-03:00",
+      "fecha_raw": "08/12/2026 19:44 hs",
+      "antiguedad_horas": 43.0,
+      "timestamp": 1796769892.0,
       "peso": 1.25
     }
   ]
