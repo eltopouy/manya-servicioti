@@ -283,7 +283,8 @@ def semantic_git_sync(mensaje: str, force: bool = False) -> bool:
         return False
 
     git_env = {**os.environ, "GIT_TERMINAL_PROMPT": "0"}
-    targets = [t for t in [*(f"data/{fn}" for fn in WATCHED_JSON), "data/portal_bundle.json", "data/blogger_pagina_historica.json", "assets/gallery/", "assets/ig/", "index.html"] if (BASE_DIR / t).exists()]
+    hist_files = [f"data/{p.name}" for p in sorted(DATA_DIR.glob("historial_*.json"))]
+    targets = [t for t in [*(f"data/{fn}" for fn in WATCHED_JSON), *hist_files, "data/portal_bundle.json", "data/blogger_pagina_historica.json", "assets/gallery/", "assets/ig/", "index.html"] if (BASE_DIR / t).exists()]
     subprocess.run(["git", "add", *targets], cwd=str(BASE_DIR), env=git_env, check=False)
     if subprocess.run(["git", "diff", "--staged", "--quiet"], cwd=str(BASE_DIR), env=git_env).returncode == 0:
         state["last_pushed_hash"] = current_hash
@@ -361,11 +362,13 @@ def ejecutar_sincronizacion_hub(
         or existing_digest.get("penarol_anual_pts") != (live.get("resumen_temporada") or {}).get("penarol_anual_pts")
         or not (existing_digest.get("articulo_principal") or {}).get("parrafos")
     )
+    effective_noticias = noticias if noticias else (existing_digest.get("noticias_fuentes") or [])
     if need_new_editorial:
-        cronica = generar_cronica_con_gemini(usar_ia=(effective_mode == "full"), noticias=noticias)
-        actualizar_digest_json(cronica, noticias_fuentes=noticias)
+        cronica = generar_cronica_con_gemini(usar_ia=(effective_mode == "full"), noticias=effective_noticias)
+        actualizar_digest_json(cronica, noticias_fuentes=effective_noticias)
     else:
-        existing_digest["noticias_fuentes"] = noticias[:10]
+        if effective_noticias:
+            existing_digest["noticias_fuentes"] = effective_noticias[:10]
         existing_digest["actualizado"] = datetime.now(UY_TZ).strftime("%d/%m/%Y %H:%M")
         write_json(digest_file, existing_digest)
 

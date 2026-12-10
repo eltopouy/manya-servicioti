@@ -1,55 +1,87 @@
 {
-  "actualizado": "10/12/2026 08:45",
+  "actualizado": "10/12/2026 09:09",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
-  "partido_id": "uf2026_final_ida",
+  "partido_id": "cap_2027_temporada",
   "penarol_anual_pts": 69,
-  "partido_nombre": "Peñarol vs Ganador Semifinal (Racing / Liverpool)",
+  "partido_nombre": "Peñarol • Temporada 2027 (Próximo Rival AUF)",
   "blogger_post_url": "https://www.servicioti.com.uy/2026/12/penarol-en-vivo-cronica-campeon-de-la.html",
-  "titular_dia": "La calma del puntero: Peñarol aguarda en la cumbre a la espera de su rival definitivo",
-  "bajada_seo": "Con la Tabla Anual asegurada gracias a sus 69 puntos, Peñarol dosifica cargas y monitorea el choque entre Racing y Liverpool para la gran definición del Campeonato Uruguayo.",
-  "epigrafe_estilo": "Los Aromos trabaja en silencio táctico mientras el fútbol uruguayo define al retador.",
+  "titular_dia": "La Previa Aurinegra: Peñarol • Temporada 2027 (Próximo Rival AUF) en Estadio Campeón del Siglo • Camino al Título 2026",
+  "bajada_seo": "Peñarol prepara el duelo Peñarol • Temporada 2027 (Próximo Rival AUF) (Temporada 2027 • Calendario AUF a confirmar) en Estadio Campeón del Siglo por Campeón Uruguayo 2026 • Horizonte Temporada 2027. Tabla Anual: 69 pts (+25 DG). TV: VTV Plus / Disney+ Premium.",
+  "epigrafe_estilo": "Previa Táctica Oficial • Peñarol • Temporada 2027 (Próximo Rival AUF) • Tabla Anual: 69 pts",
   "claves_60_segundos": [
-    "Ventaja estratégica: Los 69 puntos en la Tabla Anual garantizan la definición y otorgan margen deportivo de cara a las finales.",
-    "Rival por definirse: El cuerpo técnico analiza minuciosamente el cruce semifinal entre Racing y Liverpool para preparar el libreto táctico.",
-    "Blindaje en Los Aromos: El plantel se mantiene al margen del clima electoral y las promesas de campaña para focalizar pura y exclusivamente en el bicampeonato.",
-    "Gestión física: Semanas de reacondicionamiento para recuperar futbolistas sentidos y pulir automatismos antes del primer golpe."
+    {
+      "icono": "📅",
+      "titulo": "Fecha y Escenario",
+      "detalle": "Temporada 2027 • Calendario AUF a confirmar en Estadio Campeón del Siglo."
+    },
+    {
+      "icono": "🏆",
+      "titulo": "Cima Anual (69 pts)",
+      "detalle": "Peñarol lidera la Tabla Anual (+25 DG)."
+    },
+    {
+      "icono": "♟️",
+      "titulo": "Preparación en Los Aromos",
+      "detalle": "Diego Aguirre calibra el 4-2-3-1 y pelota quieta con todo el plantel 2026."
+    },
+    {
+      "icono": "📺",
+      "titulo": "Televisación Oficial",
+      "detalle": "En vivo para todo el país por VTV Plus / Disney+ Premium."
+    }
   ],
-  "prismas_analisis": [
-    "La solidez del colchón anual: La regularidad del año le concede a Peñarol el privilegio de planificar sin el desgaste inmediato de una semifinal de eliminación directa.",
-    "El contraste de estilos: Racing plantea un bloque compacto de contragolpe vertical, mientras que Liverpool propone circulación y posesión; la pizarra aurinegra debe estar lista para ambos libretos.",
-    "El ruido institucional vs. la concentración: En medio del desfile de candidatos y declaraciones electorales, el verdadero valor recae en la coraza psicológica que imponga el vestuario.",
-    "El ritmo de competencia: El parate prolongado puede ser un arma de doble filo; el cuerpo técnico prioriza la intensidad en los entrenamientos para no perder chispa competitiva."
-  ],
+  "prismas_analisis": {
+    "epica_tribuna": {
+      "eje": "El Clima de Cancha",
+      "subtitulo": "Estadio Campeón del Siglo",
+      "texto": "Expectativa aurinegra de cara a Peñarol • Temporada 2027 (Próximo Rival AUF) (Temporada 2027 • Calendario AUF a confirmar)."
+    },
+    "pizarron_tactico": {
+      "eje": "El Pizarrón de Aguirre",
+      "subtitulo": "Esquema 4-2-3-1",
+      "texto": "Presión alta, intensidad en el doble cinco y desequilibrio por las bandas con Leo Fernández, Leonel Jaime y Matías Arezo."
+    },
+    "trastienda_vestuario": {
+      "eje": "Trastienda en Los Aromos",
+      "subtitulo": "Plantel 2026",
+      "texto": "Base titular aceitada con Washington Aguerre, Ignacio Alegre, Germán Pezzella, Nahuel Herrera, Maximiliano Olivera, Eric Remedi, Eduardo Darias, Javier Cabrera, Leandro Umpiérrez, Leonel Jaime y Matías Arezo."
+    },
+    "aritmetica_campeonato": {
+      "eje": "La Matemática del Título",
+      "subtitulo": "69 puntos en la Anual",
+      "texto": "Peñarol cerró la temporada 2026 consagrándose Campeón Uruguayo (Peñarol 1 - 0 Liverpool) y Campeón de la Tabla Anual (69 pts). Clasificado directo a Fase de Grupos de Copa Libertadores 2027."
+    }
+  },
   "articulo_principal": {
+    "titulo": "La Previa Aurinegra: Peñarol • Temporada 2027 (Próximo Rival AUF) en Estadio Campeón del Siglo • Camino al Título 2026",
+    "subtitulo": "Preparación en Los Aromos y claves tácticas para Peñarol • Temporada 2027 (Próximo Rival AUF)",
     "parrafos": [
-      "Desde el pedestal indiscutido que construyeron los 69 puntos de la Tabla Anual, Peñarol disfruta de una posición de privilegio que no admite relajos. La conquista del acumulado no fue casualidad sino la recompensa a la consistencia a lo largo de los meses. Mientras el resto del fútbol uruguayo se desangra en instancias eliminatorias de máxima tensión, el búnker aurinegro aprovecha el cronómetro a su favor: recuperar soldados tocados, ajustar la presión tras pérdida y calibrar una maquinaria que sabe que está a 180 minutos —o a tiro de una semifinal definitiva— de levantar la copa más codiciada.",
-      "El radar táctico está encendido al máximo entre el Prado y Belvedere. Racing y Liverpool ofrecen identidades marcadamente disímiles y el cuerpo técnico no regala un solo centímetro al azar. Si la 'Escuelita' sale vencedora, Peñarol deberá asumir un rol dominante frente a un cerrojo que castiga cualquier pérdida ingenua; si el escollo es el elenco negriazul, la pulseada pasará por la disputa del mediocampo y la presión sobre la salida limpia. La versatilidad del once titular será el factor determinante para golpear de entrada y evitar que la definición se prolongue innecesariamente.",
-      "Puertas afuera, el club vive días febriles condicionados por la arena política y las promesas de los distintos frentes de cara a las urnas. Sin embargo, puertas adentro de Los Aromos la premisa es innegociable: aislamiento y pragmatismo. Los compromisos devocionales y los festejos por los objetivos intermedios quedaron atrás; ahora manda el rigor rioplatense. El Estadio Campeón del Siglo o el escenario que depare el sorteo aguardan por un desenlace donde la camiseta impone obligaciones. Peñarol espera con los dientes apretados."
-    ]
+      "Respaldado por sus 69 puntos en la Tabla Anual (+25 DG), Peñarol concentra fuerzas en el Complejo Los Aromos de cara a Peñarol • Temporada 2027 (Próximo Rival AUF), programado para el Temporada 2027 • Calendario AUF a confirmar en Estadio Campeón del Siglo.",
+      "El cuerpo técnico encabezado por Diego Aguirre trabaja en recuperación física y pelota detenida, apuntalando una columna vertebral con Washington Aguerre, Germán Pezzella, Nahuel Herrera, Eric Remedi, Leonardo Fernández, Leonel Jaime y Matías Arezo.",
+      "Peñarol cerró la temporada 2026 consagrándose Campeón Uruguayo (Peñarol 1 - 0 Liverpool) y Campeón de la Tabla Anual (69 pts). Clasificado directo a Fase de Grupos de Copa Libertadores 2027."
+    ],
+    "cita_destacada": "Llegamos a la etapa decisiva con el plantel unido, la ventaja deportiva de la Anual y toda la confianza para ir por el Campeonato Uruguayo.",
+    "autor_cita": "Cobertura Los Aromos • Manya ServicioTI"
   },
   "portada_visual": {
-    "titular_portada": "⚡ La Previa Aurinegra: Peñarol vs Ganador Semifinal (Racing / Liverpool) en Estadio Campeón del Siglo / Sede a sortear • Camino al Título 2026",
-    "bajada_portada": "Peñarol prepara el duelo Peñarol vs Ganador Semifinal (Racing / Liverpool) (Jueves 17/12/2026 • Horario a confirmar AUF) en Estadio Campeón del Siglo / Sede a sortear por Campeonato Uruguayo 2026 • Gran Final (Ida y Vuelta). Tabla Anual: 69 pts (+25 DG). TV: VTV Plus / Disney+ Premium.",
+    "titular_portada": "⚡ La Previa Aurinegra: Peñarol • Temporada 2027 (Próximo Rival AUF) en Estadio Campeón del Siglo • Camino al Título 2026",
+    "bajada_portada": "Peñarol prepara el duelo Peñarol • Temporada 2027 (Próximo Rival AUF) (Temporada 2027 • Calendario AUF a confirmar) en Estadio Campeón del Siglo por Campeón Uruguayo 2026 • Horizonte Temporada 2027. Tabla Anual: 69 pts (+25 DG). TV: VTV Plus / Disney+ Premium.",
     "cuenta": "@oficialcap",
-    "ubicacion": "📍 Estadio Campeón del Siglo / Sede a sortear",
+    "ubicacion": "📍 Estadio Campeón del Siglo",
     "categoria": "partidos 1891",
     "imagen_webp": "assets/gallery/1891_liverpool_54194_01.webp",
     "imagen_jpg": "assets/gallery/1891_liverpool_54194_01.jpg"
   },
   "preguntas_frecuentes": [
     {
-      "pregunta": "¿Qué ventaja deportiva tiene Peñarol al haber ganado la Tabla Anual con 69 puntos?",
-      "respuesta": "Al conquistar la Tabla Anual, Peñarol se ganó el derecho de esperar en la final del Campeonato Uruguayo. Si el ganador de la semifinal entre Racing y Liverpool lo derrota en un partido único, la definición se estira a dos finales más de ida y vuelta; si Peñarol gana ese primer duelo, se consagrará campeón uruguayo automáticamente."
+      "q": "¿Cuándo y contra quién es el próximo partido de Peñarol?",
+      "a": "Peñarol • Temporada 2027 (Próximo Rival AUF), Temporada 2027 • Calendario AUF a confirmar en Estadio Campeón del Siglo (TV: VTV Plus / Disney+ Premium)."
     },
     {
-      "pregunta": "¿Cuándo y contra quién se definirá el rival aurinegro?",
-      "respuesta": "El adversario saldrá del duelo semifinal entre Racing y Liverpool. El cuerpo técnico carbonero analiza ambos perfiles para plantear la estrategia específica ni bien se consume el resultado."
-    },
-    {
-      "pregunta": "¿Dónde se jugará el primer cruce de la definición?",
-      "respuesta": "El escenario del primer choque definitorio dependerá de la fijación formal y los acuerdos reglamentarios de la Asociación Uruguaya de Fútbol, contemplándose el Estadio Campeón del Siglo o la posibilidad de un escenario neutral a designar según el reglamento vigente."
+      "q": "¿Cuántos puntos tiene Peñarol en la Tabla Anual?",
+      "a": "Peñarol lidera la Tabla Anual con 69 puntos oficiales (+25 DG)."
     }
   ],
   "noticias_fuentes": [
@@ -61,7 +93,7 @@
       "fecha": "09/12/2026 21:58",
       "fecha_iso": "2026-12-09T21:58:23-03:00",
       "fecha_raw": "09/12/2026 21:58 hs",
-      "antiguedad_horas": 10.8,
+      "antiguedad_horas": 11.2,
       "timestamp": 1796864303.0,
       "peso": 1.25
     },
@@ -73,7 +105,7 @@
       "fecha": "09/12/2026 14:20",
       "fecha_iso": "2026-12-09T14:20:00-03:00",
       "fecha_raw": "09/12/2026 14:20 hs",
-      "antiguedad_horas": 18.4,
+      "antiguedad_horas": 18.8,
       "timestamp": 1796836800.0,
       "peso": 1.2
     },
@@ -85,7 +117,7 @@
       "fecha": "09/12/2026 13:43",
       "fecha_iso": "2026-12-09T13:43:00-03:00",
       "fecha_raw": "09/12/2026 13:43 hs",
-      "antiguedad_horas": 19.0,
+      "antiguedad_horas": 19.4,
       "timestamp": 1796834580.0,
       "peso": 1.2
     },
@@ -97,7 +129,7 @@
       "fecha": "09/12/2026 12:53",
       "fecha_iso": "2026-12-09T12:53:00-03:00",
       "fecha_raw": "09/12/2026 12:53 hs",
-      "antiguedad_horas": 19.9,
+      "antiguedad_horas": 20.3,
       "timestamp": 1796831580.0,
       "peso": 1.1
     },
@@ -109,7 +141,7 @@
       "fecha": "09/12/2026 10:29",
       "fecha_iso": "2026-12-09T10:29:00-03:00",
       "fecha_raw": "09/12/2026 10:29 hs",
-      "antiguedad_horas": 22.3,
+      "antiguedad_horas": 22.7,
       "timestamp": 1796822940.0,
       "peso": 1.2
     },
@@ -121,7 +153,7 @@
       "fecha": "09/12/2026 09:00",
       "fecha_iso": "2026-12-09T09:00:00-03:00",
       "fecha_raw": "09/12/2026 09:00 hs",
-      "antiguedad_horas": 23.8,
+      "antiguedad_horas": 24.2,
       "timestamp": 1796817600.0,
       "peso": 1.2
     },
@@ -133,7 +165,7 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 35.7,
+      "antiguedad_horas": 36.1,
       "timestamp": 1796774464.0,
       "peso": 1.25
     },
@@ -145,7 +177,7 @@
       "fecha": "08/12/2026 19:44",
       "fecha_iso": "2026-12-08T19:44:52-03:00",
       "fecha_raw": "08/12/2026 19:44 hs",
-      "antiguedad_horas": 37.0,
+      "antiguedad_horas": 37.4,
       "timestamp": 1796769892.0,
       "peso": 1.25
     },
@@ -157,7 +189,7 @@
       "fecha": "08/12/2026 15:50",
       "fecha_iso": "2026-12-08T15:50:00-03:00",
       "fecha_raw": "08/12/2026 15:50 hs",
-      "antiguedad_horas": 40.9,
+      "antiguedad_horas": 41.3,
       "timestamp": 1796755800.0,
       "peso": 1.2
     },
@@ -169,7 +201,7 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 46.7,
+      "antiguedad_horas": 47.1,
       "timestamp": 1796734980.0,
       "peso": 1.2
     }

@@ -627,7 +627,7 @@ class ManyaMatchEngine:
 
         ida_dt = datetime(2026, 12, 3, 20, 0, tzinfo=UY_TZ)
         if now > ida_dt + timedelta(days=4):
-            ida_dt = now + timedelta(days=7)
+            ida_dt = (now + timedelta(days=7)).replace(hour=20, minute=0, second=0, microsecond=0)
         weekday_lbl = DIAS_SEMANA[ida_dt.weekday()]
 
         vis_nombre = ganador_semi or f"Ganador {apertura_lider} / {clau_lider}"
@@ -648,6 +648,55 @@ class ManyaMatchEngine:
             "visitante": {"id": "tbd", "nombre": vis_nombre, "abreviatura": vis_abbr, "escudo": vis_escudo, "goles": "-", "es_penarol": False},
             "tv": "VTV Plus / Disney+ Premium", "completado": False, "state": "pre",
             "es_hoy": ida_dt.date() == now.date(), "nota_definicion": nota_def, "semifinal": semi,
+        }
+
+    @classmethod
+    def _is_season_final_completed(cls, last_match: Optional[Dict[str, Any]]) -> bool:
+        if not last_match or not last_match.get("completado"):
+            return False
+        torneo_l = strip_accents_lower(last_match.get("torneo", ""))
+        fase_l = strip_accents_lower(last_match.get("fase_1891", ""))
+        return ("final" in torneo_l and "semi" not in torneo_l) or fase_l == "final"
+
+    @classmethod
+    def _build_offseason_horizon_match(
+        cls, last_match: Dict[str, Any], tabla_anual: List[Dict[str, Any]], now_uy: Optional[datetime] = None
+    ) -> Dict[str, Any]:
+        now = now_uy or datetime.now(UY_TZ)
+        next_year = now.year + 1 if now.month >= 11 else now.year
+        horiz_dt = datetime(next_year, 1, 24, 20, 0, tzinfo=UY_TZ)
+        pen_pts = next((r for r in tabla_anual if r.get("es_penarol")), {}).get("pts", 69)
+        loc_l, vis_l = last_match.get("local") or {}, last_match.get("visitante") or {}
+        rival_final = vis_l.get("nombre") if loc_l.get("es_penarol") else loc_l.get("nombre")
+        rival_final = rival_final or "Liverpool"
+        pen_gano = bool(loc_l.get("winner") if loc_l.get("es_penarol") else vis_l.get("winner"))
+        marcador_final = f"{loc_l.get('nombre', 'Peñarol')} {loc_l.get('goles', '1')} - {vis_l.get('goles', '0')} {vis_l.get('nombre', rival_final)}"
+        nota = (
+            f"Peñarol cerró la temporada {now.year} consagrándose Campeón Uruguayo ({marcador_final}) y Campeón de la Tabla Anual ({pen_pts} pts). "
+            f"Clasificado directo a Fase de Grupos de Copa Libertadores {next_year}."
+            if pen_gano
+            else f"Finalizada la temporada {now.year} (Tabla Anual: {pen_pts} pts). Próximo calendario oficial {next_year} a confirmar por AUF."
+        )
+        return {
+            "event_id": f"cap_{next_year}_temporada",
+            "es_partido_oficial_espn": False,
+            "es_definicion_final": False,
+            "es_temporada_cerrada": True,
+            "campeon_uruguayo": pen_gano,
+            "rival_final": rival_final,
+            "marcador_final": marcador_final,
+            "nombre": f"Peñarol • Temporada {next_year} (Próximo Rival AUF)",
+            "fecha_iso": horiz_dt.isoformat(),
+            "fecha_legible": f"Temporada {next_year} • Calendario AUF a confirmar",
+            "torneo": f"Campeón Uruguayo {now.year} • Horizonte Temporada {next_year}" if pen_gano else f"Horizonte Temporada {next_year}",
+            "estadio": "Estadio Campeón del Siglo",
+            "local": {"id": "2683", "nombre": "Peñarol", "abreviatura": "CAP", "escudo": "assets/img/escudos/escudo_penarol.webp", "goles": "-", "es_penarol": True},
+            "visitante": {"id": "tbd", "nombre": rival_final, "abreviatura": rival_final[:3].upper(), "escudo": resolve_team_crest(rival_final), "goles": "-", "es_penarol": False},
+            "tv": "VTV Plus / Disney+ Premium",
+            "completado": False,
+            "state": "pre",
+            "es_hoy": False,
+            "nota_definicion": nota,
         }
 
     @classmethod
@@ -1074,6 +1123,11 @@ class ManyaMatchEngine:
             return False
 
         raw_ultimo = (last_match or {}).get("alineacion_1891", []) or []
+        if len(raw_ultimo) != 11:
+            prev_squad = read_json(DATA_DIR / "squad_2026.json", {})
+            prev_ult = prev_squad.get("ultimo_once_1891", []) if isinstance(prev_squad, dict) else []
+            if len(prev_ult) == 11:
+                raw_ultimo = prev_ult
         ultimo_set = {strip_accents_lower(n) for n in raw_ultimo if n}
         pos_map = {"G": ("ARQ", "portero"), "D": ("DFC", "defensa"), "M": ("MC", "volante"), "F": ("DC", "ataque")}
         pref_set = set(_PREFERRED_11)
@@ -1131,6 +1185,12 @@ class ManyaMatchEngine:
             return False
 
         norm_disp = {strip_accents_lower(p["nombre"]): p["nombre"] for p in (titulares + suplentes)}
+        resolved_ultimo = [norm_disp[strip_accents_lower(n)] for n in raw_ultimo if strip_accents_lower(n) in norm_disp]
+        if len(resolved_ultimo) != 11:
+            resolved_ultimo = [p["nombre"] for p in titulares[:11]]
+            res_set = {strip_accents_lower(n) for n in resolved_ultimo}
+            for p in titulares + suplentes:
+                p["titular_ultimo_1891"] = strip_accents_lower(p["nombre"]) in res_set
         write_json(DATA_DIR / "squad_2026.json", {
             "actualizado": now_uy.strftime("%d/%m/%Y %H:%M"),
             "schema_version": "11.0",
@@ -1139,7 +1199,7 @@ class ManyaMatchEngine:
                 "nombre": "Diego Aguirre", "apodo": "La Fiera", "esquema_preferido": "4-2-3-1",
                 "hitos": "Campeón de América como jugador (1987, gol en el min. 120), finalista de América (2011), semifinalista (2024) y Campeón de la Tabla Anual 2026.",
             },
-            "ultimo_once_1891": [norm_disp.get(strip_accents_lower(n), n) for n in raw_ultimo],
+            "ultimo_once_1891": resolved_ultimo,
             "jugadores": titulares + suplentes,
         })
         return True
@@ -1218,10 +1278,13 @@ class ManyaMatchEngine:
             except Exception:
                 pass
 
+        final_completada = cls._is_season_final_completed(last_match)
         if match_today_or_next and not match_today_or_next.get("completado"):
             proximo_partido = dict(match_today_or_next)
             if "final" in (proximo_partido.get("torneo") or "").lower():
                 proximo_partido["es_definicion_final"] = True
+        elif final_completada and last_match:
+            proximo_partido = cls._build_offseason_horizon_match(last_match, tabla_anual, now_uy=now_uy)
         else:
             proximo_partido = cls._build_playoff_horizon_match(tabla_anual, tabla_clausura, semifinal_info=semifinal_info, now_uy=now_uy)
 
@@ -1256,6 +1319,11 @@ class ManyaMatchEngine:
             est_nom = proximo_partido.get("estadio") or "Estadio Campeón del Siglo"
             if es_hoy_prox:
                 alerta_banner = f"🟡⚫ ¡HOY JUEGA PEÑAROL! {proximo_partido.get('nombre')} a las {hora_str} en {est_nom} • {tv_ch}."
+            elif proximo_partido.get("es_temporada_cerrada"):
+                if proximo_partido.get("campeon_uruguayo"):
+                    alerta_banner = f"🏆 ¡PEÑAROL CAMPEÓN URUGUAYO {now_uy.year}! ({proximo_partido.get('marcador_final')}) • Campeón Anual ({pen_anual['pts']} pts) • Clasificado directo a Fase de Grupos Copa Libertadores {now_uy.year + 1}."
+                else:
+                    alerta_banner = f"🏆 Temporada {now_uy.year} finalizada (Tabla Anual #{pen_anual['pos']} • {pen_anual['pts']} pts) • Clasificado directo a Fase de Grupos Copa Libertadores {now_uy.year + 1}."
             elif proximo_partido.get("es_definicion_final") and not proximo_partido.get("es_partido_oficial_espn"):
                 semi_desc = semifinal_info.get("ganador") or f"ganador de {semifinal_info.get('equipos', f'{apertura_lider} vs {clau_lider}')}"
                 alerta_banner = f"🏆 ¡PEÑAROL CAMPEÓN DE LA TABLA ANUAL ({pen_anual['pts']} PTS)! Clasificado directo a la Gran Final del Uruguayo 2026 (rival: {semi_desc})."
@@ -1284,7 +1352,11 @@ class ManyaMatchEngine:
             {"id": "libertadores", "nombre": libertadores_info.get("nombre", "Copa CONMEBOL Libertadores"), "nombre_corto": "Copa Libertadores", "icono": "🌎", "badge": "CONMEBOL 2026", "es_proximo": False, "datos": libertadores_info.get("datos", [])},
         ]
         semi_lbl = f"{semifinal_info['marcador']} ({'Finalizado' if semifinal_info.get('completado') else 'En juego'})" if semifinal_info.get("marcador") else f"{apertura_lider} (Campeón Apertura) vs {clau_lider} (Campeón Clausura)"
-        finales_lbl = f"{proximo_partido['nombre']} • {proximo_partido['fecha_legible']}" if proximo_partido.get("es_partido_oficial_espn") else f"Peñarol (Campeón Tabla Anual) vs {semifinal_info.get('ganador') or 'Ganador Semifinal'} — Ida: Jueves 3/12 • Vuelta: Domingo 6/12"
+        if final_completada and last_match:
+            loc_l, vis_l = last_match.get("local") or {}, last_match.get("visitante") or {}
+            finales_lbl = f"FINALIZADO: {loc_l.get('nombre', 'Peñarol')} {loc_l.get('goles', '1')} - {vis_l.get('goles', '0')} {vis_l.get('nombre', rival_nom)} ({last_match.get('fecha_legible', '06/12/2026')})"
+        else:
+            finales_lbl = f"{proximo_partido['nombre']} • {proximo_partido['fecha_legible']}" if proximo_partido.get("es_partido_oficial_espn") else f"Peñarol (Campeón Tabla Anual) vs {semifinal_info.get('ganador') or 'Ganador Semifinal'} — Ida: Jueves 3/12 • Vuelta: Domingo 6/12"
 
         doc_live = {
             "actualizado": now_uy.strftime("%d/%m/%Y %H:%M"), "schema_version": "11.0",

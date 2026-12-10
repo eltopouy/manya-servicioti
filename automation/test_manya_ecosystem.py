@@ -5,10 +5,12 @@ import ast
 import importlib
 import json
 import logging
+import os
 import py_compile
 import re
 import struct
 import sys
+import time
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
@@ -133,26 +135,46 @@ class ManyaEcosystemTester:
             self.record("Accesibilidad de Endpoints Oficiales", True, "Omitido en modo offline")
             return
         endpoints = (
-            ("Portal Oficial Manya", "https://manya.servicioti.com.uy/"),
-            ("Blogger Previa Permanente", "https://www.servicioti.com.uy/p/penarol-proximo-partido-radiografia.html"),
-            ("Blogger Archivo Histórico", "https://www.servicioti.com.uy/p/penarol-archivo-historico-de-analisis.html"),
+            ("Portal Oficial Manya", "https://manya.servicioti.com.uy/", False),
+            ("Blogger Previa Permanente", "https://www.servicioti.com.uy/p/penarol-proximo-partido-radiografia.html", True),
+            ("Blogger Archivo Histórico", "https://www.servicioti.com.uy/p/penarol-archivo-historico-de-analisis.html", True),
         )
         sess = ManyaHttp.session()
+        in_ci = os.environ.get("GITHUB_ACTIONS", "").lower() == "true"
 
         def _chk(item):
-            name, url = item
-            try:
-                r = sess.head(url, timeout=8, allow_redirects=True, verify=False)
-                if r.status_code == 200:
-                    return None
-                r = sess.get(url, timeout=8, verify=False)
-                return None if r.status_code == 200 else f"{name} ({r.status_code})"
-            except Exception as e:
-                return f"{name} ({e})"
+            name, url, allow_ci_429 = item
+            last_status = None
+            last_err = None
+            for attempt in range(3):
+                try:
+                    with sess.get(url, timeout=10, allow_redirects=True, verify=False, stream=True) as r:
+                        last_status = r.status_code
+                        if r.status_code == 200:
+                            return None, None
+                        if r.status_code not in (429, 500, 502, 503, 504):
+                            return f"{name} ({r.status_code})", None
+                except Exception as e:
+                    last_err = e
+                if attempt < 2:
+                    time.sleep(1.0 * (attempt + 1))
+            if in_ci and allow_ci_429 and last_status == 429:
+                return None, f"{name} (429 rate-limit CI)"
+            return f"{name} ({last_status if last_status is not None else last_err})", None
 
-        with ThreadPoolExecutor(max_workers=3) as ex:
-            failed = [err for err in ex.map(_chk, endpoints) if err]
-        self.record("Accesibilidad de Endpoints Oficiales", not failed, "Todos los endpoints HTTP 200 OK" if not failed else "; ".join(failed))
+        failed, warnings = [], []
+        for ep in endpoints:
+            err, warn = _chk(ep)
+            if err:
+                failed.append(err)
+            elif warn:
+                warnings.append(warn)
+        msg = "Todos los endpoints HTTP 200 OK"
+        if warnings and not failed:
+            msg = f"Portal 200 OK (aviso CI: {'; '.join(warnings)})"
+        elif failed:
+            msg = "; ".join(failed)
+        self.record("Accesibilidad de Endpoints Oficiales", not failed, msg, {"warnings": warnings})
 
     def test_pwa_and_version_harmony(self) -> None:
         errors = []
