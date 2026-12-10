@@ -2,95 +2,73 @@
   "fecha_consulta": "10/12/2026",
   "dia_mes": "10 de Diciembre",
   "fuente": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
-  "total_partidos_dia": 10,
+  "total_partidos_dia": 6,
   "partidos_historicos": [
     {
-      "fecha": "2023-12-09",
-      "ano": "2023",
+      "fecha": "2017-12-10",
+      "ano": "2017",
+      "rival": "Defensor Sporting",
+      "goles_penarol": 0,
+      "goles_rival": 0,
+      "resultado": "Peñarol 0 - 0 Defensor Sporting",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": null
+    },
+    {
+      "fecha": "2012-12-10",
+      "ano": "2012",
       "rival": "Liverpool",
+      "goles_penarol": 2,
+      "goles_rival": 0,
+      "resultado": "Peñarol 2 - 0 Liverpool",
+      "torneo": "Torneo Apertura",
+      "estadio": "Centenario",
+      "goles_detalle": "Sebastián Gallegos (P) 38' y Juan Manuel Olivera (P) 71'"
+    },
+    {
+      "fecha": "1995-12-10",
+      "ano": "1995",
+      "rival": "Nacional",
       "goles_penarol": 1,
       "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 Liverpool",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Abel Hernández (P) 119'"
-    },
-    {
-      "fecha": "1999-12-09",
-      "ano": "1999",
-      "rival": "Flamengo",
-      "goles_penarol": 3,
-      "goles_rival": 2,
-      "resultado": "Peñarol 3 - 2 Flamengo",
-      "torneo": "Copa Mercosur",
-      "estadio": "Centenario",
-      "goles_detalle": "Pablo Javier Bengoechea (P) 45', Athirson (F) 70' de penal, Reinaldo Martín (F) 74', García (P) 79' y Pablo Javier Bengoechea (P) 90' de penal"
-    },
-    {
-      "fecha": "1985-12-09",
-      "ano": "1985",
-      "rival": "Mohammedan S.C. de Dhaka",
-      "goles_penarol": 2,
-      "goles_rival": 0,
-      "resultado": "Peñarol 2 - 0 Mohammedan S.C. de Dhaka",
-      "torneo": "Torneo Octogonal, Copa I.F.A. Shield",
-      "estadio": "Salt Lake Stadium de Calcuta",
-      "goles_detalle": "Ernesto Vargas (1), Walter Hernández (1)"
-    },
-    {
-      "fecha": "1976-12-09",
-      "ano": "1976",
-      "rival": "Huracán Buceo",
-      "goles_penarol": 6,
-      "goles_rival": 1,
-      "resultado": "Peñarol 6 - 1 Huracán Buceo",
+      "resultado": "Peñarol 1 - 0 Nacional",
       "torneo": "Torneo Liguilla Pre Libertadores",
       "estadio": "Centenario",
-      "goles_detalle": "Fernando Morena (4) 5', 56', 88', y 89' y Carlos Simaldone (2) 8' y 66'"
+      "goles_detalle": "Gonzalo de los Santos (P) 1'"
     },
     {
-      "fecha": "1973-12-09",
-      "ano": "1973",
-      "rival": "Liverpool",
-      "goles_penarol": 2,
-      "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 Liverpool",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Fernando Morena 31' de penal y Lorenzo Unánue 78'"
-    },
-    {
-      "fecha": "1967-12-09",
-      "ano": "1967",
-      "rival": "Fénix",
+      "fecha": "1994-12-10",
+      "ano": "1994",
+      "rival": "Defensor Sporting",
       "goles_penarol": 3,
-      "goles_rival": 0,
-      "resultado": "Peñarol 3 - 0 Fénix",
-      "torneo": "Campeonato Uruguayo",
+      "goles_rival": 2,
+      "resultado": "Peñarol 3 - 2 Defensor Sporting",
+      "torneo": "Torneo Liguilla Pre Libertadores",
       "estadio": "Centenario",
-      "goles_detalle": "Nilo Acuña (2) 37' y 60' y Mario Omar Méndez 48'"
+      "goles_detalle": "Marcelo Otero (P) 26', Carlos Aguilera (P) 51', Darío Silva (P) 70', Enrique Ferraro (D) 85' y Enrique Ferraro (D) 90'"
     },
     {
-      "fecha": "1962-12-09",
-      "ano": "1962",
-      "rival": "Rampla Juniors",
-      "goles_penarol": 9,
-      "goles_rival": 0,
-      "resultado": "Peñarol 9 - 0 Rampla Juniors",
+      "fecha": "1992-12-10",
+      "ano": "1992",
+      "rival": "Central Español",
+      "goles_penarol": 3,
+      "goles_rival": 2,
+      "resultado": "Peñarol 3 - 2 Central Español",
       "torneo": "Campeonato Uruguayo",
       "estadio": "Centenario",
-      "goles_detalle": "Alberto Spencer (2) 7' y 23', Juan Joya (2) 31' y 87', Julio César Abbadie (3) 38', 44' y 61', José Sasía 47' y Pedro Rocha 89'"
+      "goles_detalle": "Martín Rodríguez (P) 1', Martín Rodríguez (P) 4', Diego Aguirre (P) 52' de penal, Enzo Azambuja (C) 65' y Sergio Fernández (C) 82'"
     },
     {
-      "fecha": "1961-12-09",
-      "ano": "1961",
-      "rival": "Danubio",
+      "fecha": "1970-12-10",
+      "ano": "1970",
+      "rival": "Bella Vista",
       "goles_penarol": 2,
-      "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 Danubio",
-      "torneo": "Torneo Cuadrangular",
+      "goles_rival": 0,
+      "resultado": "Peñarol 2 - 0 Bella Vista",
+      "torneo": "Campeonato Uruguayo",
       "estadio": "Centenario",
-      "goles_detalle": "Ángel Cabrera 8' y Núber Cano 87'"
+      "goles_detalle": "Julio César Cortés 23' y Julio Losada 43'"
     }
   ],
   "cumpleanos_glorias": []
