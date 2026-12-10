@@ -1,5 +1,5 @@
 {
-  "actualizado": "10/12/2026 19:45",
+  "actualizado": "10/12/2026 20:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -93,7 +93,7 @@
       "fecha": "10/12/2026 19:22",
       "fecha_iso": "2026-12-10T19:22:21-03:00",
       "fecha_raw": "10/12/2026 19:22 hs",
-      "antiguedad_horas": 0.4,
+      "antiguedad_horas": 0.9,
       "timestamp": 1796941341.0,
       "peso": 1.25
     },
@@ -105,8 +105,20 @@
       "fecha": "10/12/2026 14:22",
       "fecha_iso": "2026-12-10T14:22:00-03:00",
       "fecha_raw": "10/12/2026 14:22 hs",
-      "antiguedad_horas": 5.4,
+      "antiguedad_horas": 5.9,
       "timestamp": 1796923320.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "“Me enamoré de Peñarol”: Matías Arezo se tatuó la copa de campeón y cumplió otra promesa",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ1hJcTYzT0lQbHpBNC1jb2d1N1pPZUVQY3o4Wlp3d3FXQzJaNExoOXM5LThEaTdsOHlCSTNvb250YnpUaFo1amZvWnBRWlNUTy05VWFVZDBWdEVCU0FrMU55QTN6WTRMUDZJLWowMjNRclNfN0FUdklaSEZTWWM3MzZQVXN6Mmk0M3VHSHl0Y05VcE41WkFGS2RDSllxcXpRNDJMSUwxSDdyX3NaOC1COVlTUEREWGt5SE1obW5fSUhzNC05X2FEOExWUnljU2l4?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 13:39 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "10/12/2026 13:39",
+      "fecha_iso": "2026-12-10T13:39:00-03:00",
+      "fecha_raw": "10/12/2026 13:39 hs",
+      "antiguedad_horas": 6.6,
+      "timestamp": 1796920740.0,
       "peso": 1.2
     },
     {
@@ -117,7 +129,7 @@
       "fecha": "10/12/2026 13:34",
       "fecha_iso": "2026-12-10T13:34:13-03:00",
       "fecha_raw": "10/12/2026 13:34 hs",
-      "antiguedad_horas": 6.2,
+      "antiguedad_horas": 6.7,
       "timestamp": 1796920453.0,
       "peso": 1.25
     },
@@ -129,7 +141,7 @@
       "fecha": "10/12/2026 11:05",
       "fecha_iso": "2026-12-10T11:05:00-03:00",
       "fecha_raw": "10/12/2026 11:05 hs",
-      "antiguedad_horas": 8.7,
+      "antiguedad_horas": 9.2,
       "timestamp": 1796911500.0,
       "peso": 1.2
     },
@@ -141,7 +153,7 @@
       "fecha": "10/12/2026 08:22",
       "fecha_iso": "2026-12-10T08:22:00-03:00",
       "fecha_raw": "10/12/2026 08:22 hs",
-      "antiguedad_horas": 11.4,
+      "antiguedad_horas": 11.9,
       "timestamp": 1796901720.0,
       "peso": 1.2
     },
@@ -153,7 +165,7 @@
       "fecha": "09/12/2026 21:58",
       "fecha_iso": "2026-12-09T21:58:23-03:00",
       "fecha_raw": "09/12/2026 21:58 hs",
-      "antiguedad_horas": 21.8,
+      "antiguedad_horas": 22.3,
       "timestamp": 1796864303.0,
       "peso": 1.25
     },
@@ -165,7 +177,7 @@
       "fecha": "09/12/2026 13:43",
       "fecha_iso": "2026-12-09T13:43:00-03:00",
       "fecha_raw": "09/12/2026 13:43 hs",
-      "antiguedad_horas": 30.0,
+      "antiguedad_horas": 30.5,
       "timestamp": 1796834580.0,
       "peso": 1.2
     },
@@ -177,7 +189,7 @@
       "fecha": "09/12/2026 12:53",
       "fecha_iso": "2026-12-09T12:53:00-03:00",
       "fecha_raw": "09/12/2026 12:53 hs",
-      "antiguedad_horas": 30.9,
+      "antiguedad_horas": 31.4,
       "timestamp": 1796831580.0,
       "peso": 1.1
     },
@@ -189,21 +201,9 @@
       "fecha": "09/12/2026 10:29",
       "fecha_iso": "2026-12-09T10:29:00-03:00",
       "fecha_raw": "09/12/2026 10:29 hs",
-      "antiguedad_horas": 33.3,
+      "antiguedad_horas": 33.8,
       "timestamp": 1796822940.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Ruglio acompañará a Solomita para \"armar el super equipo de Peñarol\": el plazo que definió y a qué jugadores apunta",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLTgtWUJPSnRHOXF3cmpMZE93cnRFbFdsenhBZENVaF9wQ3ZNRWc5RVVmdC1JUkRzSTd1VVhsc3ZDRXBvWnVsMlJiQ0ExMkw5a0xxeDhMQml5WndyQzUxbUlZdEQ4WFRvb1RrMW9wUEktaWl4c0pFYkl0ckt4THZSSmJ5R0FnOHQwWjR5TS1lckNRODk2RmlPSHR2OUpaTjRScjRJeDZyRnNHZUpMQ29PVi1ZdEdQaWhPYU1hMkFranhPa0RKWUEyUml4SWR2TTYwcTkyYWtIRF9EXzdvbjVWTFVGZWpLdjVT?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 08/12/2026 a las 21:01 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "08/12/2026 21:01",
-      "fecha_iso": "2026-12-08T21:01:04-03:00",
-      "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 46.7,
-      "timestamp": 1796774464.0,
-      "peso": 1.25
     }
   ]
 }
