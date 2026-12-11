@@ -1,5 +1,5 @@
 {
-  "actualizado": "11/12/2026 10:15",
+  "actualizado": "11/12/2026 10:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -54,6 +54,30 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Gustavo Guerra, vice de Evaristo: el problema financiero que afrontará Peñarol en 2027 por salarios atrasados",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdWxDYnZyM3kzUXI3QXlIVTdVeFRTWHI4MXZlZ2xTelAxWkN0eXZpUjVpb0hLSmtsd245R1RrUS1tYTQ5Y2l0eF9naFF5TVFoTEFpb0NyMHVMX3VsSWc2c1htN18tNl8wdjR5ZTZ2NUxwNEtPdkJ2UFVqUjRQMDEzNmdLdVZSVGgzNlRkT21WUkduYUU1cFdqNkJyUXA3dGZ1b2xUZ2E5a3lreERZdWxvT2sxVkZtWmYzY1QwT1Z5SzJrZk45eW00ZFNodE04cFEzMlRsSVlQSWt3amRJanVFeDZB?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 05:00 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "11/12/2026 05:00",
+      "fecha_iso": "2026-12-11T05:00:33-03:00",
+      "fecha_raw": "11/12/2026 05:00 hs",
+      "antiguedad_horas": 5.7,
+      "timestamp": 1796976033.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Tres campeones con Peñarol festejaron el título a pura corvina en Playa Brava",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHVYV2N1eW9XM1h1Y3RQaHktdzhpZlRlemVVTElIS1RFX3ZmMUNENnhWYWtURzVWeng5azVfeUtaSlowYmZqVW0yUjREdC1HN3cyZzAxaXF3S1pGRmsteVNtQ3NHNzd2ZkNqd1pINWg5MDZvTnowY2R2OHVNc2tKRFV1Q2hFSXE1aEdja2hjSkZkWng1aEpPVXVSRHFUY0dJNWdLX0JmUUlEV3FOcWg2YlZObmdEVlg0Z2VoQl9fU1JQQk3SAecBQVVfeXFMTjIwQ2lDUmhtbDQxV2FVWjN0ZWdKelNUbTVTTDJacEVDOEx4STU3SmRfNmotRHlPYzVzNy1MM2xYd3lsYlNkTTdHUVBCMVRLck5lMUFtRldnS3FfUTIteHVtMFFCR2h1WnpuVnFwOFdPX3NGbDNrai1UNldreHBVOFVWTE0ydTdybEd0U3l6WjJrYUVYSUJyTHVKYktqSXdUdngxNHZZQXVpNHBGdDdJdTNqN2g3VVY4YlAyU05QZ1JmNFpzUUlELXUzTWlSM3pUYXlEVk1rT3FVV2h3X1lBTVB4U29uVlRz?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 19:58 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "10/12/2026 19:58",
+      "fecha_iso": "2026-12-10T19:58:00-03:00",
+      "fecha_raw": "10/12/2026 19:58 hs",
+      "antiguedad_horas": 14.8,
+      "timestamp": 1796943480.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "Los tres jugadores de Peñarol que se fueron de pesca para festejar el título de la Liga AUF Uruguaya 2026",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRWpJSDE1cmdJaG41Q2I3RFpwT1Q3VENaSnpnaGMzeTZIME0tSnB2V1JBbWN0YWVPYmZrcFh3dG51eHVhUnRDQV9DaXdXSjg1QkR4TmxBTnZMbjBROXAzZTZ3YnV4cExSQlk4cW1ITE9qV3RlMGhLckYtTnNYVF9TbnR2Y2UzQV9pWWdCRXI0Y2VaVnN6dlFYMExGeGVoMkd0WFpVb3FlYmozaGxyeXp1SzlwSjZDZURsSFhGWDV1dVhTTUU3VVlBYzJEbWlRaGZuSzNiZVU4UjBGZmVWU1JYcm13ZXlKLWpIM2c?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 19:22 hs.",
@@ -61,9 +85,33 @@
       "fecha": "10/12/2026 19:22",
       "fecha_iso": "2026-12-10T19:22:21-03:00",
       "fecha_raw": "10/12/2026 19:22 hs",
-      "antiguedad_horas": 14.9,
+      "antiguedad_horas": 15.4,
       "timestamp": 1796941341.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol: Marcelo Rodríguez habló de su incidente con familia de exjuvenil que se viralizó",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOVBXakMzRlZxZm0zQU12dy1TSldtTDFhM2dhS3YwR2Q0eUU3M0pYVkNaWm9nR2dpWU9zRmZ2WUtVb1pfQmJuR2gzSmVZWDhaQ1dnWm1zR0ltRVpmM3VsblRoWDhUSnNuZ0V2TmluaVc5NWNpX01DTkdZYXRXWFl3YUNEb3ZKTjlLemZWLVUyQWVqZ3N5dmR4RHRsOTVmUWl1dEJfOW11YUlmQW51VnFxSXVUaFo3RFdmTDNmTTFKaGlvWnhtV25OR2Z2Zjl2OFQ0Z1HSAfYBQVVfeXFMUDREcE04VEhWRGJQVDJTbWE5OVhXSkNkYmo1bkZkTlc4R0ZBYmx5LVgtUUNneTBDVVpka0Z2SFZPSEhHaW44WlVDc2xmcmlGcVh0YncxdlJsblNTVld2TTBYanNaNE5hRHN2ajRPTGt3M19qYm1abDREaFd3Q1JUanBUMldHb3pFZ2R4RkEtVE95QXZ6QUgxbDU5NFp3QlctVEQyb3JHZXM4TkZRU0cxaW5DUGwyZEZ2MGlvSDhTMzlKUW1Hb2xwUUEyakR6WTR3UndPa2VpWjN0Szh3cVZmNGQ2M3FaS2lITnI1TkFYcVc5dUV5OEd3?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 11:05 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "10/12/2026 11:05",
+      "fecha_iso": "2026-12-10T11:05:00-03:00",
+      "fecha_raw": "10/12/2026 11:05 hs",
+      "antiguedad_horas": 23.7,
+      "timestamp": 1796911500.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "BCLA: pelea entre jugadores de Peñarol y Ferro terminó con incidentes entre hinchas",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR3pMX2FJaktlUDFUQzRWX0RrblN5cWRjNmJlU2tFZV9yaTB2clo4V2NXMVhKbEJiaHlaUHJXUEpPbWNzVDBaV0ExNzM3VzRsbTBRbjk0YllMUkhBRzR3Q2ZWWkhGTmZfRzJsU3g2OWRJOGlGTngwRVdUVnFLSjY3bElUSTY1c1ExajFEdk9IRF9IVDg2QmlJWm5NTS1RMUd6VjNXTG1pTGdONkxzVzRwWFUxWmFVMWQyTzdxQTItUjBMUkFNc3BvZFJn?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 08:22 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "10/12/2026 08:22",
+      "fecha_iso": "2026-12-10T08:22:00-03:00",
+      "fecha_raw": "10/12/2026 08:22 hs",
+      "antiguedad_horas": 26.4,
+      "timestamp": 1796901720.0,
+      "peso": 1.2
     },
     {
       "titulo": "Ferro 81-91 Peñarol por la Basketball Champions League Americas: el Carbonero debutó con triunfo en Argentina",
@@ -73,9 +121,45 @@
       "fecha": "09/12/2026 21:58",
       "fecha_iso": "2026-12-09T21:58:23-03:00",
       "fecha_raw": "09/12/2026 21:58 hs",
-      "antiguedad_horas": 36.3,
+      "antiguedad_horas": 36.8,
       "timestamp": 1796864303.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "“El mejor equipo del año”: Abel Hernández cumplió su promesa y vive “su sueño con Peñarol”",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZUE0QXZGQkx6ZE5hTGF5cC1BNTVXSmtmLWVvZTRWZUNkX2pYTVBGM3BZOXNUWmJ1UlJta0lBbjVvdXM2RFJQVWF2UjBJTkhVWHgzSHNlUEJRejloSGFNRTZuUnFDbm9RWjF2MXBrTFB1Rmlabm9kOHM0ejA5ZVJpTlhCby0tdlRrNjZSMmh3T1lyajlCNHU4dk9xbDVEcVBpMVhHSjhicWVKS0xnS3B5U29QbXhWbW5SLXhYd0NVdUotaFNITHNDcm5OQmozbTlfaVE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 09/12/2026 a las 18:36 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "09/12/2026 18:36",
+      "fecha_iso": "2026-12-09T18:36:00-03:00",
+      "fecha_raw": "09/12/2026 18:36 hs",
+      "antiguedad_horas": 40.2,
+      "timestamp": 1796852160.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Aguirre se despidió de Peñarol: del “estoy un poco triste” a cómo vivió el cierre del año",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUUFGMzlFMlJrQzFXd0lJUV9uT0ZxZE9NR0I3YmYxRUl0MXVEVXJ3b1d6YlVVTVdOTDRGMEhmTFRWSGtsWXl5WHI5Q1JfWkVTbEZlUVFyS280V0Z6NDB6Vmgxb21xbVliYndkRm9FcndkVXJsaU9RM1JrY09uM1BYelJKWDlvaVczYW1BaXhEazQxbWxsYlNKekVPclpSMVNhWUhRUWJWaFpqYUVNR0ZpU1B6V2FpTjRLQ1YzLW0xTW5sRG9WU3lEUktMRFBxYjQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 09/12/2026 a las 14:20 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "09/12/2026 14:20",
+      "fecha_iso": "2026-12-09T14:20:00-03:00",
+      "fecha_raw": "09/12/2026 14:20 hs",
+      "antiguedad_horas": 44.4,
+      "timestamp": 1796836800.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Peñarol devolvió a Nacional la chicana del diario que se hizo viral después del clásico",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa1R6Nk1fdEFuRTgzdFFNX0NkNGRaTE1odlowRzRpbXVwNk9uMlJvUTJycTNmYlBvV0Y1ZDNpdEloNm0xOEQ5d2hpVzBIWGJGb2JjaFo2WW5FTEppNnZMM0htMzlPa3pfXzJHVXplRTd5RDZtMmJFblNMZWhoZXBTNzgyUTFmeklPM3A4QW0zUnAzbnZlMGNiTU5NTEpZcXc0S1hqMkF2MWJYTmktMDFEdU9iemlqdG11ZEUzcDZWbDNwZnZGVWUtd2FNYTkxS2s30gH0AUFVX3lxTFB2a21Kb2p5S1RSZ0ctTVBZYXJnSE9sWHVDYWVxQ1I4TzBudGltQ2pRZ0VqWmVfTTVTOG5UZFNIYUp0SEpWcFM5M1QtbXlUOFFUVEVneXc0dUw1SEc0ZFlQUHhRTmlJMUE5eW5kcmVyclpMUW54Q3FjY2t4aWZXeEdveE5FUlpPRFVqcWUwMDl3Zk1uQlRQcW9Mb0VqYnFuYzNTQTdJLV9vTV9mdC05QmdyMmJwRkxidEVCTjUtbUd5SDA1TzZyaDlKYkVrcUJJWUJLWXBBM29NZHVGQm0tOVI3SDA3cUZoZUxOc1B1bFpLZjR3NE0?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 09/12/2026 a las 13:43 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "09/12/2026 13:43",
+      "fecha_iso": "2026-12-09T13:43:00-03:00",
+      "fecha_raw": "09/12/2026 13:43 hs",
+      "antiguedad_horas": 45.0,
+      "timestamp": 1796834580.0,
+      "peso": 1.2
     },
     {
       "titulo": "Tres jugadores de Peñarol viajaron en bicicleta hasta San Cono para cumplir una promesa tras ser campeones",
@@ -85,93 +169,9 @@
       "fecha": "09/12/2026 12:53",
       "fecha_iso": "2026-12-09T12:53:00-03:00",
       "fecha_raw": "09/12/2026 12:53 hs",
-      "antiguedad_horas": 45.4,
+      "antiguedad_horas": 45.9,
       "timestamp": 1796831580.0,
       "peso": 1.1
-    },
-    {
-      "titulo": "Ruglio acompañará a Solomita para \"armar el super equipo de Peñarol\": el plazo que definió y a qué jugadores apunta",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLTgtWUJPSnRHOXF3cmpMZE93cnRFbFdsenhBZENVaF9wQ3ZNRWc5RVVmdC1JUkRzSTd1VVhsc3ZDRXBvWnVsMlJiQ0ExMkw5a0xxeDhMQml5WndyQzUxbUlZdEQ4WFRvb1RrMW9wUEktaWl4c0pFYkl0ckt4THZSSmJ5R0FnOHQwWjR5TS1lckNRODk2RmlPSHR2OUpaTjRScjRJeDZyRnNHZUpMQ29PVi1ZdEdQaWhPYU1hMkFranhPa0RKWUEyUml4SWR2TTYwcTkyYWtIRF9EXzdvbjVWTFVGZWpLdjVT?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 08/12/2026 a las 21:01 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "08/12/2026 21:01",
-      "fecha_iso": "2026-12-08T21:01:04-03:00",
-      "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 61.2,
-      "timestamp": 1796774464.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Juan Pedro Damiani en el cierre de su campaña para las elecciones de Peñarol: \"Soy el candidato más grande, con más años, del club más grande y con más años\"",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVEtsNVM3SEU3ajA2YmljZFhpVG5ULVB5djN3cWlBNWFYaFZjcmNjaFFVTlBZMGtIYWcxcG9wZXhqTHlvNkxRd3RycUhZSlc2MC1tSlV2c2dyZkFDdWk2SkVmcHEtd3FvNzJRSFhYOS1nQUpxS3hUNlZZZy16ejlmU1h1aDZGUVRNenR2R0ZoNDNwOHRCaFF4c2lkZ0o3ejVyYmJEbzRwdUNJLVIxT3hVWHM4azJwMFBMOGJxYXJQRDF6ZUJsNlRMbVdpQ1JxMjQzYk85TUZJY1ZYdHlIaUdQQkF4aV9YdnhCQW9F0gHwAUFVX3lxTFBONnd4bHNuSklaN3BwRjVid2JFaFMyNzlWb3RsYWgzQXdFY2UzM1h4UDRWWXlEWnMzVlo2bTQzcVNoRDFvMnNxbG5XbjducGZqM3dpMlJQZ2NKNXpjNnJlZVU1dk1IOWJHVThxQmFyaU8xTjhocVdiM1VVQU1acWpLTi1oSFFHWTZQT1VsZTgwZW1GSVNJN25zRzZaZ3YzTDQ2UEY0b2RPUjM2U2E0SzhEMEpaQlBTVDZURnNCdFktNVZsbEZ1bF84TTg4aG9wYWlfdkVVUTVYbjc4MFpDZzBobWgzZkd6a2RadUs5WWp0LQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 08/12/2026 a las 19:44 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "08/12/2026 19:44",
-      "fecha_iso": "2026-12-08T19:44:52-03:00",
-      "fecha_raw": "08/12/2026 19:44 hs",
-      "antiguedad_horas": 62.5,
-      "timestamp": 1796769892.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Alonso explicó por qué no entregó el trofeo a Peñarol y cargó contra Ruglio: \"Crea relatos, miente y genera violencia\"",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT1BXdE9wVExSTzNIQ0l1SkdNZmJRa3h1Q3gzTWVCY0xUSDlKNG9PUDluVEk0blNGWXZpaWtDVjBkbU0xNmVZcXZlajlkNGRMZzFjaU52TzBOWWZONXBRdXZpNDFhM0JmU0RXWWs3Z2JoT1BkdkJibDBzQW5tci1HM2hLQlpNejRIcUNsOEFWaTlaQlJUZDBKZ2trMU9KRmdkTi14RW1wNkloSFh5aVQ3dXZnbnVhQk91emphX1hxbUZfanhlTF9oNWFZbnhrVjc3azExLVRRRUo1QVZ6bFAxTzdRcHI4OUJQS0E?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 08/12/2026 a las 09:25 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "08/12/2026 09:25",
-      "fecha_iso": "2026-12-08T09:25:18-03:00",
-      "fecha_raw": "08/12/2026 09:25 hs",
-      "antiguedad_horas": 72.8,
-      "timestamp": 1796732718.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Los resultados de las últimas encuestas del oficialismo y Evaristo González de cara a las elecciones en Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMWxxVG5wbDVMY18zNXVmM0dUTU9YSXFBdmk2X1ItSDZGZGhFc3FTZnpiWERNamdnRW41WVBHd2lJdHJTbDd3alB4T3ZLSTJac3VIcGZKR2RzcE5lTHlMNGhJdTFGNlM3djd0T3c3RV94c0k1OTJLLXBpdHJGS015YmNuTWIwSm9GbTNXMkRzUzlwbmQwcFBXSmwyWm5IeTFDWDN0X1NzRE8zWmVNenozR1g5SllpQXI4RlZmZWJGMkN6NEdtVzM3eDltYi1HUTJSZHBzamVickdVLXUyUHlGeTUwQVNyRlU?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 08/12/2026 a las 09:10 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "08/12/2026 09:10",
-      "fecha_iso": "2026-12-08T09:10:10-03:00",
-      "fecha_raw": "08/12/2026 09:10 hs",
-      "antiguedad_horas": 73.1,
-      "timestamp": 1796731810.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Un niño de 10 años y un adolescente de 17 fueron baleados en ataque a tiros en el límite de Colón y Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUzkwT2E1SkxmczNCZGYwRXZtaTRFTzl4OGgtR0J1WUpZbmM4M3lLcHI2MS02b0RxcG5nVmRyMHQzUkE2bVZlbGthUnZ1YUlqX1NKb1BvUlRTa2QtcWJQRDlzeVhENUxEUGZJTEFGY2dDNXRQSk0zd2NkOThQeTZmV0p2QmNWM2FlaWcyVFhTdnRMZy1vdVh0cXhkX05TMUNFRGhoNVRBc3h0eVVQSkh4a0Fvb2loTE4xM3Q5eGJsWlZxNXQ5aVlz0gHMAUFVX3lxTE1YanF1Q2pyVWRTZHhNZkROeWhjZGdBT3pMSDFRaDFQaU1XbW03OGl0ekZCUGhING1OcUxVNmQ4TG1sbkhSS0NSbjNtRmxfdkpMQ1h1anh4cldUcVZZQ2dYV2FaTWtQVjYteWRCNUFnZmt6T3JwQzY1YTh3ckwyeFo3NWQ5dFVlOVZIdWJGLXlDWVFRYXRjLXZmZm9wVUkxbXlEZ3dhY0tQWkdmYjZyWWZaV2JVMUpGQUo0blZrQzA4UzdmekNwSXRJSU5Weg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 08/12/2026 a las 08:30 hs.",
-      "fuente": "Subrayado Deportes",
-      "fecha": "08/12/2026 08:30",
-      "fecha_iso": "2026-12-08T08:30:00-03:00",
-      "fecha_raw": "08/12/2026 08:30 hs",
-      "antiguedad_horas": 73.8,
-      "timestamp": 1796729400.0,
-      "peso": 1.1
-    },
-    {
-      "titulo": "El festejo íntimo de los jugadores de Peñarol en el Campeón del Siglo tras conquistar la Liga AUF Uruguaya",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTjg3MmduQ3dOQ0hJMFA4SVIxdjJQNmlGd2FyVzE5TTlvZF80b3dLeWh1Y3VTSUM1V0U1SFYzQkQ4aTZGV0hTbWROQTBaand2OVN1bHNraG1LTEZTbWtrTGZoRlNSMzFvZElBRXVEMWRLWmp5ZnBNUGFxTkRFVkFMMXIwUzY3OXJwOFZUaTU0cGNaby1YNmJLMld4MUJpRWk2TGQ1Q09RcWhvZ2g1bUxfLTV6UElkNUhuRmszVjdjS3lWd0RLOHZwc3k3d1VMT0pmbnA4OU82N0xVa3FMeDRkdw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 08/12/2026 a las 08:25 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "08/12/2026 08:25",
-      "fecha_iso": "2026-12-08T08:25:32-03:00",
-      "fecha_raw": "08/12/2026 08:25 hs",
-      "antiguedad_horas": 73.8,
-      "timestamp": 1796729132.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "¿Cuántos puntos sumó Peñarol en el Campeonato Uruguayo 2026 con goles de Matías Arezo?",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdENRd2pybUVzUVdsT3o4SVJVXzJvWDZOcWNoV3ZVdVdHc1JkUzZjNDVLVE56T3BzbEh6a0JMTjlEV1E5blZ1ZnRKaW9mZnQ4T3NsYk11cnd0bmRkLWJJQUJ4Vm1YZy1RMFJrVTB4aHVHOHhQVUlLWkNMQTdOWW02SFJkTDhNTFlYYW5JR25yM2pwSnNFVkM1bG5rYzNpVlZ6U3c2cTViZE9oWjg2ZkFvTGFneDlUUWcxTm9kYlp3VUZ4VXJod09FekZXOUpFeDQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 07/12/2026 a las 15:22 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "07/12/2026 15:22",
-      "fecha_iso": "2026-12-07T15:22:00-03:00",
-      "fecha_raw": "07/12/2026 15:22 hs",
-      "antiguedad_horas": 90.9,
-      "timestamp": 1796667720.0,
-      "peso": 1.05
     }
   ]
 }
