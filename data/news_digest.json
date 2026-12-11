@@ -1,5 +1,5 @@
 {
-  "actualizado": "11/12/2026 07:15",
+  "actualizado": "11/12/2026 07:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -54,6 +54,30 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Gustavo Guerra, vice de Evaristo: el problema financiero que afrontará Peñarol en 2027 por salarios atrasados",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdWxDYnZyM3kzUXI3QXlIVTdVeFRTWHI4MXZlZ2xTelAxWkN0eXZpUjVpb0hLSmtsd245R1RrUS1tYTQ5Y2l0eF9naFF5TVFoTEFpb0NyMHVMX3VsSWc2c1htN18tNl8wdjR5ZTZ2NUxwNEtPdkJ2UFVqUjRQMDEzNmdLdVZSVGgzNlRkT21WUkduYUU1cFdqNkJyUXA3dGZ1b2xUZ2E5a3lreERZdWxvT2sxVkZtWmYzY1QwT1Z5SzJrZk45eW00ZFNodE04cFEzMlRsSVlQSWt3amRJanVFeDZB?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 05:00 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "11/12/2026 05:00",
+      "fecha_iso": "2026-12-11T05:00:33-03:00",
+      "fecha_raw": "11/12/2026 05:00 hs",
+      "antiguedad_horas": 2.7,
+      "timestamp": 1796976033.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Tres campeones con Peñarol festejaron el título a pura corvina en Playa Brava",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHVYV2N1eW9XM1h1Y3RQaHktdzhpZlRlemVVTElIS1RFX3ZmMUNENnhWYWtURzVWeng5azVfeUtaSlowYmZqVW0yUjREdC1HN3cyZzAxaXF3S1pGRmsteVNtQ3NHNzd2ZkNqd1pINWg5MDZvTnowY2R2OHVNc2tKRFV1Q2hFSXE1aEdja2hjSkZkWng1aEpPVXVSRHFUY0dJNWdLX0JmUUlEV3FOcWg2YlZObmdEVlg0Z2VoQl9fU1JQQk3SAecBQVVfeXFMTjIwQ2lDUmhtbDQxV2FVWjN0ZWdKelNUbTVTTDJacEVDOEx4STU3SmRfNmotRHlPYzVzNy1MM2xYd3lsYlNkTTdHUVBCMVRLck5lMUFtRldnS3FfUTIteHVtMFFCR2h1WnpuVnFwOFdPX3NGbDNrai1UNldreHBVOFVWTE0ydTdybEd0U3l6WjJrYUVYSUJyTHVKYktqSXdUdngxNHZZQXVpNHBGdDdJdTNqN2g3VVY4YlAyU05QZ1JmNFpzUUlELXUzTWlSM3pUYXlEVk1rT3FVV2h3X1lBTVB4U29uVlRz?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 19:58 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "10/12/2026 19:58",
+      "fecha_iso": "2026-12-10T19:58:00-03:00",
+      "fecha_raw": "10/12/2026 19:58 hs",
+      "antiguedad_horas": 11.8,
+      "timestamp": 1796943480.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "Los tres jugadores de Peñarol que se fueron de pesca para festejar el título de la Liga AUF Uruguaya 2026",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRWpJSDE1cmdJaG41Q2I3RFpwT1Q3VENaSnpnaGMzeTZIME0tSnB2V1JBbWN0YWVPYmZrcFh3dG51eHVhUnRDQV9DaXdXSjg1QkR4TmxBTnZMbjBROXAzZTZ3YnV4cExSQlk4cW1ITE9qV3RlMGhLckYtTnNYVF9TbnR2Y2UzQV9pWWdCRXI0Y2VaVnN6dlFYMExGeGVoMkd0WFpVb3FlYmozaGxyeXp1SzlwSjZDZURsSFhGWDV1dVhTTUU3VVlBYzJEbWlRaGZuSzNiZVU4UjBGZmVWU1JYcm13ZXlKLWpIM2c?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 19:22 hs.",
@@ -61,7 +85,7 @@
       "fecha": "10/12/2026 19:22",
       "fecha_iso": "2026-12-10T19:22:21-03:00",
       "fecha_raw": "10/12/2026 19:22 hs",
-      "antiguedad_horas": 11.9,
+      "antiguedad_horas": 12.4,
       "timestamp": 1796941341.0,
       "peso": 1.25
     },
@@ -73,20 +97,20 @@
       "fecha": "10/12/2026 14:22",
       "fecha_iso": "2026-12-10T14:22:00-03:00",
       "fecha_raw": "10/12/2026 14:22 hs",
-      "antiguedad_horas": 16.9,
+      "antiguedad_horas": 17.4,
       "timestamp": 1796923320.0,
       "peso": 1.2
     },
     {
-      "titulo": "Marcelo Rodríguez, director deportivo de Peñarol: \"Si los candidatos ya tienen DT, ¿a qué me voy a quedar?\"",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRmNKOV9JYWdadEN4UkdIcGl6WXlEdUJUOUctc2dILVlHZkhOdHJ4WFB1Zmp2RE1IVFBqV0xzSWhWZmNvX1A0aTJRazVkRU0xZUwxRDZPSVgxOHJpR2c3R1dvZTNLdW9zWXVKM3JqRUt1VHJVMV9aRGR1QVFtN1pxN3RwLURTTHlFckY2ZGktbFJ3WGVJS1M4a1ltZ2k4TGV5OFNPZzNWT1Z1YUR3ay1vRW1yN3dPckdJNVlUZkNKcE5zN0N2UUhLZXVZZG9Vc01kc2hqWVptRnk?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 11:55 hs.",
+      "titulo": "\"Voten bien, no se coman el cuento\": Ruglio apuntó contra Damiani por sostener cargos tras \"dar manija a la gente\"",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUlN6UEE0SHNfU3FkcWM0QUpWVS1Td3kwekZQZFRxWjZqdEt2S3dpMXZtY09HX2VWc0FYelN1dGFpSTVqUzFlODAyNWhsZUZvOEhVU09KRk11N1ZWVmdtNXlWYWotZlpVS0dLNmpjUVpqZWlFcEZVMUlfU1dJci1oU2xxbDJOb3lQbVkxUUswRllTTFFFS05hbTAwN1JoakVSZGlNdjR3QWJVOTRpNUFVQjlyTkFpemhQWlVpaVE0VW94NVBuRWFhb1lGckpETTRYX3VoaXRVSWp6Q1htcGxfODk2QQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 13:34 hs.",
       "fuente": "Ovación Digital (El País)",
-      "fecha": "10/12/2026 11:55",
-      "fecha_iso": "2026-12-10T11:55:08-03:00",
-      "fecha_raw": "10/12/2026 11:55 hs",
-      "antiguedad_horas": 19.3,
-      "timestamp": 1796914508.0,
+      "fecha": "10/12/2026 13:34",
+      "fecha_iso": "2026-12-10T13:34:13-03:00",
+      "fecha_raw": "10/12/2026 13:34 hs",
+      "antiguedad_horas": 18.2,
+      "timestamp": 1796920453.0,
       "peso": 1.25
     },
     {
@@ -97,7 +121,7 @@
       "fecha": "10/12/2026 11:05",
       "fecha_iso": "2026-12-10T11:05:00-03:00",
       "fecha_raw": "10/12/2026 11:05 hs",
-      "antiguedad_horas": 20.2,
+      "antiguedad_horas": 20.7,
       "timestamp": 1796911500.0,
       "peso": 1.2
     },
@@ -109,7 +133,7 @@
       "fecha": "09/12/2026 21:58",
       "fecha_iso": "2026-12-09T21:58:23-03:00",
       "fecha_raw": "09/12/2026 21:58 hs",
-      "antiguedad_horas": 33.3,
+      "antiguedad_horas": 33.8,
       "timestamp": 1796864303.0,
       "peso": 1.25
     },
@@ -121,7 +145,7 @@
       "fecha": "09/12/2026 18:26",
       "fecha_iso": "2026-12-09T18:26:00-03:00",
       "fecha_raw": "09/12/2026 18:26 hs",
-      "antiguedad_horas": 36.8,
+      "antiguedad_horas": 37.3,
       "timestamp": 1796851560.0,
       "peso": 1.25
     },
@@ -133,7 +157,7 @@
       "fecha": "09/12/2026 14:20",
       "fecha_iso": "2026-12-09T14:20:00-03:00",
       "fecha_raw": "09/12/2026 14:20 hs",
-      "antiguedad_horas": 40.9,
+      "antiguedad_horas": 41.4,
       "timestamp": 1796836800.0,
       "peso": 1.2
     },
@@ -145,33 +169,9 @@
       "fecha": "09/12/2026 13:43",
       "fecha_iso": "2026-12-09T13:43:00-03:00",
       "fecha_raw": "09/12/2026 13:43 hs",
-      "antiguedad_horas": 41.5,
+      "antiguedad_horas": 42.0,
       "timestamp": 1796834580.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Tres jugadores de Peñarol viajaron en bicicleta hasta San Cono para cumplir una promesa tras ser campeones",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdENwYU9UaHB3YmJNbmFIdnV2S1UwOEpoTFpQYk5uWW9FOXo4bkgtamtqakVfNjNVLVpGWU1VOHpNM2NuV2Q0bllLdmJuQzM1Z1N0RE9VQlRwb3NFX1lFTXI1aGg1NHNZVzZEcDBtb2tib2dFZk9SMzNKQ0xKei1HSGRIY3M0dGJwbHU4NWNNVmJHaURsS3kwOFJwR0JieVZRVmVLZkFBeEY4R0lSRXVxVTdHTUxpdS1aWmRpLTJUSdIBxAFBVV95cUxNZmgyRWszQ0NMOUxGV0NLVHRVZXIxeW52cEFGcXZYT0Q0ZTBDeUt2YzVkY092VlBZYWE5VTVScW1xbEwtRVZ6RkpYQUdXSng5cVBPSWhoWDlwaGVFNUtBN1pybGFmd0NpNHVkeE1hZVpGMUNqbEdOOVozaVo3SjZyN2pESjYtRjJmRDBCNno3Rms0Y0FBVkZNT3FNdVRaNFhleU9YODdIZ244YnotMlV6TTBVSjRlWm9Va3JqMUxfYmF6VnEz?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 09/12/2026 a las 12:53 hs.",
-      "fuente": "Subrayado Deportes",
-      "fecha": "09/12/2026 12:53",
-      "fecha_iso": "2026-12-09T12:53:00-03:00",
-      "fecha_raw": "09/12/2026 12:53 hs",
-      "antiguedad_horas": 42.4,
-      "timestamp": 1796831580.0,
-      "peso": 1.1
-    },
-    {
-      "titulo": "Ruglio acompañará a Solomita para \"armar el super equipo de Peñarol\": el plazo que definió y a qué jugadores apunta",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLTgtWUJPSnRHOXF3cmpMZE93cnRFbFdsenhBZENVaF9wQ3ZNRWc5RVVmdC1JUkRzSTd1VVhsc3ZDRXBvWnVsMlJiQ0ExMkw5a0xxeDhMQml5WndyQzUxbUlZdEQ4WFRvb1RrMW9wUEktaWl4c0pFYkl0ckt4THZSSmJ5R0FnOHQwWjR5TS1lckNRODk2RmlPSHR2OUpaTjRScjRJeDZyRnNHZUpMQ29PVi1ZdEdQaWhPYU1hMkFranhPa0RKWUEyUml4SWR2TTYwcTkyYWtIRF9EXzdvbjVWTFVGZWpLdjVT?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 08/12/2026 a las 21:01 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "08/12/2026 21:01",
-      "fecha_iso": "2026-12-08T21:01:04-03:00",
-      "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 58.2,
-      "timestamp": 1796774464.0,
-      "peso": 1.25
     }
   ]
 }
