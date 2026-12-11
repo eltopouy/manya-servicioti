@@ -1,5 +1,5 @@
 {
-  "actualizado": "11/12/2026 01:45",
+  "actualizado": "11/12/2026 02:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -61,7 +61,7 @@
       "fecha": "10/12/2026 19:22",
       "fecha_iso": "2026-12-10T19:22:21-03:00",
       "fecha_raw": "10/12/2026 19:22 hs",
-      "antiguedad_horas": 6.4,
+      "antiguedad_horas": 6.9,
       "timestamp": 1796941341.0,
       "peso": 1.25
     },
@@ -73,9 +73,21 @@
       "fecha": "10/12/2026 14:22",
       "fecha_iso": "2026-12-10T14:22:00-03:00",
       "fecha_raw": "10/12/2026 14:22 hs",
-      "antiguedad_horas": 11.4,
+      "antiguedad_horas": 11.9,
       "timestamp": 1796923320.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Elecciones en Peñarol: la ubicación de las mesas de votación en el Palacio y los 17 centros de votación en el interior, sin un puesto en Canelones",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUE40WG5DNWlwUHpRMHE5UGN0Z1Q1cmhWODRDZ2ZOSmdvYnNYSWpvdGpkYmhoRDJRaVc2MmV4anFMdlZTQVlITFJnNG1LR1BtQUlmSXVWSmpwWWlfOW10dHZma0lLOEFSYnZOX2tiWVA0N3pISllvOU9CVXVxVEI2TXM0UHlZMUtvVmhZT3BvX2JkdTZYZlZMR21kd1NlX3ZiaDhaNC02bG8tRllYaV80QXllckxQT0w0Z1VhS1ROT3hmdjFBTzdMbFRoVUh4U2hZM0k5eWwxb1FwLWZhM2xrVUNYM0Ixd3N1UW1PQjJIcDJlaHp5Zjd6dWQ3Y9IBgAJBVV95cUxQX3o0a0ZPTUdhUDJVRG9Lc2FDV21pZ1c1V0g1QlJkUVAxTTlIOVBBWkl0MEVndTB5UkhUU09QTUpnWXNIcHFwXzBkdXJOWTlWVFVmbkxYTHgycG9vendBQW80OUduLUl3YW5GOHlfZmFYZVgzNDltNDY5Vll6eW0wajhORnhjRmMwUVlOOHdCMGstZjVweEFWTWFjNWNjLXVhLThINDNnNXBSb0JDTHlTeUlwSkd4eUg2dmFFT3JCbW1oRmlablZoSjJHRGxFM1MwVDZOMXZLZTl4ZUFMNE1YNUpwX0pWTGppR2REbEtsTC0tVHMzSE0zT3gxZDhqY2Jh?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 10/12/2026 a las 13:48 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "10/12/2026 13:48",
+      "fecha_iso": "2026-12-10T13:48:00-03:00",
+      "fecha_raw": "10/12/2026 13:48 hs",
+      "antiguedad_horas": 12.5,
+      "timestamp": 1796921280.0,
+      "peso": 1.25
     },
     {
       "titulo": "Peñarol: Marcelo Rodríguez habló de su incidente con familia de exjuvenil que se viralizó",
@@ -85,7 +97,7 @@
       "fecha": "10/12/2026 11:05",
       "fecha_iso": "2026-12-10T11:05:00-03:00",
       "fecha_raw": "10/12/2026 11:05 hs",
-      "antiguedad_horas": 14.7,
+      "antiguedad_horas": 15.2,
       "timestamp": 1796911500.0,
       "peso": 1.2
     },
@@ -97,21 +109,9 @@
       "fecha": "09/12/2026 21:58",
       "fecha_iso": "2026-12-09T21:58:23-03:00",
       "fecha_raw": "09/12/2026 21:58 hs",
-      "antiguedad_horas": 27.8,
+      "antiguedad_horas": 28.3,
       "timestamp": 1796864303.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "“El mejor equipo del año”: Abel Hernández cumplió su promesa y vive “su sueño con Peñarol”",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZUE0QXZGQkx6ZE5hTGF5cC1BNTVXSmtmLWVvZTRWZUNkX2pYTVBGM3BZOXNUWmJ1UlJta0lBbjVvdXM2RFJQVWF2UjBJTkhVWHgzSHNlUEJRejloSGFNRTZuUnFDbm9RWjF2MXBrTFB1Rmlabm9kOHM0ejA5ZVJpTlhCby0tdlRrNjZSMmh3T1lyajlCNHU4dk9xbDVEcVBpMVhHSjhicWVKS0xnS3B5U29QbXhWbW5SLXhYd0NVdUotaFNITHNDcm5OQmozbTlfaVE?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 09/12/2026 a las 18:36 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "09/12/2026 18:36",
-      "fecha_iso": "2026-12-09T18:36:00-03:00",
-      "fecha_raw": "09/12/2026 18:36 hs",
-      "antiguedad_horas": 31.2,
-      "timestamp": 1796852160.0,
-      "peso": 1.2
     },
     {
       "titulo": "Aguirre se despidió de Peñarol: del “estoy un poco triste” a cómo vivió el cierre del año",
@@ -121,7 +121,7 @@
       "fecha": "09/12/2026 14:20",
       "fecha_iso": "2026-12-09T14:20:00-03:00",
       "fecha_raw": "09/12/2026 14:20 hs",
-      "antiguedad_horas": 35.4,
+      "antiguedad_horas": 35.9,
       "timestamp": 1796836800.0,
       "peso": 1.2
     },
@@ -133,7 +133,7 @@
       "fecha": "09/12/2026 13:43",
       "fecha_iso": "2026-12-09T13:43:00-03:00",
       "fecha_raw": "09/12/2026 13:43 hs",
-      "antiguedad_horas": 36.0,
+      "antiguedad_horas": 36.5,
       "timestamp": 1796834580.0,
       "peso": 1.2
     },
@@ -145,7 +145,7 @@
       "fecha": "09/12/2026 12:53",
       "fecha_iso": "2026-12-09T12:53:00-03:00",
       "fecha_raw": "09/12/2026 12:53 hs",
-      "antiguedad_horas": 36.9,
+      "antiguedad_horas": 37.4,
       "timestamp": 1796831580.0,
       "peso": 1.1
     },
@@ -157,7 +157,7 @@
       "fecha": "08/12/2026 21:01",
       "fecha_iso": "2026-12-08T21:01:04-03:00",
       "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 52.7,
+      "antiguedad_horas": 53.2,
       "timestamp": 1796774464.0,
       "peso": 1.25
     },
@@ -169,7 +169,7 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 63.7,
+      "antiguedad_horas": 64.2,
       "timestamp": 1796734980.0,
       "peso": 1.2
     }
