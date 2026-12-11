@@ -1,5 +1,5 @@
 {
-  "actualizado": "11/12/2026 19:15",
+  "actualizado": "11/12/2026 19:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -54,15 +54,15 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Pepe Herrera, del equipo de Freddy García, inició gestiones para que Peñarol presente el plantel 2027 ante Boca",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa3dqalZIUmRqOS1LYzNfRkl6NGI4WFZxUG5waWw0RkdnMG1JdjY4WVk0dnIxZUg0ZVd5dXBRUlRFOElibHRSZ3F4Q1FwMW1aRGZBVFBhRGxhLVAwYVd4Qk1mMlRXOHliTkNEREs5UFRTMGE4ckpVanl0UUtlTXJRWHJaT21jTEZUYU1NZ0NhcHdtYTdCLVUweVlnQ1pRR1F0RVFacVVhUGN2SDJTMV9rVGRCT00tNVdydHpOeVFDcGptSW5WOUliSWJZX0RRNGhXR3pXN3JnU01xTmR5aFBwelZaRi0?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 16:36 hs.",
+      "titulo": "Horario de votación en las elecciones de Peñarol: cuándo abren las urnas y hasta qué hora se puede votar",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaF9GdzctbmZHbzlsWjR2Vk5VTGRjMDdveFc2U21sNjdIRzY2MUtlX0Fod2VLeG4zRDFrWFNXdWljLVVIazhXZTVDNXU4T05nbFFKb1VYR3FVbkpfQzZmQ2MzaDM5MXVXSzNRMEJmYzNHZTJ6TDljU0ZwYThEYzVoWnU0N0dHb3MyLW01SmZsNjhJYTFINjhWMGRobFdIelgwLUtLSG1Md3A4SVkwR3JJd2tBVFZjOTVJcUh6VER6Y0MtOHNxX0lBR1RSbU9UV1gzYkVjVjE4ZTBRdExV?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 19:05 hs.",
       "fuente": "Ovación Digital (El País)",
-      "fecha": "11/12/2026 16:36",
-      "fecha_iso": "2026-12-11T16:36:03-03:00",
-      "fecha_raw": "11/12/2026 16:36 hs",
-      "antiguedad_horas": 2.6,
-      "timestamp": 1797017763.0,
+      "fecha": "11/12/2026 19:05",
+      "fecha_iso": "2026-12-11T19:05:35-03:00",
+      "fecha_raw": "11/12/2026 19:05 hs",
+      "antiguedad_horas": 0.7,
+      "timestamp": 1797026735.0,
       "peso": 1.25
     },
     {
@@ -73,7 +73,7 @@
       "fecha": "11/12/2026 16:27",
       "fecha_iso": "2026-12-11T16:27:05-03:00",
       "fecha_raw": "11/12/2026 16:27 hs",
-      "antiguedad_horas": 2.8,
+      "antiguedad_horas": 3.3,
       "timestamp": 1797017225.0,
       "peso": 1.25
     },
@@ -85,20 +85,8 @@
       "fecha": "11/12/2026 15:53",
       "fecha_iso": "2026-12-11T15:53:30-03:00",
       "fecha_raw": "11/12/2026 15:53 hs",
-      "antiguedad_horas": 3.4,
+      "antiguedad_horas": 3.9,
       "timestamp": 1797015210.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Wanderers le renovó al DT Mathías Corujo y está interesado en Maxi Olivera, que finaliza vínculo con Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWlpmamY2SEN2RjkyM2NXUXlWSk85V3NUVjRrSTRwSDZQa1lGS0pGRmtjb2c0V0stUmFtc0RVTnBicXNmd1dIOTR4WGQxRVJWdmtrZFJJQm1oa1M4UmJpQlE2MEtSaVRRczdNVDZkeTZEVWNDZ2hBbXFhQnR1REN4NVZZcGhTTThyNDBTWWctS3R1SWFPRm5XNnVWWnRFTnBUM0pmYzlHMnQ5TlJGN3hGZnRPR1J5dHNpUVlxdjFjcFJTRTFaeWlKZThhYmM2LVFCNDVaZ1pDRl9GaGxFUXp3eEdR?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 15:35 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "11/12/2026 15:35",
-      "fecha_iso": "2026-12-11T15:35:32-03:00",
-      "fecha_raw": "11/12/2026 15:35 hs",
-      "antiguedad_horas": 3.7,
-      "timestamp": 1797014132.0,
       "peso": 1.25
     },
     {
@@ -109,7 +97,7 @@
       "fecha": "11/12/2026 15:30",
       "fecha_iso": "2026-12-11T15:30:00-03:00",
       "fecha_raw": "11/12/2026 15:30 hs",
-      "antiguedad_horas": 3.8,
+      "antiguedad_horas": 4.3,
       "timestamp": 1797013800.0,
       "peso": 1.2
     },
@@ -121,7 +109,7 @@
       "fecha": "11/12/2026 12:15",
       "fecha_iso": "2026-12-11T12:15:25-03:00",
       "fecha_raw": "11/12/2026 12:15 hs",
-      "antiguedad_horas": 7.0,
+      "antiguedad_horas": 7.5,
       "timestamp": 1797002125.0,
       "peso": 1.25
     },
@@ -133,7 +121,7 @@
       "fecha": "11/12/2026 11:53",
       "fecha_iso": "2026-12-11T11:53:00-03:00",
       "fecha_raw": "11/12/2026 11:53 hs",
-      "antiguedad_horas": 7.4,
+      "antiguedad_horas": 7.9,
       "timestamp": 1797000780.0,
       "peso": 1.25
     },
@@ -145,7 +133,7 @@
       "fecha": "11/12/2026 09:52",
       "fecha_iso": "2026-12-11T09:52:34-03:00",
       "fecha_raw": "11/12/2026 09:52 hs",
-      "antiguedad_horas": 9.4,
+      "antiguedad_horas": 9.9,
       "timestamp": 1796993554.0,
       "peso": 1.25
     },
@@ -157,8 +145,20 @@
       "fecha": "10/12/2026 19:58",
       "fecha_iso": "2026-12-10T19:58:00-03:00",
       "fecha_raw": "10/12/2026 19:58 hs",
-      "antiguedad_horas": 23.3,
+      "antiguedad_horas": 23.8,
       "timestamp": 1796943480.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "“Me enamoré de Peñarol”: Matías Arezo se tatuó la copa de campeón y cumplió otra promesa",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ1hJcTYzT0lQbHpBNC1jb2d1N1pPZUVQY3o4Wlp3d3FXQzJaNExoOXM5LThEaTdsOHlCSTNvb250YnpUaFo1amZvWnBRWlNUTy05VWFVZDBWdEVCU0FrMU55QTN6WTRMUDZJLWowMjNRclNfN0FUdklaSEZTWWM3MzZQVXN6Mmk0M3VHSHl0Y05VcE41WkFGS2RDSllxcXpRNDJMSUwxSDdyX3NaOC1COVlTUEREWGt5SE1obW5fSUhzNC05X2FEOExWUnljU2l4?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 13:39 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "10/12/2026 13:39",
+      "fecha_iso": "2026-12-10T13:39:00-03:00",
+      "fecha_raw": "10/12/2026 13:39 hs",
+      "antiguedad_horas": 30.1,
+      "timestamp": 1796920740.0,
       "peso": 1.2
     },
     {
@@ -169,7 +169,7 @@
       "fecha": "10/12/2026 11:05",
       "fecha_iso": "2026-12-10T11:05:00-03:00",
       "fecha_raw": "10/12/2026 11:05 hs",
-      "antiguedad_horas": 32.2,
+      "antiguedad_horas": 32.7,
       "timestamp": 1796911500.0,
       "peso": 1.2
     }
