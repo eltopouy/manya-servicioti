@@ -1,5 +1,5 @@
 {
-  "actualizado": "11/12/2026 15:45",
+  "actualizado": "11/12/2026 16:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -54,15 +54,15 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Juan Pedro Damiani presentará denuncia penal contra Eduardo Zaidensztat por publicación del vice de Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM1FHbzNpWEVJYUF2azhDZlhhMlhmUkxhdjVoZ0xkTmJ0UlVkOVJOOExmTUZXWV84Z0UzME14NExHN2JiTTlKdmtmdE1TZ1g1V3BsdW8tZktibjVSNGJUbWNFcEFKa0tPclVDQW1jdDJKOUxSdDNRS2JQUGpDOE1KMlpFcnFfbV9JTTlMLVZ4LVk5bWdxT2VLMGNDanA2RzhrbzZza3k0VTNqRFZmbEpsQVFSZm15WFFidnJOQXNxa0tNempHV21hdS1QemswU29IOV95ME9oOXp0OUhZa0luckZ3?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 12:15 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "11/12/2026 12:15",
-      "fecha_iso": "2026-12-11T12:15:25-03:00",
-      "fecha_raw": "11/12/2026 12:15 hs",
-      "antiguedad_horas": 3.5,
-      "timestamp": 1797002125.0,
+      "titulo": "Juan Pedro Damiani presentará una denuncia penal contra Eduardo Zaidensztat por una publicación que hizo el vicepresidente de Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMEVCLU1ERGtXbFBRU1VmeWpGR1dvbWloMXRSWmtQX0QzUndFU0ZjRmJDM0lYVEdJbDNwOWlHQThWZzZHX2dWMUJtbDlvdXBVSmlWeTMxajY2U1ZTakROR3BCQUlYZDBROTU5NDQxNGJQdEU0b1k3SXJyZDRYYlZxQmRfX01LcFk2RzFFMTN5OVhDSi1rX3JRdWJkOUVhSlgwdGNOaW94LVpPcTUxQXp2S1Z3cFMxMjlpelpUazRsUG9kWl9PM2gxTjU3eUJuRTFtRlNLcERmUGJyU2Nmbmd4ckZ3TmhFbzVtTkwtdDVjdm5LZzJHaDR1djZZMjgtdzM0Q2NHatIBigJBVV95cUxPem1xVXJpQjVpeG9XR1p0WEdHVWl4OGh0UkFPOUNPbmp2TWhvVVlfX2JsQ3N6RWNsUmNzYi1wWlJZUklLSTRSNW1JdWVsa3dVc01Dc2RGdkl6Um9sWGhsSmpkRmFVVzRpVGFoSVdqaFV5LVBpNkt5RUtrQ0NIdkd1MWlSdzVsYkszalFLRHAyNENWT193UG9VelQ1d0owa1hmZHRaMDJnYkF0ODVHNkNHbFI5dXIzeFVxdVV1MlNJN0l0WUdxSS1HbWt6S2JDMlBBVGZYV1NfR1NWS1NhYlBmSmR5T0RaRGFmMGVrb3FTaGh6anpUalZ5WjRUMFFPdTBDa2gyWElyZUdRdw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 11/12/2026 a las 12:59 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "11/12/2026 12:59",
+      "fecha_iso": "2026-12-11T12:59:54-03:00",
+      "fecha_raw": "11/12/2026 12:59 hs",
+      "antiguedad_horas": 3.3,
+      "timestamp": 1797004794.0,
       "peso": 1.25
     },
     {
@@ -73,8 +73,32 @@
       "fecha": "11/12/2026 11:53",
       "fecha_iso": "2026-12-11T11:53:00-03:00",
       "fecha_raw": "11/12/2026 11:53 hs",
-      "antiguedad_horas": 3.9,
+      "antiguedad_horas": 4.4,
       "timestamp": 1797000780.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol tiene avanzado el regreso de un futbolista que ya jugó en el club: los detalles de la negociación",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNXBSYXVaS0VLU09VMEhxbkl1dks0MzVHR04xMGVtNHp4VW52cERqUXU3U3BnT0xFVWRIOURBMEEtemVFblNKRDRhZHh0NUlDOERWNlhDTmF3eHZBSTFnVC1qUGR2MEdmcm55cXEyR1k1TXU3ZVprWWIxelc1ZVRIVGRwaTNVNWVGZFo3V0hXUWhtb01GbERJbjlnU0RSUVZzc2NRZHp5S3BpQWF1Y2oya0V4dlExaldLbVBQWmdIdHpOT3dSZHJHWWpqYTFzWEpuMHp3bEZlamFwd0poU1E?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 09:52 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "11/12/2026 09:52",
+      "fecha_iso": "2026-12-11T09:52:34-03:00",
+      "fecha_raw": "11/12/2026 09:52 hs",
+      "antiguedad_horas": 6.4,
+      "timestamp": 1796993554.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Franco González en Quedó Picando, tras el título de Peñarol: \"Cuando se dio la oportunidad la aproveché\"",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRWhYZ2R4bFFyY0FpdWxtZ1g4TkRGUHBnM2F1S3pzRU95Sm8wd3RDLXRmS0o2TVQySHV5ZGJBUWxYUVJOelcyM3RtM3huTU5uUS1nYTBoV3dYdlB2d2xLM09ITmdBaFU5dmw4UTE5TDByLVRSS2lnUGRsUlY4MHFfdHhmZ1ptajRWQkJXSVEtT0EtRTlTWjlraVRmZjZRVjl3M0lnZ2lfbTliWG9QcldhcmxTUjhwY01JSDRsWGhIdkw0UHFoZXlFZ1JfcWRGcHJCQVdz0gHYAUFVX3lxTFBfZEdsempFNDJrZzU1OGgwTlJWc0FrbElRQUF2VzVQb0hISmRRb2wyQURXQ21TZFZTV0JTbVJMZFdPbVpONmNkSzNYOHEyTW5hbm03eVNkQkwwTXV0U3VuVXlBTXl2TVNaY3J2UHl2cDk0ZExUeDZxZEFCdmtiLXZfeDJialNVb0ktTU5QZmZsVGV4bjZhY09zd05tOFRqaG83a3VLNkZQSWVmd1Q0ZXAxX3RiX3p1VHJzb3NHODlXZVR6SlBYSEpMdFpRT0Y1R1lQa1NTcHBWVA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 11/12/2026 a las 09:40 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "11/12/2026 09:40",
+      "fecha_iso": "2026-12-11T09:40:00-03:00",
+      "fecha_raw": "11/12/2026 09:40 hs",
+      "antiguedad_horas": 6.6,
+      "timestamp": 1796992800.0,
       "peso": 1.25
     },
     {
@@ -85,7 +109,7 @@
       "fecha": "11/12/2026 05:00",
       "fecha_iso": "2026-12-11T05:00:33-03:00",
       "fecha_raw": "11/12/2026 05:00 hs",
-      "antiguedad_horas": 10.7,
+      "antiguedad_horas": 11.2,
       "timestamp": 1796976033.0,
       "peso": 1.25
     },
@@ -97,7 +121,7 @@
       "fecha": "10/12/2026 19:58",
       "fecha_iso": "2026-12-10T19:58:00-03:00",
       "fecha_raw": "10/12/2026 19:58 hs",
-      "antiguedad_horas": 19.8,
+      "antiguedad_horas": 20.3,
       "timestamp": 1796943480.0,
       "peso": 1.2
     },
@@ -109,32 +133,8 @@
       "fecha": "10/12/2026 19:22",
       "fecha_iso": "2026-12-10T19:22:21-03:00",
       "fecha_raw": "10/12/2026 19:22 hs",
-      "antiguedad_horas": 20.4,
+      "antiguedad_horas": 20.9,
       "timestamp": 1796941341.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "“Me enamoré de Peñarol”: Matías Arezo se tatuó la copa de campeón y cumplió otra promesa",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ1hJcTYzT0lQbHpBNC1jb2d1N1pPZUVQY3o4Wlp3d3FXQzJaNExoOXM5LThEaTdsOHlCSTNvb250YnpUaFo1amZvWnBRWlNUTy05VWFVZDBWdEVCU0FrMU55QTN6WTRMUDZJLWowMjNRclNfN0FUdklaSEZTWWM3MzZQVXN6Mmk0M3VHSHl0Y05VcE41WkFGS2RDSllxcXpRNDJMSUwxSDdyX3NaOC1COVlTUEREWGt5SE1obW5fSUhzNC05X2FEOExWUnljU2l4?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 13:39 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "10/12/2026 13:39",
-      "fecha_iso": "2026-12-10T13:39:00-03:00",
-      "fecha_raw": "10/12/2026 13:39 hs",
-      "antiguedad_horas": 26.1,
-      "timestamp": 1796920740.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "\"Voten bien, no se coman el cuento\": Ruglio apuntó contra Damiani por sostener cargos tras \"dar manija a la gente\"",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUlN6UEE0SHNfU3FkcWM0QUpWVS1Td3kwekZQZFRxWjZqdEt2S3dpMXZtY09HX2VWc0FYelN1dGFpSTVqUzFlODAyNWhsZUZvOEhVU09KRk11N1ZWVmdtNXlWYWotZlpVS0dLNmpjUVpqZWlFcEZVMUlfU1dJci1oU2xxbDJOb3lQbVkxUUswRllTTFFFS05hbTAwN1JoakVSZGlNdjR3QWJVOTRpNUFVQjlyTkFpemhQWlVpaVE0VW94NVBuRWFhb1lGckpETTRYX3VoaXRVSWp6Q1htcGxfODk2QQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 13:34 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "10/12/2026 13:34",
-      "fecha_iso": "2026-12-10T13:34:13-03:00",
-      "fecha_raw": "10/12/2026 13:34 hs",
-      "antiguedad_horas": 26.2,
-      "timestamp": 1796920453.0,
       "peso": 1.25
     },
     {
@@ -145,7 +145,7 @@
       "fecha": "10/12/2026 11:05",
       "fecha_iso": "2026-12-10T11:05:00-03:00",
       "fecha_raw": "10/12/2026 11:05 hs",
-      "antiguedad_horas": 28.7,
+      "antiguedad_horas": 29.2,
       "timestamp": 1796911500.0,
       "peso": 1.2
     },
@@ -157,7 +157,7 @@
       "fecha": "10/12/2026 08:22",
       "fecha_iso": "2026-12-10T08:22:00-03:00",
       "fecha_raw": "10/12/2026 08:22 hs",
-      "antiguedad_horas": 31.4,
+      "antiguedad_horas": 31.9,
       "timestamp": 1796901720.0,
       "peso": 1.2
     },
@@ -169,7 +169,7 @@
       "fecha": "09/12/2026 21:58",
       "fecha_iso": "2026-12-09T21:58:23-03:00",
       "fecha_raw": "09/12/2026 21:58 hs",
-      "antiguedad_horas": 41.8,
+      "antiguedad_horas": 42.3,
       "timestamp": 1796864303.0,
       "peso": 1.25
     }
