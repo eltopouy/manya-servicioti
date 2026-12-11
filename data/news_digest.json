@@ -1,5 +1,5 @@
 {
-  "actualizado": "10/12/2026 23:45",
+  "actualizado": "11/12/2026 00:05",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -7,63 +7,27 @@
   "penarol_anual_pts": 69,
   "partido_nombre": "Peñarol • Temporada 2027 (Próximo Rival AUF)",
   "blogger_post_url": "https://www.servicioti.com.uy/2026/12/penarol-en-vivo-la-previa-la-previa.html",
-  "titular_dia": "La Previa Aurinegra: Peñarol • Temporada 2027 (Próximo Rival AUF) en Estadio Campeón del Siglo • Camino al Título 2026",
-  "bajada_seo": "Peñarol prepara el duelo Peñarol • Temporada 2027 (Próximo Rival AUF) (Temporada 2027 • Calendario AUF a confirmar) en Estadio Campeón del Siglo por Campeón Uruguayo 2026 • Horizonte Temporada 2027. Tabla Anual: 69 pts (+25 DG). TV: VTV Plus / Disney+ Premium.",
-  "epigrafe_estilo": "Previa Táctica Oficial • Peñarol • Temporada 2027 (Próximo Rival AUF) • Tabla Anual: 69 pts",
+  "titular_dia": "Mística intacta en el Campeón del Siglo: Peñarol inicia la defensa del cetro ante la ebullición política y el recambio de mando",
+  "bajada_seo": "Con el respaldo de los 69 puntos en la Anual y la gloria reciente del Uruguayo, el Carbonero encara su estreno formal de la temporada 2027 en su feudo mientras define el rumbo institucional.",
+  "epigrafe_estilo": "El templo aurinegro abrirá sus puertas para una temporada que exige ratificar la hegemonía local en plena transición técnica.",
   "claves_60_segundos": [
-    {
-      "icono": "📅",
-      "titulo": "Fecha y Escenario",
-      "detalle": "Temporada 2027 • Calendario AUF a confirmar en Estadio Campeón del Siglo."
-    },
-    {
-      "icono": "🏆",
-      "titulo": "Cima Anual (69 pts)",
-      "detalle": "Peñarol lidera la Tabla Anual (+25 DG)."
-    },
-    {
-      "icono": "♟️",
-      "titulo": "Preparación en Los Aromos",
-      "detalle": "Diego Aguirre calibra el 4-2-3-1 y pelota quieta con todo el plantel 2026."
-    },
-    {
-      "icono": "📺",
-      "titulo": "Televisación Oficial",
-      "detalle": "En vivo para todo el país por VTV Plus / Disney+ Premium."
-    }
+    "Respaldo numérico incuestionable: el Decano se presenta tras cerrar la tabla Acumulada con 69 unidades y el trofeo local en las vitrinas.",
+    "El Campeón del Siglo recibe la apertura del calendario 2027 bajo una intensa expectativa de la parcialidad mirasol.",
+    "Foco dirigencial al rojo vivo: el cruce dialéctico entre Ignacio Ruglio y Juan Pedro Damiani marca la agenda rumbo a las urnas.",
+    "Búsqueda de nuevo timonel: tras la sentida despedida de Diego Aguirre, asoma el perfil de Marcelo Méndez como carta electoral."
   ],
-  "prismas_analisis": {
-    "epica_tribuna": {
-      "eje": "El Clima de Cancha",
-      "subtitulo": "Estadio Campeón del Siglo",
-      "texto": "Expectativa aurinegra de cara a Peñarol • Temporada 2027 (Próximo Rival AUF) (Temporada 2027 • Calendario AUF a confirmar)."
-    },
-    "pizarron_tactico": {
-      "eje": "El Pizarrón de Aguirre",
-      "subtitulo": "Esquema 4-2-3-1",
-      "texto": "Presión alta, intensidad en el doble cinco y desequilibrio por las bandas con Leo Fernández, Leonel Jaime y Matías Arezo."
-    },
-    "trastienda_vestuario": {
-      "eje": "Trastienda en Los Aromos",
-      "subtitulo": "Plantel 2026",
-      "texto": "Base titular aceitada con Washington Aguerre, Ignacio Alegre, Germán Pezzella, Nahuel Herrera, Maximiliano Olivera, Eric Remedi, Eduardo Darias, Javier Cabrera, Leandro Umpiérrez, Leonel Jaime y Matías Arezo."
-    },
-    "aritmetica_campeonato": {
-      "eje": "La Matemática del Título",
-      "subtitulo": "69 puntos en la Anual",
-      "texto": "Peñarol cerró la temporada 2026 consagrándose Campeón Uruguayo (Peñarol 1 - 0 Liverpool) y Campeón de la Tabla Anual (69 pts). Clasificado directo a Fase de Grupos de Copa Libertadores 2027."
-    }
-  },
+  "prismas_analisis": [
+    "Estabilidad competitiva: la necesidad de blindar el vestuario para mantener el ritmo ganador frente a las distracciones del año eleccionario.",
+    "Relevo en el banco de suplentes: el vacío táctico y anímico que demanda una conducción con autoridad para asumir la presión del bicampeonato.",
+    "Trinchera política: cómo el fuego cruzado entre oficialismo y oposición repercute en la conformación final del plantel profesional.",
+    "Proyección de la cantera: el desafío de amortiguar turbulencias extrafutbolísticas y potenciar valores formados en el club."
+  ],
   "articulo_principal": {
-    "titulo": "La Previa Aurinegra: Peñarol • Temporada 2027 (Próximo Rival AUF) en Estadio Campeón del Siglo • Camino al Título 2026",
-    "subtitulo": "Preparación en Los Aromos y claves tácticas para Peñarol • Temporada 2027 (Próximo Rival AUF)",
     "parrafos": [
-      "Respaldado por sus 69 puntos en la Tabla Anual (+25 DG), Peñarol concentra fuerzas en el Complejo Los Aromos de cara a Peñarol • Temporada 2027 (Próximo Rival AUF), programado para el Temporada 2027 • Calendario AUF a confirmar en Estadio Campeón del Siglo.",
-      "El cuerpo técnico encabezado por Diego Aguirre trabaja en recuperación física y pelota detenida, apuntalando una columna vertebral con Washington Aguerre, Germán Pezzella, Nahuel Herrera, Eric Remedi, Leonardo Fernández, Leonel Jaime y Matías Arezo.",
-      "Peñarol cerró la temporada 2026 consagrándose Campeón Uruguayo (Peñarol 1 - 0 Liverpool) y Campeón de la Tabla Anual (69 pts). Clasificado directo a Fase de Grupos de Copa Libertadores 2027."
-    ],
-    "cita_destacada": "Llegamos a la etapa decisiva con el plantel unido, la ventaja deportiva de la Anual y toda la confianza para ir por el Campeonato Uruguayo.",
-    "autor_cita": "Cobertura Los Aromos • Manya ServicioTI"
+      "El Campeón del Siglo se prepara para levantar el telón de una nueva campaña con la obligación que la historia impone. Luego de una temporada extenuante coronada con la obtención del título uruguayo y un registro de 69 puntos en la Tabla Anual, Peñarol vuelve al ruedo local en su fortaleza. El ambiente respira la satisfacción del deber cumplido tras los festejos, pero la vorágine de la institución no concede respiros y la mira ya está clavada en sumar de a tres en este bautismo de fixture.",
+      "La previa, sin embargo, transcurre en un escenario cargado de voltaje político y definiciones estructurales. Con la partida confirmada de Diego Aguirre del mando táctico, la arena electoral copa la parada: mientras Juan Pedro Damiani postuló públicamente a Marcelo Méndez como su carta para dirigir el destino técnico si resulta vencedor, el actual presidente Ignacio Ruglio salió al cruce pidiendo memoria al socio en las urnas. En medio de esa disputa por el timón del club, la estructura deportiva debe asegurar que las fricciones de pasillo no permeen la concentración del grupo.",
+      "Dentro del rectángulo de juego no hay margen para la dispersión. El choque en el templo mirasol demanda ratificar el temple copero y el predominio doméstico exhibido a lo largo del último ciclo. Con el orgullo intacto tras haber devuelto con creces las chicanas de la vereda de enfrente, el Carbonero saldrá al césped con la consigna indeclinable de marcar la cancha desde el pitazo inicial, dejando en claro que el hambre de gloria en Los Aromos sigue siendo la prioridad absoluta."
+    ]
   },
   "portada_visual": {
     "titular_portada": "⚡ La Previa Aurinegra: Peñarol • Temporada 2027 (Próximo Rival AUF) en Estadio Campeón del Siglo • Camino al Título 2026",
@@ -76,12 +40,16 @@
   },
   "preguntas_frecuentes": [
     {
-      "q": "¿Cuándo y contra quién es el próximo partido de Peñarol?",
-      "a": "Peñarol • Temporada 2027 (Próximo Rival AUF), Temporada 2027 • Calendario AUF a confirmar en Estadio Campeón del Siglo (TV: VTV Plus / Disney+ Premium)."
+      "pregunta": "¿Cuándo y dónde disputa Peñarol este cruce de la temporada 2027?",
+      "respuesta": "El encuentro se desarrollará en el Estadio Campeón del Siglo, marcando el estreno del conjunto aurinegro en el certamen local."
     },
     {
-      "q": "¿Cuántos puntos tiene Peñarol en la Tabla Anual?",
-      "a": "Peñarol lidera la Tabla Anual con 69 puntos oficiales (+25 DG)."
+      "pregunta": "¿Con qué registro llega el Carbonero tras la última temporada oficial?",
+      "respuesta": "El Decano arriba como el monarca vigente de la Liga AUF Uruguaya habiendo cosechado 69 unidades en la Tabla Anual."
+    },
+    {
+      "pregunta": "¿Cuál es la situación actual en la conducción técnica del primer equipo?",
+      "respuesta": "Tras la salida de Diego Aguirre, el club atraviesa un período de definición atado al proceso electoral, con candidatos como Marcelo Méndez en la consideración de la oposición."
     }
   ],
   "noticias_fuentes": [
@@ -93,7 +61,7 @@
       "fecha": "10/12/2026 19:22",
       "fecha_iso": "2026-12-10T19:22:21-03:00",
       "fecha_raw": "10/12/2026 19:22 hs",
-      "antiguedad_horas": 4.4,
+      "antiguedad_horas": 4.7,
       "timestamp": 1796941341.0,
       "peso": 1.25
     },
@@ -105,7 +73,7 @@
       "fecha": "10/12/2026 14:22",
       "fecha_iso": "2026-12-10T14:22:00-03:00",
       "fecha_raw": "10/12/2026 14:22 hs",
-      "antiguedad_horas": 9.4,
+      "antiguedad_horas": 9.7,
       "timestamp": 1796923320.0,
       "peso": 1.2
     },
@@ -117,7 +85,7 @@
       "fecha": "10/12/2026 13:34",
       "fecha_iso": "2026-12-10T13:34:13-03:00",
       "fecha_raw": "10/12/2026 13:34 hs",
-      "antiguedad_horas": 10.2,
+      "antiguedad_horas": 10.5,
       "timestamp": 1796920453.0,
       "peso": 1.25
     },
@@ -129,8 +97,20 @@
       "fecha": "10/12/2026 11:05",
       "fecha_iso": "2026-12-10T11:05:00-03:00",
       "fecha_raw": "10/12/2026 11:05 hs",
-      "antiguedad_horas": 12.7,
+      "antiguedad_horas": 13.0,
       "timestamp": 1796911500.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "BCLA: pelea entre jugadores de Peñarol y Ferro terminó con incidentes entre hinchas",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR3pMX2FJaktlUDFUQzRWX0RrblN5cWRjNmJlU2tFZV9yaTB2clo4V2NXMVhKbEJiaHlaUHJXUEpPbWNzVDBaV0ExNzM3VzRsbTBRbjk0YllMUkhBRzR3Q2ZWWkhGTmZfRzJsU3g2OWRJOGlGTngwRVdUVnFLSjY3bElUSTY1c1ExajFEdk9IRF9IVDg2QmlJWm5NTS1RMUd6VjNXTG1pTGdONkxzVzRwWFUxWmFVMWQyTzdxQTItUjBMUkFNc3BvZFJn?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 08:22 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "10/12/2026 08:22",
+      "fecha_iso": "2026-12-10T08:22:00-03:00",
+      "fecha_raw": "10/12/2026 08:22 hs",
+      "antiguedad_horas": 15.7,
+      "timestamp": 1796901720.0,
       "peso": 1.2
     },
     {
@@ -141,7 +121,7 @@
       "fecha": "09/12/2026 21:58",
       "fecha_iso": "2026-12-09T21:58:23-03:00",
       "fecha_raw": "09/12/2026 21:58 hs",
-      "antiguedad_horas": 25.8,
+      "antiguedad_horas": 26.1,
       "timestamp": 1796864303.0,
       "peso": 1.25
     },
@@ -153,7 +133,7 @@
       "fecha": "09/12/2026 14:20",
       "fecha_iso": "2026-12-09T14:20:00-03:00",
       "fecha_raw": "09/12/2026 14:20 hs",
-      "antiguedad_horas": 33.4,
+      "antiguedad_horas": 33.8,
       "timestamp": 1796836800.0,
       "peso": 1.2
     },
@@ -165,7 +145,7 @@
       "fecha": "09/12/2026 13:43",
       "fecha_iso": "2026-12-09T13:43:00-03:00",
       "fecha_raw": "09/12/2026 13:43 hs",
-      "antiguedad_horas": 34.0,
+      "antiguedad_horas": 34.4,
       "timestamp": 1796834580.0,
       "peso": 1.2
     },
@@ -177,7 +157,7 @@
       "fecha": "09/12/2026 12:53",
       "fecha_iso": "2026-12-09T12:53:00-03:00",
       "fecha_raw": "09/12/2026 12:53 hs",
-      "antiguedad_horas": 34.9,
+      "antiguedad_horas": 35.2,
       "timestamp": 1796831580.0,
       "peso": 1.1
     },
@@ -189,21 +169,9 @@
       "fecha": "09/12/2026 10:29",
       "fecha_iso": "2026-12-09T10:29:00-03:00",
       "fecha_raw": "09/12/2026 10:29 hs",
-      "antiguedad_horas": 37.3,
+      "antiguedad_horas": 37.6,
       "timestamp": 1796822940.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Ruglio acompañará a Solomita para \"armar el super equipo de Peñarol\": el plazo que definió y a qué jugadores apunta",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLTgtWUJPSnRHOXF3cmpMZE93cnRFbFdsenhBZENVaF9wQ3ZNRWc5RVVmdC1JUkRzSTd1VVhsc3ZDRXBvWnVsMlJiQ0ExMkw5a0xxeDhMQml5WndyQzUxbUlZdEQ4WFRvb1RrMW9wUEktaWl4c0pFYkl0ckt4THZSSmJ5R0FnOHQwWjR5TS1lckNRODk2RmlPSHR2OUpaTjRScjRJeDZyRnNHZUpMQ29PVi1ZdEdQaWhPYU1hMkFranhPa0RKWUEyUml4SWR2TTYwcTkyYWtIRF9EXzdvbjVWTFVGZWpLdjVT?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 08/12/2026 a las 21:01 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "08/12/2026 21:01",
-      "fecha_iso": "2026-12-08T21:01:04-03:00",
-      "fecha_raw": "08/12/2026 21:01 hs",
-      "antiguedad_horas": 50.7,
-      "timestamp": 1796774464.0,
-      "peso": 1.25
     }
   ]
 }
