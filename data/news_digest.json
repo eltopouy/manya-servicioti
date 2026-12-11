@@ -1,5 +1,5 @@
 {
-  "actualizado": "11/12/2026 18:45",
+  "actualizado": "11/12/2026 19:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -54,6 +54,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Pepe Herrera, del equipo de Freddy García, inició gestiones para que Peñarol presente el plantel 2027 ante Boca",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa3dqalZIUmRqOS1LYzNfRkl6NGI4WFZxUG5waWw0RkdnMG1JdjY4WVk0dnIxZUg0ZVd5dXBRUlRFOElibHRSZ3F4Q1FwMW1aRGZBVFBhRGxhLVAwYVd4Qk1mMlRXOHliTkNEREs5UFRTMGE4ckpVanl0UUtlTXJRWHJaT21jTEZUYU1NZ0NhcHdtYTdCLVUweVlnQ1pRR1F0RVFacVVhUGN2SDJTMV9rVGRCT00tNVdydHpOeVFDcGptSW5WOUliSWJZX0RRNGhXR3pXN3JnU01xTmR5aFBwelZaRi0?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 16:36 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "11/12/2026 16:36",
+      "fecha_iso": "2026-12-11T16:36:03-03:00",
+      "fecha_raw": "11/12/2026 16:36 hs",
+      "antiguedad_horas": 2.6,
+      "timestamp": 1797017763.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Alejandro González: la ambición por profesionalizar la gestión de Peñarol y el proyecto integral en la Ciudad Deportiva",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUnhCckk1VFpoTnFqSGNKTmxObW1FeVU0WTJSZzVHeXhBblQtNkU5Q2NfLWlBUFlXXzVyLXo1LXZmdjgyY0lwSzJyNTQyeXREZHRwdDdPNEVMdXRDVTdfRVdscGpsUkl6UHhIM2hIbzk2NEh4M09pdGNYMHJUT3dlbmxaTFRBRlZSNFRrNmR2UFR1NUY0UnEtNVF5VVZyY25GZ0RvQjhORktqazVLSnZoZWlpNGpMMDI5V3g0S2dsbUloYWZKU0l1ZVBEb3dkak5WbkJBNjlIM25aOU1wT0JGQVVpbUUzUmFnZ09QdDZwNWk?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 16:27 hs.",
@@ -61,7 +73,7 @@
       "fecha": "11/12/2026 16:27",
       "fecha_iso": "2026-12-11T16:27:05-03:00",
       "fecha_raw": "11/12/2026 16:27 hs",
-      "antiguedad_horas": 2.3,
+      "antiguedad_horas": 2.8,
       "timestamp": 1797017225.0,
       "peso": 1.25
     },
@@ -73,8 +85,20 @@
       "fecha": "11/12/2026 15:53",
       "fecha_iso": "2026-12-11T15:53:30-03:00",
       "fecha_raw": "11/12/2026 15:53 hs",
-      "antiguedad_horas": 2.9,
+      "antiguedad_horas": 3.4,
       "timestamp": 1797015210.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Wanderers le renovó al DT Mathías Corujo y está interesado en Maxi Olivera, que finaliza vínculo con Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWlpmamY2SEN2RjkyM2NXUXlWSk85V3NUVjRrSTRwSDZQa1lGS0pGRmtjb2c0V0stUmFtc0RVTnBicXNmd1dIOTR4WGQxRVJWdmtrZFJJQm1oa1M4UmJpQlE2MEtSaVRRczdNVDZkeTZEVWNDZ2hBbXFhQnR1REN4NVZZcGhTTThyNDBTWWctS3R1SWFPRm5XNnVWWnRFTnBUM0pmYzlHMnQ5TlJGN3hGZnRPR1J5dHNpUVlxdjFjcFJTRTFaeWlKZThhYmM2LVFCNDVaZ1pDRl9GaGxFUXp3eEdR?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 15:35 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "11/12/2026 15:35",
+      "fecha_iso": "2026-12-11T15:35:32-03:00",
+      "fecha_raw": "11/12/2026 15:35 hs",
+      "antiguedad_horas": 3.7,
+      "timestamp": 1797014132.0,
       "peso": 1.25
     },
     {
@@ -85,7 +109,7 @@
       "fecha": "11/12/2026 15:30",
       "fecha_iso": "2026-12-11T15:30:00-03:00",
       "fecha_raw": "11/12/2026 15:30 hs",
-      "antiguedad_horas": 3.3,
+      "antiguedad_horas": 3.8,
       "timestamp": 1797013800.0,
       "peso": 1.2
     },
@@ -97,7 +121,7 @@
       "fecha": "11/12/2026 12:15",
       "fecha_iso": "2026-12-11T12:15:25-03:00",
       "fecha_raw": "11/12/2026 12:15 hs",
-      "antiguedad_horas": 6.5,
+      "antiguedad_horas": 7.0,
       "timestamp": 1797002125.0,
       "peso": 1.25
     },
@@ -109,7 +133,7 @@
       "fecha": "11/12/2026 11:53",
       "fecha_iso": "2026-12-11T11:53:00-03:00",
       "fecha_raw": "11/12/2026 11:53 hs",
-      "antiguedad_horas": 6.9,
+      "antiguedad_horas": 7.4,
       "timestamp": 1797000780.0,
       "peso": 1.25
     },
@@ -121,7 +145,7 @@
       "fecha": "11/12/2026 09:52",
       "fecha_iso": "2026-12-11T09:52:34-03:00",
       "fecha_raw": "11/12/2026 09:52 hs",
-      "antiguedad_horas": 8.9,
+      "antiguedad_horas": 9.4,
       "timestamp": 1796993554.0,
       "peso": 1.25
     },
@@ -133,7 +157,7 @@
       "fecha": "10/12/2026 19:58",
       "fecha_iso": "2026-12-10T19:58:00-03:00",
       "fecha_raw": "10/12/2026 19:58 hs",
-      "antiguedad_horas": 22.8,
+      "antiguedad_horas": 23.3,
       "timestamp": 1796943480.0,
       "peso": 1.2
     },
@@ -145,33 +169,9 @@
       "fecha": "10/12/2026 11:05",
       "fecha_iso": "2026-12-10T11:05:00-03:00",
       "fecha_raw": "10/12/2026 11:05 hs",
-      "antiguedad_horas": 31.7,
+      "antiguedad_horas": 32.2,
       "timestamp": 1796911500.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "BCLA: pelea entre jugadores de Peñarol y Ferro terminó con incidentes entre hinchas",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR3pMX2FJaktlUDFUQzRWX0RrblN5cWRjNmJlU2tFZV9yaTB2clo4V2NXMVhKbEJiaHlaUHJXUEpPbWNzVDBaV0ExNzM3VzRsbTBRbjk0YllMUkhBRzR3Q2ZWWkhGTmZfRzJsU3g2OWRJOGlGTngwRVdUVnFLSjY3bElUSTY1c1ExajFEdk9IRF9IVDg2QmlJWm5NTS1RMUd6VjNXTG1pTGdONkxzVzRwWFUxWmFVMWQyTzdxQTItUjBMUkFNc3BvZFJn?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 08:22 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "10/12/2026 08:22",
-      "fecha_iso": "2026-12-10T08:22:00-03:00",
-      "fecha_raw": "10/12/2026 08:22 hs",
-      "antiguedad_horas": 34.4,
-      "timestamp": 1796901720.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Ferro 81-91 Peñarol por la Basketball Champions League Americas: el Carbonero debutó con triunfo en Argentina",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNclZaQU1EUm5rX0UwSHM5QndmbnM5djJtbzFHRHJ3WXlzRlZMM3VJdldTSEJuTFVReThuZHlGb1VLY3FJVENjWlhaNjQ1NUJrSC1OTzJ3NmlFZTB2SUNqa3dCd2ROTnYtbnhyUWFzVzdnWFlBVXhTRGxQVTMyOXBPbFQ0cGlBRE5SQlJ0NGhPZ0M4MlcxalY5Z200TkRhbWJVRlAxbVQwbTREOElhT3c0Zkhrd1ZfeVZZOThSaFpmMzVGekVSbjJVYm40c3dhQzBXY3pHMmtWeWhySUpkajNZSUxaUGs?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 09/12/2026 a las 21:58 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "09/12/2026 21:58",
-      "fecha_iso": "2026-12-09T21:58:23-03:00",
-      "fecha_raw": "09/12/2026 21:58 hs",
-      "antiguedad_horas": 44.8,
-      "timestamp": 1796864303.0,
-      "peso": 1.25
     }
   ]
 }
