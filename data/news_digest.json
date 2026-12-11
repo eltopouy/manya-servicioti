@@ -1,5 +1,5 @@
 {
-  "actualizado": "11/12/2026 05:15",
+  "actualizado": "11/12/2026 05:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -54,6 +54,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Los tres jugadores de Peñarol que se fueron de pesca para festejar el título de la Liga AUF Uruguaya 2026",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRWpJSDE1cmdJaG41Q2I3RFpwT1Q3VENaSnpnaGMzeTZIME0tSnB2V1JBbWN0YWVPYmZrcFh3dG51eHVhUnRDQV9DaXdXSjg1QkR4TmxBTnZMbjBROXAzZTZ3YnV4cExSQlk4cW1ITE9qV3RlMGhLckYtTnNYVF9TbnR2Y2UzQV9pWWdCRXI0Y2VaVnN6dlFYMExGeGVoMkd0WFpVb3FlYmozaGxyeXp1SzlwSjZDZURsSFhGWDV1dVhTTUU3VVlBYzJEbWlRaGZuSzNiZVU4UjBGZmVWU1JYcm13ZXlKLWpIM2c?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 19:22 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "10/12/2026 19:22",
+      "fecha_iso": "2026-12-10T19:22:21-03:00",
+      "fecha_raw": "10/12/2026 19:22 hs",
+      "antiguedad_horas": 10.4,
+      "timestamp": 1796941341.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Damiani anunció que Marcelo Méndez será el DT de Peñarol si es electo presidente",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPME0xYU9UX0F3V1QyNHFOMFZtbnBBU0p0RFFXVTlvU2hRTjRraHd0YUFfekJCeTVhbDhFOUotRzQzSnV4MWRRaW9WTW5rdzNiRERjbk91S2hxX2xLQTZxQ0g5Y0tPNXhseHpFWHJUcXJiajBwQ3pyeHIxTF9JYlo1UUctRk5ldjF2UHNhMWUweWkwR3o1RXFqcE82X0VNOTZFblB4OWp6NVpHMUt4UzRvUG5iYjhCYWVuWERmSVhwWElyZkpibEFV?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 14:22 hs.",
@@ -61,21 +73,9 @@
       "fecha": "10/12/2026 14:22",
       "fecha_iso": "2026-12-10T14:22:00-03:00",
       "fecha_raw": "10/12/2026 14:22 hs",
-      "antiguedad_horas": 14.9,
+      "antiguedad_horas": 15.4,
       "timestamp": 1796923320.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Elecciones en Peñarol: la ubicación de las mesas de votación en el Palacio y los 17 centros de votación en el interior, sin un puesto en Canelones",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUE40WG5DNWlwUHpRMHE5UGN0Z1Q1cmhWODRDZ2ZOSmdvYnNYSWpvdGpkYmhoRDJRaVc2MmV4anFMdlZTQVlITFJnNG1LR1BtQUlmSXVWSmpwWWlfOW10dHZma0lLOEFSYnZOX2tiWVA0N3pISllvOU9CVXVxVEI2TXM0UHlZMUtvVmhZT3BvX2JkdTZYZlZMR21kd1NlX3ZiaDhaNC02bG8tRllYaV80QXllckxQT0w0Z1VhS1ROT3hmdjFBTzdMbFRoVUh4U2hZM0k5eWwxb1FwLWZhM2xrVUNYM0Ixd3N1UW1PQjJIcDJlaHp5Zjd6dWQ3Y9IBgAJBVV95cUxQX3o0a0ZPTUdhUDJVRG9Lc2FDV21pZ1c1V0g1QlJkUVAxTTlIOVBBWkl0MEVndTB5UkhUU09QTUpnWXNIcHFwXzBkdXJOWTlWVFVmbkxYTHgycG9vendBQW80OUduLUl3YW5GOHlfZmFYZVgzNDltNDY5Vll6eW0wajhORnhjRmMwUVlOOHdCMGstZjVweEFWTWFjNWNjLXVhLThINDNnNXBSb0JDTHlTeUlwSkd4eUg2dmFFT3JCbW1oRmlablZoSjJHRGxFM1MwVDZOMXZLZTl4ZUFMNE1YNUpwX0pWTGppR2REbEtsTC0tVHMzSE0zT3gxZDhqY2Jh?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 10/12/2026 a las 13:48 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "10/12/2026 13:48",
-      "fecha_iso": "2026-12-10T13:48:00-03:00",
-      "fecha_raw": "10/12/2026 13:48 hs",
-      "antiguedad_horas": 15.5,
-      "timestamp": 1796921280.0,
-      "peso": 1.25
     },
     {
       "titulo": "Peñarol: Marcelo Rodríguez habló de su incidente con familia de exjuvenil que se viralizó",
@@ -85,7 +85,7 @@
       "fecha": "10/12/2026 11:05",
       "fecha_iso": "2026-12-10T11:05:00-03:00",
       "fecha_raw": "10/12/2026 11:05 hs",
-      "antiguedad_horas": 18.2,
+      "antiguedad_horas": 18.7,
       "timestamp": 1796911500.0,
       "peso": 1.2
     },
@@ -97,9 +97,21 @@
       "fecha": "10/12/2026 08:22",
       "fecha_iso": "2026-12-10T08:22:00-03:00",
       "fecha_raw": "10/12/2026 08:22 hs",
-      "antiguedad_horas": 20.9,
+      "antiguedad_horas": 21.4,
       "timestamp": 1796901720.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Ferro 81-91 Peñarol por la Basketball Champions League Americas: el Carbonero debutó con triunfo en Argentina",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNclZaQU1EUm5rX0UwSHM5QndmbnM5djJtbzFHRHJ3WXlzRlZMM3VJdldTSEJuTFVReThuZHlGb1VLY3FJVENjWlhaNjQ1NUJrSC1OTzJ3NmlFZTB2SUNqa3dCd2ROTnYtbnhyUWFzVzdnWFlBVXhTRGxQVTMyOXBPbFQ0cGlBRE5SQlJ0NGhPZ0M4MlcxalY5Z200TkRhbWJVRlAxbVQwbTREOElhT3c0Zkhrd1ZfeVZZOThSaFpmMzVGekVSbjJVYm40c3dhQzBXY3pHMmtWeWhySUpkajNZSUxaUGs?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 09/12/2026 a las 21:58 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "09/12/2026 21:58",
+      "fecha_iso": "2026-12-09T21:58:23-03:00",
+      "fecha_raw": "09/12/2026 21:58 hs",
+      "antiguedad_horas": 31.8,
+      "timestamp": 1796864303.0,
+      "peso": 1.25
     },
     {
       "titulo": "Aguirre se despidió de Peñarol: del “estoy un poco triste” a cómo vivió el cierre del año",
@@ -109,7 +121,7 @@
       "fecha": "09/12/2026 14:20",
       "fecha_iso": "2026-12-09T14:20:00-03:00",
       "fecha_raw": "09/12/2026 14:20 hs",
-      "antiguedad_horas": 38.9,
+      "antiguedad_horas": 39.4,
       "timestamp": 1796836800.0,
       "peso": 1.2
     },
@@ -121,7 +133,7 @@
       "fecha": "09/12/2026 13:43",
       "fecha_iso": "2026-12-09T13:43:00-03:00",
       "fecha_raw": "09/12/2026 13:43 hs",
-      "antiguedad_horas": 39.5,
+      "antiguedad_horas": 40.0,
       "timestamp": 1796834580.0,
       "peso": 1.2
     },
@@ -133,9 +145,21 @@
       "fecha": "09/12/2026 12:53",
       "fecha_iso": "2026-12-09T12:53:00-03:00",
       "fecha_raw": "09/12/2026 12:53 hs",
-      "antiguedad_horas": 40.4,
+      "antiguedad_horas": 40.9,
       "timestamp": 1796831580.0,
       "peso": 1.1
+    },
+    {
+      "titulo": "Ruglio acompañará a Solomita para \"armar el super equipo de Peñarol\": el plazo que definió y a qué jugadores apunta",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLTgtWUJPSnRHOXF3cmpMZE93cnRFbFdsenhBZENVaF9wQ3ZNRWc5RVVmdC1JUkRzSTd1VVhsc3ZDRXBvWnVsMlJiQ0ExMkw5a0xxeDhMQml5WndyQzUxbUlZdEQ4WFRvb1RrMW9wUEktaWl4c0pFYkl0ckt4THZSSmJ5R0FnOHQwWjR5TS1lckNRODk2RmlPSHR2OUpaTjRScjRJeDZyRnNHZUpMQ29PVi1ZdEdQaWhPYU1hMkFranhPa0RKWUEyUml4SWR2TTYwcTkyYWtIRF9EXzdvbjVWTFVGZWpLdjVT?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 08/12/2026 a las 21:01 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "08/12/2026 21:01",
+      "fecha_iso": "2026-12-08T21:01:04-03:00",
+      "fecha_raw": "08/12/2026 21:01 hs",
+      "antiguedad_horas": 56.7,
+      "timestamp": 1796774464.0,
+      "peso": 1.25
     },
     {
       "titulo": "Peñarol celebró el título de campeón con festejo íntimo y jugadores se animaron a cantar",
@@ -145,33 +169,9 @@
       "fecha": "08/12/2026 10:03",
       "fecha_iso": "2026-12-08T10:03:00-03:00",
       "fecha_raw": "08/12/2026 10:03 hs",
-      "antiguedad_horas": 67.2,
+      "antiguedad_horas": 67.7,
       "timestamp": 1796734980.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Un niño de 10 años y un adolescente de 17 fueron baleados en ataque a tiros en el límite de Colón y Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUzkwT2E1SkxmczNCZGYwRXZtaTRFTzl4OGgtR0J1WUpZbmM4M3lLcHI2MS02b0RxcG5nVmRyMHQzUkE2bVZlbGthUnZ1YUlqX1NKb1BvUlRTa2QtcWJQRDlzeVhENUxEUGZJTEFGY2dDNXRQSk0zd2NkOThQeTZmV0p2QmNWM2FlaWcyVFhTdnRMZy1vdVh0cXhkX05TMUNFRGhoNVRBc3h0eVVQSkh4a0Fvb2loTE4xM3Q5eGJsWlZxNXQ5aVlz0gHMAUFVX3lxTE1YanF1Q2pyVWRTZHhNZkROeWhjZGdBT3pMSDFRaDFQaU1XbW03OGl0ekZCUGhING1OcUxVNmQ4TG1sbkhSS0NSbjNtRmxfdkpMQ1h1anh4cldUcVZZQ2dYV2FaTWtQVjYteWRCNUFnZmt6T3JwQzY1YTh3ckwyeFo3NWQ5dFVlOVZIdWJGLXlDWVFRYXRjLXZmZm9wVUkxbXlEZ3dhY0tQWkdmYjZyWWZaV2JVMUpGQUo0blZrQzA4UzdmekNwSXRJSU5Weg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 08/12/2026 a las 08:30 hs.",
-      "fuente": "Subrayado Deportes",
-      "fecha": "08/12/2026 08:30",
-      "fecha_iso": "2026-12-08T08:30:00-03:00",
-      "fecha_raw": "08/12/2026 08:30 hs",
-      "antiguedad_horas": 68.8,
-      "timestamp": 1796729400.0,
-      "peso": 1.1
-    },
-    {
-      "titulo": "La invasión de los hinchas en la premiación de Peñarol en la Liga AUF Uruguaya y las razones de la ausencia de Ignacio Alonso",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSlZrSzJPWTN4WWRIb1h4RThGYW4wWTFubmRGanJ4THUyNmZtcFU0STg3U29MTmNYVTJkcUlhTk5SZkZNLWtvWmRybWNmWXBsVm56VDIwTlBnV0MxSlh0WlBlanJxaTM0UUJQaDF1QXhkWDZMenpZb0dsd2NLRXh0VTRfMDZnbHc1VGlPLWp0Y1FmakJvdk9BZGJJb3RoUGRQYnRuNUlEZlJkeUlGOF83V0E5VXJQcGU3SHB6enlPTVRhbXh2R0pJakF3dk9uZkxVNER6TW1wUndEWkE5dC1LQjdVanN6YnJWMHdJ0gHwAUFVX3lxTE9nbW1MMnlveFZXY0huYXhubmpNY2dmS3ZFb185UzRxVDNBNWVXTTQ5LUhmakdGS3h3bkZxN3pIUlhTeXl1a2FsSlFhdlprVF9WT19WdzVvY1htZWNYdzdnSW54RmdHQ0ZVbThTRDNSZ25OQjFkVEZHRGZycHB6SVJUajZzaFZhbVcxZTRTMlFVWncteVlCRTdPNmx6TjI2cGRqRjE0TzI3U3dKLWFLTm1KMV9aMGdDeXczNTZqVHhkZk13SDlDLXM3V3UyYkktVHdXTnYzQmY1aDNWVzB6dm1icUJlWmhBeFJyVDdwYmNfSg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 07/12/2026 a las 22:19 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "07/12/2026 22:19",
-      "fecha_iso": "2026-12-07T22:19:00-03:00",
-      "fecha_raw": "07/12/2026 22:19 hs",
-      "antiguedad_horas": 78.9,
-      "timestamp": 1796692740.0,
-      "peso": 1.25
     }
   ]
 }
