@@ -1,5 +1,5 @@
 {
-  "actualizado": "11/12/2026 00:15",
+  "actualizado": "11/12/2026 00:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -61,7 +61,7 @@
       "fecha": "10/12/2026 19:22",
       "fecha_iso": "2026-12-10T19:22:21-03:00",
       "fecha_raw": "10/12/2026 19:22 hs",
-      "antiguedad_horas": 4.9,
+      "antiguedad_horas": 5.4,
       "timestamp": 1796941341.0,
       "peso": 1.25
     },
@@ -73,21 +73,9 @@
       "fecha": "10/12/2026 14:22",
       "fecha_iso": "2026-12-10T14:22:00-03:00",
       "fecha_raw": "10/12/2026 14:22 hs",
-      "antiguedad_horas": 9.9,
+      "antiguedad_horas": 10.4,
       "timestamp": 1796923320.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Elecciones en Peñarol: la ubicación de las mesas de votación en el Palacio y los 17 centros de votación en el interior, sin un puesto en Canelones",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUE40WG5DNWlwUHpRMHE5UGN0Z1Q1cmhWODRDZ2ZOSmdvYnNYSWpvdGpkYmhoRDJRaVc2MmV4anFMdlZTQVlITFJnNG1LR1BtQUlmSXVWSmpwWWlfOW10dHZma0lLOEFSYnZOX2tiWVA0N3pISllvOU9CVXVxVEI2TXM0UHlZMUtvVmhZT3BvX2JkdTZYZlZMR21kd1NlX3ZiaDhaNC02bG8tRllYaV80QXllckxQT0w0Z1VhS1ROT3hmdjFBTzdMbFRoVUh4U2hZM0k5eWwxb1FwLWZhM2xrVUNYM0Ixd3N1UW1PQjJIcDJlaHp5Zjd6dWQ3Y9IBgAJBVV95cUxQX3o0a0ZPTUdhUDJVRG9Lc2FDV21pZ1c1V0g1QlJkUVAxTTlIOVBBWkl0MEVndTB5UkhUU09QTUpnWXNIcHFwXzBkdXJOWTlWVFVmbkxYTHgycG9vendBQW80OUduLUl3YW5GOHlfZmFYZVgzNDltNDY5Vll6eW0wajhORnhjRmMwUVlOOHdCMGstZjVweEFWTWFjNWNjLXVhLThINDNnNXBSb0JDTHlTeUlwSkd4eUg2dmFFT3JCbW1oRmlablZoSjJHRGxFM1MwVDZOMXZLZTl4ZUFMNE1YNUpwX0pWTGppR2REbEtsTC0tVHMzSE0zT3gxZDhqY2Jh?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 10/12/2026 a las 13:48 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "10/12/2026 13:48",
-      "fecha_iso": "2026-12-10T13:48:00-03:00",
-      "fecha_raw": "10/12/2026 13:48 hs",
-      "antiguedad_horas": 10.5,
-      "timestamp": 1796921280.0,
-      "peso": 1.25
     },
     {
       "titulo": "\"Voten bien, no se coman el cuento\": Ruglio apuntó contra Damiani por sostener cargos tras \"dar manija a la gente\"",
@@ -97,7 +85,7 @@
       "fecha": "10/12/2026 13:34",
       "fecha_iso": "2026-12-10T13:34:13-03:00",
       "fecha_raw": "10/12/2026 13:34 hs",
-      "antiguedad_horas": 10.7,
+      "antiguedad_horas": 11.2,
       "timestamp": 1796920453.0,
       "peso": 1.25
     },
@@ -109,7 +97,7 @@
       "fecha": "10/12/2026 11:05",
       "fecha_iso": "2026-12-10T11:05:00-03:00",
       "fecha_raw": "10/12/2026 11:05 hs",
-      "antiguedad_horas": 13.2,
+      "antiguedad_horas": 13.7,
       "timestamp": 1796911500.0,
       "peso": 1.2
     },
@@ -121,7 +109,7 @@
       "fecha": "10/12/2026 08:22",
       "fecha_iso": "2026-12-10T08:22:00-03:00",
       "fecha_raw": "10/12/2026 08:22 hs",
-      "antiguedad_horas": 15.9,
+      "antiguedad_horas": 16.4,
       "timestamp": 1796901720.0,
       "peso": 1.2
     },
@@ -133,7 +121,7 @@
       "fecha": "09/12/2026 21:58",
       "fecha_iso": "2026-12-09T21:58:23-03:00",
       "fecha_raw": "09/12/2026 21:58 hs",
-      "antiguedad_horas": 26.3,
+      "antiguedad_horas": 26.8,
       "timestamp": 1796864303.0,
       "peso": 1.25
     },
@@ -145,7 +133,7 @@
       "fecha": "09/12/2026 14:20",
       "fecha_iso": "2026-12-09T14:20:00-03:00",
       "fecha_raw": "09/12/2026 14:20 hs",
-      "antiguedad_horas": 33.9,
+      "antiguedad_horas": 34.4,
       "timestamp": 1796836800.0,
       "peso": 1.2
     },
@@ -157,7 +145,7 @@
       "fecha": "09/12/2026 13:43",
       "fecha_iso": "2026-12-09T13:43:00-03:00",
       "fecha_raw": "09/12/2026 13:43 hs",
-      "antiguedad_horas": 34.5,
+      "antiguedad_horas": 35.0,
       "timestamp": 1796834580.0,
       "peso": 1.2
     },
@@ -169,9 +157,21 @@
       "fecha": "09/12/2026 12:53",
       "fecha_iso": "2026-12-09T12:53:00-03:00",
       "fecha_raw": "09/12/2026 12:53 hs",
-      "antiguedad_horas": 35.4,
+      "antiguedad_horas": 35.9,
       "timestamp": 1796831580.0,
       "peso": 1.1
+    },
+    {
+      "titulo": "Jugadores de Peñarol cumplieron promesa de ir en bici hasta San Cono: las fotos y videos",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb0NyRDdCOHdUa3E2djVhRDNVeE5ZbVdqZnVuSWJqUWdlSnAyODl4Ny1mODJYQ0dxblM5RGdweVk1dDAzOWlPT0o5RzVod3luV0xIUDVNeWdDcUJWcVJBMXVFTWVka3BDVVNKTnVGYjRfQ3Joa0dxYnQ2RFBjZ0dEa2tpMWdaWko5RUdvRldkbVFnTTlJTmlHVG5HTF96NjRrVWRJZy1Id3lWX3N4UkdkN1o3ZjR6S3JUNGxSMkl6WGFpSGU2R1dfMDNScnFJc2U10gH0AUFVX3lxTE5yc1FTTU4xdE5LSDdCY2VqdjFRc20wdzExTVVQMFBYd0J1bF9XX1pTYlk3QmUtNjRkN3B5dVZpRUxDN1Y4ZE04VHhEZ2JwUGRPbG5ycVNXSFpFTmlrX0lrNnppa2xLQmFCSENnNjdQaF9RdXJGbzlQTk5xOTRVU0x1Z0dqMHhXWUYtU3p2bHdOLTFiWTFhVHZkamtZdWpBZVBaUlhDd2p6ZkNLZ3dXRW1WUG91VVFvUC1Ib3oxSzhGVkhKVTI0RHFMWkZVNzNwOHRLWUN1dExYd2dwbkZWQkNOcVEwVlpGcHpxSklSUC1ON3FNbV8?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 09/12/2026 a las 10:29 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "09/12/2026 10:29",
+      "fecha_iso": "2026-12-09T10:29:00-03:00",
+      "fecha_raw": "09/12/2026 10:29 hs",
+      "antiguedad_horas": 38.3,
+      "timestamp": 1796822940.0,
+      "peso": 1.2
     }
   ]
 }
