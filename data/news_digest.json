@@ -1,5 +1,5 @@
 {
-  "actualizado": "11/12/2026 08:45",
+  "actualizado": "11/12/2026 09:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -61,7 +61,7 @@
       "fecha": "11/12/2026 05:00",
       "fecha_iso": "2026-12-11T05:00:33-03:00",
       "fecha_raw": "11/12/2026 05:00 hs",
-      "antiguedad_horas": 3.7,
+      "antiguedad_horas": 4.7,
       "timestamp": 1796976033.0,
       "peso": 1.25
     },
@@ -73,7 +73,7 @@
       "fecha": "10/12/2026 19:58",
       "fecha_iso": "2026-12-10T19:58:00-03:00",
       "fecha_raw": "10/12/2026 19:58 hs",
-      "antiguedad_horas": 12.8,
+      "antiguedad_horas": 13.8,
       "timestamp": 1796943480.0,
       "peso": 1.2
     },
@@ -85,32 +85,8 @@
       "fecha": "10/12/2026 19:22",
       "fecha_iso": "2026-12-10T19:22:21-03:00",
       "fecha_raw": "10/12/2026 19:22 hs",
-      "antiguedad_horas": 13.4,
+      "antiguedad_horas": 14.4,
       "timestamp": 1796941341.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Damiani anunció que Marcelo Méndez será el DT de Peñarol si es electo presidente",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPME0xYU9UX0F3V1QyNHFOMFZtbnBBU0p0RFFXVTlvU2hRTjRraHd0YUFfekJCeTVhbDhFOUotRzQzSnV4MWRRaW9WTW5rdzNiRERjbk91S2hxX2xLQTZxQ0g5Y0tPNXhseHpFWHJUcXJiajBwQ3pyeHIxTF9JYlo1UUctRk5ldjF2UHNhMWUweWkwR3o1RXFqcE82X0VNOTZFblB4OWp6NVpHMUt4UzRvUG5iYjhCYWVuWERmSVhwWElyZkpibEFV?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 14:22 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "10/12/2026 14:22",
-      "fecha_iso": "2026-12-10T14:22:00-03:00",
-      "fecha_raw": "10/12/2026 14:22 hs",
-      "antiguedad_horas": 18.4,
-      "timestamp": 1796923320.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "\"Voten bien, no se coman el cuento\": Ruglio apuntó contra Damiani por sostener cargos tras \"dar manija a la gente\"",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUlN6UEE0SHNfU3FkcWM0QUpWVS1Td3kwekZQZFRxWjZqdEt2S3dpMXZtY09HX2VWc0FYelN1dGFpSTVqUzFlODAyNWhsZUZvOEhVU09KRk11N1ZWVmdtNXlWYWotZlpVS0dLNmpjUVpqZWlFcEZVMUlfU1dJci1oU2xxbDJOb3lQbVkxUUswRllTTFFFS05hbTAwN1JoakVSZGlNdjR3QWJVOTRpNUFVQjlyTkFpemhQWlVpaVE0VW94NVBuRWFhb1lGckpETTRYX3VoaXRVSWp6Q1htcGxfODk2QQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 13:34 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "10/12/2026 13:34",
-      "fecha_iso": "2026-12-10T13:34:13-03:00",
-      "fecha_raw": "10/12/2026 13:34 hs",
-      "antiguedad_horas": 19.2,
-      "timestamp": 1796920453.0,
       "peso": 1.25
     },
     {
@@ -121,9 +97,21 @@
       "fecha": "10/12/2026 11:05",
       "fecha_iso": "2026-12-10T11:05:00-03:00",
       "fecha_raw": "10/12/2026 11:05 hs",
-      "antiguedad_horas": 21.7,
+      "antiguedad_horas": 22.7,
       "timestamp": 1796911500.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Evaristo González y Marcelo Solomita tuvieron el cierre de sus campañas de cara a las elecciones en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRjFqMlFWdDhJb0JCVmhPZVlZeU4yR09DZ0VxemswUjBXSzBXVWthR2dyVFE4eFFhcVFldXJRaHFSTUhJLUlKdFJ2bi1TX0tJcTRreFRIZlVhWUtYNEt5X0xVT1RkblZJaGc4dzdFSjNvNmtUaDlFd3hBN0hUWEpiN1FsVURpbS1IZC1DWUZGRWtIUTBrYmcyVHp3YXpnMUJrYWtFMEhpTGtjWERKZWZlSGhwUGM1OHR1LTh5TGxaYXB3QmlzRWNRcS1kS1lySHhjNXhValBfN05jN3V4bU1rVnpB?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 09:07 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "10/12/2026 09:07",
+      "fecha_iso": "2026-12-10T09:07:28-03:00",
+      "fecha_raw": "10/12/2026 09:07 hs",
+      "antiguedad_horas": 24.6,
+      "timestamp": 1796904448.0,
+      "peso": 1.25
     },
     {
       "titulo": "Ferro 81-91 Peñarol por la Basketball Champions League Americas: el Carbonero debutó con triunfo en Argentina",
@@ -133,21 +121,21 @@
       "fecha": "09/12/2026 21:58",
       "fecha_iso": "2026-12-09T21:58:23-03:00",
       "fecha_raw": "09/12/2026 21:58 hs",
-      "antiguedad_horas": 34.8,
+      "antiguedad_horas": 35.8,
       "timestamp": 1796864303.0,
       "peso": 1.25
     },
     {
-      "titulo": "Fútbolx100: Maxi Gómez y Matías Arezo en un duro mano a mano para quedarse con el premio a Mejor Delantero de la temporada 2026 de la Liga AUF Uruguaya",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNeVQ3MUUtWDlnSi02ZElVRWVQM2JrdlBRcVV6a2lLYWxNNEtEc2R2eFA2UGFNek83OGZsUjdLQXlweEtZQ2tSTWlIUlBYQUtsZjRmZVJzQ3BSY2txb0VMSU5uZ3dLS3IyaGtzbmozaFl1OFQwbHdtUmV0bTBrTzdaRUlXRXZ1aHFHTHF6cG5CTmV6ZnozWHpVMUk5ajJfbzl6SHVrcFVOeWV5b1p0N2J0WmdlSElpRGNvbU8zcThlT3dOMG1JZ25tT3ROVTFqT0w4V2VmdVc3Vzl0X3dfcnBCZEtFUHZHLThXckpEdE83UjZNNk9KMDZIcDk0NU51UUdYemozT0luMNIBjAJBVV95cUxOdG1UWXJvbFBfbE9IN2xVaWhhY2pPbUp0UVZmTVdDeEdvd2lFUHc0aEFESmxYektyelBYSlBGbnNibU9ZcE82d2hITDFKWUNJdzA2V3h2ZWN4amczS0JrWlFjS0lNakJFUlU2RVh6MEgtM3FMN054U2NyYWNhd2lhUm5vSUlZbldZUVBuWS1Fa3hISllUWl9Sak41Zmk4QkF2cnd4S29BdTBqVkk4UUxlTkU0alZzbFpPbkZrYnVnTjNUNTVwS2JYRjJobFg3ckdPRldOMHVVWTJhbENxdjNxNzJVdGFGVnFFUnY0UXpUR2hnd3QzNFl2RXhnNVhyd1BGdGQ0V1YwZnNDREJQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 09/12/2026 a las 18:26 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "09/12/2026 18:26",
-      "fecha_iso": "2026-12-09T18:26:00-03:00",
-      "fecha_raw": "09/12/2026 18:26 hs",
-      "antiguedad_horas": 38.3,
-      "timestamp": 1796851560.0,
-      "peso": 1.25
+      "titulo": "“El mejor equipo del año”: Abel Hernández cumplió su promesa y vive “su sueño con Peñarol”",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZUE0QXZGQkx6ZE5hTGF5cC1BNTVXSmtmLWVvZTRWZUNkX2pYTVBGM3BZOXNUWmJ1UlJta0lBbjVvdXM2RFJQVWF2UjBJTkhVWHgzSHNlUEJRejloSGFNRTZuUnFDbm9RWjF2MXBrTFB1Rmlabm9kOHM0ejA5ZVJpTlhCby0tdlRrNjZSMmh3T1lyajlCNHU4dk9xbDVEcVBpMVhHSjhicWVKS0xnS3B5U29QbXhWbW5SLXhYd0NVdUotaFNITHNDcm5OQmozbTlfaVE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 09/12/2026 a las 18:36 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "09/12/2026 18:36",
+      "fecha_iso": "2026-12-09T18:36:00-03:00",
+      "fecha_raw": "09/12/2026 18:36 hs",
+      "antiguedad_horas": 39.2,
+      "timestamp": 1796852160.0,
+      "peso": 1.2
     },
     {
       "titulo": "Aguirre se despidió de Peñarol: del “estoy un poco triste” a cómo vivió el cierre del año",
@@ -157,7 +145,7 @@
       "fecha": "09/12/2026 14:20",
       "fecha_iso": "2026-12-09T14:20:00-03:00",
       "fecha_raw": "09/12/2026 14:20 hs",
-      "antiguedad_horas": 42.4,
+      "antiguedad_horas": 43.4,
       "timestamp": 1796836800.0,
       "peso": 1.2
     },
@@ -169,9 +157,21 @@
       "fecha": "09/12/2026 13:43",
       "fecha_iso": "2026-12-09T13:43:00-03:00",
       "fecha_raw": "09/12/2026 13:43 hs",
-      "antiguedad_horas": 43.0,
+      "antiguedad_horas": 44.0,
       "timestamp": 1796834580.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Tres jugadores de Peñarol viajaron en bicicleta hasta San Cono para cumplir una promesa tras ser campeones",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdENwYU9UaHB3YmJNbmFIdnV2S1UwOEpoTFpQYk5uWW9FOXo4bkgtamtqakVfNjNVLVpGWU1VOHpNM2NuV2Q0bllLdmJuQzM1Z1N0RE9VQlRwb3NFX1lFTXI1aGg1NHNZVzZEcDBtb2tib2dFZk9SMzNKQ0xKei1HSGRIY3M0dGJwbHU4NWNNVmJHaURsS3kwOFJwR0JieVZRVmVLZkFBeEY4R0lSRXVxVTdHTUxpdS1aWmRpLTJUSdIBxAFBVV95cUxNZmgyRWszQ0NMOUxGV0NLVHRVZXIxeW52cEFGcXZYT0Q0ZTBDeUt2YzVkY092VlBZYWE5VTVScW1xbEwtRVZ6RkpYQUdXSng5cVBPSWhoWDlwaGVFNUtBN1pybGFmd0NpNHVkeE1hZVpGMUNqbEdOOVozaVo3SjZyN2pESjYtRjJmRDBCNno3Rms0Y0FBVkZNT3FNdVRaNFhleU9YODdIZ244YnotMlV6TTBVSjRlWm9Va3JqMUxfYmF6VnEz?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 09/12/2026 a las 12:53 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "09/12/2026 12:53",
+      "fecha_iso": "2026-12-09T12:53:00-03:00",
+      "fecha_raw": "09/12/2026 12:53 hs",
+      "antiguedad_horas": 44.9,
+      "timestamp": 1796831580.0,
+      "peso": 1.1
     }
   ]
 }
