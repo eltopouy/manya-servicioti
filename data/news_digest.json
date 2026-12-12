@@ -1,5 +1,5 @@
 {
-  "actualizado": "12/12/2026 00:45",
+  "actualizado": "12/12/2026 01:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -61,7 +61,7 @@
       "fecha": "11/12/2026 19:05",
       "fecha_iso": "2026-12-11T19:05:35-03:00",
       "fecha_raw": "11/12/2026 19:05 hs",
-      "antiguedad_horas": 5.7,
+      "antiguedad_horas": 6.2,
       "timestamp": 1797026735.0,
       "peso": 1.25
     },
@@ -73,7 +73,7 @@
       "fecha": "11/12/2026 16:27",
       "fecha_iso": "2026-12-11T16:27:05-03:00",
       "fecha_raw": "11/12/2026 16:27 hs",
-      "antiguedad_horas": 8.3,
+      "antiguedad_horas": 8.8,
       "timestamp": 1797017225.0,
       "peso": 1.25
     },
@@ -85,7 +85,7 @@
       "fecha": "11/12/2026 15:53",
       "fecha_iso": "2026-12-11T15:53:30-03:00",
       "fecha_raw": "11/12/2026 15:53 hs",
-      "antiguedad_horas": 8.9,
+      "antiguedad_horas": 9.4,
       "timestamp": 1797015210.0,
       "peso": 1.25
     },
@@ -97,20 +97,32 @@
       "fecha": "11/12/2026 15:30",
       "fecha_iso": "2026-12-11T15:30:00-03:00",
       "fecha_raw": "11/12/2026 15:30 hs",
-      "antiguedad_horas": 9.3,
+      "antiguedad_horas": 9.8,
       "timestamp": 1797013800.0,
       "peso": 1.2
     },
     {
-      "titulo": "Juan Pedro Damiani presentará una denuncia penal contra Eduardo Zaidensztat por una publicación que realizó el vicepresidente de Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMEVCLU1ERGtXbFBRU1VmeWpGR1dvbWloMXRSWmtQX0QzUndFU0ZjRmJDM0lYVEdJbDNwOWlHQThWZzZHX2dWMUJtbDlvdXBVSmlWeTMxajY2U1ZTakROR3BCQUlYZDBROTU5NDQxNGJQdEU0b1k3SXJyZDRYYlZxQmRfX01LcFk2RzFFMTN5OVhDSi1rX3JRdWJkOUVhSlgwdGNOaW94LVpPcTUxQXp2S1Z3cFMxMjlpelpUazRsUG9kWl9PM2gxTjU3eUJuRTFtRlNLcERmUGJyU2Nmbmd4ckZ3TmhFbzVtTkwtdDVjdm5LZzJHaDR1djZZMjgtdzM0Q2NHatIBigJBVV95cUxPem1xVXJpQjVpeG9XR1p0WEdHVWl4OGh0UkFPOUNPbmp2TWhvVVlfX2JsQ3N6RWNsUmNzYi1wWlJZUklLSTRSNW1JdWVsa3dVc01Dc2RGdkl6Um9sWGhsSmpkRmFVVzRpVGFoSVdqaFV5LVBpNkt5RUtrQ0NIdkd1MWlSdzVsYkszalFLRHAyNENWT193UG9VelQ1d0owa1hmZHRaMDJnYkF0ODVHNkNHbFI5dXIzeFVxdVV1MlNJN0l0WUdxSS1HbWt6S2JDMlBBVGZYV1NfR1NWS1NhYlBmSmR5T0RaRGFmMGVrb3FTaGh6anpUalZ5WjRUMFFPdTBDa2gyWElyZUdRdw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 11/12/2026 a las 12:59 hs.",
+      "titulo": "Juan Pedro Damiani presentará denuncia penal contra Eduardo Zaidensztat por publicación del vice de Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM1FHbzNpWEVJYUF2azhDZlhhMlhmUkxhdjVoZ0xkTmJ0UlVkOVJOOExmTUZXWV84Z0UzME14NExHN2JiTTlKdmtmdE1TZ1g1V3BsdW8tZktibjVSNGJUbWNFcEFKa0tPclVDQW1jdDJKOUxSdDNRS2JQUGpDOE1KMlpFcnFfbV9JTTlMLVZ4LVk5bWdxT2VLMGNDanA2RzhrbzZza3k0VTNqRFZmbEpsQVFSZm15WFFidnJOQXNxa0tNempHV21hdS1QemswU29IOV95ME9oOXp0OUhZa0luckZ3?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 12:15 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "11/12/2026 12:15",
+      "fecha_iso": "2026-12-11T12:15:25-03:00",
+      "fecha_raw": "11/12/2026 12:15 hs",
+      "antiguedad_horas": 13.0,
+      "timestamp": 1797002125.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Evaristo González palpitó las elecciones en Peñarol en Quedó Picando: una decisión \"dividida\" con Juan Pedro Damiani y un club con \"caja cero\"",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQOU5KMW1rN2V0ZFhyVEhyQ1ZZc000UEF0S0JGZGNPU2NodVdDNzhIeGhfNmhIc2VMQXdtWnRZZlp2QVp5dnRmODB3VllycnQzd29FNkx3NFFPQmRadkZGSmNOMUVzQ3Z4WXphdWRiQXZ1bkdNa1l3aTA0R19OWkpZSjVmQlZ4WlBWVl96V3puMHJmc0FzeVlOOWlubzVWRmUzY29DQy1EMVNfcUdCZ0s5RHB4YVc4MHdfYlF0UnZETFZON18tX1l6UnRydzNIWnR2MjNqOUw3QmYzczMwV1pGX1FLTUdPbUJ3MW1sam5jcGltV1hsai1KRXIyMXNlb0M4cW5XdWFwONIBjAJBVV95cUxOZWR5SVpkMWRxNDFFRER3dk5HWFI5YlowbVhPRXViblpHdmkxVm5lTUJQS0NKc0h2SnJPaTlVYlpkZWgzS08zZEV1TVZqUkF4emE4V0ZoNTd5dEl0ZU1XemRoNFpjQjJpUTBGMi0zRkRNQjFKUW53Mkc2bXN5M2FDczB5bUM1Um8wZE1XVDNjZXZOeGxoT3Y1TnE2MFV3cDd4Y0J3Tjd5NTVSNjFnbVBWd2IzakRjcEJFZDExaE5IZVRGUkU1Q2dHdi1HNV8tVS0zU1JVNnBPWThLenAtR0FocjZibmprTktHTXNWRGE4akpPb3A2N0szSFBGT1ZBOTd1X1lSWjFiYjJ5cDNs?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 11/12/2026 a las 11:53 hs.",
       "fuente": "Referí (El Observador)",
-      "fecha": "11/12/2026 12:59",
-      "fecha_iso": "2026-12-11T12:59:00-03:00",
-      "fecha_raw": "11/12/2026 12:59 hs",
-      "antiguedad_horas": 11.8,
-      "timestamp": 1797004740.0,
+      "fecha": "11/12/2026 11:53",
+      "fecha_iso": "2026-12-11T11:53:00-03:00",
+      "fecha_raw": "11/12/2026 11:53 hs",
+      "antiguedad_horas": 13.4,
+      "timestamp": 1797000780.0,
       "peso": 1.25
     },
     {
@@ -121,20 +133,8 @@
       "fecha": "11/12/2026 09:52",
       "fecha_iso": "2026-12-11T09:52:34-03:00",
       "fecha_raw": "11/12/2026 09:52 hs",
-      "antiguedad_horas": 14.9,
+      "antiguedad_horas": 15.4,
       "timestamp": 1796993554.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Franco González en Quedó Picando después de ganar la Liga AUF Uruguaya con Peñarol: \"Cuando se dio la oportunidad la aproveché\"",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRWhYZ2R4bFFyY0FpdWxtZ1g4TkRGUHBnM2F1S3pzRU95Sm8wd3RDLXRmS0o2TVQySHV5ZGJBUWxYUVJOelcyM3RtM3huTU5uUS1nYTBoV3dYdlB2d2xLM09ITmdBaFU5dmw4UTE5TDByLVRSS2lnUGRsUlY4MHFfdHhmZ1ptajRWQkJXSVEtT0EtRTlTWjlraVRmZjZRVjl3M0lnZ2lfbTliWG9QcldhcmxTUjhwY01JSDRsWGhIdkw0UHFoZXlFZ1JfcWRGcHJCQVdz0gHYAUFVX3lxTFBfZEdsempFNDJrZzU1OGgwTlJWc0FrbElRQUF2VzVQb0hISmRRb2wyQURXQ21TZFZTV0JTbVJMZFdPbVpONmNkSzNYOHEyTW5hbm03eVNkQkwwTXV0U3VuVXlBTXl2TVNaY3J2UHl2cDk0ZExUeDZxZEFCdmtiLXZfeDJialNVb0ktTU5QZmZsVGV4bjZhY09zd05tOFRqaG83a3VLNkZQSWVmd1Q0ZXAxX3RiX3p1VHJzb3NHODlXZVR6SlBYSEpMdFpRT0Y1R1lQa1NTcHBWVA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 11/12/2026 a las 09:40 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "11/12/2026 09:40",
-      "fecha_iso": "2026-12-11T09:40:00-03:00",
-      "fecha_raw": "11/12/2026 09:40 hs",
-      "antiguedad_horas": 15.1,
-      "timestamp": 1796992800.0,
       "peso": 1.25
     },
     {
@@ -145,33 +145,33 @@
       "fecha": "10/12/2026 19:58",
       "fecha_iso": "2026-12-10T19:58:00-03:00",
       "fecha_raw": "10/12/2026 19:58 hs",
-      "antiguedad_horas": 28.8,
+      "antiguedad_horas": 29.3,
       "timestamp": 1796943480.0,
       "peso": 1.2
     },
     {
-      "titulo": "Peñarol: Marcelo Rodríguez habló de su incidente con familia de exjuvenil que se viralizó",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOVBXakMzRlZxZm0zQU12dy1TSldtTDFhM2dhS3YwR2Q0eUU3M0pYVkNaWm9nR2dpWU9zRmZ2WUtVb1pfQmJuR2gzSmVZWDhaQ1dnWm1zR0ltRVpmM3VsblRoWDhUSnNuZ0V2TmluaVc5NWNpX01DTkdZYXRXWFl3YUNEb3ZKTjlLemZWLVUyQWVqZ3N5dmR4RHRsOTVmUWl1dEJfOW11YUlmQW51VnFxSXVUaFo3RFdmTDNmTTFKaGlvWnhtV25OR2Z2Zjl2OFQ0Z1HSAfYBQVVfeXFMUDREcE04VEhWRGJQVDJTbWE5OVhXSkNkYmo1bkZkTlc4R0ZBYmx5LVgtUUNneTBDVVpka0Z2SFZPSEhHaW44WlVDc2xmcmlGcVh0YncxdlJsblNTVld2TTBYanNaNE5hRHN2ajRPTGt3M19qYm1abDREaFd3Q1JUanBUMldHb3pFZ2R4RkEtVE95QXZ6QUgxbDU5NFp3QlctVEQyb3JHZXM4TkZRU0cxaW5DUGwyZEZ2MGlvSDhTMzlKUW1Hb2xwUUEyakR6WTR3UndPa2VpWjN0Szh3cVZmNGQ2M3FaS2lITnI1TkFYcVc5dUV5OEd3?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 11:05 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "10/12/2026 11:05",
-      "fecha_iso": "2026-12-10T11:05:00-03:00",
-      "fecha_raw": "10/12/2026 11:05 hs",
-      "antiguedad_horas": 37.7,
-      "timestamp": 1796911500.0,
-      "peso": 1.2
+      "titulo": "Los tres jugadores de Peñarol que se fueron de pesca para festejar el título de la Liga AUF Uruguaya 2026",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRWpJSDE1cmdJaG41Q2I3RFpwT1Q3VENaSnpnaGMzeTZIME0tSnB2V1JBbWN0YWVPYmZrcFh3dG51eHVhUnRDQV9DaXdXSjg1QkR4TmxBTnZMbjBROXAzZTZ3YnV4cExSQlk4cW1ITE9qV3RlMGhLckYtTnNYVF9TbnR2Y2UzQV9pWWdCRXI0Y2VaVnN6dlFYMExGeGVoMkd0WFpVb3FlYmozaGxyeXp1SzlwSjZDZURsSFhGWDV1dVhTTUU3VVlBYzJEbWlRaGZuSzNiZVU4UjBGZmVWU1JYcm13ZXlKLWpIM2c?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 19:22 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "10/12/2026 19:22",
+      "fecha_iso": "2026-12-10T19:22:21-03:00",
+      "fecha_raw": "10/12/2026 19:22 hs",
+      "antiguedad_horas": 29.9,
+      "timestamp": 1796941341.0,
+      "peso": 1.25
     },
     {
-      "titulo": "Ferro 81-91 Peñarol por la Basketball Champions League Americas: el Carbonero debutó con triunfo en Argentina",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNclZaQU1EUm5rX0UwSHM5QndmbnM5djJtbzFHRHJ3WXlzRlZMM3VJdldTSEJuTFVReThuZHlGb1VLY3FJVENjWlhaNjQ1NUJrSC1OTzJ3NmlFZTB2SUNqa3dCd2ROTnYtbnhyUWFzVzdnWFlBVXhTRGxQVTMyOXBPbFQ0cGlBRE5SQlJ0NGhPZ0M4MlcxalY5Z200TkRhbWJVRlAxbVQwbTREOElhT3c0Zkhrd1ZfeVZZOThSaFpmMzVGekVSbjJVYm40c3dhQzBXY3pHMmtWeWhySUpkajNZSUxaUGs?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 09/12/2026 a las 21:58 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "09/12/2026 21:58",
-      "fecha_iso": "2026-12-09T21:58:23-03:00",
-      "fecha_raw": "09/12/2026 21:58 hs",
-      "antiguedad_horas": 50.8,
-      "timestamp": 1796864303.0,
-      "peso": 1.25
+      "titulo": "“Me enamoré de Peñarol”: Matías Arezo se tatuó la copa de campeón y cumplió otra promesa",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ1hJcTYzT0lQbHpBNC1jb2d1N1pPZUVQY3o4Wlp3d3FXQzJaNExoOXM5LThEaTdsOHlCSTNvb250YnpUaFo1amZvWnBRWlNUTy05VWFVZDBWdEVCU0FrMU55QTN6WTRMUDZJLWowMjNRclNfN0FUdklaSEZTWWM3MzZQVXN6Mmk0M3VHSHl0Y05VcE41WkFGS2RDSllxcXpRNDJMSUwxSDdyX3NaOC1COVlTUEREWGt5SE1obW5fSUhzNC05X2FEOExWUnljU2l4?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 13:39 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "10/12/2026 13:39",
+      "fecha_iso": "2026-12-10T13:39:00-03:00",
+      "fecha_raw": "10/12/2026 13:39 hs",
+      "antiguedad_horas": 35.6,
+      "timestamp": 1796920740.0,
+      "peso": 1.2
     }
   ]
 }
