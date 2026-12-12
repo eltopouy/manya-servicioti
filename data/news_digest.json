@@ -1,5 +1,5 @@
 {
-  "actualizado": "12/12/2026 14:45",
+  "actualizado": "12/12/2026 15:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -61,9 +61,21 @@
       "fecha": "12/12/2026 10:35",
       "fecha_iso": "2026-12-12T10:35:36-03:00",
       "fecha_raw": "12/12/2026 10:35 hs",
-      "antiguedad_horas": 4.2,
+      "antiguedad_horas": 4.7,
       "timestamp": 1797082536.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Seguí en vivo las elecciones de Peñarol: dónde se puede votar y todos los candidatos",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY0Y1UTM3Y1Vrc2JDTHFBY1VxWm43V2RyWmRVVEJDandKUG00UFU4c21mTjhUaHM4clVRdGk1SkFYWTQ1NkdtcHhsel9veW0tbjJWX1d6UzVGbDZ4Wk1tVjlvT21QZkhoT2JnVE5Kal9rOU1Zc1NfdWVtd3puWGhpUl9vSEVFel9jX0JQR0FCcGdBUzBlUlhQSWlWX0pMQkhiVUhzeTN0MkQ5Y3JJMktxVnU4WlJ6MlppQTdUaVlNWkdWRFlQMXJfZWZXUQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 12/12/2026 a las 08:16 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "12/12/2026 08:16",
+      "fecha_iso": "2026-12-12T08:16:00-03:00",
+      "fecha_raw": "12/12/2026 08:16 hs",
+      "antiguedad_horas": 7.0,
+      "timestamp": 1797074160.0,
+      "peso": 1.2
     },
     {
       "titulo": "Peñarol elige presidente hasta 2029: un nuevo ciclo, la ilusión renovada y grandes desafíos por delante",
@@ -73,7 +85,7 @@
       "fecha": "12/12/2026 03:05",
       "fecha_iso": "2026-12-12T03:05:44-03:00",
       "fecha_raw": "12/12/2026 03:05 hs",
-      "antiguedad_horas": 11.7,
+      "antiguedad_horas": 12.2,
       "timestamp": 1797055544.0,
       "peso": 1.25
     },
@@ -85,7 +97,7 @@
       "fecha": "12/12/2026 03:05",
       "fecha_iso": "2026-12-12T03:05:44-03:00",
       "fecha_raw": "12/12/2026 03:05 hs",
-      "antiguedad_horas": 11.7,
+      "antiguedad_horas": 12.2,
       "timestamp": 1797055544.0,
       "peso": 1.25
     },
@@ -97,7 +109,7 @@
       "fecha": "11/12/2026 20:56",
       "fecha_iso": "2026-12-11T20:56:00-03:00",
       "fecha_raw": "11/12/2026 20:56 hs",
-      "antiguedad_horas": 17.8,
+      "antiguedad_horas": 18.3,
       "timestamp": 1797033360.0,
       "peso": 1.25
     },
@@ -109,7 +121,7 @@
       "fecha": "11/12/2026 16:27",
       "fecha_iso": "2026-12-11T16:27:05-03:00",
       "fecha_raw": "11/12/2026 16:27 hs",
-      "antiguedad_horas": 22.3,
+      "antiguedad_horas": 22.8,
       "timestamp": 1797017225.0,
       "peso": 1.25
     },
@@ -121,7 +133,7 @@
       "fecha": "11/12/2026 15:30",
       "fecha_iso": "2026-12-11T15:30:00-03:00",
       "fecha_raw": "11/12/2026 15:30 hs",
-      "antiguedad_horas": 23.3,
+      "antiguedad_horas": 23.8,
       "timestamp": 1797013800.0,
       "peso": 1.2
     },
@@ -133,7 +145,7 @@
       "fecha": "11/12/2026 12:15",
       "fecha_iso": "2026-12-11T12:15:25-03:00",
       "fecha_raw": "11/12/2026 12:15 hs",
-      "antiguedad_horas": 26.5,
+      "antiguedad_horas": 27.0,
       "timestamp": 1797002125.0,
       "peso": 1.25
     },
@@ -145,7 +157,7 @@
       "fecha": "11/12/2026 11:53",
       "fecha_iso": "2026-12-11T11:53:00-03:00",
       "fecha_raw": "11/12/2026 11:53 hs",
-      "antiguedad_horas": 26.9,
+      "antiguedad_horas": 27.4,
       "timestamp": 1797000780.0,
       "peso": 1.25
     },
@@ -157,21 +169,9 @@
       "fecha": "11/12/2026 09:52",
       "fecha_iso": "2026-12-11T09:52:34-03:00",
       "fecha_raw": "11/12/2026 09:52 hs",
-      "antiguedad_horas": 28.9,
+      "antiguedad_horas": 29.4,
       "timestamp": 1796993554.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Tres campeones con Peñarol festejaron el título a pura corvina en Playa Brava",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHVYV2N1eW9XM1h1Y3RQaHktdzhpZlRlemVVTElIS1RFX3ZmMUNENnhWYWtURzVWeng5azVfeUtaSlowYmZqVW0yUjREdC1HN3cyZzAxaXF3S1pGRmsteVNtQ3NHNzd2ZkNqd1pINWg5MDZvTnowY2R2OHVNc2tKRFV1Q2hFSXE1aEdja2hjSkZkWng1aEpPVXVSRHFUY0dJNWdLX0JmUUlEV3FOcWg2YlZObmdEVlg0Z2VoQl9fU1JQQk3SAecBQVVfeXFMTjIwQ2lDUmhtbDQxV2FVWjN0ZWdKelNUbTVTTDJacEVDOEx4STU3SmRfNmotRHlPYzVzNy1MM2xYd3lsYlNkTTdHUVBCMVRLck5lMUFtRldnS3FfUTIteHVtMFFCR2h1WnpuVnFwOFdPX3NGbDNrai1UNldreHBVOFVWTE0ydTdybEd0U3l6WjJrYUVYSUJyTHVKYktqSXdUdngxNHZZQXVpNHBGdDdJdTNqN2g3VVY4YlAyU05QZ1JmNFpzUUlELXUzTWlSM3pUYXlEVk1rT3FVV2h3X1lBTVB4U29uVlRz?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 19:58 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "10/12/2026 19:58",
-      "fecha_iso": "2026-12-10T19:58:00-03:00",
-      "fecha_raw": "10/12/2026 19:58 hs",
-      "antiguedad_horas": 42.8,
-      "timestamp": 1796943480.0,
-      "peso": 1.2
     }
   ]
 }
