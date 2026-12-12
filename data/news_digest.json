@@ -1,5 +1,5 @@
 {
-  "actualizado": "11/12/2026 21:15",
+  "actualizado": "11/12/2026 21:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -61,20 +61,8 @@
       "fecha": "11/12/2026 19:05",
       "fecha_iso": "2026-12-11T19:05:35-03:00",
       "fecha_raw": "11/12/2026 19:05 hs",
-      "antiguedad_horas": 2.2,
+      "antiguedad_horas": 2.7,
       "timestamp": 1797026735.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Pepe Herrera, del equipo de Freddy García, inició gestiones para que Peñarol presente el plantel 2027 ante Boca",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa3dqalZIUmRqOS1LYzNfRkl6NGI4WFZxUG5waWw0RkdnMG1JdjY4WVk0dnIxZUg0ZVd5dXBRUlRFOElibHRSZ3F4Q1FwMW1aRGZBVFBhRGxhLVAwYVd4Qk1mMlRXOHliTkNEREs5UFRTMGE4ckpVanl0UUtlTXJRWHJaT21jTEZUYU1NZ0NhcHdtYTdCLVUweVlnQ1pRR1F0RVFacVVhUGN2SDJTMV9rVGRCT00tNVdydHpOeVFDcGptSW5WOUliSWJZX0RRNGhXR3pXN3JnU01xTmR5aFBwelZaRi0?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 16:36 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "11/12/2026 16:36",
-      "fecha_iso": "2026-12-11T16:36:03-03:00",
-      "fecha_raw": "11/12/2026 16:36 hs",
-      "antiguedad_horas": 4.6,
-      "timestamp": 1797017763.0,
       "peso": 1.25
     },
     {
@@ -85,8 +73,20 @@
       "fecha": "11/12/2026 16:27",
       "fecha_iso": "2026-12-11T16:27:05-03:00",
       "fecha_raw": "11/12/2026 16:27 hs",
-      "antiguedad_horas": 4.8,
+      "antiguedad_horas": 5.3,
       "timestamp": 1797017225.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Matías Arezo le dijo al aire a Federico Buysan que era hincha de Peñarol y así reaccionó el periodista",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNHIyV3N2ZllsZkVnZXFiOU4tQnVBaF9oMEJiT2xiMWtBWl9WeVdLZE1fQmNJVWVJYWtzenRSb1hMZDhFQUZZVWR3b2k5N3BfQU03LWZaTzRpT19jdzRZbUNPYWlSSnBwYXh5WjIxZnA3R0FnZzlLYkJKRW9LZEFKWUhZMnZhUUloTndiLUxlclVTc2N0OHJtcjUxVkxESGdid1hyVVhtMk91TER5djk0bUs5Z3h2UWFITTYxdWJCQmlJNmN6N3dwcmZEWUlCcVZsVUVHZl9NVjBka1Q4eC1j?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 15:53 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "11/12/2026 15:53",
+      "fecha_iso": "2026-12-11T15:53:30-03:00",
+      "fecha_raw": "11/12/2026 15:53 hs",
+      "antiguedad_horas": 5.9,
+      "timestamp": 1797015210.0,
       "peso": 1.25
     },
     {
@@ -97,7 +97,7 @@
       "fecha": "11/12/2026 15:30",
       "fecha_iso": "2026-12-11T15:30:00-03:00",
       "fecha_raw": "11/12/2026 15:30 hs",
-      "antiguedad_horas": 5.8,
+      "antiguedad_horas": 6.3,
       "timestamp": 1797013800.0,
       "peso": 1.2
     },
@@ -109,7 +109,7 @@
       "fecha": "11/12/2026 12:15",
       "fecha_iso": "2026-12-11T12:15:25-03:00",
       "fecha_raw": "11/12/2026 12:15 hs",
-      "antiguedad_horas": 9.0,
+      "antiguedad_horas": 9.5,
       "timestamp": 1797002125.0,
       "peso": 1.25
     },
@@ -121,7 +121,7 @@
       "fecha": "11/12/2026 11:53",
       "fecha_iso": "2026-12-11T11:53:00-03:00",
       "fecha_raw": "11/12/2026 11:53 hs",
-      "antiguedad_horas": 9.4,
+      "antiguedad_horas": 9.9,
       "timestamp": 1797000780.0,
       "peso": 1.25
     },
@@ -133,7 +133,7 @@
       "fecha": "11/12/2026 09:52",
       "fecha_iso": "2026-12-11T09:52:34-03:00",
       "fecha_raw": "11/12/2026 09:52 hs",
-      "antiguedad_horas": 11.4,
+      "antiguedad_horas": 11.9,
       "timestamp": 1796993554.0,
       "peso": 1.25
     },
@@ -145,7 +145,7 @@
       "fecha": "10/12/2026 19:58",
       "fecha_iso": "2026-12-10T19:58:00-03:00",
       "fecha_raw": "10/12/2026 19:58 hs",
-      "antiguedad_horas": 25.3,
+      "antiguedad_horas": 25.8,
       "timestamp": 1796943480.0,
       "peso": 1.2
     },
@@ -157,7 +157,7 @@
       "fecha": "10/12/2026 11:05",
       "fecha_iso": "2026-12-10T11:05:00-03:00",
       "fecha_raw": "10/12/2026 11:05 hs",
-      "antiguedad_horas": 34.2,
+      "antiguedad_horas": 34.7,
       "timestamp": 1796911500.0,
       "peso": 1.2
     },
@@ -169,7 +169,7 @@
       "fecha": "09/12/2026 21:58",
       "fecha_iso": "2026-12-09T21:58:23-03:00",
       "fecha_raw": "09/12/2026 21:58 hs",
-      "antiguedad_horas": 47.3,
+      "antiguedad_horas": 47.8,
       "timestamp": 1796864303.0,
       "peso": 1.25
     }
