@@ -1,5 +1,5 @@
 {
-  "actualizado": "12/12/2026 11:45",
+  "actualizado": "12/12/2026 11:56",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -54,6 +54,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "¿A qué hora cierran las urnas en las elecciones de Peñarol y en qué puntos del país se puede votar?",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYVVNdng3ZHJrNVR1X1VaUWRFR3lWUzVJbVJqRnBXRFM4dWpuVmk4WXdFaVQ2V2lxOUozUDV6MmE0bl9ycWtFSUxyQTUxbW9OYkVnYzVYaHM5TWhVYWFhdnUxbzhIcTNKNVBIRmY0QTVZV3FVQUpIR20yU1hnd3FCM0dRaWwwenEtV1R4Y3pkQmppQ0FvU0syZjE0aXRqZGpydVhhelBtc1lNRGZYc05kbWlJZ21DN0g5MFBLUWFIZzRnNmxBNzhrNGcwY0VSUG5NQVdBeQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 12/12/2026 a las 10:35 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "12/12/2026 10:35",
+      "fecha_iso": "2026-12-12T10:35:36-03:00",
+      "fecha_raw": "12/12/2026 10:35 hs",
+      "antiguedad_horas": 1.3,
+      "timestamp": 1797082536.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Peñarol elige presidente hasta 2029: un nuevo ciclo, la ilusión renovada y grandes desafíos por delante",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa0VDM3Rid185dHZsR2x2VndselowOXNFcUp1cUdkSTd2cFF3SGNGc2pnLWcxbWxDXzNzTl9HTy1hU0NRdkdJLVRKNkRBNDIyWTZEQlFWNWsxQTZIeDhLaEFrcTcxU2NrQThjR1VvOEhicVBueG9sMDUwdFRrOFB4a3JVX0JXUTV5QnVlY3pRTWNBV0dUbmlhbVUtdmhKSDNCQ0xjLXVabUw0aWFOS1VBYzUzRzl6Qm9wN3BnZVdKZjNKNTM5NzRndVc4SGtOeWEyNzB2LWJKTzV0Zw?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 12/12/2026 a las 03:05 hs.",
@@ -61,20 +73,20 @@
       "fecha": "12/12/2026 03:05",
       "fecha_iso": "2026-12-12T03:05:44-03:00",
       "fecha_raw": "12/12/2026 03:05 hs",
-      "antiguedad_horas": 8.7,
+      "antiguedad_horas": 8.8,
       "timestamp": 1797055544.0,
       "peso": 1.25
     },
     {
-      "titulo": "Elecciones en Peñarol: los socios van a las urnas y eligen al presidente y al consejo directivo para el período 2026-2029",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUmlPQU9aOXhfRVIwVnZBNTZVQi1uOUlYNnpRTXpZbHFrTTZFSjhxa1lnR25oUENoTVBpRUVJSXhxdkJ6TFEtb1c4ZnJqN1NkZ1lzVC1JRk9uYmJFSTFGRHM0Umx4b3ZIbXZHcG5zMjdrUGc5MEhaQlJURTVtV2VVWDBfQTROSTZ2b1diRWJ3M0c2U1Y1cGlQUHRVdWNsUkh4bWZYcGpzUHJlWU1GbVFpMmZBV1I4b2hwUWxvZmF4b3F3b3lBX1o3Qy1pSFdZa2hqVkV4aUhIZ1k3R05qNkIydTN2NlE4elZMNEtTaHZlRFR0LUkwaVVralZYYkh3SDNHdGk40gGIAkFVX3lxTE0yOHZOeVIzb3JmRE13T2dqWVBLalJOZ0JnSkZXX0xsV3J1cnNPX0tSTkVXbFZ1NVFSaE5rQ25JRFlIVDlDMmNjOTFuVExqSGpBUVRGRUh5TmtsdGFwYXpsT0xuWUp3UEluT0YxWk13QTNpUTVLMm94SUU4VmIzZlhTRHJYT3k1bVdKUTc3UzZaWWZHWk9VeHZlNWZrS0JoMzN2eEpRRHZwMnNpSFpUUFJIcUdZeGY5MVZmR3RZUl8wSG5CQi1qMHZxTFZxZFZkeXhwUUk0VnRKdkRkc1ZJYnFKUkNBY09pcjFBYnNIa2Y4OVFmbTVTZWhiZkhwNEZHd1hwSkozaE9wNg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 11/12/2026 a las 20:56 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "11/12/2026 20:56",
-      "fecha_iso": "2026-12-11T20:56:00-03:00",
-      "fecha_raw": "11/12/2026 20:56 hs",
-      "antiguedad_horas": 14.8,
-      "timestamp": 1797033360.0,
+      "titulo": "Elecciones en Peñarol: principales propuestas de Solomita, Damiani, Evaristo, Sánchez y García",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQUJOSVhOcWNQRjRWQkZIS3d4bm9wRDVyMlpfTkhSVEZUQ3lZWVFRalFjVUdtZ0pZemNRUXZZTmt4bTdyMkctNnE4OG1pVXBkbUFCUGRHTmNvQUQwR0RMZXgyU0JKWWktWUpDM3FlbTdiRE53ekpqSC10bGltSkRlTHNqbmJ0SWpQSFBFQkU1bmRjbnBNd0VSUXlXTUpRSFpYOVlhbmtNWTVTQ1lVODdtVnZBNG1QTGN2d05NV1EtTExCOU1nYUZlM2s2Yw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 12/12/2026 a las 03:05 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "12/12/2026 03:05",
+      "fecha_iso": "2026-12-12T03:05:44-03:00",
+      "fecha_raw": "12/12/2026 03:05 hs",
+      "antiguedad_horas": 8.8,
+      "timestamp": 1797055544.0,
       "peso": 1.25
     },
     {
@@ -85,7 +97,7 @@
       "fecha": "11/12/2026 16:27",
       "fecha_iso": "2026-12-11T16:27:05-03:00",
       "fecha_raw": "11/12/2026 16:27 hs",
-      "antiguedad_horas": 19.3,
+      "antiguedad_horas": 19.5,
       "timestamp": 1797017225.0,
       "peso": 1.25
     },
@@ -97,20 +109,20 @@
       "fecha": "11/12/2026 15:30",
       "fecha_iso": "2026-12-11T15:30:00-03:00",
       "fecha_raw": "11/12/2026 15:30 hs",
-      "antiguedad_horas": 20.3,
+      "antiguedad_horas": 20.4,
       "timestamp": 1797013800.0,
       "peso": 1.2
     },
     {
-      "titulo": "Juan Pedro Damiani presentará denuncia penal contra Eduardo Zaidensztat por publicación del vice de Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM1FHbzNpWEVJYUF2azhDZlhhMlhmUkxhdjVoZ0xkTmJ0UlVkOVJOOExmTUZXWV84Z0UzME14NExHN2JiTTlKdmtmdE1TZ1g1V3BsdW8tZktibjVSNGJUbWNFcEFKa0tPclVDQW1jdDJKOUxSdDNRS2JQUGpDOE1KMlpFcnFfbV9JTTlMLVZ4LVk5bWdxT2VLMGNDanA2RzhrbzZza3k0VTNqRFZmbEpsQVFSZm15WFFidnJOQXNxa0tNempHV21hdS1QemswU29IOV95ME9oOXp0OUhZa0luckZ3?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 12:15 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "11/12/2026 12:15",
-      "fecha_iso": "2026-12-11T12:15:25-03:00",
-      "fecha_raw": "11/12/2026 12:15 hs",
-      "antiguedad_horas": 23.5,
-      "timestamp": 1797002125.0,
+      "titulo": "Juan Pedro Damiani presentará una denuncia penal contra Eduardo Zaidensztat por una publicación que realizó el vicepresidente de Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMEVCLU1ERGtXbFBRU1VmeWpGR1dvbWloMXRSWmtQX0QzUndFU0ZjRmJDM0lYVEdJbDNwOWlHQThWZzZHX2dWMUJtbDlvdXBVSmlWeTMxajY2U1ZTakROR3BCQUlYZDBROTU5NDQxNGJQdEU0b1k3SXJyZDRYYlZxQmRfX01LcFk2RzFFMTN5OVhDSi1rX3JRdWJkOUVhSlgwdGNOaW94LVpPcTUxQXp2S1Z3cFMxMjlpelpUazRsUG9kWl9PM2gxTjU3eUJuRTFtRlNLcERmUGJyU2Nmbmd4ckZ3TmhFbzVtTkwtdDVjdm5LZzJHaDR1djZZMjgtdzM0Q2NHatIBigJBVV95cUxPem1xVXJpQjVpeG9XR1p0WEdHVWl4OGh0UkFPOUNPbmp2TWhvVVlfX2JsQ3N6RWNsUmNzYi1wWlJZUklLSTRSNW1JdWVsa3dVc01Dc2RGdkl6Um9sWGhsSmpkRmFVVzRpVGFoSVdqaFV5LVBpNkt5RUtrQ0NIdkd1MWlSdzVsYkszalFLRHAyNENWT193UG9VelQ1d0owa1hmZHRaMDJnYkF0ODVHNkNHbFI5dXIzeFVxdVV1MlNJN0l0WUdxSS1HbWt6S2JDMlBBVGZYV1NfR1NWS1NhYlBmSmR5T0RaRGFmMGVrb3FTaGh6anpUalZ5WjRUMFFPdTBDa2gyWElyZUdRdw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 11/12/2026 a las 12:59 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "11/12/2026 12:59",
+      "fecha_iso": "2026-12-11T12:59:00-03:00",
+      "fecha_raw": "11/12/2026 12:59 hs",
+      "antiguedad_horas": 23.0,
+      "timestamp": 1797004740.0,
       "peso": 1.25
     },
     {
@@ -121,8 +133,20 @@
       "fecha": "11/12/2026 11:53",
       "fecha_iso": "2026-12-11T11:53:00-03:00",
       "fecha_raw": "11/12/2026 11:53 hs",
-      "antiguedad_horas": 23.9,
+      "antiguedad_horas": 24.1,
       "timestamp": 1797000780.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Thiago Espinosa en Quedó Picando: \"Me quería sacar esa espina que tenía de jugar y salir campeón con Peñarol\"",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSUd3aW5xdkxFckR3MTlmSDQxQ29UQ2JaRjFhRGNlQmdtbFNRbFh2SG8zaFc5TG1rMkdwenRoaU9tb1BFSE1EOHk3TFZGMHBYWmR2bjA1NTdVZGVDMDFDMFhnc09oSVdLdlkyUGpKM2ZJRHY2ZEY5RVpLWlN3QWZmVS1zM2Q4ZU5PdGFSNENPNjg4NW13MGNqY3BZTmNpSmItSVBLeU1ZYURHY3NSd2djaGwzZUdxa0t0YXVNUVUwakJwdUQ5bkgyTFZNamNjUG5mcmxSLVdiVFRvTHhL0gHiAUFVX3lxTE5JcVBFdjhHZFJmZk5WLWFJcHFWMUt5d0Iyd2VzdGpkZ2ZPX0FVMjhwNGdOQmExcUkwUnM2VmZsZG5wZFNBWTdMNkNWd0poR1p2UUN5dTlHbE5STm16YmVqejlva3RqaVNkZFgwY2IwLW02ODR2QVBiNlI2ZHVEdXJ2cHJaTndUeG90Ull0MEFacE9MNjVvM2dVSEdDNkdPVi1CajU3WUZYbjQ5RUFKc251VGF1M1I4a0t3SlRRSktxU2dWdTlXYWltUEpad0xfcXg5TnlDcWpQRGQ3eEJrdzVES0E?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 11/12/2026 a las 10:52 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "11/12/2026 10:52",
+      "fecha_iso": "2026-12-11T10:52:00-03:00",
+      "fecha_raw": "11/12/2026 10:52 hs",
+      "antiguedad_horas": 25.1,
+      "timestamp": 1796997120.0,
       "peso": 1.25
     },
     {
@@ -133,7 +157,7 @@
       "fecha": "11/12/2026 09:52",
       "fecha_iso": "2026-12-11T09:52:34-03:00",
       "fecha_raw": "11/12/2026 09:52 hs",
-      "antiguedad_horas": 25.9,
+      "antiguedad_horas": 26.1,
       "timestamp": 1796993554.0,
       "peso": 1.25
     },
@@ -145,33 +169,9 @@
       "fecha": "10/12/2026 19:58",
       "fecha_iso": "2026-12-10T19:58:00-03:00",
       "fecha_raw": "10/12/2026 19:58 hs",
-      "antiguedad_horas": 39.8,
+      "antiguedad_horas": 40.0,
       "timestamp": 1796943480.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Marcelo Rodríguez, director deportivo de Peñarol: \"Si los candidatos ya tienen DT, ¿a qué me voy a quedar?\"",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRmNKOV9JYWdadEN4UkdIcGl6WXlEdUJUOUctc2dILVlHZkhOdHJ4WFB1Zmp2RE1IVFBqV0xzSWhWZmNvX1A0aTJRazVkRU0xZUwxRDZPSVgxOHJpR2c3R1dvZTNLdW9zWXVKM3JqRUt1VHJVMV9aRGR1QVFtN1pxN3RwLURTTHlFckY2ZGktbFJ3WGVJS1M4a1ltZ2k4TGV5OFNPZzNWT1Z1YUR3ay1vRW1yN3dPckdJNVlUZkNKcE5zN0N2UUhLZXVZZG9Vc01kc2hqWVptRnk?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 11:55 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "10/12/2026 11:55",
-      "fecha_iso": "2026-12-10T11:55:08-03:00",
-      "fecha_raw": "10/12/2026 11:55 hs",
-      "antiguedad_horas": 47.8,
-      "timestamp": 1796914508.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Ferro 81-91 Peñarol por la Basketball Champions League Americas: el Carbonero debutó con triunfo en Argentina",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNclZaQU1EUm5rX0UwSHM5QndmbnM5djJtbzFHRHJ3WXlzRlZMM3VJdldTSEJuTFVReThuZHlGb1VLY3FJVENjWlhaNjQ1NUJrSC1OTzJ3NmlFZTB2SUNqa3dCd2ROTnYtbnhyUWFzVzdnWFlBVXhTRGxQVTMyOXBPbFQ0cGlBRE5SQlJ0NGhPZ0M4MlcxalY5Z200TkRhbWJVRlAxbVQwbTREOElhT3c0Zkhrd1ZfeVZZOThSaFpmMzVGekVSbjJVYm40c3dhQzBXY3pHMmtWeWhySUpkajNZSUxaUGs?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 09/12/2026 a las 21:58 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "09/12/2026 21:58",
-      "fecha_iso": "2026-12-09T21:58:23-03:00",
-      "fecha_raw": "09/12/2026 21:58 hs",
-      "antiguedad_horas": 61.8,
-      "timestamp": 1796864303.0,
-      "peso": 1.25
     }
   ]
 }
