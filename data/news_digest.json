@@ -1,5 +1,5 @@
 {
-  "actualizado": "12/12/2026 06:15",
+  "actualizado": "12/12/2026 06:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -61,7 +61,7 @@
       "fecha": "12/12/2026 03:05",
       "fecha_iso": "2026-12-12T03:05:44-03:00",
       "fecha_raw": "12/12/2026 03:05 hs",
-      "antiguedad_horas": 3.2,
+      "antiguedad_horas": 3.7,
       "timestamp": 1797055544.0,
       "peso": 1.25
     },
@@ -73,9 +73,21 @@
       "fecha": "11/12/2026 20:56",
       "fecha_iso": "2026-12-11T20:56:00-03:00",
       "fecha_raw": "11/12/2026 20:56 hs",
-      "antiguedad_horas": 9.3,
+      "antiguedad_horas": 9.8,
       "timestamp": 1797033360.0,
       "peso": 1.25
+    },
+    {
+      "titulo": "Detuvieron a un conocido barrabrava de Peñarol, involucrado en el episodio de la garrafa",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOFl6SFdXRnRHSFpvVnh5OG1wMUNXMTdIeW1zaWcwdjdiME1JOXdNQzVuVjI1N2UwVWJOUW84d3BHVkwwR2MyU3diX1oxeVE2SFhlV3YyYmNUVF9pU2pPNl9SeU5XcGozdXQ3S3A0SE9qTU55R1NWaURtTWtYX2c5SzlrUWxIakV5MFV2bmtDR3NBaTJSNFBDamI1bzlhZ3BYRkhIWllTR2NFdThHeFNCNFNuZFc3RHdscDBVZ3o2QmxpWDJwQ3JrbFJFRTFzbTVC0gH0AUFVX3lxTFBWbjNWLVFWZm1TTUZkajJEalpZRHBVMEowV0hyQ3NoTHRTaWRVY1doeUFXU2l2cXhNZFZURVBhQnB6Vmo4cGZMSWxkckRrcGFYOVpMZ1BZQi14WkdwMndqQmhSOVM3TmtlZ2VXS2J1UHpocTUybk9DZy1JeU80TkZSWlF5Nmlidy01M0VCQUhhX1JFVmV2NkJIc0hjSUQyUDZFb3ZNcU4yYzhIbWVhbTl4Y0ljRU9XMmhkN0VvX1Z1eF95NHpEcEgxTG9NNWdoYUFqT2w0U1RnTXFGVEhZcTU3YmN4YnIzU2UxV0YzNkNmOWZ3YVk?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 11/12/2026 a las 20:35 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "11/12/2026 20:35",
+      "fecha_iso": "2026-12-11T20:35:00-03:00",
+      "fecha_raw": "11/12/2026 20:35 hs",
+      "antiguedad_horas": 10.2,
+      "timestamp": 1797032100.0,
+      "peso": 1.2
     },
     {
       "titulo": "Horario de votación en las elecciones de Peñarol: cuándo abren las urnas y hasta qué hora se puede votar",
@@ -85,7 +97,7 @@
       "fecha": "11/12/2026 19:05",
       "fecha_iso": "2026-12-11T19:05:35-03:00",
       "fecha_raw": "11/12/2026 19:05 hs",
-      "antiguedad_horas": 11.2,
+      "antiguedad_horas": 11.7,
       "timestamp": 1797026735.0,
       "peso": 1.25
     },
@@ -97,7 +109,7 @@
       "fecha": "11/12/2026 16:27",
       "fecha_iso": "2026-12-11T16:27:05-03:00",
       "fecha_raw": "11/12/2026 16:27 hs",
-      "antiguedad_horas": 13.8,
+      "antiguedad_horas": 14.3,
       "timestamp": 1797017225.0,
       "peso": 1.25
     },
@@ -109,7 +121,7 @@
       "fecha": "11/12/2026 15:30",
       "fecha_iso": "2026-12-11T15:30:00-03:00",
       "fecha_raw": "11/12/2026 15:30 hs",
-      "antiguedad_horas": 14.8,
+      "antiguedad_horas": 15.3,
       "timestamp": 1797013800.0,
       "peso": 1.2
     },
@@ -121,7 +133,7 @@
       "fecha": "11/12/2026 12:15",
       "fecha_iso": "2026-12-11T12:15:25-03:00",
       "fecha_raw": "11/12/2026 12:15 hs",
-      "antiguedad_horas": 18.0,
+      "antiguedad_horas": 18.5,
       "timestamp": 1797002125.0,
       "peso": 1.25
     },
@@ -133,7 +145,7 @@
       "fecha": "11/12/2026 11:53",
       "fecha_iso": "2026-12-11T11:53:00-03:00",
       "fecha_raw": "11/12/2026 11:53 hs",
-      "antiguedad_horas": 18.4,
+      "antiguedad_horas": 18.9,
       "timestamp": 1797000780.0,
       "peso": 1.25
     },
@@ -145,7 +157,7 @@
       "fecha": "11/12/2026 09:52",
       "fecha_iso": "2026-12-11T09:52:34-03:00",
       "fecha_raw": "11/12/2026 09:52 hs",
-      "antiguedad_horas": 20.4,
+      "antiguedad_horas": 20.9,
       "timestamp": 1796993554.0,
       "peso": 1.25
     },
@@ -157,21 +169,9 @@
       "fecha": "10/12/2026 19:58",
       "fecha_iso": "2026-12-10T19:58:00-03:00",
       "fecha_raw": "10/12/2026 19:58 hs",
-      "antiguedad_horas": 34.3,
+      "antiguedad_horas": 34.8,
       "timestamp": 1796943480.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Evaristo González y Marcelo Solomita tuvieron el cierre de sus campañas de cara a las elecciones en Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRjFqMlFWdDhJb0JCVmhPZVlZeU4yR09DZ0VxemswUjBXSzBXVWthR2dyVFE4eFFhcVFldXJRaHFSTUhJLUlKdFJ2bi1TX0tJcTRreFRIZlVhWUtYNEt5X0xVT1RkblZJaGc4dzdFSjNvNmtUaDlFd3hBN0hUWEpiN1FsVURpbS1IZC1DWUZGRWtIUTBrYmcyVHp3YXpnMUJrYWtFMEhpTGtjWERKZWZlSGhwUGM1OHR1LTh5TGxaYXB3QmlzRWNRcS1kS1lySHhjNXhValBfN05jN3V4bU1rVnpB?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 09:07 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "10/12/2026 09:07",
-      "fecha_iso": "2026-12-10T09:07:28-03:00",
-      "fecha_raw": "10/12/2026 09:07 hs",
-      "antiguedad_horas": 45.1,
-      "timestamp": 1796904448.0,
-      "peso": 1.25
     }
   ]
 }
