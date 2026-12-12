@@ -1,5 +1,5 @@
 {
-  "actualizado": "12/12/2026 01:15",
+  "actualizado": "12/12/2026 01:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -54,6 +54,18 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Elecciones en Peñarol: los socios van a las urnas y eligen al presidente y al consejo directivo para el período 2026-2029",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUmlPQU9aOXhfRVIwVnZBNTZVQi1uOUlYNnpRTXpZbHFrTTZFSjhxa1lnR25oUENoTVBpRUVJSXhxdkJ6TFEtb1c4ZnJqN1NkZ1lzVC1JRk9uYmJFSTFGRHM0Umx4b3ZIbXZHcG5zMjdrUGc5MEhaQlJURTVtV2VVWDBfQTROSTZ2b1diRWJ3M0c2U1Y1cGlQUHRVdWNsUkh4bWZYcGpzUHJlWU1GbVFpMmZBV1I4b2hwUWxvZmF4b3F3b3lBX1o3Qy1pSFdZa2hqVkV4aUhIZ1k3R05qNkIydTN2NlE4elZMNEtTaHZlRFR0LUkwaVVralZYYkh3SDNHdGk40gGIAkFVX3lxTE0yOHZOeVIzb3JmRE13T2dqWVBLalJOZ0JnSkZXX0xsV3J1cnNPX0tSTkVXbFZ1NVFSaE5rQ25JRFlIVDlDMmNjOTFuVExqSGpBUVRGRUh5TmtsdGFwYXpsT0xuWUp3UEluT0YxWk13QTNpUTVLMm94SUU4VmIzZlhTRHJYT3k1bVdKUTc3UzZaWWZHWk9VeHZlNWZrS0JoMzN2eEpRRHZwMnNpSFpUUFJIcUdZeGY5MVZmR3RZUl8wSG5CQi1qMHZxTFZxZFZkeXhwUUk0VnRKdkRkc1ZJYnFKUkNBY09pcjFBYnNIa2Y4OVFmbTVTZWhiZkhwNEZHd1hwSkozaE9wNg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 11/12/2026 a las 20:56 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "11/12/2026 20:56",
+      "fecha_iso": "2026-12-11T20:56:00-03:00",
+      "fecha_raw": "11/12/2026 20:56 hs",
+      "antiguedad_horas": 4.8,
+      "timestamp": 1797033360.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Horario de votación en las elecciones de Peñarol: cuándo abren las urnas y hasta qué hora se puede votar",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaF9GdzctbmZHbzlsWjR2Vk5VTGRjMDdveFc2U21sNjdIRzY2MUtlX0Fod2VLeG4zRDFrWFNXdWljLVVIazhXZTVDNXU4T05nbFFKb1VYR3FVbkpfQzZmQ2MzaDM5MXVXSzNRMEJmYzNHZTJ6TDljU0ZwYThEYzVoWnU0N0dHb3MyLW01SmZsNjhJYTFINjhWMGRobFdIelgwLUtLSG1Md3A4SVkwR3JJd2tBVFZjOTVJcUh6VER6Y0MtOHNxX0lBR1RSbU9UV1gzYkVjVjE4ZTBRdExV?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 19:05 hs.",
@@ -61,7 +73,7 @@
       "fecha": "11/12/2026 19:05",
       "fecha_iso": "2026-12-11T19:05:35-03:00",
       "fecha_raw": "11/12/2026 19:05 hs",
-      "antiguedad_horas": 6.2,
+      "antiguedad_horas": 6.7,
       "timestamp": 1797026735.0,
       "peso": 1.25
     },
@@ -73,7 +85,7 @@
       "fecha": "11/12/2026 16:27",
       "fecha_iso": "2026-12-11T16:27:05-03:00",
       "fecha_raw": "11/12/2026 16:27 hs",
-      "antiguedad_horas": 8.8,
+      "antiguedad_horas": 9.3,
       "timestamp": 1797017225.0,
       "peso": 1.25
     },
@@ -85,7 +97,7 @@
       "fecha": "11/12/2026 15:53",
       "fecha_iso": "2026-12-11T15:53:30-03:00",
       "fecha_raw": "11/12/2026 15:53 hs",
-      "antiguedad_horas": 9.4,
+      "antiguedad_horas": 9.9,
       "timestamp": 1797015210.0,
       "peso": 1.25
     },
@@ -97,7 +109,7 @@
       "fecha": "11/12/2026 15:30",
       "fecha_iso": "2026-12-11T15:30:00-03:00",
       "fecha_raw": "11/12/2026 15:30 hs",
-      "antiguedad_horas": 9.8,
+      "antiguedad_horas": 10.3,
       "timestamp": 1797013800.0,
       "peso": 1.2
     },
@@ -109,7 +121,7 @@
       "fecha": "11/12/2026 12:15",
       "fecha_iso": "2026-12-11T12:15:25-03:00",
       "fecha_raw": "11/12/2026 12:15 hs",
-      "antiguedad_horas": 13.0,
+      "antiguedad_horas": 13.5,
       "timestamp": 1797002125.0,
       "peso": 1.25
     },
@@ -121,7 +133,7 @@
       "fecha": "11/12/2026 11:53",
       "fecha_iso": "2026-12-11T11:53:00-03:00",
       "fecha_raw": "11/12/2026 11:53 hs",
-      "antiguedad_horas": 13.4,
+      "antiguedad_horas": 13.9,
       "timestamp": 1797000780.0,
       "peso": 1.25
     },
@@ -133,7 +145,7 @@
       "fecha": "11/12/2026 09:52",
       "fecha_iso": "2026-12-11T09:52:34-03:00",
       "fecha_raw": "11/12/2026 09:52 hs",
-      "antiguedad_horas": 15.4,
+      "antiguedad_horas": 15.9,
       "timestamp": 1796993554.0,
       "peso": 1.25
     },
@@ -145,32 +157,20 @@
       "fecha": "10/12/2026 19:58",
       "fecha_iso": "2026-12-10T19:58:00-03:00",
       "fecha_raw": "10/12/2026 19:58 hs",
-      "antiguedad_horas": 29.3,
+      "antiguedad_horas": 29.8,
       "timestamp": 1796943480.0,
       "peso": 1.2
     },
     {
-      "titulo": "Los tres jugadores de Peñarol que se fueron de pesca para festejar el título de la Liga AUF Uruguaya 2026",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRWpJSDE1cmdJaG41Q2I3RFpwT1Q3VENaSnpnaGMzeTZIME0tSnB2V1JBbWN0YWVPYmZrcFh3dG51eHVhUnRDQV9DaXdXSjg1QkR4TmxBTnZMbjBROXAzZTZ3YnV4cExSQlk4cW1ITE9qV3RlMGhLckYtTnNYVF9TbnR2Y2UzQV9pWWdCRXI0Y2VaVnN6dlFYMExGeGVoMkd0WFpVb3FlYmozaGxyeXp1SzlwSjZDZURsSFhGWDV1dVhTTUU3VVlBYzJEbWlRaGZuSzNiZVU4UjBGZmVWU1JYcm13ZXlKLWpIM2c?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 19:22 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "10/12/2026 19:22",
-      "fecha_iso": "2026-12-10T19:22:21-03:00",
-      "fecha_raw": "10/12/2026 19:22 hs",
-      "antiguedad_horas": 29.9,
-      "timestamp": 1796941341.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "“Me enamoré de Peñarol”: Matías Arezo se tatuó la copa de campeón y cumplió otra promesa",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ1hJcTYzT0lQbHpBNC1jb2d1N1pPZUVQY3o4Wlp3d3FXQzJaNExoOXM5LThEaTdsOHlCSTNvb250YnpUaFo1amZvWnBRWlNUTy05VWFVZDBWdEVCU0FrMU55QTN6WTRMUDZJLWowMjNRclNfN0FUdklaSEZTWWM3MzZQVXN6Mmk0M3VHSHl0Y05VcE41WkFGS2RDSllxcXpRNDJMSUwxSDdyX3NaOC1COVlTUEREWGt5SE1obW5fSUhzNC05X2FEOExWUnljU2l4?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 13:39 hs.",
+      "titulo": "Peñarol: Marcelo Rodríguez habló de su incidente con familia de exjuvenil que se viralizó",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOVBXakMzRlZxZm0zQU12dy1TSldtTDFhM2dhS3YwR2Q0eUU3M0pYVkNaWm9nR2dpWU9zRmZ2WUtVb1pfQmJuR2gzSmVZWDhaQ1dnWm1zR0ltRVpmM3VsblRoWDhUSnNuZ0V2TmluaVc5NWNpX01DTkdZYXRXWFl3YUNEb3ZKTjlLemZWLVUyQWVqZ3N5dmR4RHRsOTVmUWl1dEJfOW11YUlmQW51VnFxSXVUaFo3RFdmTDNmTTFKaGlvWnhtV25OR2Z2Zjl2OFQ0Z1HSAfYBQVVfeXFMUDREcE04VEhWRGJQVDJTbWE5OVhXSkNkYmo1bkZkTlc4R0ZBYmx5LVgtUUNneTBDVVpka0Z2SFZPSEhHaW44WlVDc2xmcmlGcVh0YncxdlJsblNTVld2TTBYanNaNE5hRHN2ajRPTGt3M19qYm1abDREaFd3Q1JUanBUMldHb3pFZ2R4RkEtVE95QXZ6QUgxbDU5NFp3QlctVEQyb3JHZXM4TkZRU0cxaW5DUGwyZEZ2MGlvSDhTMzlKUW1Hb2xwUUEyakR6WTR3UndPa2VpWjN0Szh3cVZmNGQ2M3FaS2lITnI1TkFYcVc5dUV5OEd3?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 11:05 hs.",
       "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "10/12/2026 13:39",
-      "fecha_iso": "2026-12-10T13:39:00-03:00",
-      "fecha_raw": "10/12/2026 13:39 hs",
-      "antiguedad_horas": 35.6,
-      "timestamp": 1796920740.0,
+      "fecha": "10/12/2026 11:05",
+      "fecha_iso": "2026-12-10T11:05:00-03:00",
+      "fecha_raw": "10/12/2026 11:05 hs",
+      "antiguedad_horas": 38.7,
+      "timestamp": 1796911500.0,
       "peso": 1.2
     }
   ]
