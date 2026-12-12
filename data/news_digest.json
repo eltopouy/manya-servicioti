@@ -1,5 +1,5 @@
 {
-  "actualizado": "12/12/2026 05:15",
+  "actualizado": "12/12/2026 06:15",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -61,8 +61,20 @@
       "fecha": "12/12/2026 03:05",
       "fecha_iso": "2026-12-12T03:05:44-03:00",
       "fecha_raw": "12/12/2026 03:05 hs",
-      "antiguedad_horas": 2.2,
+      "antiguedad_horas": 3.2,
       "timestamp": 1797055544.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Elecciones en Peñarol: los socios van a las urnas y eligen al presidente y al consejo directivo para el período 2026-2029",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUmlPQU9aOXhfRVIwVnZBNTZVQi1uOUlYNnpRTXpZbHFrTTZFSjhxa1lnR25oUENoTVBpRUVJSXhxdkJ6TFEtb1c4ZnJqN1NkZ1lzVC1JRk9uYmJFSTFGRHM0Umx4b3ZIbXZHcG5zMjdrUGc5MEhaQlJURTVtV2VVWDBfQTROSTZ2b1diRWJ3M0c2U1Y1cGlQUHRVdWNsUkh4bWZYcGpzUHJlWU1GbVFpMmZBV1I4b2hwUWxvZmF4b3F3b3lBX1o3Qy1pSFdZa2hqVkV4aUhIZ1k3R05qNkIydTN2NlE4elZMNEtTaHZlRFR0LUkwaVVralZYYkh3SDNHdGk40gGIAkFVX3lxTE0yOHZOeVIzb3JmRE13T2dqWVBLalJOZ0JnSkZXX0xsV3J1cnNPX0tSTkVXbFZ1NVFSaE5rQ25JRFlIVDlDMmNjOTFuVExqSGpBUVRGRUh5TmtsdGFwYXpsT0xuWUp3UEluT0YxWk13QTNpUTVLMm94SUU4VmIzZlhTRHJYT3k1bVdKUTc3UzZaWWZHWk9VeHZlNWZrS0JoMzN2eEpRRHZwMnNpSFpUUFJIcUdZeGY5MVZmR3RZUl8wSG5CQi1qMHZxTFZxZFZkeXhwUUk0VnRKdkRkc1ZJYnFKUkNBY09pcjFBYnNIa2Y4OVFmbTVTZWhiZkhwNEZHd1hwSkozaE9wNg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 11/12/2026 a las 20:56 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "11/12/2026 20:56",
+      "fecha_iso": "2026-12-11T20:56:00-03:00",
+      "fecha_raw": "11/12/2026 20:56 hs",
+      "antiguedad_horas": 9.3,
+      "timestamp": 1797033360.0,
       "peso": 1.25
     },
     {
@@ -73,7 +85,7 @@
       "fecha": "11/12/2026 19:05",
       "fecha_iso": "2026-12-11T19:05:35-03:00",
       "fecha_raw": "11/12/2026 19:05 hs",
-      "antiguedad_horas": 10.2,
+      "antiguedad_horas": 11.2,
       "timestamp": 1797026735.0,
       "peso": 1.25
     },
@@ -85,20 +97,8 @@
       "fecha": "11/12/2026 16:27",
       "fecha_iso": "2026-12-11T16:27:05-03:00",
       "fecha_raw": "11/12/2026 16:27 hs",
-      "antiguedad_horas": 12.8,
+      "antiguedad_horas": 13.8,
       "timestamp": 1797017225.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Matías Arezo le dijo al aire a Federico Buysan que era hincha de Peñarol y así reaccionó el periodista",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNHIyV3N2ZllsZkVnZXFiOU4tQnVBaF9oMEJiT2xiMWtBWl9WeVdLZE1fQmNJVWVJYWtzenRSb1hMZDhFQUZZVWR3b2k5N3BfQU03LWZaTzRpT19jdzRZbUNPYWlSSnBwYXh5WjIxZnA3R0FnZzlLYkJKRW9LZEFKWUhZMnZhUUloTndiLUxlclVTc2N0OHJtcjUxVkxESGdid1hyVVhtMk91TER5djk0bUs5Z3h2UWFITTYxdWJCQmlJNmN6N3dwcmZEWUlCcVZsVUVHZl9NVjBka1Q4eC1j?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 15:53 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "11/12/2026 15:53",
-      "fecha_iso": "2026-12-11T15:53:30-03:00",
-      "fecha_raw": "11/12/2026 15:53 hs",
-      "antiguedad_horas": 13.4,
-      "timestamp": 1797015210.0,
       "peso": 1.25
     },
     {
@@ -109,20 +109,20 @@
       "fecha": "11/12/2026 15:30",
       "fecha_iso": "2026-12-11T15:30:00-03:00",
       "fecha_raw": "11/12/2026 15:30 hs",
-      "antiguedad_horas": 13.8,
+      "antiguedad_horas": 14.8,
       "timestamp": 1797013800.0,
       "peso": 1.2
     },
     {
-      "titulo": "Juan Pedro Damiani presentará una denuncia penal contra Eduardo Zaidensztat por una publicación que realizó el vicepresidente de Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMEVCLU1ERGtXbFBRU1VmeWpGR1dvbWloMXRSWmtQX0QzUndFU0ZjRmJDM0lYVEdJbDNwOWlHQThWZzZHX2dWMUJtbDlvdXBVSmlWeTMxajY2U1ZTakROR3BCQUlYZDBROTU5NDQxNGJQdEU0b1k3SXJyZDRYYlZxQmRfX01LcFk2RzFFMTN5OVhDSi1rX3JRdWJkOUVhSlgwdGNOaW94LVpPcTUxQXp2S1Z3cFMxMjlpelpUazRsUG9kWl9PM2gxTjU3eUJuRTFtRlNLcERmUGJyU2Nmbmd4ckZ3TmhFbzVtTkwtdDVjdm5LZzJHaDR1djZZMjgtdzM0Q2NHatIBigJBVV95cUxPem1xVXJpQjVpeG9XR1p0WEdHVWl4OGh0UkFPOUNPbmp2TWhvVVlfX2JsQ3N6RWNsUmNzYi1wWlJZUklLSTRSNW1JdWVsa3dVc01Dc2RGdkl6Um9sWGhsSmpkRmFVVzRpVGFoSVdqaFV5LVBpNkt5RUtrQ0NIdkd1MWlSdzVsYkszalFLRHAyNENWT193UG9VelQ1d0owa1hmZHRaMDJnYkF0ODVHNkNHbFI5dXIzeFVxdVV1MlNJN0l0WUdxSS1HbWt6S2JDMlBBVGZYV1NfR1NWS1NhYlBmSmR5T0RaRGFmMGVrb3FTaGh6anpUalZ5WjRUMFFPdTBDa2gyWElyZUdRdw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 11/12/2026 a las 12:59 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "11/12/2026 12:59",
-      "fecha_iso": "2026-12-11T12:59:00-03:00",
-      "fecha_raw": "11/12/2026 12:59 hs",
-      "antiguedad_horas": 16.3,
-      "timestamp": 1797004740.0,
+      "titulo": "Juan Pedro Damiani presentará denuncia penal contra Eduardo Zaidensztat por publicación del vice de Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM1FHbzNpWEVJYUF2azhDZlhhMlhmUkxhdjVoZ0xkTmJ0UlVkOVJOOExmTUZXWV84Z0UzME14NExHN2JiTTlKdmtmdE1TZ1g1V3BsdW8tZktibjVSNGJUbWNFcEFKa0tPclVDQW1jdDJKOUxSdDNRS2JQUGpDOE1KMlpFcnFfbV9JTTlMLVZ4LVk5bWdxT2VLMGNDanA2RzhrbzZza3k0VTNqRFZmbEpsQVFSZm15WFFidnJOQXNxa0tNempHV21hdS1QemswU29IOV95ME9oOXp0OUhZa0luckZ3?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 12:15 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "11/12/2026 12:15",
+      "fecha_iso": "2026-12-11T12:15:25-03:00",
+      "fecha_raw": "11/12/2026 12:15 hs",
+      "antiguedad_horas": 18.0,
+      "timestamp": 1797002125.0,
       "peso": 1.25
     },
     {
@@ -133,7 +133,7 @@
       "fecha": "11/12/2026 11:53",
       "fecha_iso": "2026-12-11T11:53:00-03:00",
       "fecha_raw": "11/12/2026 11:53 hs",
-      "antiguedad_horas": 17.4,
+      "antiguedad_horas": 18.4,
       "timestamp": 1797000780.0,
       "peso": 1.25
     },
@@ -145,20 +145,8 @@
       "fecha": "11/12/2026 09:52",
       "fecha_iso": "2026-12-11T09:52:34-03:00",
       "fecha_raw": "11/12/2026 09:52 hs",
-      "antiguedad_horas": 19.4,
+      "antiguedad_horas": 20.4,
       "timestamp": 1796993554.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Franco González en Quedó Picando después de ganar la Liga AUF Uruguaya con Peñarol: \"Cuando se dio la oportunidad la aproveché\"",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRWhYZ2R4bFFyY0FpdWxtZ1g4TkRGUHBnM2F1S3pzRU95Sm8wd3RDLXRmS0o2TVQySHV5ZGJBUWxYUVJOelcyM3RtM3huTU5uUS1nYTBoV3dYdlB2d2xLM09ITmdBaFU5dmw4UTE5TDByLVRSS2lnUGRsUlY4MHFfdHhmZ1ptajRWQkJXSVEtT0EtRTlTWjlraVRmZjZRVjl3M0lnZ2lfbTliWG9QcldhcmxTUjhwY01JSDRsWGhIdkw0UHFoZXlFZ1JfcWRGcHJCQVdz0gHYAUFVX3lxTFBfZEdsempFNDJrZzU1OGgwTlJWc0FrbElRQUF2VzVQb0hISmRRb2wyQURXQ21TZFZTV0JTbVJMZFdPbVpONmNkSzNYOHEyTW5hbm03eVNkQkwwTXV0U3VuVXlBTXl2TVNaY3J2UHl2cDk0ZExUeDZxZEFCdmtiLXZfeDJialNVb0ktTU5QZmZsVGV4bjZhY09zd05tOFRqaG83a3VLNkZQSWVmd1Q0ZXAxX3RiX3p1VHJzb3NHODlXZVR6SlBYSEpMdFpRT0Y1R1lQa1NTcHBWVA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 11/12/2026 a las 09:40 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "11/12/2026 09:40",
-      "fecha_iso": "2026-12-11T09:40:00-03:00",
-      "fecha_raw": "11/12/2026 09:40 hs",
-      "antiguedad_horas": 19.6,
-      "timestamp": 1796992800.0,
       "peso": 1.25
     },
     {
@@ -169,9 +157,21 @@
       "fecha": "10/12/2026 19:58",
       "fecha_iso": "2026-12-10T19:58:00-03:00",
       "fecha_raw": "10/12/2026 19:58 hs",
-      "antiguedad_horas": 33.3,
+      "antiguedad_horas": 34.3,
       "timestamp": 1796943480.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Evaristo González y Marcelo Solomita tuvieron el cierre de sus campañas de cara a las elecciones en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRjFqMlFWdDhJb0JCVmhPZVlZeU4yR09DZ0VxemswUjBXSzBXVWthR2dyVFE4eFFhcVFldXJRaHFSTUhJLUlKdFJ2bi1TX0tJcTRreFRIZlVhWUtYNEt5X0xVT1RkblZJaGc4dzdFSjNvNmtUaDlFd3hBN0hUWEpiN1FsVURpbS1IZC1DWUZGRWtIUTBrYmcyVHp3YXpnMUJrYWtFMEhpTGtjWERKZWZlSGhwUGM1OHR1LTh5TGxaYXB3QmlzRWNRcS1kS1lySHhjNXhValBfN05jN3V4bU1rVnpB?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 09:07 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "10/12/2026 09:07",
+      "fecha_iso": "2026-12-10T09:07:28-03:00",
+      "fecha_raw": "10/12/2026 09:07 hs",
+      "antiguedad_horas": 45.1,
+      "timestamp": 1796904448.0,
+      "peso": 1.25
     }
   ]
 }
