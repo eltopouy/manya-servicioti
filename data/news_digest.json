@@ -1,5 +1,5 @@
 {
-  "actualizado": "12/12/2026 08:15",
+  "actualizado": "12/12/2026 08:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -61,19 +61,7 @@
       "fecha": "12/12/2026 03:05",
       "fecha_iso": "2026-12-12T03:05:44-03:00",
       "fecha_raw": "12/12/2026 03:05 hs",
-      "antiguedad_horas": 5.2,
-      "timestamp": 1797055544.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Elecciones en Peñarol: principales propuestas de Solomita, Damiani, Evaristo, Sánchez y García",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQUJOSVhOcWNQRjRWQkZIS3d4bm9wRDVyMlpfTkhSVEZUQ3lZWVFRalFjVUdtZ0pZemNRUXZZTmt4bTdyMkctNnE4OG1pVXBkbUFCUGRHTmNvQUQwR0RMZXgyU0JKWWktWUpDM3FlbTdiRE53ekpqSC10bGltSkRlTHNqbmJ0SWpQSFBFQkU1bmRjbnBNd0VSUXlXTUpRSFpYOVlhbmtNWTVTQ1lVODdtVnZBNG1QTGN2d05NV1EtTExCOU1nYUZlM2s2Yw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 12/12/2026 a las 03:05 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "12/12/2026 03:05",
-      "fecha_iso": "2026-12-12T03:05:44-03:00",
-      "fecha_raw": "12/12/2026 03:05 hs",
-      "antiguedad_horas": 5.2,
+      "antiguedad_horas": 5.7,
       "timestamp": 1797055544.0,
       "peso": 1.25
     },
@@ -85,7 +73,7 @@
       "fecha": "11/12/2026 20:56",
       "fecha_iso": "2026-12-11T20:56:00-03:00",
       "fecha_raw": "11/12/2026 20:56 hs",
-      "antiguedad_horas": 11.3,
+      "antiguedad_horas": 11.8,
       "timestamp": 1797033360.0,
       "peso": 1.25
     },
@@ -97,20 +85,8 @@
       "fecha": "11/12/2026 16:27",
       "fecha_iso": "2026-12-11T16:27:05-03:00",
       "fecha_raw": "11/12/2026 16:27 hs",
-      "antiguedad_horas": 15.8,
+      "antiguedad_horas": 16.3,
       "timestamp": 1797017225.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Matías Arezo le dijo al aire a Federico Buysan que era hincha de Peñarol y así reaccionó el periodista",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNHIyV3N2ZllsZkVnZXFiOU4tQnVBaF9oMEJiT2xiMWtBWl9WeVdLZE1fQmNJVWVJYWtzenRSb1hMZDhFQUZZVWR3b2k5N3BfQU03LWZaTzRpT19jdzRZbUNPYWlSSnBwYXh5WjIxZnA3R0FnZzlLYkJKRW9LZEFKWUhZMnZhUUloTndiLUxlclVTc2N0OHJtcjUxVkxESGdid1hyVVhtMk91TER5djk0bUs5Z3h2UWFITTYxdWJCQmlJNmN6N3dwcmZEWUlCcVZsVUVHZl9NVjBka1Q4eC1j?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 11/12/2026 a las 15:53 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "11/12/2026 15:53",
-      "fecha_iso": "2026-12-11T15:53:30-03:00",
-      "fecha_raw": "11/12/2026 15:53 hs",
-      "antiguedad_horas": 16.4,
-      "timestamp": 1797015210.0,
       "peso": 1.25
     },
     {
@@ -121,7 +97,7 @@
       "fecha": "11/12/2026 15:30",
       "fecha_iso": "2026-12-11T15:30:00-03:00",
       "fecha_raw": "11/12/2026 15:30 hs",
-      "antiguedad_horas": 16.8,
+      "antiguedad_horas": 17.3,
       "timestamp": 1797013800.0,
       "peso": 1.2
     },
@@ -133,7 +109,7 @@
       "fecha": "11/12/2026 12:15",
       "fecha_iso": "2026-12-11T12:15:25-03:00",
       "fecha_raw": "11/12/2026 12:15 hs",
-      "antiguedad_horas": 20.0,
+      "antiguedad_horas": 20.5,
       "timestamp": 1797002125.0,
       "peso": 1.25
     },
@@ -145,7 +121,7 @@
       "fecha": "11/12/2026 11:53",
       "fecha_iso": "2026-12-11T11:53:00-03:00",
       "fecha_raw": "11/12/2026 11:53 hs",
-      "antiguedad_horas": 20.4,
+      "antiguedad_horas": 20.9,
       "timestamp": 1797000780.0,
       "peso": 1.25
     },
@@ -157,7 +133,7 @@
       "fecha": "11/12/2026 09:52",
       "fecha_iso": "2026-12-11T09:52:34-03:00",
       "fecha_raw": "11/12/2026 09:52 hs",
-      "antiguedad_horas": 22.4,
+      "antiguedad_horas": 22.9,
       "timestamp": 1796993554.0,
       "peso": 1.25
     },
@@ -169,9 +145,33 @@
       "fecha": "10/12/2026 19:58",
       "fecha_iso": "2026-12-10T19:58:00-03:00",
       "fecha_raw": "10/12/2026 19:58 hs",
-      "antiguedad_horas": 36.3,
+      "antiguedad_horas": 36.8,
       "timestamp": 1796943480.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Marcelo Rodríguez, director deportivo de Peñarol: \"Si los candidatos ya tienen DT, ¿a qué me voy a quedar?\"",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRmNKOV9JYWdadEN4UkdIcGl6WXlEdUJUOUctc2dILVlHZkhOdHJ4WFB1Zmp2RE1IVFBqV0xzSWhWZmNvX1A0aTJRazVkRU0xZUwxRDZPSVgxOHJpR2c3R1dvZTNLdW9zWXVKM3JqRUt1VHJVMV9aRGR1QVFtN1pxN3RwLURTTHlFckY2ZGktbFJ3WGVJS1M4a1ltZ2k4TGV5OFNPZzNWT1Z1YUR3ay1vRW1yN3dPckdJNVlUZkNKcE5zN0N2UUhLZXVZZG9Vc01kc2hqWVptRnk?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 11:55 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "10/12/2026 11:55",
+      "fecha_iso": "2026-12-10T11:55:08-03:00",
+      "fecha_raw": "10/12/2026 11:55 hs",
+      "antiguedad_horas": 44.8,
+      "timestamp": 1796914508.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Ferro 81-91 Peñarol por la Basketball Champions League Americas: el Carbonero debutó con triunfo en Argentina",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNclZaQU1EUm5rX0UwSHM5QndmbnM5djJtbzFHRHJ3WXlzRlZMM3VJdldTSEJuTFVReThuZHlGb1VLY3FJVENjWlhaNjQ1NUJrSC1OTzJ3NmlFZTB2SUNqa3dCd2ROTnYtbnhyUWFzVzdnWFlBVXhTRGxQVTMyOXBPbFQ0cGlBRE5SQlJ0NGhPZ0M4MlcxalY5Z200TkRhbWJVRlAxbVQwbTREOElhT3c0Zkhrd1ZfeVZZOThSaFpmMzVGekVSbjJVYm40c3dhQzBXY3pHMmtWeWhySUpkajNZSUxaUGs?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 09/12/2026 a las 21:58 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "09/12/2026 21:58",
+      "fecha_iso": "2026-12-09T21:58:23-03:00",
+      "fecha_raw": "09/12/2026 21:58 hs",
+      "antiguedad_horas": 58.8,
+      "timestamp": 1796864303.0,
+      "peso": 1.25
     }
   ]
 }
