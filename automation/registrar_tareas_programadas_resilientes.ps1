@@ -1,27 +1,28 @@
 ﻿# -*- coding: utf-8 -*-
 <#
 .SYNOPSIS
-Registrador de Tareas Programadas de Alta Resiliencia para Manya ServicioTI (v10.0).
-Configura la ejecución automática 24/7 sin fallos de codificación por el carácter 'é'
-y con horarios escalonados para evitar colisiones con GitHub Actions.
+Registrador de Tarea Programada Diaria Resiliente para Manya ServicioTI (v11.0).
+Configura una unica actualizacion diaria a las 07:35 hs UY sin fallos de codificacion
+por el caracter 'e' con tilde en el perfil de usuario y evitando colisiones con la
+ventana matutina de Blogger Noticias (05:25-07:27) y EV Uruguay (08:00).
 
 .DESCRIPTION
-Crea y actualiza 3 tareas en el Programador de Tareas de Windows con -StartWhenAvailable y -WakeToRun:
-1. Manya_Vigilante_Partidos_Y_Prensa (Cada 30 min, inicio 06:15):
-   Orquestador principal (manya_partidos_daemon.py --once -> sync_manya_hub.py) con hash semántico
-   anti-spam y sincronización conflict-free hacia GitHub Pages.
-2. Manya_Guardian_Autocorreccion (Cada 60 min, inicio 06:40):
-   Guardián de auto-curación (manya_self_healing_watchdog.py): limpia locks huérfanos, ejecuta las
-   12 pruebas dinámicas (test_manya_ecosystem.py) y auto-repara automáticamente si detecta desvíos.
-3. Manya_Madrugada_0005_Hoy_Juega (Diario a las 00:05 hs UY):
-   Activa la edición especial '¡Hoy Juega el Manya!' únicamente cuando Peñarol tiene partido oficial
-   ese día calendario en Uruguay (UTC-3).
+1. Elimina tareas heredadas frecuentes si existen:
+   - Manya_Guardian_Autocorreccion (antes cada 60 min)
+   - Manya_Madrugada_0005_Hoy_Juega (antes 00:05 hs UY)
+2. Registra una unica tarea diaria en el Programador de Tareas de Windows con
+   -StartWhenAvailable y -WakeToRun:
+   - Manya_Vigilante_Partidos_Y_Prensa (Diario 07:35 hs UY):
+     Ejecuta manya_partidos_daemon.py --once -> sync_manya_hub.py (mode=full)
+     con limpieza automatica de locks huerfanos, hash semantico anti-spam,
+     publicacion segura en Blogger (fuera de ScheduleSafety 05:25-07:15) y
+     sincronizacion conflict-free hacia GitHub Pages.
 #>
 
 $ErrorActionPreference = "Stop"
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 
-Write-Host "=== REGISTRANDO TAREAS PROGRAMADAS RESILIENTES DE MANYA SERVICIOTI v10.0 ===" -ForegroundColor Yellow
+Write-Host "=== REGISTRANDO TAREA PROGRAMADA DIARIA RESILIENTE DE MANYA SERVICIOTI v11.0 ===" -ForegroundColor Yellow
 
 $pythonCmd = (Get-Command python.exe -ErrorAction SilentlyContinue).Source
 if (-not $pythonCmd) {
@@ -46,22 +47,18 @@ $principal = New-ScheduledTaskPrincipal `
     -LogonType Interactive `
     -RunLevel Limited
 
-# Tarea 1: Manya_Vigilante_Partidos_Y_Prensa (Cada 30 min desde las 06:15)
+# Eliminar tareas heredadas para garantizar 1 sola actualizacion diaria
+foreach ($legacyTask in @("Manya_Guardian_Autocorreccion", "Manya_Madrugada_0005_Hoy_Juega")) {
+    if (Get-ScheduledTask -TaskName $legacyTask -ErrorAction SilentlyContinue) {
+        Unregister-ScheduledTask -TaskName $legacyTask -Confirm:$false
+        Write-Host "[REMOVED] Eliminada tarea heredada: $legacyTask" -ForegroundColor DarkYellow
+    }
+}
+
+# Unica tarea activa: Manya_Vigilante_Partidos_Y_Prensa (Diario 07:35 hs UY)
 $action1 = New-ScheduledTaskAction -Execute $pythonCmd -Argument "`"$automationDir\manya_partidos_daemon.py`" --once" -WorkingDirectory $repoDir
-$trigger1 = New-ScheduledTaskTrigger -Once -At (Get-Date).Date.AddHours(6).AddMinutes(15) -RepetitionInterval (New-TimeSpan -Minutes 30) -RepetitionDuration (New-TimeSpan -Days 3650)
+$trigger1 = New-ScheduledTaskTrigger -Daily -At "07:35:00"
 Register-ScheduledTask -TaskName "Manya_Vigilante_Partidos_Y_Prensa" -Action $action1 -Trigger $trigger1 -Settings $settings -Principal $principal -Force | Out-Null
-Write-Host "✓ Registrada: Manya_Vigilante_Partidos_Y_Prensa (Cada 30 min, 06:15, StartWhenAvailable, WakeToRun)" -ForegroundColor Green
+Write-Host "[OK] Registrada: Manya_Vigilante_Partidos_Y_Prensa (Diario 07:35 hs UY, StartWhenAvailable, WakeToRun)" -ForegroundColor Green
 
-# Tarea 2: Manya_Guardian_Autocorreccion (Cada 60 min desde las 06:40 — escalonado)
-$action2 = New-ScheduledTaskAction -Execute $pythonCmd -Argument "`"$automationDir\manya_self_healing_watchdog.py`"" -WorkingDirectory $repoDir
-$trigger2 = New-ScheduledTaskTrigger -Once -At (Get-Date).Date.AddHours(6).AddMinutes(40) -RepetitionInterval (New-TimeSpan -Minutes 60) -RepetitionDuration (New-TimeSpan -Days 3650)
-Register-ScheduledTask -TaskName "Manya_Guardian_Autocorreccion" -Action $action2 -Trigger $trigger2 -Settings $settings -Principal $principal -Force | Out-Null
-Write-Host "✓ Registrada: Manya_Guardian_Autocorreccion (Cada 60 min, 06:40, StartWhenAvailable, WakeToRun)" -ForegroundColor Green
-
-# Tarea 3: Manya_Madrugada_0005_Hoy_Juega (Diario a las 00:05 hs UY)
-$action3 = New-ScheduledTaskAction -Execute $pythonCmd -Argument "`"$automationDir\manya_partidos_daemon.py`" --hoy-juega" -WorkingDirectory $repoDir
-$trigger3 = New-ScheduledTaskTrigger -Daily -At "00:05:00"
-Register-ScheduledTask -TaskName "Manya_Madrugada_0005_Hoy_Juega" -Action $action3 -Trigger $trigger3 -Settings $settings -Principal $principal -Force | Out-Null
-Write-Host "✓ Registrada: Manya_Madrugada_0005_Hoy_Juega (Diario 00:05 hs, StartWhenAvailable, WakeToRun)" -ForegroundColor Green
-
-Write-Host "=== TODAS LAS TAREAS PROGRAMADAS v10.0 QUEDARON ACTIVAS Y RESILIENTES ===" -ForegroundColor Yellow
+Write-Host "=== CONFIGURACION DIARIA v11.0 APLICADA (1 VEZ/DIA A LAS 07:35 HS UY) ===" -ForegroundColor Yellow

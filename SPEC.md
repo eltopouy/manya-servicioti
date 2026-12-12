@@ -5,7 +5,7 @@
 **Ecosistema Blogger:** [www.servicioti.com.uy](https://www.servicioti.com.uy/)  
 **Autor:** Andrés Franchi Ugartemendía (ServicioTI / eltopouy)  
 **Versión:** 11.0 (Motor Ultra-Rápido SWAR/SSR, Bundle Único, Base Depurada -54%, PBT & Verificación Formal Z3)  
-**Última Actualización:** 30 de Noviembre de 2026  
+**Última Actualización:** 12 de Diciembre de 2026  
 
 ---
 
@@ -47,7 +47,7 @@ La versión 11.0 consolida todo el ecosistema eliminando 31 scripts obsoletos/hu
 ```mermaid
 stateDiagram-v2
     [*] --> PREVIA: Próximo partido oficial / >48h tras pitazo final
-    PREVIA --> HOY_JUEGA: 00:05 hs UY del día exacto del partido (es_hoy = true)
+    PREVIA --> HOY_JUEGA: 07:35 hs UY del día exacto del partido (es_hoy = true)
     HOY_JUEGA --> EN_VIVO: Partido en curso (state = in)
     EN_VIVO --> POST_PARTIDO: Pitazo final (completed = true)
     POST_PARTIDO --> PREVIA: Expiración automática (>48 horas post-partido)
@@ -55,16 +55,15 @@ stateDiagram-v2
 
 ---
 
-## 3. Ecosistema Híbrido de Actualización 24/7
+## 3. Ecosistema de Actualización Diaria Resiliente
 
 ### Programador de Tareas de Windows (`registrar_tareas_programadas_resilientes.ps1`)
-Todas las tareas usan `-StartWhenAvailable`, `-WakeToRun`, `-AllowStartIfOnBatteries`, `-MultipleInstances IgnoreNew` y `$env:USERPROFILE`:
-1. **`Manya_Vigilante_Partidos_Y_Prensa` (cada 30 min):** `python automation/manya_partidos_daemon.py --once`
-2. **`Manya_Guardian_Autocorreccion` (cada 60 min):** `python automation/manya_self_healing_watchdog.py`
-3. **`Manya_Madrugada_0005_Hoy_Juega` (diario 00:05 UY):** `python automation/manya_partidos_daemon.py --hoy-juega`
+Configurado con una única ejecución diaria (sin repetición intradía) usando `-StartWhenAvailable`, `-WakeToRun`, `-AllowStartIfOnBatteries`, `-MultipleInstances IgnoreNew` y `$env:USERPROFILE`:
+1. **`Manya_Vigilante_Partidos_Y_Prensa` (diario 07:35 hs UY):** `python automation/manya_partidos_daemon.py --once` — ejecuta el pipeline completo (`sync_manya_hub.py --mode full`), limpia automáticamente locks huérfanos vía `CentralAutomationLock`, detecta `es_hoy = true` para la edición `HOY_JUEGA`, publica en Blogger fuera de la ventana protegida `ScheduleSafety` (`05:25–07:15`) y tras el cronograma matutino de Noticias (`07:27`), y sincroniza con GitHub Pages solo ante cambios semánticos.
+- *Tareas removidas:* `Manya_Guardian_Autocorreccion` (antes cada 60 min) y `Manya_Madrugada_0005_Hoy_Juega` (antes 00:05 UY).
 
-### GitHub Actions Cloud Cron (`.github/workflows/actualizar_partidos.yml` v11.0)
-Cada 2 horas (`22 */2 * * *`): `py_compile` -> `sync_manya_hub.py --mode ci` -> `test_tactical_board.py`, `test_editorial_coherence.py`, `test_manya_ecosystem.py` -> commit/push anti-spam.
+### GitHub Actions (`.github/workflows/actualizar_partidos.yml` v11.0)
+Solo ejecución manual bajo demanda (`workflow_dispatch`, sin cron automático): `py_compile` -> `sync_manya_hub.py --mode ci` -> `test_tactical_board.py`, `test_editorial_coherence.py`, `test_manya_ecosystem.py` -> commit/push anti-spam.
 
 ---
 

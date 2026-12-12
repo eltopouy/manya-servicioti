@@ -1,8 +1,6 @@
-name: Manya Sync Hub v11.0 • Sincronización Automática Zero-Hardcode
+name: Manya Sync Hub v11.0 • Sincronización Manual Zero-Hardcode
 
 on:
-  schedule:
-    - cron: '22 */2 * * *'
   workflow_dispatch:
 
 permissions:
