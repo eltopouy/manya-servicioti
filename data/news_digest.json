@@ -1,5 +1,5 @@
 {
-  "actualizado": "12/12/2026 12:45",
+  "actualizado": "12/12/2026 13:40",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -54,30 +54,6 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "¿A qué hora cierran las urnas en las elecciones de Peñarol y en qué puntos del país se puede votar?",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYVVNdng3ZHJrNVR1X1VaUWRFR3lWUzVJbVJqRnBXRFM4dWpuVmk4WXdFaVQ2V2lxOUozUDV6MmE0bl9ycWtFSUxyQTUxbW9OYkVnYzVYaHM5TWhVYWFhdnUxbzhIcTNKNVBIRmY0QTVZV3FVQUpIR20yU1hnd3FCM0dRaWwwenEtV1R4Y3pkQmppQ0FvU0syZjE0aXRqZGpydVhhelBtc1lNRGZYc05kbWlJZ21DN0g5MFBLUWFIZzRnNmxBNzhrNGcwY0VSUG5NQVdBeQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 12/12/2026 a las 10:35 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "12/12/2026 10:35",
-      "fecha_iso": "2026-12-12T10:35:36-03:00",
-      "fecha_raw": "12/12/2026 10:35 hs",
-      "antiguedad_horas": 2.2,
-      "timestamp": 1797082536.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Seguí en vivo las elecciones de Peñarol: dónde se puede votar y todos los candidatos",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY0Y1UTM3Y1Vrc2JDTHFBY1VxWm43V2RyWmRVVEJDandKUG00UFU4c21mTjhUaHM4clVRdGk1SkFYWTQ1NkdtcHhsel9veW0tbjJWX1d6UzVGbDZ4Wk1tVjlvT21QZkhoT2JnVE5Kal9rOU1Zc1NfdWVtd3puWGhpUl9vSEVFel9jX0JQR0FCcGdBUzBlUlhQSWlWX0pMQkhiVUhzeTN0MkQ5Y3JJMktxVnU4WlJ6MlppQTdUaVlNWkdWRFlQMXJfZWZXUdIB7wFBVV95cUxQUTlrTEZUN0JEZGIyU0M2UndsU0Jka1NLLVJXbGxPLXhqOVFwdWpmWVp0M0hfSEdJMUd4VmhxS1Q3emtuWTh0RE90TFpOcDRVQkV6U2dQX3BqYk9SZ1VhUmN6QTNmeWtCVFA3U1lRS29EVHBxMTdPaEw1WHNPb2FkVjgwMWVuTWh5TXpvVWhJYzBKQmxUNm9YVXNvZW82MDJRdFdoUmF6MUt5NWVXUHFfdzl3a1FaaDg2SlVYZ1I2XzJ5eTFLUVloX09GUnh0d0ctTmlmLVZHdG1IZDcyTi1zWXhjamZqYkZzSG1LYnB6Zw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 12/12/2026 a las 08:16 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "12/12/2026 08:16",
-      "fecha_iso": "2026-12-12T08:16:00-03:00",
-      "fecha_raw": "12/12/2026 08:16 hs",
-      "antiguedad_horas": 4.5,
-      "timestamp": 1797074160.0,
-      "peso": 1.2
-    },
-    {
       "titulo": "Peñarol elige presidente hasta 2029: un nuevo ciclo, la ilusión renovada y grandes desafíos por delante",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa0VDM3Rid185dHZsR2x2VndselowOXNFcUp1cUdkSTd2cFF3SGNGc2pnLWcxbWxDXzNzTl9HTy1hU0NRdkdJLVRKNkRBNDIyWTZEQlFWNWsxQTZIeDhLaEFrcTcxU2NrQThjR1VvOEhicVBueG9sMDUwdFRrOFB4a3JVX0JXUTV5QnVlY3pRTWNBV0dUbmlhbVUtdmhKSDNCQ0xjLXVabUw0aWFOS1VBYzUzRzl6Qm9wN3BnZVdKZjNKNTM5NzRndVc4SGtOeWEyNzB2LWJKTzV0Zw?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 12/12/2026 a las 03:05 hs.",
@@ -85,7 +61,7 @@
       "fecha": "12/12/2026 03:05",
       "fecha_iso": "2026-12-12T03:05:44-03:00",
       "fecha_raw": "12/12/2026 03:05 hs",
-      "antiguedad_horas": 9.7,
+      "antiguedad_horas": 10.6,
       "timestamp": 1797055544.0,
       "peso": 1.25
     },
@@ -97,7 +73,7 @@
       "fecha": "12/12/2026 03:05",
       "fecha_iso": "2026-12-12T03:05:44-03:00",
       "fecha_raw": "12/12/2026 03:05 hs",
-      "antiguedad_horas": 9.7,
+      "antiguedad_horas": 10.6,
       "timestamp": 1797055544.0,
       "peso": 1.25
     },
@@ -109,7 +85,7 @@
       "fecha": "11/12/2026 20:56",
       "fecha_iso": "2026-12-11T20:56:00-03:00",
       "fecha_raw": "11/12/2026 20:56 hs",
-      "antiguedad_horas": 15.8,
+      "antiguedad_horas": 16.7,
       "timestamp": 1797033360.0,
       "peso": 1.25
     },
@@ -121,7 +97,7 @@
       "fecha": "11/12/2026 16:27",
       "fecha_iso": "2026-12-11T16:27:05-03:00",
       "fecha_raw": "11/12/2026 16:27 hs",
-      "antiguedad_horas": 20.3,
+      "antiguedad_horas": 21.2,
       "timestamp": 1797017225.0,
       "peso": 1.25
     },
@@ -133,7 +109,7 @@
       "fecha": "11/12/2026 15:30",
       "fecha_iso": "2026-12-11T15:30:00-03:00",
       "fecha_raw": "11/12/2026 15:30 hs",
-      "antiguedad_horas": 21.3,
+      "antiguedad_horas": 22.2,
       "timestamp": 1797013800.0,
       "peso": 1.2
     },
@@ -145,7 +121,7 @@
       "fecha": "11/12/2026 12:15",
       "fecha_iso": "2026-12-11T12:15:25-03:00",
       "fecha_raw": "11/12/2026 12:15 hs",
-      "antiguedad_horas": 24.5,
+      "antiguedad_horas": 25.4,
       "timestamp": 1797002125.0,
       "peso": 1.25
     },
@@ -157,7 +133,7 @@
       "fecha": "11/12/2026 11:53",
       "fecha_iso": "2026-12-11T11:53:00-03:00",
       "fecha_raw": "11/12/2026 11:53 hs",
-      "antiguedad_horas": 24.9,
+      "antiguedad_horas": 25.8,
       "timestamp": 1797000780.0,
       "peso": 1.25
     },
@@ -169,8 +145,32 @@
       "fecha": "11/12/2026 09:52",
       "fecha_iso": "2026-12-11T09:52:34-03:00",
       "fecha_raw": "11/12/2026 09:52 hs",
-      "antiguedad_horas": 26.9,
+      "antiguedad_horas": 27.8,
       "timestamp": 1796993554.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Tres campeones con Peñarol festejaron el título a pura corvina en Playa Brava",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHVYV2N1eW9XM1h1Y3RQaHktdzhpZlRlemVVTElIS1RFX3ZmMUNENnhWYWtURzVWeng5azVfeUtaSlowYmZqVW0yUjREdC1HN3cyZzAxaXF3S1pGRmsteVNtQ3NHNzd2ZkNqd1pINWg5MDZvTnowY2R2OHVNc2tKRFV1Q2hFSXE1aEdja2hjSkZkWng1aEpPVXVSRHFUY0dJNWdLX0JmUUlEV3FOcWg2YlZObmdEVlg0Z2VoQl9fU1JQQk3SAecBQVVfeXFMTjIwQ2lDUmhtbDQxV2FVWjN0ZWdKelNUbTVTTDJacEVDOEx4STU3SmRfNmotRHlPYzVzNy1MM2xYd3lsYlNkTTdHUVBCMVRLck5lMUFtRldnS3FfUTIteHVtMFFCR2h1WnpuVnFwOFdPX3NGbDNrai1UNldreHBVOFVWTE0ydTdybEd0U3l6WjJrYUVYSUJyTHVKYktqSXdUdngxNHZZQXVpNHBGdDdJdTNqN2g3VVY4YlAyU05QZ1JmNFpzUUlELXUzTWlSM3pUYXlEVk1rT3FVV2h3X1lBTVB4U29uVlRz?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 10/12/2026 a las 19:58 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "10/12/2026 19:58",
+      "fecha_iso": "2026-12-10T19:58:00-03:00",
+      "fecha_raw": "10/12/2026 19:58 hs",
+      "antiguedad_horas": 41.7,
+      "timestamp": 1796943480.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Los tres jugadores de Peñarol que se fueron de pesca para festejar el título de la Liga AUF Uruguaya 2026",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRWpJSDE1cmdJaG41Q2I3RFpwT1Q3VENaSnpnaGMzeTZIME0tSnB2V1JBbWN0YWVPYmZrcFh3dG51eHVhUnRDQV9DaXdXSjg1QkR4TmxBTnZMbjBROXAzZTZ3YnV4cExSQlk4cW1ITE9qV3RlMGhLckYtTnNYVF9TbnR2Y2UzQV9pWWdCRXI0Y2VaVnN6dlFYMExGeGVoMkd0WFpVb3FlYmozaGxyeXp1SzlwSjZDZURsSFhGWDV1dVhTTUU3VVlBYzJEbWlRaGZuSzNiZVU4UjBGZmVWU1JYcm13ZXlKLWpIM2c?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 10/12/2026 a las 19:22 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "10/12/2026 19:22",
+      "fecha_iso": "2026-12-10T19:22:21-03:00",
+      "fecha_raw": "10/12/2026 19:22 hs",
+      "antiguedad_horas": 42.3,
+      "timestamp": 1796941341.0,
       "peso": 1.25
     }
   ]
