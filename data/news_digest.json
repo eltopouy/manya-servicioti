@@ -1,5 +1,5 @@
 {
-  "actualizado": "12/12/2026 15:15",
+  "actualizado": "12/12/2026 15:45",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -54,28 +54,28 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "¿A qué hora cierran las urnas en las elecciones de Peñarol y en qué puntos del país se puede votar?",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYVVNdng3ZHJrNVR1X1VaUWRFR3lWUzVJbVJqRnBXRFM4dWpuVmk4WXdFaVQ2V2lxOUozUDV6MmE0bl9ycWtFSUxyQTUxbW9OYkVnYzVYaHM5TWhVYWFhdnUxbzhIcTNKNVBIRmY0QTVZV3FVQUpIR20yU1hnd3FCM0dRaWwwenEtV1R4Y3pkQmppQ0FvU0syZjE0aXRqZGpydVhhelBtc1lNRGZYc05kbWlJZ21DN0g5MFBLUWFIZzRnNmxBNzhrNGcwY0VSUG5NQVdBeQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 12/12/2026 a las 10:35 hs.",
+      "titulo": "¿A qué hora se conocerán los resultados de las elecciones en Peñarol?",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZkN0OEpNMGFUZnpjNmpjdzdtY19ER1otSTlVbGZsQm0yclFObTJkUEtocGI4NWJIamVGTGo3czcxTUtEbFBTd3d4Y0pBR0ZEcUpVbHRLc2lONHdwcEp3SG51a3k5UHRsUkN6bW9vN2FuaEdJNHpmM2FyNGNYRkQ0dGFiSTA1XzhEbkVDSUI0U1NFZTFwWXZCVzJRR3dPcEZSTXJKYlVmMk5UeDg5?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 12/12/2026 a las 15:05 hs.",
       "fuente": "Ovación Digital (El País)",
-      "fecha": "12/12/2026 10:35",
-      "fecha_iso": "2026-12-12T10:35:36-03:00",
-      "fecha_raw": "12/12/2026 10:35 hs",
-      "antiguedad_horas": 4.7,
-      "timestamp": 1797082536.0,
+      "fecha": "12/12/2026 15:05",
+      "fecha_iso": "2026-12-12T15:05:21-03:00",
+      "fecha_raw": "12/12/2026 15:05 hs",
+      "antiguedad_horas": 0.7,
+      "timestamp": 1797098721.0,
       "peso": 1.25
     },
     {
-      "titulo": "Seguí en vivo las elecciones de Peñarol: dónde se puede votar y todos los candidatos",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY0Y1UTM3Y1Vrc2JDTHFBY1VxWm43V2RyWmRVVEJDandKUG00UFU4c21mTjhUaHM4clVRdGk1SkFYWTQ1NkdtcHhsel9veW0tbjJWX1d6UzVGbDZ4Wk1tVjlvT21QZkhoT2JnVE5Kal9rOU1Zc1NfdWVtd3puWGhpUl9vSEVFel9jX0JQR0FCcGdBUzBlUlhQSWlWX0pMQkhiVUhzeTN0MkQ5Y3JJMktxVnU4WlJ6MlppQTdUaVlNWkdWRFlQMXJfZWZXUQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 12/12/2026 a las 08:16 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "12/12/2026 08:16",
-      "fecha_iso": "2026-12-12T08:16:00-03:00",
-      "fecha_raw": "12/12/2026 08:16 hs",
-      "antiguedad_horas": 7.0,
-      "timestamp": 1797074160.0,
-      "peso": 1.2
+      "titulo": "Así votó Santiago Sánchez en las elecciones de Peñarol: \"No hay que desacreditar a ningún peñarolense\"",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUXNwcm1XOXB4b0ZtalJFWDhlZFB5eFZQWWZMSllIdVlxektjWUxxVG5zWFNGVDNSYnFaZlBrZjZjNTE1cTZmcUhsUFpwZ0lHVlpoT3hiN1IzdE5GWm5HQmx3Mko1a2VQR0RETk8ybzhfNVI1UmdPNHlxU0sxb29uWWY5WV9UblB1V0pWb0prNVRlXzg2MVZqS2piTUNjeW9vYVhUZjBmcHIxbWo4b2ZONWZId0RvUEFRbE4wWVY1RVFPaHoyUWVhUnV2cGl6aGw4RXNhdGh1dw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 12/12/2026 a las 14:41 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "12/12/2026 14:41",
+      "fecha_iso": "2026-12-12T14:41:34-03:00",
+      "fecha_raw": "12/12/2026 14:41 hs",
+      "antiguedad_horas": 1.1,
+      "timestamp": 1797097294.0,
+      "peso": 1.25
     },
     {
       "titulo": "Peñarol elige presidente hasta 2029: un nuevo ciclo, la ilusión renovada y grandes desafíos por delante",
@@ -85,7 +85,7 @@
       "fecha": "12/12/2026 03:05",
       "fecha_iso": "2026-12-12T03:05:44-03:00",
       "fecha_raw": "12/12/2026 03:05 hs",
-      "antiguedad_horas": 12.2,
+      "antiguedad_horas": 12.7,
       "timestamp": 1797055544.0,
       "peso": 1.25
     },
@@ -97,7 +97,7 @@
       "fecha": "12/12/2026 03:05",
       "fecha_iso": "2026-12-12T03:05:44-03:00",
       "fecha_raw": "12/12/2026 03:05 hs",
-      "antiguedad_horas": 12.2,
+      "antiguedad_horas": 12.7,
       "timestamp": 1797055544.0,
       "peso": 1.25
     },
@@ -109,7 +109,7 @@
       "fecha": "11/12/2026 20:56",
       "fecha_iso": "2026-12-11T20:56:00-03:00",
       "fecha_raw": "11/12/2026 20:56 hs",
-      "antiguedad_horas": 18.3,
+      "antiguedad_horas": 18.8,
       "timestamp": 1797033360.0,
       "peso": 1.25
     },
@@ -121,7 +121,7 @@
       "fecha": "11/12/2026 16:27",
       "fecha_iso": "2026-12-11T16:27:05-03:00",
       "fecha_raw": "11/12/2026 16:27 hs",
-      "antiguedad_horas": 22.8,
+      "antiguedad_horas": 23.3,
       "timestamp": 1797017225.0,
       "peso": 1.25
     },
@@ -133,7 +133,7 @@
       "fecha": "11/12/2026 15:30",
       "fecha_iso": "2026-12-11T15:30:00-03:00",
       "fecha_raw": "11/12/2026 15:30 hs",
-      "antiguedad_horas": 23.8,
+      "antiguedad_horas": 24.3,
       "timestamp": 1797013800.0,
       "peso": 1.2
     },
@@ -145,7 +145,7 @@
       "fecha": "11/12/2026 12:15",
       "fecha_iso": "2026-12-11T12:15:25-03:00",
       "fecha_raw": "11/12/2026 12:15 hs",
-      "antiguedad_horas": 27.0,
+      "antiguedad_horas": 27.5,
       "timestamp": 1797002125.0,
       "peso": 1.25
     },
@@ -157,7 +157,7 @@
       "fecha": "11/12/2026 11:53",
       "fecha_iso": "2026-12-11T11:53:00-03:00",
       "fecha_raw": "11/12/2026 11:53 hs",
-      "antiguedad_horas": 27.4,
+      "antiguedad_horas": 27.9,
       "timestamp": 1797000780.0,
       "peso": 1.25
     },
@@ -169,7 +169,7 @@
       "fecha": "11/12/2026 09:52",
       "fecha_iso": "2026-12-11T09:52:34-03:00",
       "fecha_raw": "11/12/2026 09:52 hs",
-      "antiguedad_horas": 29.4,
+      "antiguedad_horas": 29.9,
       "timestamp": 1796993554.0,
       "peso": 1.25
     }
