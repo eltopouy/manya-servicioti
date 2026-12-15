@@ -1,85 +1,96 @@
 {
-  "fecha_consulta": "14/12/2026",
-  "dia_mes": "14 de Diciembre",
+  "fecha_consulta": "15/12/2026",
+  "dia_mes": "15 de Diciembre",
   "fuente": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
-  "total_partidos_dia": 7,
+  "total_partidos_dia": 8,
   "partidos_historicos": [
     {
-      "fecha": "1986-12-14",
-      "ano": "1986",
-      "rival": "River Plate",
-      "goles_penarol": 3,
-      "goles_rival": 1,
-      "resultado": "Peñarol 3 - 1 River Plate",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Diego Aguirre 2', José Perdomo 23' y José Herrera 80' de penal"
-    },
-    {
-      "fecha": "1980-12-14",
-      "ano": "1980",
-      "rival": "Defensor",
-      "goles_penarol": 1,
-      "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 Defensor",
-      "torneo": "Torneo Montevideo",
-      "estadio": "Luis Alberto Tróccoli",
-      "goles_detalle": "José Luis Russo en contra 29'"
-    },
-    {
-      "fecha": "1966-12-14",
-      "ano": "1966",
-      "rival": "Colo Colo",
+      "fecha": "1985-12-15",
+      "ano": "1985",
+      "rival": "Nacional",
       "goles_penarol": 2,
       "goles_rival": 0,
-      "resultado": "Peñarol 2 - 0 Colo Colo",
-      "torneo": "Amistoso (internacional)",
-      "estadio": "Nacional de Santiago de Chile",
-      "goles_detalle": "Alberto Spencer (2) 12' y 41'"
+      "resultado": "Peñarol 2 - 0 Nacional",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Néstor Montelongo en contra 57' y Antonio Alzamendi 83'"
     },
     {
-      "fecha": "1958-12-14",
-      "ano": "1958",
+      "fecha": "1976-12-15",
+      "ano": "1976",
+      "rival": "Danubio",
+      "goles_penarol": 2,
+      "goles_rival": 1,
+      "resultado": "Peñarol 2 - 1 Danubio",
+      "torneo": "Torneo Liguilla Pre Libertadores",
+      "estadio": "Centenario",
+      "goles_detalle": "Fernando Morena (2) 9' de penal y 36'"
+    },
+    {
+      "fecha": "1968-12-15",
+      "ano": "1968",
+      "rival": "Rampla Juniors",
+      "goles_penarol": 3,
+      "goles_rival": 1,
+      "resultado": "Peñarol 3 - 1 Rampla Juniors",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Alberto Spencer 18', Néstor Gonçálves 68' y Julio César Abbadie 87'"
+    },
+    {
+      "fecha": "1967-12-15",
+      "ano": "1967",
+      "rival": "Racing",
+      "goles_penarol": 4,
+      "goles_rival": 2,
+      "resultado": "Peñarol 4 - 2 Racing",
+      "torneo": "Torneo Cuadrangular",
+      "estadio": "Centenario",
+      "goles_detalle": "Mario Omar Méndez 13' de penal y Juan Joya (2) 55' y 88' y Héctor Silva 58'"
+    },
+    {
+      "fecha": "1963-12-15",
+      "ano": "1963",
       "rival": "Danubio",
       "goles_penarol": 3,
       "goles_rival": 1,
       "resultado": "Peñarol 3 - 1 Danubio",
       "torneo": "Campeonato Uruguayo",
-      "estadio": "Jardines del Hipódromo",
-      "goles_detalle": "Carlos Borges 39', Alberto Hein 42' y Juan Eduardo Hohberg 65'"
+      "estadio": "Centenario",
+      "goles_detalle": "Pedro Rocha (2) 16' y 52' de penal y Alberto Spencer 40'"
     },
     {
-      "fecha": "1957-12-14",
-      "ano": "1957",
-      "rival": "Cerro",
-      "goles_penarol": 4,
-      "goles_rival": 2,
-      "resultado": "Peñarol 4 - 2 Cerro",
+      "fecha": "1962-12-15",
+      "ano": "1962",
+      "rival": "Danubio",
+      "goles_penarol": 2,
+      "goles_rival": 0,
+      "resultado": "Peñarol 2 - 0 Danubio",
       "torneo": "Campeonato Uruguayo",
       "estadio": "Centenario",
-      "goles_detalle": "Oscar Leicht (P) 28', Óscar Míguez (P) 33', Roberto Gonzalvo (P) 39' y José Roberto García (P) 71'"
+      "goles_detalle": "José Sasía 65' y Pedro Rocha 75'"
     },
     {
-      "fecha": "1924-12-14",
-      "ano": "1924",
-      "rival": "Rosarino Central",
-      "goles_penarol": 3,
-      "goles_rival": 0,
-      "resultado": "Peñarol 3 - 0 Rosarino Central",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Los Pocitos",
-      "goles_detalle": "Armando Artigas (P), Jose Piendibene (P) y Ladislao Pérez (P)"
-    },
-    {
-      "fecha": "1913-12-14",
-      "ano": "1913",
-      "rival": "Nacional",
-      "goles_penarol": 2,
+      "fecha": "1956-12-15",
+      "ano": "1956",
+      "rival": "Colo Colo",
+      "goles_penarol": 4,
       "goles_rival": 2,
-      "resultado": "Peñarol 2 - 2 Nacional",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Parque Lugano",
-      "goles_detalle": "Óscar Varela (P) 7' de penal, Ricardo Vallarino (N) 41', Lucio Gorla (N) 80' de penal y Óscar Varela (P) 90' de penal"
+      "resultado": "Peñarol 4 - 2 Colo Colo",
+      "torneo": "Torneo Triangular Santiago de Chile",
+      "estadio": "Nacional de Santiago de Chile",
+      "goles_detalle": "Juan Eduardo Hohberg 13' y Óscar Míguez (3) 37', 48' y 77'"
+    },
+    {
+      "fecha": "1929-12-15",
+      "ano": "1929",
+      "rival": "Rampla Juniors",
+      "goles_penarol": 0,
+      "goles_rival": 0,
+      "resultado": "Peñarol 0 - 0 Rampla Juniors",
+      "torneo": "Torneo Especial (eliminatorio)",
+      "estadio": "Los Pocitos",
+      "goles_detalle": null
     }
   ],
   "cumpleanos_glorias": []
