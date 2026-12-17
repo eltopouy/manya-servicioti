@@ -1,5 +1,5 @@
 {
-  "actualizado": "16/12/2026 07:35",
+  "actualizado": "17/12/2026 07:35",
   "schema_version": "11.0",
   "fuente": "ESPN Official Roster API + 1891 BD (Estadísticas 2026, DOB verificadas y Último 11 oficial)",
   "director_tecnico": {
@@ -231,22 +231,6 @@
       "rating": 7.3
     },
     {
-      "id": "lucas_ferreira",
-      "numero": 6,
-      "nombre": "Lucas Ferreira",
-      "posicion": "DFC",
-      "linea": "defensa",
-      "titular": false,
-      "titular_ultimo_1891": false,
-      "edad": 26,
-      "fecha_nacimiento": "2000-06-16",
-      "pj_2026": 33,
-      "minutos_2026": 2634,
-      "goles_2026": 2,
-      "estatus": "Referente del plantel",
-      "rating": 7.9
-    },
-    {
       "id": "diego_laxalt",
       "numero": 93,
       "nombre": "Diego Laxalt",
@@ -343,22 +327,6 @@
       "rating": 8.1
     },
     {
-      "id": "luis_miguel_angulo",
-      "numero": 77,
-      "nombre": "Luis Miguel Angulo",
-      "posicion": "EI",
-      "linea": "ataque",
-      "titular": false,
-      "titular_ultimo_1891": false,
-      "edad": 22,
-      "fecha_nacimiento": "2004-03-23",
-      "pj_2026": 21,
-      "minutos_2026": 825,
-      "goles_2026": 5,
-      "estatus": "Relevo / Rotación",
-      "rating": 7.4
-    },
-    {
       "id": "abel_hernandez",
       "numero": 99,
       "nombre": "Abel Hernández",
@@ -436,6 +404,38 @@
       "minutos_2026": 259,
       "goles_2026": 0,
       "estatus": "Relevo / Rotación",
+      "rating": 7.0
+    },
+    {
+      "id": "luis_diaz",
+      "numero": 12,
+      "nombre": "Luis Díaz",
+      "posicion": "ARQ",
+      "linea": "portero",
+      "titular": false,
+      "titular_ultimo_1891": false,
+      "edad": 20,
+      "fecha_nacimiento": "2006-05-28",
+      "pj_2026": 0,
+      "minutos_2026": 0,
+      "goles_2026": 0,
+      "estatus": "Juvenil proyectado",
+      "rating": 6.9
+    },
+    {
+      "id": "facundo_alvez",
+      "numero": 22,
+      "nombre": "Facundo Álvez",
+      "posicion": "DFC",
+      "linea": "defensa",
+      "titular": false,
+      "titular_ultimo_1891": false,
+      "edad": 19,
+      "fecha_nacimiento": "2007-04-29",
+      "pj_2026": 3,
+      "minutos_2026": 187,
+      "goles_2026": 0,
+      "estatus": "Juvenil proyectado",
       "rating": 7.0
     }
   ]

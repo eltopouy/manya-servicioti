@@ -1,5 +1,5 @@
 {
-  "actualizado": "16/12/2026 07:35",
+  "actualizado": "17/12/2026 07:35",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -54,6 +54,54 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "“Que explote todo”: Marcelo Méndez pisó el CDS y dijo qué espera para su debut en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa2F4cEJHXzlxU0JYQzBkZF9EMXNJZWZ3UVI2WTFBNmo5LTc2SEdMMFdzWWtKRmJnbFVBQmcyWVpLOEVKZ0RSTnZ6a0hXWUNGb3ppelhwWWg3OGdNdWhwOU1CODFhb2E1eEF6QVdmeno2SWJSWlVWYkM2aUxQVjZsWENoM1Q2a0tYVFZ3S1NYZXNraFBTa0JrbG5tcUhaMGR3cmxKc2J0VmtOcXEyczFqX05oeHEwTWpsUy1JTUdZY3JpS29BQ2QtdTZzcW1vTlZ2OGc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 16/12/2026 a las 16:23 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "16/12/2026 16:23",
+      "fecha_iso": "2026-12-16T16:23:00-03:00",
+      "fecha_raw": "16/12/2026 16:23 hs",
+      "antiguedad_horas": 15.2,
+      "timestamp": 1797448980.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "El primer gran gesto de Marcelo Solomita como presidente de Peñarol: con un fuerte mensaje de unidad, sentó a la mesa a sus contrincantes electorales para construir el nuevo club",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPMEtPbGNNRUp4OXNmaFU5elhKcnQtM21sYktITjFNdG5jcnJvd0pFVmtkOVd4dVMwQjdyT3BBSkJ3a1lyV2o4VXBIWXRzTjJoMWhjaG0ySlNlWHNSYWtvOGt0VHdodElyUTB6aVROeWZ6cmxOclZiLWJNSmxTQmlYemVfckZvc09TNjBzcS1Tc2NBZUNQSnZNR3V1THBmV18tYU43cGcyVEpnSUxMaFJUZEt5ZXc5aXpiUUxzMF93RWRKNFEwUzBOY0JMOFBkWG8zaWZ3MnFuN0NQd2hveXplU19oSEs2bmJXOUhnNFNBdzYzMU9uM2x6aG5WZ2Q0bzhyNHl3NXBIT0U5elBxVFhYc0VocHlnNjJXWFc1eFI5QV9rcnfSAagCQVVfeXFMTjRBTy01c0kycExsbVRMZVdERjBFbFdtc1o4T0J6NEViWGxGQWllUnRIQXBXWFN5TEV0c3kySnVXSUVtcnNWa2daLTEySEMzVTFMbGpZdV8xSWpRT09OVkF4UmRIeTdjVk52X19HMjRCQkRCMktSeUp1UjM3VWp5TWtYVjBmT0oxb3c0MVctR3gwMGVGRUQtbWhRVEQ5TkF5c2xLQmJzTV9HX0FiSmlRNzZWQUYtdm9CeXhMUzN1Ty0takhxUEYybngtajRvRnRDUFhLTWl2ck5ycUFMSlc2SGxabEw5ZHJQQ19KSjBfTWtQLWd4ZFlMd24yaXhWanJoeXpGTUVqcmFjd3RZUFF1dmc5ZU1GUmMyVW15VkViNzFrWUFKVUV1ay0?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 16/12/2026 a las 14:47 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "16/12/2026 14:47",
+      "fecha_iso": "2026-12-16T14:47:00-03:00",
+      "fecha_raw": "16/12/2026 14:47 hs",
+      "antiguedad_horas": 16.8,
+      "timestamp": 1797443220.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Los campeones uruguayos en Juveniles del 2026: Nacional salió campeón de la Tabla General pero solo ganó una categoría, y Peñarol se llevó dos títulos",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPOWtBYUZScUxfZVNCZmJjQ3BtNzYtZ3RTRWlqYzYxS1FLU2pyNDlLc01Yc0V0eFNzc3JfcU1Bc2dqYU81WnNEeldaQVl6MS1SOG1tbnl4cDd4QWFMZWJBVGcyeTNaM184S3paTnlidkk1QXUyVkU2a1ZnTV9CTm1heFhuUHJjWlBYcm9kQzV1Z21rbGtwZzlxc0NIVlVzaG12N0dPbm93blgzRnBPRkhPeFFmQlNRWG1aWmMyclN0djNLTkM5VlN5ajJrQWs4aGh5VEVxQXlDamQ4bmN2VEI1aXdwa1J3ZXg1eExaLU5pM3UtQWptcHhCUy1lY09EUkQydzlXdWNJSHhQSnVoamo1cFpvcm9lbzRLaHfSAZ8CQVVfeXFMTVdSd0o5Z0dGU0UxZkJ6aWxKN0x3ZzI4RGN6Nnk4OE5kM2FSQUpSRHlvN2xZbmlvQVlHX0gwUTlQci1GakJJbklCdlp0TEg0c3pocTFpUUZNWjZ3MTItMVJwSzNNa21fSDlBZEQ4eEQwSmxqM3R5NHZsQ1U0UnF1ejktWGhJTU5jU29IVFBBYV9uVnFodFI0WC1wODQ2UXk2YU13UUZZR0UyZVFSaUxGTkVkWWliMS0tMzNxU0R0NVpfY3pRYzZSS28wLXBHT01mN3R6aVIzTHd0SXJGdGU0SEgyVTFYLU9XR3M3NjVmYzhZMnNhcjNDbjJCOHRuU01WWlZzOHVyeGwxT0pQQnYxT0ZFd0s0bV9aSkVPeUk4bEU?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 16/12/2026 a las 10:15 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "16/12/2026 10:15",
+      "fecha_iso": "2026-12-16T10:15:00-03:00",
+      "fecha_raw": "16/12/2026 10:15 hs",
+      "antiguedad_horas": 21.3,
+      "timestamp": 1797426900.0,
+      "peso": 1.05
+    },
+    {
+      "titulo": "Maxi Olivera habló de la posible renovación con Peñarol: “Su idea es contar conmigo”",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQU1oWEJRUkQ5ZU9USTFuWWZyMHdWRi0xMzdqMDBoMHZNbDRDVjktaUdMdmJrRUtXYWMzWFc1RmpvcUNJYTkxSlBVUDRjX3NiSnk3R3dZZ0NTb21DNlVCazh2WFFHU3AxdFV5ZUpTcHNsTFNrY1FUU1hFa2Q1c1BFSUlhaDZNRjV0Vkx0YklIdUs0LUJnYTY5bUMtR0pWa2UtcHhJaXEyeG10eGxWQVEtOHY0RDZ4TWgxaUFhazh0OFNhWDVJN0RPZnA5SdIB7wFBVV95cUxOUGI3RXRhWklrcTM5OE9hZkRCXzd0Ri1QM01KeW9yMmlfYmdkT0lnU2tUOEprVFppcjlGOTlCUWlXbFU4MEp2Zzc4a1FEWkVwWmkzdi03WUF5MF8wYmcwdGk0WFBnZ2ZiRER0Rnh0b1VqUEpJYUpOaU1XdDdvNFNYbGJkX1diQ0VEZEJ2am5HLWRlLVA1WkV4RkR3anRRY1p5Q2gwWGR1d1dQLWQzQktfV0xOQkNsenY1UjA2ZGpkX1hCYVpkbThsbmhKYVNBWGlNYkZvNmw0anFxaGsyVHJkMmR1YlB6UDVyZnQ2ZjQ5aw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 16/12/2026 a las 09:00 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "16/12/2026 09:00",
+      "fecha_iso": "2026-12-16T09:00:00-03:00",
+      "fecha_raw": "16/12/2026 09:00 hs",
+      "antiguedad_horas": 22.6,
+      "timestamp": 1797422400.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "El método de trabajo de Marcelo Méndez, nuevo DT de Peñarol: de \"asumir el protagonismo\" a \"entrenar al 100%\"",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS3JCb09RVzJQZkxLWE1GZTlEQTF0T1UzaHA3MnRYTmhCbDVzRElxOWFxQXRfUHV3N1VuajlJVjZsWkVPQlZPTzZycGR4dkw0ZWk1Qjc3MnlNY3l1QmZ4akFkME1vbElibjd0dVBlcUdnYzVXNU9aM2ZpZU5PczRLbFQ4QThObmlINkhmOE5HZG9xY0tqTnZEN1ZGYWdjcjU2eFc3clh6N0Zxam9LRHowZ3ctSzVIMXRtRnRXNFQxdzlPUWc3cUpuX0pob3AyZzd5YTdtZXBBY1l5eTQ?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 16/12/2026 a las 03:31 hs.",
@@ -61,7 +109,7 @@
       "fecha": "16/12/2026 03:31",
       "fecha_iso": "2026-12-16T03:31:25-03:00",
       "fecha_raw": "16/12/2026 03:31 hs",
-      "antiguedad_horas": 4.1,
+      "antiguedad_horas": 28.1,
       "timestamp": 1797402685.0,
       "peso": 1.25
     },
@@ -73,21 +121,9 @@
       "fecha": "16/12/2026 03:31",
       "fecha_iso": "2026-12-16T03:31:25-03:00",
       "fecha_raw": "16/12/2026 03:31 hs",
-      "antiguedad_horas": 4.1,
+      "antiguedad_horas": 28.1,
       "timestamp": 1797402685.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "MARCELO MÉNDEZ OFICIALMENTE ES EL DT DE PEÑAROL - La oral deportiva",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1hhZm85anExNG1Ud3hHNUVYcklnaTgzbk5yR2ctRUFGd2djR3dndm56dTVwVk5XcUJ3bUdXMmVOb2xvbHoxZnhGNUlxWU5PeE1vM1pyLVlSX0xRbjhUbkNzR3ZqUllfMjVBNnFoblNLQWhlVHF3UURULWZHSXY3OS1qV2VDVUhBZlRuRHphTFc1WlhYT0NkVGhHQjhGZ1E?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 16/12/2026 a las 00:22 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "16/12/2026 00:22",
-      "fecha_iso": "2026-12-16T00:22:08-03:00",
-      "fecha_raw": "16/12/2026 00:22 hs",
-      "antiguedad_horas": 7.2,
-      "timestamp": 1797391328.0,
-      "peso": 1.05
     },
     {
       "titulo": "\"Uno di noi\": Peñarol confirmó a Marcelo Méndez como técnico para la próxima temporada",
@@ -97,7 +133,7 @@
       "fecha": "15/12/2026 22:00",
       "fecha_iso": "2026-12-15T22:00:00-03:00",
       "fecha_raw": "15/12/2026 22:00 hs",
-      "antiguedad_horas": 9.6,
+      "antiguedad_horas": 33.6,
       "timestamp": 1797382800.0,
       "peso": 1.1
     },
@@ -109,9 +145,21 @@
       "fecha": "15/12/2026 21:28",
       "fecha_iso": "2026-12-15T21:28:00-03:00",
       "fecha_raw": "15/12/2026 21:28 hs",
-      "antiguedad_horas": 10.1,
+      "antiguedad_horas": 34.1,
       "timestamp": 1797380880.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "MARCELO MÉNDEZ OFICIALMENTE ES EL DT DE PEÑAROL - La oral deportiva",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS2hYNHhRaWZZaUpIZE9DWng4MHJoc20wSzNVYnd5VEZUMHdGQWpfZ1RYWWpfaURjdUZ5M0dna1R4dXdtaW9OVjJ4MHBRR2w4RHJmRzJIYVo3T0RZUnNuNWIxUktZVU8yenp0TEpHOGQ3cWJFSjBheE0xQS1EYk9SakFVWDJyNHNyMV8wUGRfN29FTWdlRTQwck9aaDhKVEE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 15/12/2026 a las 21:02 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "15/12/2026 21:02",
+      "fecha_iso": "2026-12-15T21:02:12-03:00",
+      "fecha_raw": "15/12/2026 21:02 hs",
+      "antiguedad_horas": 34.5,
+      "timestamp": 1797379332.0,
+      "peso": 1.05
     },
     {
       "titulo": "Marcelo Méndez fue designado como nuevo entrenador de Peñarol: su trayectoria y sus números contra Nacional",
@@ -121,57 +169,9 @@
       "fecha": "15/12/2026 20:57",
       "fecha_iso": "2026-12-15T20:57:00-03:00",
       "fecha_raw": "15/12/2026 20:57 hs",
-      "antiguedad_horas": 10.6,
+      "antiguedad_horas": 34.6,
       "timestamp": 1797379020.0,
       "peso": 1.05
-    },
-    {
-      "titulo": "Marcelo Méndez es el nuevo entrenador de Peñarol y ya tiene fecha para su presentación",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ3NMX3g3QzNhTndrUC0zb1p0WVllNkY0NVc1WnJNMXljb0NHNlhqWHg1cUs0UHM4d213RGJTb3E5XzFVUE54alNLNzhyM2hKRW5hQ3pPSlZmakR4eDhaNnBiSE9mMVRsYVZUYUxsM2tUSVh1OHRLR0dpYkwyQjdoNzJHRFFEeGgyUE4xWVdhNFpST0pSOGJjTEpDcEhQTnpkNFRzS3RLN2pxc1JMMzB1UTRHU0djRkd0T2JEZXF6dFVKT3ZSSjBkdHNxdDRneDg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 15/12/2026 a las 20:46 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "15/12/2026 20:46",
-      "fecha_iso": "2026-12-15T20:46:00-03:00",
-      "fecha_raw": "15/12/2026 20:46 hs",
-      "antiguedad_horas": 10.8,
-      "timestamp": 1797378360.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "“Marcelo Méndez es el elegido” para ser DT de Peñarol y se cerrará “en las próximas horas”",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYTV6WUFXZmJ5a2E1Q0NZcUl5WjhXNDEweGR5QldSVUVHNXd1YzJMRzNKMmRvQkRCWVR1WmNWMHN4U1NmMk91dXo0SEd6RmRGUEN3Yk1MelpqbDhTOF9vVkJZNUVPQ09NX3hZc2NYb3dBZHVWQ2tpQjRfakxwS1pvWk5LRWFHTzZ6YlpPX094aU54TW5jXzlDNl9xNFp3SVBCcEhDZGRCQzRSbXFnenkzR0IwdTMxR21sRUdRNUpxX0Z3NGpsTDlwek8wM1RuVHZNOFHSAfYBQVVfeXFMTktyNzdFSmEyWWlnaE5Gdjd5S0NpcTlObGJ2VVdFWEhMYU1rZmNhZWNRYThVZlFTbDUxYmRjVUllWGt0QUZpbm5RX25xczh0WGtsVm1GMTJUTlBOdEpjdENmS0RkWTBrNkFGdTJtNFB6N3piTERzVU11Z3VkX1VfX3dEelE5WnZuZkJhTmhIUjhBRHhXNDE2bUpfdk01WWhWTnNUcjNnQ1h6bllRc1IxZzIwX1RrVWI1MUtDYVNYYTQxQTFvRy1HU3U0aUFnbjZfWHU0NlVKVVVXSDBQMGdUcHViX0ZkTm12RXFTRURlcUhBTzdSeDN3?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 15/12/2026 a las 12:18 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "15/12/2026 12:18",
-      "fecha_iso": "2026-12-15T12:18:00-03:00",
-      "fecha_raw": "15/12/2026 12:18 hs",
-      "antiguedad_horas": 19.3,
-      "timestamp": 1797347880.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "La decisión de Peñarol con su nuevo DT: Marcelo Méndez es el elegido y solo falta la firma y el anuncio oficial",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMWJ1cEE2V0ZiV1Z1YXdjc0puRVlzTmNCVWRwT0lZQzJicC14WWVTNUNnVkM1bVhxakN1S0xSaFJLWkFNdmJ4dzRBRFhwUnUySGhxLUFvbDA0amVQOTYxSnRoRE9WSy1ZSENjVkQ2ZFB2SnpvRmJkTHJzLVJ2N1Y2TzMwVjR4bTJiNmtDVzc5UFM1Qmh5dkIyUWVDOUhwczRiRzJIRmR1NWM5N0lyNzc3bk1JdmlkekRVemgtbFFic3ZnbVpEdGkwUGN5RGlrM1FOVVlia3JYeFIzNlRvUEZrWWM3UEpsZ9IB6wFBVV95cUxNcDRRSWJTd1V4OVJaT1pwQUxYS3BwQlpLQ2tWVFNTNWlUQUNvWUdPTzEzOTNnazZwRjY5bzQySnM0ekRRbURZV3MxUFN5dmExZERmUG1sNXB6RzBpdW9Zb2NmeHB5WWJFYnpZVDFVY1JoMEpwWjRMbDlLOUFfaWxtak9oeTJFdWQ1cjMwb29VeW1MMGc3LWczYTZEVGUwMFZUUHRCZGpDTjZ3S01KMmxncjhQVGZPYWVxamZiQ01Ncjk0eUpwalpheFdBbDkyX2J5M0MzVUxsSGs1ZXNjQWxHVzZKeGZ2WElxOFVJ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 15/12/2026 a las 11:19 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "15/12/2026 11:19",
-      "fecha_iso": "2026-12-15T11:19:00-03:00",
-      "fecha_raw": "15/12/2026 11:19 hs",
-      "antiguedad_horas": 20.3,
-      "timestamp": 1797344340.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Matías Arezo y Lucas Ferreira, los más destacados de Peñarol en Fútbolx100, repasaron las claves del campeonato carbonero en Quedó Picando",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQeUFxS09ScWxqeThRTTh4ZHVUYWstaC1zeWYxNUN2bzlfLTdrZ0d5T2ZKXzRYMWFvdDhZLXVITzNDdXVBREswYmFFWmNvOWhteVRHeEt3MEtPNnJBQ3QybkFvS3VQdWdUWklzSThPMnlSTGNEV2FsX1Y2NWh1dUNEeTJoeXdSaktFbHg0Y3h6eDc5QWdzYXdiNU1idHlfcUFaUEYwdTljd2s2RDgzaVJGUm5ka19VRGhpX2VTZ25MX3RQT3Q1SmhmVnA2ejRGMWk3T3JPUTRadENQSE5HRC1KTmdjNDBjSEI2UnVmTTBEQjZXQzJuOUt6Y1AyTGxXSlY0MFI0NFNn0gGLAkFVX3lxTFBpZXI3RlV1SHEwOU5aM0J2cTVzX1o1cjhuNllPMDhnUk1KdXNEN0pRay1iWUZ1QzdHLVZ5dmpRN1ZVX2xNQ1g5Rms5clpzeFB5TXV6MEVqNjlSbWtOcjRnTktpeTRUSEZrZUxoUzR3TFRqNW5kRXB1OEg2OXpjSm1pLVFPR0Z2ZVJPbWd4dnlaT2xWc0lfWDJQT3NTYUlIMm9fQXpFQzBOV0M5NFl1Wjk1NmctdTZrdmdiVVdqU0k2S1JmZmcySjhpV1JlSWZsTXFYMm5KcUZMSkRzTDFKRWZOQ2RxNU05OThBaEhJYk1QYjVQWW1lNlZYVHhPMjdGd3BtUE9EUVFwRXRpSQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 15/12/2026 a las 10:21 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "15/12/2026 10:21",
-      "fecha_iso": "2026-12-15T10:21:00-03:00",
-      "fecha_raw": "15/12/2026 10:21 hs",
-      "antiguedad_horas": 21.2,
-      "timestamp": 1797340860.0,
-      "peso": 1.25
     }
   ]
 }

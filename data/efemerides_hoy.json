@@ -1,75 +1,94 @@
 {
-  "fecha_consulta": "16/12/2026",
-  "dia_mes": "16 de Diciembre",
+  "fecha_consulta": "17/12/2026",
+  "dia_mes": "17 de Diciembre",
   "fuente": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
-  "total_partidos_dia": 6,
+  "total_partidos_dia": 7,
   "partidos_historicos": [
     {
-      "fecha": "1985-12-16",
-      "ano": "1985",
-      "rival": "Shakhtar Donetsk",
-      "goles_penarol": 1,
-      "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 Shakhtar Donetsk",
-      "torneo": "Torneo Octogonal, Copa I.F.A. Shield",
-      "estadio": "Salt Lake Stadium de Calcuta",
-      "goles_detalle": "Hebert Revetria 81'"
-    },
-    {
-      "fecha": "1983-12-16",
-      "ano": "1983",
-      "rival": "Miramar Misiones",
-      "goles_penarol": 6,
-      "goles_rival": 2,
-      "resultado": "Peñarol 6 - 2 Miramar Misiones",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Mario Saralegui 4', Miguel Bossio 14', Venancio Ramos (2) 71' y 74' y Miguel Peirano (2) 77' y 89'"
-    },
-    {
-      "fecha": "1979-12-16",
-      "ano": "1979",
-      "rival": "Liverpool",
-      "goles_penarol": 6,
-      "goles_rival": 0,
-      "resultado": "Peñarol 6 - 0 Liverpool",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Venancio Ramos (2) 10' y 28', Rubén Paz (2) 58' y 64', Víctor Hugo Diogo 77' y Ernesto Vargas 79'"
-    },
-    {
-      "fecha": "1933-12-16",
-      "ano": "1933",
-      "rival": "Rosario Central",
-      "goles_penarol": 3,
-      "goles_rival": 2,
-      "resultado": "Peñarol 3 - 2 Rosario Central",
-      "torneo": "Amistoso (internacional)",
-      "estadio": "Centenario",
-      "goles_detalle": "Feitiço (P) 13', Enrique García (R) 22', Braulio Castro (P) 38', Sebastián Guzmán (R) 47' y Braulio Castro (P) 63'"
-    },
-    {
-      "fecha": "1928-12-16",
-      "ano": "1928",
-      "rival": "Olimpia",
-      "goles_penarol": 5,
-      "goles_rival": 1,
-      "resultado": "Peñarol 5 - 1 Olimpia",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Parque Olimpia",
-      "goles_detalle": "Russo (O), Pablo Terevinto (P), Pablo Terevinto (P), Pablo Terevinto (P), Pablo Terevinto (P) y Fulgencio Ojeda (P)"
-    },
-    {
-      "fecha": "1923-12-16",
-      "ano": "1923",
-      "rival": "Sayago",
+      "fecha": "1994-12-17",
+      "ano": "1994",
+      "rival": "Nacional",
       "goles_penarol": 2,
       "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 Sayago",
+      "resultado": "Peñarol 2 - 1 Nacional",
+      "torneo": "Torneo Liguilla Pre Libertadores",
+      "estadio": "Centenario",
+      "goles_detalle": "Darío Silva (P) 20', Marcelo Otero (P) 83' y Antonio Vidal González (N) 91' de penal"
+    },
+    {
+      "fecha": "1986-12-17",
+      "ano": "1986",
+      "rival": "Nacional",
+      "goles_penarol": 1,
+      "goles_rival": 1,
+      "resultado": "Peñarol 1 - 1 Nacional",
+      "torneo": "Torneo Copa de Oro de los Grandes",
+      "estadio": "Centenario",
+      "goles_detalle": "Gustavo Matosas 77'"
+    },
+    {
+      "fecha": "1982-12-17",
+      "ano": "1982",
+      "rival": "Bella Vista",
+      "goles_penarol": 3,
+      "goles_rival": 1,
+      "resultado": "Peñarol 3 - 1 Bella Vista",
       "torneo": "Campeonato Uruguayo",
-      "estadio": "Parque Reyes",
-      "goles_detalle": "Medina (S), Pablo Terevinto (P) y Pablo Terevinto (P)"
+      "estadio": "Centenario",
+      "goles_detalle": "Mario Saralegui 63' y Daniel Rodríguez (2) 79' y 89'"
+    },
+    {
+      "fecha": "1978-12-17",
+      "ano": "1978",
+      "rival": "Fénix",
+      "goles_penarol": 3,
+      "goles_rival": 1,
+      "resultado": "Peñarol 3 - 1 Fénix",
+      "torneo": "Torneo Liguilla Pre Libertadores",
+      "estadio": "Centenario",
+      "goles_detalle": "Walter Olivera 65', Venancio Ramos 80' y Fernando Morena 90'"
+    },
+    {
+      "fecha": "1966-12-17",
+      "ano": "1966",
+      "rival": "Sud América",
+      "goles_penarol": 4,
+      "goles_rival": 0,
+      "resultado": "Peñarol 4 - 0 Sud América",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Héctor Silva (2) 49' y 51' y Alberto Spencer (2) 53' y 84'"
+    },
+    {
+      "fecha": "1949-12-17",
+      "ano": "1949",
+      "rival": "Nacional",
+      "goles_penarol": 4,
+      "goles_rival": 3,
+      "resultado": "Peñarol 4 - 3 Nacional",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "José García (N) 11', Óscar Míguez (P) 19', Juan Eduardo Hohberg (P) 33', Atilio García (N) 44', Óscar Míguez (P) 63', Washington Gómez (N) 74' y Juan Alberto Schiaffino (P) 82'"
+    },
+    {
+      "fecha": "1944-12-17",
+      "ano": "1944",
+      "rival": "Nacional",
+      "goles_penarol": 3,
+      "goles_rival": 2,
+      "resultado": "Peñarol 3 - 2 Nacional",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Atilio García (N) 25', Atilio García (N) 28', Luis Prais (P) 37', Obdulio Varela (P) 59' de penal y Ernesto Vidal (P) 68'"
     }
   ],
-  "cumpleanos_glorias": []
+  "cumpleanos_glorias": [
+    {
+      "nombre": "Washington Tais",
+      "fecha_nacimiento": "1972-12-21T00:00:00.000Z",
+      "partidos": null,
+      "goles": null,
+      "titulos": 0
+    }
+  ]
 }
