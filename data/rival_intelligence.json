@@ -1,29 +1,29 @@
 {
-  "generado_el": "17/12/2026 07:35",
+  "generado_el": "18/12/2026 07:35",
   "fase_contexto": "PREVIA",
-  "rival_nombre": "Liverpool Fútbol Club",
-  "rival_corto": "Liverpool",
-  "rival_slug": "liverpool",
-  "escudo_oficial": "assets/img/escudos/escudo_liverpool.webp",
+  "rival_nombre": "Club Atlético Juventud de Las Piedras",
+  "rival_corto": "Juventud",
+  "rival_slug": "juventud",
+  "escudo_oficial": "assets/img/escudos/escudo_juventud.webp",
   "datos_institucionales_auf": {
-    "fundacion": "15 de febrero de 1915",
-    "sede": "Belvedere, Montevideo, Uruguay",
-    "estadio_propio": "Estadio Belvedere (Montevideo)",
-    "capacidad": 10000,
-    "web_oficial": "https://liverpoolfc.com.uy/"
+    "fundacion": "24 de diciembre de 1935",
+    "sede": "Las Piedras, Canelones, Uruguay",
+    "estadio_propio": "Parque Artigas (Las Piedras)",
+    "capacidad": 12000,
+    "web_oficial": "https://juventud.uy/"
   },
   "scouting_tactico": {
-    "entrenador": "Joaquín Papa",
-    "esquema_base": "4-3-3 dinámico con presión alta y amplitud ofensiva",
-    "propuesta_juego": "Liverpool Fútbol Club, conducido por Joaquín Papa, despliega un esquema 4-3-3 dinámico con presión alta y amplitud ofensiva con foco en orden defensivo, intensidad en mediocampo y transiciones rápidas. Peñarol buscará imponerse con la pegada de Leo Fernández, el desequilibrio de Leonel Jaime y la contundencia de Matías Arezo.",
+    "entrenador": "Diego Franco",
+    "esquema_base": "4-4-2 de bloque compacto",
+    "propuesta_juego": "Club Atlético Juventud de Las Piedras, conducido por Diego Franco, despliega un esquema 4-4-2 de bloque compacto con foco en orden defensivo, intensidad en mediocampo y transiciones rápidas. Peñarol buscará imponerse con la pegada de Leo Fernández, el desequilibrio de Leonel Jaime y la contundencia de Matías Arezo.",
     "figuras_a_seguir": [
       {
-        "nombre": "Eje del Mediocampo de Liverpool",
+        "nombre": "Eje del Mediocampo de Juventud",
         "rol": "Volantes",
-        "analisis": "Organización, recuperación y ritmo táctico según el plan de Joaquín Papa."
+        "analisis": "Organización, recuperación y ritmo táctico según el plan de Diego Franco."
       },
       {
-        "nombre": "Frente Ofensivo de Liverpool",
+        "nombre": "Frente Ofensivo de Juventud",
         "rol": "Ataque",
         "analisis": "Movilidad en transiciones rápidas y juego aéreo en pelota quieta."
       }
@@ -40,7 +40,7 @@
   "duelos_tacticos_1x1": [
     {
       "id": "duelo_creacion_2026",
-      "titulo": "Usina Creativa: Leo Fernández / Umpiérrez vs. Doble 5 de Liverpool",
+      "titulo": "Usina Creativa: Leo Fernández / Umpiérrez vs. Doble 5 de Juventud",
       "zona_campo": "Zona 14 / Tres Cuartos",
       "penarol": {
         "jugador": "Leonardo Fernández / Leandro Umpiérrez",
@@ -49,17 +49,17 @@
         "atributos_clave": "Visión entre líneas, pegada de media distancia y desequilibrio en balón detenido."
       },
       "rival": {
-        "jugador": "Eje Central de Liverpool",
+        "jugador": "Eje Central de Juventud",
         "dorsal": "5 / 8",
         "rol": "Volantes de Contención",
-        "atributos_clave": "Orden táctico, cierre de líneas de pase y presión escalonada planteada por Joaquín Papa."
+        "atributos_clave": "Orden táctico, cierre de líneas de pase y presión escalonada planteada por Diego Franco."
       },
-      "clave_del_duelo": "Si Peñarol logra girar a espaldas del doble cinco de Liverpool, desarticula el bloque rival y genera situaciones claras de gol."
+      "clave_del_duelo": "Si Peñarol logra girar a espaldas del doble cinco de Juventud, desarticula el bloque rival y genera situaciones claras de gol."
     },
     {
       "id": "duelo_area_arezo",
-      "titulo": "Letalidad en el Área: Matías Arezo vs. Zaga Central de Liverpool",
-      "zona_campo": "Área de Liverpool",
+      "titulo": "Letalidad en el Área: Matías Arezo vs. Zaga Central de Juventud",
+      "zona_campo": "Área de Juventud",
       "penarol": {
         "jugador": "Matías Arezo",
         "dorsal": "19",
@@ -67,7 +67,7 @@
         "atributos_clave": "Potencia física, diagonales cortas, presión sobre la salida y definición letal de primera."
       },
       "rival": {
-        "jugador": "Zaga Central de Liverpool",
+        "jugador": "Zaga Central de Juventud",
         "dorsal": "2 / 4",
         "rol": "Defensores Centrales",
         "atributos_clave": "Duelo aéreo, cobertura del área chica y marca personal en centros."
@@ -76,8 +76,8 @@
     },
     {
       "id": "duelo_bandas_2026",
-      "titulo": "Desborde Eléctrico: Leonel Jaime & Javier Cabrera vs. Laterales de Liverpool",
-      "zona_campo": "Bandas • Estadio Belvedere (Montevideo)",
+      "titulo": "Desborde Eléctrico: Leonel Jaime & Javier Cabrera vs. Laterales de Juventud",
+      "zona_campo": "Bandas • Parque Artigas (Las Piedras)",
       "penarol": {
         "jugador": "Leonel Jaime & Javier Cabrera",
         "dorsal": "11 / 7",
@@ -85,7 +85,7 @@
         "atributos_clave": "Aceleración explosiva, gambeta en el 1x1 y llegada al gol desde segunda línea."
       },
       "rival": {
-        "jugador": "Laterales de Liverpool",
+        "jugador": "Laterales de Juventud",
         "dorsal": "3 / 6",
         "rol": "Marcadores de Punta",
         "atributos_clave": "Cobertura de bandas y apoyo en las salidas rápidas por los carriles."
@@ -94,7 +94,7 @@
     },
     {
       "id": "duelo_zaga_carbonera",
-      "titulo": "La Muralla Carbonera: Pezzella, Nahuel Herrera & Aguerre vs. Ataque de Liverpool",
+      "titulo": "La Muralla Carbonera: Pezzella, Nahuel Herrera & Aguerre vs. Ataque de Juventud",
       "zona_campo": "Área Aurinegra",
       "penarol": {
         "jugador": "Germán Pezzella, Nahuel Herrera & Washington Aguerre",
@@ -103,7 +103,7 @@
         "atributos_clave": "Jerarquía internacional, juego aéreo en ambas áreas y personalidad bajo los tres palos."
       },
       "rival": {
-        "jugador": "Frente Ofensivo de Liverpool",
+        "jugador": "Frente Ofensivo de Juventud",
         "dorsal": "9 / 10",
         "rol": "Delanteros Rivales",
         "atributos_clave": "Búsqueda de transiciones rápidas y pelotas detenidas al corazón del área."
@@ -112,15 +112,15 @@
     }
   ],
   "historial_certificacion_1891": {
-    "partidos_jugados": 243,
-    "ganados_penarol": 162,
-    "empatados": 45,
-    "perdidos_penarol": 36,
-    "goles_penarol": 548,
-    "goles_rival": 227,
-    "ventaja_victorias": "+126 partidos a favor del Decano",
-    "diferencia_goles": "+321",
-    "efectividad_pct": "72.8%"
+    "partidos_jugados": 34,
+    "ganados_penarol": 23,
+    "empatados": 8,
+    "perdidos_penarol": 3,
+    "goles_penarol": 67,
+    "goles_rival": 22,
+    "ventaja_victorias": "+20 partidos a favor del Decano",
+    "diferencia_goles": "+45",
+    "efectividad_pct": "75.5%"
   },
   "fuentes_consultadas": [
     "AUF - Asociación Uruguaya de Fútbol (auf.org.uy)",

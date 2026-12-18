@@ -1,56 +1,56 @@
 {
-  "rival": "Liverpool",
-  "rival_oficial": "Liverpool Fútbol Club",
-  "rival_id": 516,
-  "rival_slug": "liverpool",
-  "escudo_rival": "assets/img/escudos/escudo_liverpool.webp",
+  "rival": "Juventud",
+  "rival_oficial": "Club Atlético Juventud de Las Piedras",
+  "rival_id": 260,
+  "rival_slug": "juventud",
+  "escudo_rival": "assets/img/escudos/escudo_juventud.webp",
   "fuente_oficial": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
   "resumen": {
-    "partidos_jugados": 243,
-    "ganados_penarol": 162,
-    "empatados": 45,
-    "perdidos_penarol": 36,
-    "goles_penarol": 548,
-    "goles_rival": 227,
-    "diferencia_goles": "+321",
-    "ventaja_victorias": "+126 partidos a favor del Decano",
-    "efectividad_pct": "72.8%"
+    "partidos_jugados": 34,
+    "ganados_penarol": 23,
+    "empatados": 8,
+    "perdidos_penarol": 3,
+    "goles_penarol": 67,
+    "goles_rival": 22,
+    "diferencia_goles": "+45",
+    "ventaja_victorias": "+20 partidos a favor del Decano",
+    "efectividad_pct": "75.5%"
   },
   "ultimos_enfrentamientos": [
     {
-      "fecha": "2026-12-06",
-      "marcador": "Peñarol 1 - 0 Liverpool",
-      "estadio": "Campeón del Siglo",
-      "torneo": "Campeonato Uruguayo",
-      "incidencias": "Matías Arezo (P) 8'"
-    },
-    {
-      "fecha": "2026-12-03",
-      "marcador": "Peñarol 1 - 1 Liverpool",
-      "estadio": "Parque Alfredo Víctor Viera",
-      "torneo": "Campeonato Uruguayo",
-      "incidencias": "Rubén Bentancourt (L) 44' y Matías Arezo (P) 52'"
-    },
-    {
-      "fecha": "2026-10-18",
-      "marcador": "Peñarol 0 - 1 Liverpool",
-      "estadio": "Parque Alfredo Víctor Viera",
+      "fecha": "2026-10-23",
+      "marcador": "Peñarol 0 - 0 Juventud",
+      "estadio": "Centenario",
       "torneo": "Torneo Clausura",
-      "incidencias": "Federico Martínez (L) 73'"
+      "incidencias": "Árbitro: Matonte, Andrés"
     },
     {
-      "fecha": "2026-05-16",
-      "marcador": "Peñarol 2 - 1 Liverpool",
-      "estadio": "Campeón del Siglo",
-      "torneo": "Torneo Intermedio",
-      "incidencias": "Jesús Trindade (P) 3', Federico Martínez (L) 4' y Roberto Fernández (P) 43'"
-    },
-    {
-      "fecha": "2026-04-13",
-      "marcador": "Peñarol 0 - 2 Liverpool",
+      "fecha": "2026-04-20",
+      "marcador": "Peñarol 2 - 2 Juventud",
       "estadio": "Campeón del Siglo",
       "torneo": "Torneo Apertura",
-      "incidencias": "Ruben Bentancourt (L) 5' y Martín Rabuñal (L) 41'"
+      "incidencias": "Renzo Rabino (J) 45+2', Abel Hernández (P) 73', Fernando Mimbacas (J) 78' y Leandro Umpiérrez (P) 81'"
+    },
+    {
+      "fecha": "2025-09-21",
+      "marcador": "Peñarol 1 - 0 Juventud",
+      "estadio": "Campeón del Siglo",
+      "torneo": "Torneo Clausura",
+      "incidencias": "Leonardo Fernández (P) 49'"
+    },
+    {
+      "fecha": "2025-03-27",
+      "marcador": "Peñarol 2 - 0 Juventud",
+      "estadio": "Municipal Parque Artigas de Las Piedras",
+      "torneo": "Torneo Apertura",
+      "incidencias": "Leonardo Fernández (P) 56' de penal y Nahuel Herrera (P) 74'"
+    },
+    {
+      "fecha": "2019-09-21",
+      "marcador": "Peñarol 1 - 1 Juventud",
+      "estadio": "Municipal Parque Artigas de Las Piedras",
+      "torneo": "Torneo Clausura",
+      "incidencias": "José Varela (J) 16' y Fabricio Formiliano (P) 47'"
     }
   ]
 }
