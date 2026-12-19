@@ -11,12 +11,9 @@ from pathlib import Path
 from typing import Any, Dict, Optional
 
 import requests
-import urllib3
 from requests.adapters import HTTPAdapter
 
 from manya_logging import get_manya_logger
-
-urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 AUTOMATION_DIR = BASE_DIR / "automation"
@@ -156,7 +153,7 @@ class ManyaHttp:
         for attempt in range(max(1, retries)):
             try:
                 resp = sess.request(
-                    method, url, data=data, headers=headers, timeout=timeout, verify=False
+                    method, url, data=data, headers=headers, timeout=timeout, verify=True
                 )
                 if resp.status_code == 200:
                     return resp.content

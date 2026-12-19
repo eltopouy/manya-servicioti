@@ -14,3 +14,15 @@ logs/
 .hypothesis/
 data/health_status.json
 data/.sync_state.json
+
+# Security: local credentials & secrets
+.env.*
+!.env.example
+token.json
+token*.json
+client_secret*.json
+cookies.txt
+*.pem
+*.key
+serviceAccount*.json
+credentials/

@@ -148,7 +148,7 @@ class ManyaEcosystemTester:
             last_err = None
             for attempt in range(3):
                 try:
-                    with sess.get(url, timeout=10, allow_redirects=True, verify=False, stream=True) as r:
+                    with sess.get(url, timeout=10, allow_redirects=True, verify=True, stream=True) as r:
                         last_status = r.status_code
                         if r.status_code == 200:
                             return None, None
