@@ -1,37 +1,49 @@
 {
-  "actualizado": "18/12/2026 07:35",
+  "actualizado": "19/12/2026 07:35",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
   "partido_id": "401945291",
-  "penarol_anual_pts": 69,
+  "penarol_anual_pts": 66,
   "partido_nombre": "Peñarol vs Juventud",
   "blogger_post_url": "https://www.servicioti.com.uy/2026/12/penarol-en-vivo-la-previa-la-previa.html",
-  "titular_dia": "Marcelo Méndez debuta al frente de Peñarol ante Juventud con la premisa de blindar la Tabla Anual",
-  "bajada_seo": "Peñarol defiende sus 69 puntos en la Tabla Anual frente a Juventud en el estreno oficial de Marcelo Méndez, en medio de la salida de Lucas Hernández y la inminente venta de Nahuel Herrera.",
-  "epigrafe_estilo": "El nuevo ciclo técnico carbonero afronta su primera prueba oficial con la exigencia máxima de sumar de a tres.",
+  "titular_dia": "Peñarol rinde examen ante Juventud con la misión de blindar la Tabla Anual",
+  "bajada_seo": "El Carbonero defiende sus 66 puntos en la acumulada frente a Juventud, en un contexto marcado por el ajuste del cuerpo técnico y definiciones dirigenciales.",
+  "epigrafe_estilo": "Concentración absoluta en el Estadio de Primera División: noventa minutos para sostener la vanguardia y ratificar el rumbo deportivo.",
   "claves_60_segundos": [
-    "Estreno oficial de Marcelo Méndez: El nuevo cuerpo técnico asume la conducción con el compromiso de plasmar intensidad y verticalidad inmediata.",
-    "Liderazgo de la Anual: Con 69 unidades en el acumulado, la consigna innegociable es consolidar la ventaja frente a Juventud.",
-    "Fin de ciclo para Lucas Hernández: La directiva oficializó que no renovará el vínculo del lateral, iniciando el reordenamiento del plantel.",
-    "Mercado en movimiento: La transferencia de Nahuel Herrera al fútbol español entra en fase decisiva mientras Méndez define el once."
+    "Defensa del acumulado: Peñarol salta a la cancha con 66 puntos en la Tabla Anual, obligado a sumar de a tres para evitar cualquier asedio en la tabla acumulada.",
+    "Ajuste en el banco: El cuerpo técnico incorpora a Nicolás Vigneri para sumar rigor analítico y trabajo específico en la preparación diaria.",
+    "Oposición pedrense: Juventud propone un bloque compacto y transiciones rápidas que exigirán máxima sincronía en el retroceso aurinegro.",
+    "Clima institucional: La directiva avanza en la reconfiguración política del club y define los plazos para reintegrarse formalmente al Ejecutivo de la AUF."
   ],
   "prismas_analisis": [
-    "La propuesta táctica: Méndez busca dinamismo, presión alta y transiciones rápidas para quebrar el bloque defensivo de Juventud desde el arranque.",
-    "El valor del acumulado: Con 69 puntos, el margen de error es nulo para mantener el control absoluto de la Tabla Anual en el tramo definitorio.",
-    "Recambio defensivo: La partida de Lucas Hernández y la situación de Nahuel Herrera obligan a rearmar la zaga y proyectar alternativas inmediatas.",
-    "Marco institucional: La asunción de Rodrigo Rey como delegado en la AUF y la impronta conciliadora de la directiva marcan la agenda política del club."
+    {
+      "eje": "Rendimiento Táctico",
+      "detalle": "La prioridad pasa por acelerar la circulación de pelota ante un rival que cerrará líneas. El equipo necesita generar volumen de juego sostenido sin quedar descompensado atrás."
+    },
+    {
+      "eje": "Cuerpo Técnico",
+      "detalle": "La llegada de Nicolás Vigneri potencia las variantes metodológicas del cuerpo técnico, fortaleciendo el análisis táctico en un momento crítico de la temporada."
+    },
+    {
+      "eje": "Presión Numérica",
+      "detalle": "Sostener los 66 puntos como base exige liquidar estos compromisos sin margen de error para sellar la ventaja en la definición del Campeonato Uruguayo."
+    },
+    {
+      "eje": "Escenario Político",
+      "detalle": "El nuevo tono institucional impulsado por la conducción de Solomita se combina con el retorno estratégico a los despachos de la AUF sin descuidar el foco deportivo."
+    }
   ],
   "articulo_principal": {
     "parrafos": [
-      "Llegó el momento del estreno para Marcelo Méndez en el banco aurinegro. En un duelo crucial ante Juventud, Peñarol salta al campo con la responsabilidad excluyente de sumar de a tres para custodiar sus 69 puntos en la Tabla Anual. El flamante entrenador aurinegro pisó el Campeón del Siglo con un mensaje tajante: imprimir un ritmo asfixiante, recuperar la agresividad en campo rival y conectar de inmediato con la tribuna para encaminar un cierre de temporada que no admite titubeos.",
-      "El compromiso coincide con días de fuerte movimiento en la estructura deportiva mirasol. La confirmación de que Lucas Hernández no renovará su contrato marca el cierre de una etapa en el lateral zurdo, mientras se ultiman los detalles para la transferencia de Nahuel Herrera a España. Méndez debió gestionar estas contingencias en tiempo récord, evaluando variantes de urgencia en la zaga y ajustando la línea de contención para contener las réplicas de Juventud, un rival ordenado que buscará explotar cualquier desajuste carbonero.",
-      "Con la tabla acumulada como prioridad estratégica absoluta, el Decano necesita ratificar su jerarquía colectiva. Más allá de las modificaciones nominales y las negociaciones en curso, la respuesta futbolística debe ser categórica: tenencia vertical, contundencia en los metros finales y solidez en los duelos individuales. Méndez pidió entrega total para su debut, y el equipo tiene la obligación de responder con un triunfo inobjetable."
+      "Peñarol asume el compromiso frente a Juventud con la templanza y el rigor que demanda la punta del certamen. Con 66 unidades en la Tabla Anual, la premisa aurinegra es innegociable: dominar el trámite desde la tenencia vertical y anular cualquier atisbo de especulación del adversario. La jerarquía individual debe traducirse en funcionamiento colectivo para destrabar el planteo defensivo que impondrá el elenco de Las Piedras en el Estadio de Primera División.",
+      "En el plano estrictamente táctico, el plantel responde a las nuevas pautas metodológicas con la inclusión de Nicolás Vigneri en la estructura de trabajo. Su conocimiento dinámico y afinidad con el cuerpo técnico encabezado por Méndez aportan profundidad analítica en el diseño de las transiciones. Peñarol precisa precisión en tres cuartos de cancha y equilibrio posicional en el mediocampo para que los 66 puntos acumulados se conviertan en una plataforma de dominio definitivo y no en una carga psicológica.",
+      "El contexto general, además, enmarca este duelo en una etapa de reordenamiento institucional. La directiva que encabeza Solomita imprime una línea sobria hacia el exterior mientras pule el regreso a la Mesa y al Ejecutivo de la AUF. Sin embargo, puertas adentro del vestuario el mensaje es unívoco: la verdadera fortaleza institucional se convalida con resultados adentro de la cancha. La cita ante Juventud representa noventa minutos de pura exigencia para consolidar la ruta hacia la consagración."
     ]
   },
   "portada_visual": {
     "titular_portada": "⚡ La Previa Aurinegra: Peñarol vs Juventud en Estadio de Primera División • Camino al Título 2026",
-    "bajada_portada": "Peñarol prepara el duelo Peñarol vs Juventud (Sábado 30/01/2027 17:00 hs) en Estadio de Primera División por Campeonato Uruguayo • Torneo Inicial. Tabla Anual: 69 pts (+25 DG). TV: VTV Plus / Disney+ Premium.",
+    "bajada_portada": "Peñarol prepara el duelo Peñarol vs Juventud (Sábado 30/01/2027 17:00 hs) en Estadio de Primera División por Campeonato Uruguayo • Torneo Inicial. Tabla Anual: 66 pts (+24 DG). TV: VTV Plus / Disney+ Premium.",
     "cuenta": "@oficialcap",
     "ubicacion": "📍 Estadio de Primera División",
     "categoria": "partidos 1891",
@@ -40,19 +52,127 @@
   },
   "preguntas_frecuentes": [
     {
-      "pregunta": "¿Cómo llega Peñarol en la Tabla Anual a este choque frente a Juventud?",
-      "respuesta": "El conjunto aurinegro lidera la Tabla Anual con 69 puntos acumulados, por lo que una victoria resulta imperiosa para mantener distancias en la pelea por el título."
+      "pregunta": "¿Cómo llega Peñarol posicionado en la Tabla Anual previo al duelo con Juventud?",
+      "respuesta": "El Carbonero encabeza el acumulado con 66 puntos, lo que le otorga una posición de privilegio pero también la obligación de sostener la regularidad para adueñarse de la ventaja en la definición del torneo."
     },
     {
-      "pregunta": "¿Qué bajas y movimientos de mercado condicionan el armado del equipo?",
-      "respuesta": "Se confirmó la no renovación del contrato de Lucas Hernández y se avanza en la transferencia del zaguero Nahuel Herrera hacia el fútbol europeo, obligando al DT a retocar el fondo."
+      "pregunta": "¿Qué impacto tiene la llegada de Nicolás Vigneri al cuerpo técnico aurinegro?",
+      "respuesta": "Su incorporación aporta solidez al equipo técnico de Méndez, enfocándose en la metodología diaria, el análisis estratégico de rivales y la optimización de los circuitos de juego."
     },
     {
-      "pregunta": "¿Cuál es la premisa futbolística de Marcelo Méndez para este encuentro?",
-      "respuesta": "El nuevo entrenador busca un equipo de presión alta, transiciones rápidas y mayor voracidad ofensiva, apostando a un planteo intenso desde el primer minuto."
+      "pregunta": "¿Cómo incide el frente dirigencial en el presente deportivo del equipo?",
+      "respuesta": "La conducción institucional avanza en gestiones clave con la AUF y en la planificación del plantel para la próxima temporada, manteniendo al grupo de jugadores blindado y enfocado exclusivamente en la victoria."
     }
   ],
   "noticias_fuentes": [
+    {
+      "titulo": "Nicolás Vigneri: el \"amigo\" y \"gran profesional\" que jugó con Méndez y es la primera alta del nuevo DT de Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRy1PdmJ1OW5lOVh3YnV3QWZIVlRRWEZ4WFpjX0pYcEZiMnRnZjl3aGpVY080XzV1cnNwMjZvNkg0MGJfWmozeldNbFhndGZ2N2h5WEZCelJ0UjJiNF9pOUpYS0NlZGpTdkF6NUVONWFNQzRGVWphajNFY1pKN0FaLUZBMlJoS2FPQWNXTFNrczA5bngwcFBhZ3poNjhHTzVXY0VicmJlZjQ5aWhZYklya0NGbUFfVWVPaHZlYmE5S3drMmhDLTNvSTNaUTQ2Z2hHWlhLVVpSSmM4MG9HZVdXQ0dyaw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 19/12/2026 a las 03:46 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "19/12/2026 03:46",
+      "fecha_iso": "2026-12-19T03:46:41-03:00",
+      "fecha_raw": "19/12/2026 03:46 hs",
+      "antiguedad_horas": 3.8,
+      "timestamp": 1797662801.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol vuelve a la AUF: plazo para integrar el Ejecutivo y el elegido para representarlo en la Mesa",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWHoza3RpeHpLX1J4QzczSGJhVGR4Vm9WV09RRkhFZEN6OGpMQjd2Q01oSVdUZ1NoX2hzeWw1ZEpSZ2RHNUZoUk96YzgxWDMySk5WLWhmQjk1YXAwMEFQeU4tNWlHTzNqWHdTV3JfUE9ZR053RTRmMEZUQVo5Z0NRZkxJZFl0QUNPbjl4Wk5lajZHRU5SOTZZUmxPVTAtcEhFamNlZlU2ZFpwTWN4NGZyczZkRWVDajZWTEZlY2Y0TlNLNFF6MlVIeERfWjFpX1NHUnZJWGNRTQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 19/12/2026 a las 03:20 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "19/12/2026 03:20",
+      "fecha_iso": "2026-12-19T03:20:48-03:00",
+      "fecha_raw": "19/12/2026 03:20 hs",
+      "antiguedad_horas": 4.2,
+      "timestamp": 1797661248.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Rubén Bentancourt reconoció el mérito del título de Peñarol: \"Ganaron la Anual y la Final, son merecidos ca... - DSports",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNY2lUZ091RW1oalVONWdJYjM1NE1MenJxX01rcmF2WHVSYm91d2xIdGUwUk8yLTFmX2haSjFOUUpRSFBaSzd4OGNCM0V6YVNpZC04SzZUclNJajNtT0dHV21GM0p1MHBPTUk3RTY0QjdZVTJOVlVqUlo3YXlvNkVIbkNVb0FPcTBrN0pySl9UZjVENTZoUnJxNk5SNkh1QTdDOHlQOFBhTHA2QXNOUnI3Tnd5QzhqVjBKZXkzbDlhdkk5bXl1S1BEdldPdXVhclJYaDgwNGM2d3BhQ29hQW85SWR5WTdUSlBwUS1jV0c4UlY1NmFYRDR5WEtCZ9IBgAJBVV95cUxPRW5waVIzWHpnUktMWGQyMVgwWDdNRi1GVlRNV0RiSEoycnZ0dmJkMDhFa2ZqUnlqc3VfejlyODBPRDZoRGVXdWZCX2RVa2oybHRNcUZKNks1TTBLM0xXMzQweWk2NnhnS3Q4bXQxa2l0TG5Xdm44aGU1UzB6anVIdE91UTFSUkdZOEJOR2V2VmRWS0RTdjZrX2drdUxXcW1MOGpzVnd5NFhPOGRYZkFCZk1TdEt1Y3MyOEx3TEV0NGh1OFlaNlN5OHgtazhEOG5ZN2NIdkIxMDdQMTFEdWNoOGpFTE5GZGlOOWI0WXFzdlhWa1dBMlRUbTJ4NEtVUUR1?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 18/12/2026 a las 23:21 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "18/12/2026 23:21",
+      "fecha_iso": "2026-12-18T23:21:07-03:00",
+      "fecha_raw": "18/12/2026 23:21 hs",
+      "antiguedad_horas": 8.2,
+      "timestamp": 1797646867.0,
+      "peso": 1.05
+    },
+    {
+      "titulo": "El nuevo mapa de juveniles en el fútbol uruguayo: las SAD se imponen, Nacional y Peñarol resisten, el salto de LSM de Suárez y Messi y cómo quedaron las divisionales para 2027",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQVXBzUlhZZjBCX0RsdE5xZ3MxRF8xaTBTeHczeWlGTHlKNTV0bGlteWt5UFQyRnNXRmVQMElfc3ZXSW4weHUtbWJSTk9peVZmZG53WHdhMnRPeVpUdEZ5ZnVDYm5XVkk2WVg4NHI0TDZYeDkxMFRqSUZtUl9VdkNmUnYwMnJmblVMMXQyODMxd3FTRFBPc3N3bTJjazJfdUNJTnN4ejM3ZHBZOUV4bTF6ZTFWNGtPZzN6LXEzQ3AzeHdNQUl0blBEV09UOVFHZThqMEw4UE5fNWp6a1g0MUJrX3psMk1icjNIV1dxZkgxWDlrT2ZtWkczZW54R2NGYUVmRDRNTkJQeGkzTmJ6b2JfckVUS1FGVnFudU9sWkhpM2h0d3Zoc29V0gGsAkFVX3lxTFBRQWM3cF9kNmtMNGxRLThfR1A4a0ppWFI4SVNyZGZlQzBzX0FfT2pNdVBINkdiYUNzNVI0cFlSaXcxVE9kQVlDT1RlSTNJb0JGcmRWQk5yZEhrbndncDNSeDB6eGNHOGhSSnNzclBoV0FvU1ZuMjV3Q0k2Tnpua2tXYjN1V2tnNXBMTS1OdWVhb2U1dU4yMDE1cm9nR093LVNkbWxpUEtSVW1FM1lzSDRVZU4tSm9WRWJFU2Jna2hxelBwT1hIV3c2RDhJaXBGNmxCWEJ0YXN2aEEwQ0FUMDV0WXVObXI1LUlVSFFRWFFmazRxdURKc1VxdkVZVlJGR2VZMndlVlpHd2JQTDFMVEFHSkhLSGp5QmdJQ1JubUNYaGZqY0txOURQcjFwVQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 18/12/2026 a las 21:33 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "18/12/2026 21:33",
+      "fecha_iso": "2026-12-18T21:33:00-03:00",
+      "fecha_raw": "18/12/2026 21:33 hs",
+      "antiguedad_horas": 10.0,
+      "timestamp": 1797640380.0,
+      "peso": 1.05
+    },
+    {
+      "titulo": "El segundo mensaje de Solomita como presidente de Peñarol: cambiar el estilo y el rumbo político que Ignacio Ruglio le dio al club",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcmdOT18yaVdCR3hPektOWkNrYU1BWm5UNnU5bkxUazNyVjBtUC1pdXFHOF9USk91OWQyZmFJRUhFMDZIM2tUQ29UTzlmYnRyRnRjZUVRYmF6LWNUVHlWRUdPT2VfWWNzdmYxV2tIMGJIaHNRZUd5X3hXQkZacTlpVElaZTJ0WC11Y1pDYmhLRWgtUHhVbG1Ob2ZYZEx4T1ZMTHRJelFXNkhhRTdlT1NHNDNId0FHUjFnZ0ZoVVFPNGlJQ240Y3poTVN0aDZmYVpBZkpETnBDZEltUFRxaFVVZXZxUG5xNHVNS0NrbU5ldUw4UVpwcUFLTU5Rd21lVzJPSHfSAYcCQVVfeXFMTnljX3FMMVFDR05UOHM4QUpTc0dLU2xoQjVGNGRzNDFtMW9mbFVCUHhUODduSC1aOElPaDhRRExiUHRWZlNhSUZzbTNjZlIySG1aeHk2Z21jVlZubHl4aTdNV09GLVRDWGVaTlEzenc5Um9GV2hFY2VkM1NoWGstR1l2NnhQSkxVNlBkdzVCemhMYjRqNi1lUzhfUnRJOTBpLVlwdmJSRDM1UDkzTEpBUmFYOEdsTXk0X3ZETXlPeTFkWWVMX1lFTE1PTldISUZnd0RRc3p3WnJrM3NSYmRHa1JoMEZ1TDQ4NUlMSHZuSFRPeWRTNktXbGMzTlRpTTNka0dMLWRERzA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 18/12/2026 a las 18:46 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "18/12/2026 18:46",
+      "fecha_iso": "2026-12-18T18:46:00-03:00",
+      "fecha_raw": "18/12/2026 18:46 hs",
+      "antiguedad_horas": 12.8,
+      "timestamp": 1797630360.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol tiene un acuerdo de palabra con un exjugador de Nacional, para reforzar al equipo en LUB y BCLA",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb0M2Z0d5bzFtNk5HSm9WcWtYekhjZGVGeHRUYjB5a2lkSHNJTVJ1X1ZLSjlTbVZBMDN4S2RJUkxYQ05xT2Ntalp0bXcxeUpwVWlRZHcxeFBSRmNiZVQteU11cXVtcEhhTUctM3NuUzR6Q1R2M1c1SXY2QXFxTDZEXzI4UmtHQVRiTUNTS2xMa1dyYUc0eUE2S01BaGtabzBIZFRuOE90eFktY28tTXNNdC1HZUs4d0dKNW9vYkx2WVNwWXhaS1EzRm9jRDZvVm9kUkVsNW9lbFhadEVDT013cA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 18/12/2026 a las 18:26 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "18/12/2026 18:26",
+      "fecha_iso": "2026-12-18T18:26:09-03:00",
+      "fecha_raw": "18/12/2026 18:26 hs",
+      "antiguedad_horas": 13.1,
+      "timestamp": 1797629169.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Nacional y Peñarol: bajas confirmadas, los contratos que vencen y los puestos a reforzar",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUTBkeGh6SFZ0NTBoX1hrMXJoRnpPWkpfTWVJUDhubHN5SHh3Z28zVUtOXy1ocjlsNTJpUnE4LTRwMVRFZkhBa3lIdF9Jc285U3diVjBaTGgxOE5mOE4tVThKZ3Z1WXlIRWRJVHRIUHVrOGlJSTJCdUhKSGtMM3JvdmFpdVdvRVgwekdPbEdFQTlDUEJYQ1lLbmlUYjNoZmtnYmY4RzExN3lvbGNiZS1WdjAxdXpPRWUtU2Vyckt1Nl91WFpvSC1IUWpoaDZzU0XSAfMBQVVfeXFMUHVSTE5odWxKcDEwRnZPamgzVEtJZnBfTTMxUVJQUmZrX1RtRDRiS3AtNXhFTlQ5X0d0VjBxRGJwVXQ4OVZzV1M1ZmMwQVppbkZvZW5VVDgtVmdmOTVPV2NQbVl4cHQxazdBTUVvWVo4R2RBRmNZOEdCd18wdVVDR09HQnBsRXZfVjE4MlhpLThzNk5lQTdlUTJ2Q3N5TW5laWtBTi1jNWVxSFFlSC1IZzl4TjRHT3VfODR3R0xEcFFVTklkdnRGZU9tSTA4a0tDOFJuR01aa2V3RGhOcURVLWVJRkJfZDNSWkhwLTVfSTNVTUpv?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 18/12/2026 a las 11:53 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "18/12/2026 11:53",
+      "fecha_iso": "2026-12-18T11:53:00-03:00",
+      "fecha_raw": "18/12/2026 11:53 hs",
+      "antiguedad_horas": 19.7,
+      "timestamp": 1797605580.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Peñarol y una reunión clave para volver a la AUF: quiénes participaron y qué valoración se hizo del encuentro",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUnJ3MXVlM1dMRHY3N1Y0RHgyM2lTdFI4dmdWVzJDbFRhbUZ6Q1hjX1phRnJwbmM2dG5CNEhSTlZYYzluQmlmd2xfRDlWMHp3VUlfa1FzOWNMZ29qaUdELTJZZVo1Z3hiNjFmMXRIVHlDMVJELS1CN0V1U2tvQUxzVlE4VVBhN1g0MWt5VFlmRF83STQ5eFZyNWNudEN0ZUZRckZSNHJZVHZuSG42UkxuZnh6TzVXWmRFQXpIcXM3VFFtSVZnR3BPb0lmZGdLaVRaS2s4RTV6V29xYnlFNVZBczZzQQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 18/12/2026 a las 09:47 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "18/12/2026 09:47",
+      "fecha_iso": "2026-12-18T09:47:07-03:00",
+      "fecha_raw": "18/12/2026 09:47 hs",
+      "antiguedad_horas": 21.8,
+      "timestamp": 1797598027.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Primera reunión entre el “nuevo” Peñarol y AUF: el elegido para delegado y vuelta a cargos",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZmViRWtXcGJDSGtQZWJLVjBrMFRhcXhDb3IzZGQycmtfX2k1TTYtNjJHNkc5ZWNZYXVVT3I0enR3RlJGVFVyTmFlUThuTnZLYjNMOXZZOW95bmo5dkVkRU9uemNSdk9WV0RYU3UzdnNtOUNTTHptYXllcDNOb2tkRWl5bTVkdGFpalIwczE2UWg0Uy0wTFRNRVVwVmFPWDRhSlV6MG5BdndKTU5nOVJjZjI1VG45dGVRODhwTGFWWFJVcHVhUFM4VG5HUXpNVGhJ0gH0AUFVX3lxTE5jTjBHRHQ4cU5EU2hQTlYxR2Z1aEZycGhJbzVXTm53OFNKbkw3ZUNvOWtBQ2JySWI4OWNfb0lxRlFKa2pEenVaVURRdGlxTG04Vmk4QlVzMWhhR2htYTduWFZweU9vcEdkNlNJMm5vQzJGZFVub2pkbUdITjFGV25jbVZ4ZkVTWjNJT212OV9JbkkwbzVoMTlXQVF2YmZ5LU8yZFB4Q0REVDU3azJTYkpBVXpKdDh2VnU4azFpNERBOVNnVW5WX1NYRTR2TmE0Z1VxVDM0UWJ4bWMtUnl5dnJZSjlGYTFhc2o5S0kyWDk0YkVZc28?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 18/12/2026 a las 09:11 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "18/12/2026 09:11",
+      "fecha_iso": "2026-12-18T09:11:00-03:00",
+      "fecha_raw": "18/12/2026 09:11 hs",
+      "antiguedad_horas": 22.4,
+      "timestamp": 1797595860.0,
+      "peso": 1.2
+    },
     {
       "titulo": "“Deja huella”: Peñarol se despidió de Lucas Hernández, que no será renovado",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb1oyVFBrNjh6eWhYbVFHUWlOWWlXaEZlUVhocEZHUUVpWEwtdTBXMFN2Q2dVZjlrMk5SNDAyX2JsbDBWYkVwbTJPN2dFcFdiWDJ0Y0VUeVk1Qy1VNVNmZ2d3ODBaNnpXWXJNQ1cxU3ZHR3RVb1V0RFY1bmFMMzN0OEl5WWQ1NHF3Wk11SDFOQTlrdkp3Q3VhM3hkR21sSjNhNHhXZm9BaElBR2dpRFR5dVNBVS0xb2dKaVlRNWlR0gHiAUFVX3lxTE9HVFVSYk1zckVOUGhDdzRIUXhYN1N5Qnl3SF9LREFrMEFEMGRSdms3eUVZYkxNMzFRLTV5T1M5NW93SEVkWl9mYmhRbnp3LTJJME5qLTNhSU16cFZmY3FUS05CVFVRYVBuZXdqUFhxY1VubHNFcGpGX2JkeW5hU2pMQ3ZBQ2pvb0hfcnVTTUhKR0RzZjVmM2VNZnFtRVlobVRzLWtNdUtlUzRoYWRKLTByQ3o5dkJSeE9qSFdaT2JpZ0Qtb24xbzd2SU9uSWxTMDZZNUczQTlSb2pwOUtIRklMRWc?oc=5",
@@ -61,117 +181,9 @@
       "fecha": "17/12/2026 18:06",
       "fecha_iso": "2026-12-17T18:06:00-03:00",
       "fecha_raw": "17/12/2026 18:06 hs",
-      "antiguedad_horas": 13.5,
+      "antiguedad_horas": 37.5,
       "timestamp": 1797541560.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Rodrigo Rey será el nuevo delegado de Peñarol ante la AUF: qué implica el cargo que deja Julio Trostchansky",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlA2Q1hGNmlyMTNZUWRDTVg1VEhUcUI0SEtNMUp1MGl0TVdZT0RoODZvWUQ2dGNXQVZOZ2NBdEIxb281UnpNdXRVaE1DRGw3N21sUUpudDlfaXFuTE1IVTJNQWx6Q1NLeUpzS0o1WWFGU1lubXBMRlpUbVREUmNWOXk5MktFbEN2NVUtRS0yNzBDQURWOTd3VEh0Q3JVUUx0dFVGNzRueVNIWFhSazFZSWJETWktRy1kQzNTcmJNNXpodFNkaE94d09ZTjdGQlRwSS1nTFN6RW9pTTNjQ2RzUw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 17/12/2026 a las 17:32 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "17/12/2026 17:32",
-      "fecha_iso": "2026-12-17T17:32:32-03:00",
-      "fecha_raw": "17/12/2026 17:32 hs",
-      "antiguedad_horas": 14.0,
-      "timestamp": 1797539552.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol: Nahuel Herrera cerca de ser vendido a España y los jugadores que evaluará Méndez",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSGdMdWVKd21kV1NSdWIwcmJDTV9WT3N6TzdUZmliek41ZTFwSW80blFxZmJSSG9kdUdJeHFpMDVQSUM5X0NJR0RiMmFvNDJ0RW1xMWp6bWdHaXF0RmJnZ3FPcHQ1dVoxWDhBVE14TVFCcmp6bTk1bTFtY2xHOG9Gd0ticUcxeldQUEQybFFqc2haSTlEem1yUjM0RFNieFVRUU1Wd0ZjYnhVOVRYMVB0czZGX0xZTHYwTDVCMmFrZnlDMVhNcDRhQ2M1MEttOHd0RXfSAfYBQVVfeXFMT21pMHdmSWJKN21tak1RejBsanBsR3hzMWZyZU1KLWJNRl9vdFlBSks1MVB0WTc0TGVzVUFIM0t6eFpIdXk3aEhRWEFNMjFtTktHRjBaZzF6V3gwU0R2RG9FYXFMREg1a0NVTXFCbm1sekF0ZW55T1B6WnJGZVQ3NEdQb2pfQ0dYYzRkeV9hT1hIVVZHaEJ1dzltWDNybFE5allXWjhPME1yTEUxa3ZuNHV4THgwZWlVaFloZ09yb24tbE5mdEQ0RTZqM3JkMmFLUmZTanZidk9TQkpXQ0JXSnNFSkd4a0VmejNVYTJ6Z3oyWXpoZV9R?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 17/12/2026 a las 10:20 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "17/12/2026 10:20",
-      "fecha_iso": "2026-12-17T10:20:00-03:00",
-      "fecha_raw": "17/12/2026 10:20 hs",
-      "antiguedad_horas": 21.3,
-      "timestamp": 1797513600.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Peñarol avanza en la venta de Nahuel Herrera: el equipo europeo que lo quiere y cuándo podría dejar el club",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLWhuNW5lOTQxM0YzZUxVc2lCVE1ISFpVSUJjYmtfU2Y3ZS1EaGJycTdxVVFSTlh0dnhMWmVWSWoyUENJdm9MaVNFTEdXNTZIcVMyRE5UNi1MUEhWZkZjU0U1R3pReXFZb3NUNmlULW1id2pzTVJvRm9mSklRcUM0S2hqRkhFOURRR1dGdmhaYXFxQmVwU2FLYlV1UXE1S1JZTC1icU94bGN3MldEZ1ZGVUptUXNITFc2NmRzeVVGNDhPNVEwSEUxNzVsaF9xa0p2R0YzSUhuaFhMVW1DQm8zaQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 17/12/2026 a las 09:15 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "17/12/2026 09:15",
-      "fecha_iso": "2026-12-17T09:15:22-03:00",
-      "fecha_raw": "17/12/2026 09:15 hs",
-      "antiguedad_horas": 22.3,
-      "timestamp": 1797509722.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "El perfil conciliador que Solomita ya empezó a mostrar en Peñarol y el fuerte mensaje en la presentación de Méndez",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWG5UNmpabEYxOE5JZHZURG04SEVhQkhpaUFxd3p1ZmNvRk9hdlBaS0hOd202QzF3MUdDWkwtVjNYc1ZZYVpLc0tWZkNfLVRaYnB5MG1pbjZpLVprSzFqLXhGeGVYVFlTb2hob2R6dXlQMkxXNThRWlFfWXBDbG1ESlFrMFZoVlBhSjdyUktzdlJZQnhyZG9XX2c0aEtvTmd1dXBHS2VsajRqcEpFZFh4dk51ZnE3ZVg2MGlWTTNFYk45QU1lV3hzWEJHNkdfVXppekxJak1XdDNLak1wWGpUWVR0OS1sRU1uVmhn?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 17/12/2026 a las 03:05 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "17/12/2026 03:05",
-      "fecha_iso": "2026-12-17T03:05:19-03:00",
-      "fecha_raw": "17/12/2026 03:05 hs",
-      "antiguedad_horas": 28.5,
-      "timestamp": 1797487519.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "“Que explote todo”: Marcelo Méndez pisó el CDS y dijo qué espera para su debut en Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa2F4cEJHXzlxU0JYQzBkZF9EMXNJZWZ3UVI2WTFBNmo5LTc2SEdMMFdzWWtKRmJnbFVBQmcyWVpLOEVKZ0RSTnZ6a0hXWUNGb3ppelhwWWg3OGdNdWhwOU1CODFhb2E1eEF6QVdmeno2SWJSWlVWYkM2aUxQVjZsWENoM1Q2a0tYVFZ3S1NYZXNraFBTa0JrbG5tcUhaMGR3cmxKc2J0VmtOcXEyczFqX05oeHEwTWpsUy1JTUdZY3JpS29BQ2QtdTZzcW1vTlZ2OGc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 16/12/2026 a las 16:23 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "16/12/2026 16:23",
-      "fecha_iso": "2026-12-16T16:23:00-03:00",
-      "fecha_raw": "16/12/2026 16:23 hs",
-      "antiguedad_horas": 39.2,
-      "timestamp": 1797448980.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Lautaro Ultra, el joven que pasó de Peñarol de Dolores a Croacia en tres años y representa a la selección uruguaya sub 20: \"No me esperaba todo tan pronto\"",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOQ0VaeHNGRl9aSnVGcGNGOFdwVDNESGI4eVAzRDJNZURxdXhEcXd4NjRxcXNMeFNpb182enlHMHhETGFNRFZPdFpvY0pTcUNOTnpYd3ZzM2oxZjY5cmd3UmZpbjhJR0Q2bjg4SlBhWGJGUjVFakJEemV6NGEtRWxUQmE1UjJQWnVQQjRxM1g2RzYzbjl2dXJRaDVILUs3OWRTSVZpTnBEVVRoeWUyMV9ZTVBCNTd4NDNuUVpHbnltdklzelBFVFM3RUVPaTJLNWJ6dEpKNmpwVWZjT01YUzdoYzNRdkxfRlpITnczZFUwUE16bkxsYVdVX2s3cVMyM3FvTTBRV0JuQWdhWDBuck5OYnFaaXNOS3dP0gGeAkFVX3lxTFBCNHhlaHp3cVprcVZYZGJoRm92WEZsaHJCQ1RqTU85Y0Zxa2Y0MThBU0pQVDdWU0o3Y3hQaVpMUUxzLTEzakc4X2FLY0F3NHBoalZpTXBTM1NFci1UQ3VDRWw1UFAyUTFKNDFPMWxUQUZzVDBBZzRtRE9UdFU0UkZRaFlMbnhpVWh2M0Rsci1fbEVCRFNZdzFRWG8wYUNhd3M4WmgzUVBsbnZWTlNCUU9pcExFNld2WVFRUEkxM0ZWRmo5cFVrQl9HOVBYZEctc3pRajJlYjgtbkF4ajlnRi1nT0dtbzZxMHJFbm5iVE5BRmFGZUZPcDRkNnZ3ZTRNUThLWVRHMjFMczVKZGV5QkEwYTlSd3FZbGZqUzNHN1E?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 16/12/2026 a las 15:06 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "16/12/2026 15:06",
-      "fecha_iso": "2026-12-16T15:06:00-03:00",
-      "fecha_raw": "16/12/2026 15:06 hs",
-      "antiguedad_horas": 40.5,
-      "timestamp": 1797444360.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Los campeones uruguayos en Juveniles del 2026: Nacional salió campeón de la Tabla General pero solo ganó una categoría, y Peñarol se llevó dos títulos",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPOWtBYUZScUxfZVNCZmJjQ3BtNzYtZ3RTRWlqYzYxS1FLU2pyNDlLc01Yc0V0eFNzc3JfcU1Bc2dqYU81WnNEeldaQVl6MS1SOG1tbnl4cDd4QWFMZWJBVGcyeTNaM184S3paTnlidkk1QXUyVkU2a1ZnTV9CTm1heFhuUHJjWlBYcm9kQzV1Z21rbGtwZzlxc0NIVlVzaG12N0dPbm93blgzRnBPRkhPeFFmQlNRWG1aWmMyclN0djNLTkM5VlN5ajJrQWs4aGh5VEVxQXlDamQ4bmN2VEI1aXdwa1J3ZXg1eExaLU5pM3UtQWptcHhCUy1lY09EUkQydzlXdWNJSHhQSnVoamo1cFpvcm9lbzRLaHfSAZ8CQVVfeXFMTVdSd0o5Z0dGU0UxZkJ6aWxKN0x3ZzI4RGN6Nnk4OE5kM2FSQUpSRHlvN2xZbmlvQVlHX0gwUTlQci1GakJJbklCdlp0TEg0c3pocTFpUUZNWjZ3MTItMVJwSzNNa21fSDlBZEQ4eEQwSmxqM3R5NHZsQ1U0UnF1ejktWGhJTU5jU29IVFBBYV9uVnFodFI0WC1wODQ2UXk2YU13UUZZR0UyZVFSaUxGTkVkWWliMS0tMzNxU0R0NVpfY3pRYzZSS28wLXBHT01mN3R6aVIzTHd0SXJGdGU0SEgyVTFYLU9XR3M3NjVmYzhZMnNhcjNDbjJCOHRuU01WWlZzOHVyeGwxT0pQQnYxT0ZFd0s0bV9aSkVPeUk4bEU?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 16/12/2026 a las 10:15 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "16/12/2026 10:15",
-      "fecha_iso": "2026-12-16T10:15:00-03:00",
-      "fecha_raw": "16/12/2026 10:15 hs",
-      "antiguedad_horas": 45.3,
-      "timestamp": 1797426900.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Maxi Olivera habló de la posible renovación con Peñarol: “Su idea es contar conmigo”",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQU1oWEJRUkQ5ZU9USTFuWWZyMHdWRi0xMzdqMDBoMHZNbDRDVjktaUdMdmJrRUtXYWMzWFc1RmpvcUNJYTkxSlBVUDRjX3NiSnk3R3dZZ0NTb21DNlVCazh2WFFHU3AxdFV5ZUpTcHNsTFNrY1FUU1hFa2Q1c1BFSUlhaDZNRjV0Vkx0YklIdUs0LUJnYTY5bUMtR0pWa2UtcHhJaXEyeG10eGxWQVEtOHY0RDZ4TWgxaUFhazh0OFNhWDVJN0RPZnA5SdIB7wFBVV95cUxOUGI3RXRhWklrcTM5OE9hZkRCXzd0Ri1QM01KeW9yMmlfYmdkT0lnU2tUOEprVFppcjlGOTlCUWlXbFU4MEp2Zzc4a1FEWkVwWmkzdi03WUF5MF8wYmcwdGk0WFBnZ2ZiRER0Rnh0b1VqUEpJYUpOaU1XdDdvNFNYbGJkX1diQ0VEZEJ2am5HLWRlLVA1WkV4RkR3anRRY1p5Q2gwWGR1d1dQLWQzQktfV0xOQkNsenY1UjA2ZGpkX1hCYVpkbThsbmhKYVNBWGlNYkZvNmw0anFxaGsyVHJkMmR1YlB6UDVyZnQ2ZjQ5aw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 16/12/2026 a las 09:00 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "16/12/2026 09:00",
-      "fecha_iso": "2026-12-16T09:00:00-03:00",
-      "fecha_raw": "16/12/2026 09:00 hs",
-      "antiguedad_horas": 46.6,
-      "timestamp": 1797422400.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Maxi Olivera sobre su futuro en Peñarol: “Lo tengo que pensar porque en los últimos meses me explotó la cabeza”",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNc3VpT0E0enZ2Rm9pWGNZS1Z5N29VQzAtNkJXMDVzbzFOaHFjOHJYLUlvYWdZZmczSjhwQjVQVFllaG1GQjlJOTdTVTNjdm9SLWpEaEt3ZU9CNl9mNTVCMjFVcW5mS3JGYl9TUkVMZUMzVUl5NXZKNkJXZ2JHVWFPTGF2YThpVGVWeUNiYTB1NUJDVUZxTzZ2Zk53NUlZd3RQUkNQWjdfQzU4bS0xR0p5ckdRUzJ6M2VWVDNkdldOT2FRUW03YWtRMjlxSDN4YUNDdFMyS3Q4RWVLLXhzSWpSSGo0MA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 16/12/2026 a las 08:36 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "16/12/2026 08:36",
-      "fecha_iso": "2026-12-16T08:36:28-03:00",
-      "fecha_raw": "16/12/2026 08:36 hs",
-      "antiguedad_horas": 47.0,
-      "timestamp": 1797420988.0,
-      "peso": 1.25
     }
   ]
 }
