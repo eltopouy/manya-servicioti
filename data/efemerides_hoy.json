@@ -1,96 +1,74 @@
 {
-  "fecha_consulta": "19/12/2026",
-  "dia_mes": "19 de Diciembre",
+  "fecha_consulta": "20/12/2026",
+  "dia_mes": "20 de Diciembre",
   "fuente": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
-  "total_partidos_dia": 9,
+  "total_partidos_dia": 6,
   "partidos_historicos": [
     {
-      "fecha": "2020-12-19",
-      "ano": "2020",
-      "rival": "Danubio",
-      "goles_penarol": 4,
+      "fecha": "2000-12-20",
+      "ano": "2000",
+      "rival": "Cerro",
+      "goles_penarol": 3,
       "goles_rival": 1,
-      "resultado": "Peñarol 4 - 1 Danubio",
-      "torneo": "Torneo Intermedio",
-      "estadio": "Jardines del Hipódromo",
-      "goles_detalle": "Matías Britos (P) 9', David Terans (P) 38', David Terans (P) 43', Martín Comachi (D) 63' y Agustín Álvarez Martínez (P) 89'"
-    },
-    {
-      "fecha": "1984-12-19",
-      "ano": "1984",
-      "rival": "Defensor",
-      "goles_penarol": 2,
-      "goles_rival": 0,
-      "resultado": "Peñarol 2 - 0 Defensor",
+      "resultado": "Peñarol 3 - 1 Cerro",
       "torneo": "Torneo Liguilla Pre Libertadores",
       "estadio": "Centenario",
-      "goles_detalle": "Fernando Morena 27' y Eduardo Acevedo en contra 44'"
+      "goles_detalle": "Darío Rodríguez (P) 15', Martín Ligüera (C) 20', Carlos Bueno (P) 22' y Cafú (P) 64'"
     },
     {
-      "fecha": "1979-12-19",
-      "ano": "1979",
-      "rival": "Rayo Vallecano",
+      "fecha": "1995-12-20",
+      "ano": "1995",
+      "rival": "Liverpool",
       "goles_penarol": 2,
-      "goles_rival": 2,
-      "resultado": "Peñarol 2 - 2 Rayo Vallecano",
-      "torneo": "Amistoso (internacional)",
+      "goles_rival": 1,
+      "resultado": "Peñarol 2 - 1 Liverpool",
+      "torneo": "Torneo Liguilla Pre Libertadores",
       "estadio": "Centenario",
-      "goles_detalle": "Venancio Ramos 40' y Rodolfo Abalde 91' de penal"
+      "goles_detalle": "José Enrique De los Santos (P) 11', Néstor Correa (L) 77' y Pablo Javier Bengoechea (P) 85'"
     },
     {
-      "fecha": "1976-12-19",
-      "ano": "1976",
+      "fecha": "1986-12-20",
+      "ano": "1986",
+      "rival": "Defensor",
+      "goles_penarol": 2,
+      "goles_rival": 1,
+      "resultado": "Peñarol 2 - 1 Defensor",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Luis Franzini",
+      "goles_detalle": "José Perdomo 15' y José Herrera 22' de penal"
+    },
+    {
+      "fecha": "1964-12-20",
+      "ano": "1964",
       "rival": "Nacional",
       "goles_penarol": 2,
       "goles_rival": 0,
       "resultado": "Peñarol 2 - 0 Nacional",
-      "torneo": "Torneo Liguilla Pre Libertadores",
-      "estadio": "Centenario",
-      "goles_detalle": "Fernando Morena (2) 41' de penal y 71'"
-    },
-    {
-      "fecha": "1974-12-19",
-      "ano": "1974",
-      "rival": "Danubio",
-      "goles_penarol": 3,
-      "goles_rival": 1,
-      "resultado": "Peñarol 3 - 1 Danubio",
       "torneo": "Campeonato Uruguayo",
       "estadio": "Centenario",
-      "goles_detalle": "Fernando Morena (2) 26' y 37' y Alberto Santelli 61'"
+      "goles_detalle": "José Sasía 54' y Héctor Silva 62'"
     },
     {
-      "fecha": "1954-12-19",
-      "ano": "1954",
-      "rival": "Rampla Juniors",
-      "goles_penarol": 2,
-      "goles_rival": 2,
-      "resultado": "Peñarol 2 - 2 Rampla Juniors",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Rodolfo Pippo (P) 8', Juan Manuel Romay (P) 15', Dante De Simone (R) 25' y Washington Puente (R) 32'"
-    },
-    {
-      "fecha": "1953-12-19",
-      "ano": "1953",
-      "rival": "Defensor",
-      "goles_penarol": 2,
-      "goles_rival": 0,
-      "resultado": "Peñarol 2 - 0 Defensor",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Óscar Míguez 17' y Obdulio Varela 34'"
-    },
-    {
-      "fecha": "1926-12-19",
-      "ano": "1926",
-      "rival": "Montevideo Wanderers",
+      "fecha": "1961-12-20",
+      "ano": "1961",
+      "rival": "Ferencvaros",
       "goles_penarol": 1,
+      "goles_rival": 0,
+      "resultado": "Peñarol 1 - 0 Ferencvaros",
+      "torneo": "Amistoso (internacional)",
+      "estadio": "Centenario",
+      "goles_detalle": "Alberto Spencer 44'"
+    },
+    {
+      "fecha": "1945-12-20",
+      "ano": "1945",
+      "rival": "Atlanta",
+      "goles_penarol": 4,
       "goles_rival": 1,
-      "resultado": "Peñarol 1 - 1 Montevideo Wanderers",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Los Pocitos",
-      "goles_detalle": "Pablo Terevinto (P) 28' y R. Borjas (W) 85'"
+      "resultado": "Peñarol 4 - 1 Atlanta",
+      "torneo": "Amistoso (internacional)",
+      "estadio": "Centenario",
+      "goles_detalle": "Raúl Schiaffino (P) 32', José Antonio Vázquez (P) 48', Raúl Schiaffino (P) 68', Carlos Gutiérrez (P) 82' y Yorlano (A) 85'"
     }
   ],
   "cumpleanos_glorias": [

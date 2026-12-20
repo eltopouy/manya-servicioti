@@ -1,10 +1,10 @@
 {
-  "actualizado": "19/12/2026 07:35",
+  "actualizado": "20/12/2026 07:35",
   "schema_version": "11.0",
   "fase_partido": "PREVIA",
   "estado_ciclo_vida": "PREVIA",
   "ventana_post_partido_horas": 48,
-  "horas_desde_ultimo_partido": 298.6,
+  "horas_desde_ultimo_partido": 322.6,
   "rival_activo_nombre": "Juventud",
   "rival_activo_slug": "juventud",
   "historial_file": "data/historial_activo.json",
@@ -1785,19 +1785,19 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 20.7,
-    "sensacion_c": 22.5,
-    "viento_kmh": 7.6,
-    "humedad_pct": 85,
-    "weather_code": 1,
-    "condicion": "Mayormente despejado en el Campeón del Siglo",
-    "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
+    "temperatura_c": 20.4,
+    "sensacion_c": 21.9,
+    "viento_kmh": 14.3,
+    "humedad_pct": 95,
+    "weather_code": 51,
+    "condicion": "Garúa leve en el Campeón del Siglo",
+    "recomendacion_hincha": "Posible llovizna en Bañados de Carrasco: llevar rompevientos impermeable.",
     "pronostico_partido": {
       "disponible": false,
-      "dias_faltantes": 42,
-      "motivo": "Pronóstico horario Open-Meteo disponible a partir de 7 días antes del partido (faltan 42 días)."
+      "dias_faltantes": 41,
+      "motivo": "Pronóstico horario Open-Meteo disponible a partir de 7 días antes del partido (faltan 41 días)."
     },
-    "actualizado": "19/12/2026 07:35"
+    "actualizado": "20/12/2026 07:35"
   },
   "minuto_a_minuto": [
     {
