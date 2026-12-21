@@ -1,5 +1,5 @@
 {
-  "actualizado": "20/12/2026 07:35",
+  "actualizado": "21/12/2026 07:35",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -66,28 +66,40 @@
   ],
   "noticias_fuentes": [
     {
-      "titulo": "Peñarol sigue en modo imparable y puede ir por varios récords de invictos a comienzos del año que viene",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbUxqLUg5MVpPdnFEQmFobGpXNXRZYkxkQUg5eUlwWGRWWW1JbUJtcWZXSFFpY0tDVkV6TW5BalR2YWNRSkJWSWctWFpfSzBtUFZOcGtNeG1CMmctN2VsUXVjb2NEQVE5YXlIb2NPZU9WZ013ZXdYZnVUeWYzQlpsTzYxcEVqVDZHY1l5OGs5NTdrZWxoWC1pNFRHMFg4enQ1WFI5YWN5c25VVUE3czFITnh0Sy0xaDVVelpqMDRPTzJYam9YQXlJYk5GZkpNZFJzRFJrRDZGbURybjFPY0E?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 20/12/2026 a las 04:18 hs.",
+      "titulo": "Transición del gobierno de Peñarol: cómo se divide la Asamblea Representativa que presidirá Juan Diego Ruglio",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWWpZN3dHYkxHSzZoUlNMMXV5WGRZXzVVRlVpX21tbl9rVS1aTXBGZG96VVJxaDE5ZWxMeGtqY0tuclBqLWx2SC0wbHhOYU9UQ2poTVV0YVNLMDBwdjhUTzJRbGF6THlJTzJTRTRiVlo1OWFXOW5Ea2NjRVJnREIxVEozMjRPcmo5Ujk1aE1JcmxLWHIzY1BGeWtjUDl2Xy1FRU1nWU5NczBvN3h5M3djcjFlWEF6ODRUaEtOQnJhUlpfTGFMMno2d09WanNoZUh5LVExa0Z5RHZCOHR6cnJmSzlCWQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 21/12/2026 a las 03:21 hs.",
       "fuente": "Ovación Digital (El País)",
-      "fecha": "20/12/2026 04:18",
-      "fecha_iso": "2026-12-20T04:18:43-03:00",
-      "fecha_raw": "20/12/2026 04:18 hs",
-      "antiguedad_horas": 3.3,
-      "timestamp": 1797751123.0,
+      "fecha": "21/12/2026 03:21",
+      "fecha_iso": "2026-12-21T03:21:11-03:00",
+      "fecha_raw": "21/12/2026 03:21 hs",
+      "antiguedad_horas": 4.2,
+      "timestamp": 1797834071.0,
       "peso": 1.25
     },
     {
-      "titulo": "Peñarol confirmó que no continúa Diego Laxalt, quien jugó solo un partido en el Clausura",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYV9BVWxUeW9uNUx1YmI5X2JjNlFmOHZ1Q19YWWxvNFJVTTl2T2M2UDVMeHdnUTkzemVhNXkyOFhLQ2ZsZlZwMk1sdmVmN2VGTmV6TTE3WlVObWxraUFGVldsWXV3bmdtbk9jT3dYQzNKWUdhMVBsWHZBUkw1YnJrVVR1WFR3Nmdfbk1Hd1BMUXBnLXRwTHRnc2NjN0RHY3d0SVpDdTQzVklOa1ZzdGdfWDN4M2I5MnMwdWNuZ3FleU03TmJUX2ZoTzVXQzNkaGVr?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 19/12/2026 a las 13:35 hs.",
+      "titulo": "Marcelo Solomita: posibles altas en Peñarol, Maxi Olivera, Damiani y la vuelta a la AUF",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSkhIVHd0U1BEZDhSZWpQemd5U1oxSVhqQkRvWXFnOVByZmpDSlhONnNiM0l0aF9VdGtESmd5WlRfRmhXZEItNzEzSUt5Mi1YZHo5dXJOWk9xVS1rZkJuWDRMS3ZQMHdLckE2SlJMdE92M2NieWNFU0dWX2ZXVmhERndEOXhJTUZvWGQzZ0IxaDBrbnh4TmRQV2ZTZnJDWkJGX053SF84RXdfaEFvU3BFZm43WnQzZHYyXzc4RGE2SUJsRFZIbnFaeExZaHjSAfABQVVfeXFMTkNLaHlUY1RaRXdhMHNhaHpmaFM5QXoxdHU5Ync4cDVXWE02a2VwaGVlUWoyUHF6S2tTUGExXzRCeV9rcGxFUlVJdWEwbEFSSEZPdHM4T2hteUhkWTFaa041ZmlDWExCcEkwaTFINWxsNS1aMzBlb1VmSklWZzFnOGRSdXpBR2dlMFBCTGVha2oxc0ZWYml2MjU0YzktUjJGcUF0ZjJyN0Eyb3Y5aHgtTTJYZ0RSRC1INkJoVEUxYUFTU3FHeTRmMjM5WDV6RDVsRDRsS2tmcmt3bURWU0JJM1R5dDF6LTByOFdqSm5ncllP?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 20/12/2026 a las 12:30 hs.",
       "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "19/12/2026 13:35",
-      "fecha_iso": "2026-12-19T13:35:00-03:00",
-      "fecha_raw": "19/12/2026 13:35 hs",
-      "antiguedad_horas": 18.0,
-      "timestamp": 1797698100.0,
+      "fecha": "20/12/2026 12:30",
+      "fecha_iso": "2026-12-20T12:30:00-03:00",
+      "fecha_raw": "20/12/2026 12:30 hs",
+      "antiguedad_horas": 19.1,
+      "timestamp": 1797780600.0,
       "peso": 1.2
+    },
+    {
+      "titulo": "Uno a uno: quiénes son, qué hacen y los objetivos de los 11 integrantes del nuevo Consejo Directivo de Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZkVLYUtwNlVGYWJCWVdzdjUwMFM5UlZqenhXM0xuanl1cmtUQlZ3LTRjaG5HTjViYmM4ZDJNNnBkVnE3VExEdWpqdk9oWlhJbEFQaTJQeXg3bUpVQ2dGMEROLVNIWjRCMmRSeFVtYWNyLTNWejhYZWkzMWZ6TVkyM2FJSEhwM051dXZZZEJWTFpzM1BuREk1Sk9mSld1ZnZnS3VXcTU0SXoteDdiSHh1R0IzS3BWX0oxY3g4MXQ0Smg3M0hJdENmZ28wVDRuM0kyOVYtQUlsT2lwc1JaRjdYM0FfMA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 20/12/2026 a las 03:05 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "20/12/2026 03:05",
+      "fecha_iso": "2026-12-20T03:05:41-03:00",
+      "fecha_raw": "20/12/2026 03:05 hs",
+      "antiguedad_horas": 28.5,
+      "timestamp": 1797746741.0,
+      "peso": 1.25
     },
     {
       "titulo": "Peñarol hizo oficial la salida de Mauricio Lemos, a quien se le terminó el contrato",
@@ -97,7 +109,7 @@
       "fecha": "19/12/2026 13:14",
       "fecha_iso": "2026-12-19T13:14:00-03:00",
       "fecha_raw": "19/12/2026 13:14 hs",
-      "antiguedad_horas": 18.4,
+      "antiguedad_horas": 42.4,
       "timestamp": 1797696840.0,
       "peso": 1.2
     },
@@ -109,7 +121,7 @@
       "fecha": "19/12/2026 03:46",
       "fecha_iso": "2026-12-19T03:46:41-03:00",
       "fecha_raw": "19/12/2026 03:46 hs",
-      "antiguedad_horas": 27.8,
+      "antiguedad_horas": 51.8,
       "timestamp": 1797662801.0,
       "peso": 1.25
     },
@@ -121,7 +133,7 @@
       "fecha": "19/12/2026 03:20",
       "fecha_iso": "2026-12-19T03:20:48-03:00",
       "fecha_raw": "19/12/2026 03:20 hs",
-      "antiguedad_horas": 28.2,
+      "antiguedad_horas": 52.2,
       "timestamp": 1797661248.0,
       "peso": 1.25
     },
@@ -133,7 +145,7 @@
       "fecha": "18/12/2026 23:21",
       "fecha_iso": "2026-12-18T23:21:07-03:00",
       "fecha_raw": "18/12/2026 23:21 hs",
-      "antiguedad_horas": 32.2,
+      "antiguedad_horas": 56.2,
       "timestamp": 1797646867.0,
       "peso": 1.05
     },
@@ -145,7 +157,7 @@
       "fecha": "18/12/2026 21:33",
       "fecha_iso": "2026-12-18T21:33:00-03:00",
       "fecha_raw": "18/12/2026 21:33 hs",
-      "antiguedad_horas": 34.0,
+      "antiguedad_horas": 58.0,
       "timestamp": 1797640380.0,
       "peso": 1.25
     },
@@ -157,7 +169,7 @@
       "fecha": "18/12/2026 18:46",
       "fecha_iso": "2026-12-18T18:46:00-03:00",
       "fecha_raw": "18/12/2026 18:46 hs",
-      "antiguedad_horas": 36.8,
+      "antiguedad_horas": 60.8,
       "timestamp": 1797630360.0,
       "peso": 1.25
     },
@@ -169,21 +181,9 @@
       "fecha": "18/12/2026 18:26",
       "fecha_iso": "2026-12-18T18:26:09-03:00",
       "fecha_raw": "18/12/2026 18:26 hs",
-      "antiguedad_horas": 37.1,
+      "antiguedad_horas": 61.1,
       "timestamp": 1797629169.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Nacional y Peñarol: bajas confirmadas, los contratos que vencen y los puestos a reforzar",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUTBkeGh6SFZ0NTBoX1hrMXJoRnpPWkpfTWVJUDhubHN5SHh3Z28zVUtOXy1ocjlsNTJpUnE4LTRwMVRFZkhBa3lIdF9Jc285U3diVjBaTGgxOE5mOE4tVThKZ3Z1WXlIRWRJVHRIUHVrOGlJSTJCdUhKSGtMM3JvdmFpdVdvRVgwekdPbEdFQTlDUEJYQ1lLbmlUYjNoZmtnYmY4RzExN3lvbGNiZS1WdjAxdXpPRWUtU2Vyckt1Nl91WFpvSC1IUWpoaDZzU0XSAfMBQVVfeXFMUHVSTE5odWxKcDEwRnZPamgzVEtJZnBfTTMxUVJQUmZrX1RtRDRiS3AtNXhFTlQ5X0d0VjBxRGJwVXQ4OVZzV1M1ZmMwQVppbkZvZW5VVDgtVmdmOTVPV2NQbVl4cHQxazdBTUVvWVo4R2RBRmNZOEdCd18wdVVDR09HQnBsRXZfVjE4MlhpLThzNk5lQTdlUTJ2Q3N5TW5laWtBTi1jNWVxSFFlSC1IZzl4TjRHT3VfODR3R0xEcFFVTklkdnRGZU9tSTA4a0tDOFJuR01aa2V3RGhOcURVLWVJRkJfZDNSWkhwLTVfSTNVTUpv?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 18/12/2026 a las 11:53 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "18/12/2026 11:53",
-      "fecha_iso": "2026-12-18T11:53:00-03:00",
-      "fecha_raw": "18/12/2026 11:53 hs",
-      "antiguedad_horas": 43.7,
-      "timestamp": 1797605580.0,
-      "peso": 1.2
     }
   ]
 }

@@ -1,74 +1,96 @@
 {
-  "fecha_consulta": "20/12/2026",
-  "dia_mes": "20 de Diciembre",
+  "fecha_consulta": "21/12/2026",
+  "dia_mes": "21 de Diciembre",
   "fuente": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
-  "total_partidos_dia": 6,
+  "total_partidos_dia": 8,
   "partidos_historicos": [
     {
-      "fecha": "2000-12-20",
-      "ano": "2000",
-      "rival": "Cerro",
+      "fecha": "1994-12-21",
+      "ano": "1994",
+      "rival": "São Paulo",
       "goles_penarol": 3,
-      "goles_rival": 1,
-      "resultado": "Peñarol 3 - 1 Cerro",
-      "torneo": "Torneo Liguilla Pre Libertadores",
+      "goles_rival": 0,
+      "resultado": "Peñarol 3 - 0 São Paulo",
+      "torneo": "Copa Conmebol",
       "estadio": "Centenario",
-      "goles_detalle": "Darío Rodríguez (P) 15', Martín Ligüera (C) 20', Carlos Bueno (P) 22' y Cafú (P) 64'"
+      "goles_detalle": "Martín Rodríguez (P) 57', Darío Silva (P) 72' y Martín Rodríguez (P) 74'"
     },
     {
-      "fecha": "1995-12-20",
-      "ano": "1995",
-      "rival": "Liverpool",
-      "goles_penarol": 2,
-      "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 Liverpool",
-      "torneo": "Torneo Liguilla Pre Libertadores",
-      "estadio": "Centenario",
-      "goles_detalle": "José Enrique De los Santos (P) 11', Néstor Correa (L) 77' y Pablo Javier Bengoechea (P) 85'"
-    },
-    {
-      "fecha": "1986-12-20",
-      "ano": "1986",
-      "rival": "Defensor",
-      "goles_penarol": 2,
-      "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 Defensor",
+      "fecha": "1989-12-21",
+      "ano": "1989",
+      "rival": "Central Español",
+      "goles_penarol": 5,
+      "goles_rival": 4,
+      "resultado": "Peñarol 5 - 4 Central Español",
       "torneo": "Campeonato Uruguayo",
-      "estadio": "Luis Franzini",
-      "goles_detalle": "José Perdomo 15' y José Herrera 22' de penal"
+      "estadio": "Centenario",
+      "goles_detalle": "Alfredo Nocetti (C) 10', Juan Ramón Carrasco (P) 12', Diego Dorta (C) 28', Fernando Barboza (C) 61', Juan Ramón Carrasco (P) 65', Jorge Gonçálves (P) 75', Diego Aguirre (P) 83', Gabriel Cedrés (P) 85' y José Montelongo (C) 88'"
     },
     {
-      "fecha": "1964-12-20",
-      "ano": "1964",
+      "fecha": "1982-12-21",
+      "ano": "1982",
+      "rival": "Sud América",
+      "goles_penarol": 0,
+      "goles_rival": 0,
+      "resultado": "Peñarol 0 - 0 Sud América",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": null
+    },
+    {
+      "fecha": "1969-12-21",
+      "ano": "1969",
+      "rival": "Cerro",
+      "goles_penarol": 2,
+      "goles_rival": 0,
+      "resultado": "Peñarol 2 - 0 Cerro",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Pedro Rocha 8' y Ermindo Onega 10'"
+    },
+    {
+      "fecha": "1958-12-21",
+      "ano": "1958",
       "rival": "Nacional",
       "goles_penarol": 2,
-      "goles_rival": 0,
-      "resultado": "Peñarol 2 - 0 Nacional",
+      "goles_rival": 1,
+      "resultado": "Peñarol 2 - 1 Nacional",
       "torneo": "Campeonato Uruguayo",
       "estadio": "Centenario",
-      "goles_detalle": "José Sasía 54' y Héctor Silva 62'"
+      "goles_detalle": "Guillermo Escalada (N) 28', Juan Eduardo Hohberg 31' y José Roberto García 83'"
     },
     {
-      "fecha": "1961-12-20",
-      "ano": "1961",
-      "rival": "Ferencvaros",
-      "goles_penarol": 1,
-      "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 Ferencvaros",
-      "torneo": "Amistoso (internacional)",
-      "estadio": "Centenario",
-      "goles_detalle": "Alberto Spencer 44'"
-    },
-    {
-      "fecha": "1945-12-20",
-      "ano": "1945",
-      "rival": "Atlanta",
+      "fecha": "1944-12-21",
+      "ano": "1944",
+      "rival": "Fluminense",
       "goles_penarol": 4,
       "goles_rival": 1,
-      "resultado": "Peñarol 4 - 1 Atlanta",
-      "torneo": "Amistoso (internacional)",
+      "resultado": "Peñarol 4 - 1 Fluminense",
+      "torneo": "Torneo Cuadrangular Internacional Uruguay-Brasil",
       "estadio": "Centenario",
-      "goles_detalle": "Raúl Schiaffino (P) 32', José Antonio Vázquez (P) 48', Raúl Schiaffino (P) 68', Carlos Gutiérrez (P) 82' y Yorlano (A) 85'"
+      "goles_detalle": "Spinelli (F), Elmo Bovio (P), Elmo Bovio (P), Elmo Bovio (P), Ernesto Vidal (P)"
+    },
+    {
+      "fecha": "1930-12-21",
+      "ano": "1930",
+      "rival": "Colón",
+      "goles_penarol": 3,
+      "goles_rival": 0,
+      "resultado": "Peñarol 3 - 0 Colón",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Los Pocitos",
+      "goles_detalle": "Pablo Terevinto (P) 30', Plácido Pintado (P) 38' y Juan Peregrino Anselmo (P) 79'"
+    },
+    {
+      "fecha": "1924-12-21",
+      "ano": "1924",
+      "rival": "Solferino",
+      "goles_penarol": 1,
+      "goles_rival": 0,
+      "resultado": "Peñarol 1 - 0 Solferino",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Los Pocitos",
+      "goles_detalle": "Antonio Sacco (P) 75'"
     }
   ],
   "cumpleanos_glorias": [
@@ -89,6 +111,13 @@
     {
       "nombre": "Daniel Rodríguez",
       "fecha_nacimiento": "1965-12-22T00:00:00.000Z",
+      "partidos": null,
+      "goles": null,
+      "titulos": 0
+    },
+    {
+      "nombre": "Pablo Terevinto",
+      "fecha_nacimiento": "1899-12-25T00:00:00.000Z",
       "partidos": null,
       "goles": null,
       "titulos": 0
