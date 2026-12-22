@@ -1,106 +1,77 @@
 {
-  "fecha_consulta": "21/12/2026",
-  "dia_mes": "21 de Diciembre",
+  "fecha_consulta": "22/12/2026",
+  "dia_mes": "22 de Diciembre",
   "fuente": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
-  "total_partidos_dia": 8,
+  "total_partidos_dia": 6,
   "partidos_historicos": [
     {
-      "fecha": "1994-12-21",
-      "ano": "1994",
-      "rival": "São Paulo",
-      "goles_penarol": 3,
-      "goles_rival": 0,
-      "resultado": "Peñarol 3 - 0 São Paulo",
-      "torneo": "Copa Conmebol",
-      "estadio": "Centenario",
-      "goles_detalle": "Martín Rodríguez (P) 57', Darío Silva (P) 72' y Martín Rodríguez (P) 74'"
-    },
-    {
-      "fecha": "1989-12-21",
-      "ano": "1989",
-      "rival": "Central Español",
-      "goles_penarol": 5,
-      "goles_rival": 4,
-      "resultado": "Peñarol 5 - 4 Central Español",
+      "fecha": "1990-12-22",
+      "ano": "1990",
+      "rival": "Liverpool",
+      "goles_penarol": 4,
+      "goles_rival": 1,
+      "resultado": "Peñarol 4 - 1 Liverpool",
       "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Alfredo Nocetti (C) 10', Juan Ramón Carrasco (P) 12', Diego Dorta (C) 28', Fernando Barboza (C) 61', Juan Ramón Carrasco (P) 65', Jorge Gonçálves (P) 75', Diego Aguirre (P) 83', Gabriel Cedrés (P) 85' y José Montelongo (C) 88'"
+      "estadio": "Charrúa",
+      "goles_detalle": "Eduardo Da Silva (P) 25', Eduardo Favaro (L) 36', Eduardo Da Silva (P) 43', Eduardo Da Silva (P) 48' y Adolfo Barán (P) 80'"
     },
     {
-      "fecha": "1982-12-21",
-      "ano": "1982",
-      "rival": "Sud América",
+      "fecha": "1985-12-22",
+      "ano": "1985",
+      "rival": "Rampla Juniors",
       "goles_penarol": 0,
       "goles_rival": 0,
-      "resultado": "Peñarol 0 - 0 Sud América",
+      "resultado": "Peñarol 0 - 0 Rampla Juniors",
       "torneo": "Campeonato Uruguayo",
       "estadio": "Centenario",
       "goles_detalle": null
     },
     {
-      "fecha": "1969-12-21",
-      "ano": "1969",
-      "rival": "Cerro",
-      "goles_penarol": 2,
-      "goles_rival": 0,
-      "resultado": "Peñarol 2 - 0 Cerro",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Pedro Rocha 8' y Ermindo Onega 10'"
-    },
-    {
-      "fecha": "1958-12-21",
-      "ano": "1958",
-      "rival": "Nacional",
-      "goles_penarol": 2,
-      "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 Nacional",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Guillermo Escalada (N) 28', Juan Eduardo Hohberg 31' y José Roberto García 83'"
-    },
-    {
-      "fecha": "1944-12-21",
-      "ano": "1944",
-      "rival": "Fluminense",
-      "goles_penarol": 4,
-      "goles_rival": 1,
-      "resultado": "Peñarol 4 - 1 Fluminense",
-      "torneo": "Torneo Cuadrangular Internacional Uruguay-Brasil",
-      "estadio": "Centenario",
-      "goles_detalle": "Spinelli (F), Elmo Bovio (P), Elmo Bovio (P), Elmo Bovio (P), Ernesto Vidal (P)"
-    },
-    {
-      "fecha": "1930-12-21",
-      "ano": "1930",
-      "rival": "Colón",
-      "goles_penarol": 3,
-      "goles_rival": 0,
-      "resultado": "Peñarol 3 - 0 Colón",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Los Pocitos",
-      "goles_detalle": "Pablo Terevinto (P) 30', Plácido Pintado (P) 38' y Juan Peregrino Anselmo (P) 79'"
-    },
-    {
-      "fecha": "1924-12-21",
-      "ano": "1924",
-      "rival": "Solferino",
+      "fecha": "1978-12-22",
+      "ano": "1978",
+      "rival": "Huracán Buceo",
       "goles_penarol": 1,
       "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 Solferino",
+      "resultado": "Peñarol 1 - 0 Huracán Buceo",
+      "torneo": "Torneo Liguilla Pre Libertadores",
+      "estadio": "Centenario",
+      "goles_detalle": "Fernando Morena 57'"
+    },
+    {
+      "fecha": "1971-12-22",
+      "ano": "1971",
+      "rival": "Bella Vista",
+      "goles_penarol": 3,
+      "goles_rival": 2,
+      "resultado": "Peñarol 3 - 2 Bella Vista",
       "torneo": "Campeonato Uruguayo",
-      "estadio": "Los Pocitos",
-      "goles_detalle": "Antonio Sacco (P) 75'"
+      "estadio": "Centenario",
+      "goles_detalle": "Milton Viera 17', Luis Villalba 25' y Roberto Matosas 81'"
+    },
+    {
+      "fecha": "1956-12-22",
+      "ano": "1956",
+      "rival": "Barcelona",
+      "goles_penarol": 1,
+      "goles_rival": 0,
+      "resultado": "Peñarol 1 - 0 Barcelona",
+      "torneo": "Embarcadores Standard Fruit",
+      "estadio": "Modelo de Guayaquil",
+      "goles_detalle": "Óscar Míguez 86'"
+    },
+    {
+      "fecha": "1949-12-22",
+      "ano": "1949",
+      "rival": "Rampla Juniors",
+      "goles_penarol": 3,
+      "goles_rival": 0,
+      "resultado": "Peñarol 3 - 0 Rampla Juniors",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Alcides Ghiggia 2', Juan Eduardo Hohberg 47' de penal y Ernesto Vidal 51'"
     }
   ],
   "cumpleanos_glorias": [
-    {
-      "nombre": "Washington Tais",
-      "fecha_nacimiento": "1972-12-21T00:00:00.000Z",
-      "partidos": null,
-      "goles": null,
-      "titulos": 0
-    },
     {
       "nombre": "Alcides Ghiggia",
       "fecha_nacimiento": "1926-12-22T00:00:00.000Z",
