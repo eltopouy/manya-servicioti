@@ -1,96 +1,41 @@
 {
-  "fecha_consulta": "23/12/2026",
-  "dia_mes": "23 de Diciembre",
+  "fecha_consulta": "24/12/2026",
+  "dia_mes": "24 de Diciembre",
   "fuente": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
-  "total_partidos_dia": 8,
+  "total_partidos_dia": 3,
   "partidos_historicos": [
     {
-      "fecha": "2000-12-23",
-      "ano": "2000",
-      "rival": "Tacuarembó",
-      "goles_penarol": 3,
-      "goles_rival": 0,
-      "resultado": "Peñarol 3 - 0 Tacuarembó",
-      "torneo": "Torneo Liguilla Pre Libertadores",
-      "estadio": "Centenario",
-      "goles_detalle": "Pablo Javier Bengoechea (P) 28', Carlos Bueno (P) 48' y Carlos Bueno (P) 56'"
-    },
-    {
-      "fecha": "1992-12-23",
-      "ano": "1992",
-      "rival": "Cerro",
-      "goles_penarol": 3,
-      "goles_rival": 1,
-      "resultado": "Peñarol 3 - 1 Cerro",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Miguel Peirano (C) 10', Marcelo Asteggiano (P) 35', Martín Rodríguez (P) 52' y César Silvera (P) 57'"
-    },
-    {
-      "fecha": "1976-12-23",
-      "ano": "1976",
-      "rival": "Montevideo Wanderers",
+      "fecha": "1944-12-24",
+      "ano": "1944",
+      "rival": "São Paulo",
       "goles_penarol": 5,
-      "goles_rival": 1,
-      "resultado": "Peñarol 5 - 1 Montevideo Wanderers",
-      "torneo": "Torneo Liguilla Pre Libertadores",
-      "estadio": "Centenario",
-      "goles_detalle": "Fernando Morena (4) 19', 57', 72' y 83' y Laddy Nitder Pizzani 53'"
-    },
-    {
-      "fecha": "1969-12-23",
-      "ano": "1969",
-      "rival": "Racing Club",
-      "goles_penarol": 4,
-      "goles_rival": 1,
-      "resultado": "Peñarol 4 - 1 Racing Club",
-      "torneo": "Supercopa de Campeones Intercontinentales",
-      "estadio": "Centenario",
-      "goles_detalle": "Alberto Spencer (P) 25', Alberto Spencer (P) 41', Pedro Rocha (P) 53' de penal, Pedro Rocha (P) 70' y R. Perfumo (R) 89'"
-    },
-    {
-      "fecha": "1955-12-23",
-      "ano": "1955",
-      "rival": "Boca Juniors",
-      "goles_penarol": 3,
-      "goles_rival": 1,
-      "resultado": "Peñarol 3 - 1 Boca Juniors",
-      "torneo": "Torneo Hexagonal Internacional",
-      "estadio": "Centenario",
-      "goles_detalle": "Juan Manuel Romay (P) 4', Juan Manuel Romay (P) 17' y Elías Barrios (P) 53' y Antonio Garabal (B) 89'"
-    },
-    {
-      "fecha": "1942-12-23",
-      "ano": "1942",
-      "rival": "Colo Colo",
-      "goles_penarol": 1,
       "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 Colo Colo",
-      "torneo": "Torneo Triangular de Santiago",
-      "estadio": "Nacional de Santiago de Chile",
-      "goles_detalle": "José Antonio Vázquez (P) 12'"
+      "resultado": "Peñarol 5 - 0 São Paulo",
+      "torneo": "Torneo Cuadrangular Internacional Uruguay-Brasil",
+      "estadio": "Centenario",
+      "goles_detalle": "Lorenzo Pino (P) 23', Lorenzo Pino (P) 60', Julio César Pan (P) 65', Elmo Bovio (P) 70' y Elmo Bovio (P) 77'"
     },
     {
-      "fecha": "1928-12-23",
-      "ano": "1928",
-      "rival": "Rampla Juniors",
-      "goles_penarol": 1,
-      "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 Rampla Juniors",
+      "fecha": "1939-12-24",
+      "ano": "1939",
+      "rival": "Liverpool",
+      "goles_penarol": 2,
+      "goles_rival": 1,
+      "resultado": "Peñarol 2 - 1 Liverpool",
       "torneo": "Campeonato Uruguayo",
-      "estadio": "Los Pocitos",
-      "goles_detalle": "Pablo Terevinto (P) 68'"
+      "estadio": "Centenario",
+      "goles_detalle": "Francisco Palermo (P) 65', Silvio Pirillo (P) 69' y Víttola (L) 88'"
     },
     {
-      "fecha": "1917-12-23",
-      "ano": "1917",
-      "rival": "Nacional",
+      "fecha": "1916-12-24",
+      "ano": "1916",
+      "rival": "Rosario Central",
       "goles_penarol": 3,
-      "goles_rival": 1,
-      "resultado": "Peñarol 3 - 1 Nacional",
-      "torneo": "Copa Albion",
-      "estadio": "Parque Pereira",
-      "goles_detalle": "Armando Artigas (P) 15', Vicente Curto (P) 65', Carlos Scarone (N) 73' de penal y Antonio Campolo (P) 70'"
+      "goles_rival": 0,
+      "resultado": "Peñarol 3 - 0 Rosario Central",
+      "torneo": "The Tie Competition (Copa Competencia; Frank Chevallier Boutell) (Serie Rioplatense)",
+      "estadio": "Field de Racing de Avellaneda",
+      "goles_detalle": "Jose Piendibene (P) 12', Jose Piendibene (P) 28' y Jose Piendibene (P) 80'"
     }
   ],
   "cumpleanos_glorias": [
