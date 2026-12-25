@@ -1,41 +1,41 @@
 {
-  "fecha_consulta": "24/12/2026",
-  "dia_mes": "24 de Diciembre",
+  "fecha_consulta": "25/12/2026",
+  "dia_mes": "25 de Diciembre",
   "fuente": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
   "total_partidos_dia": 3,
   "partidos_historicos": [
     {
-      "fecha": "1944-12-24",
-      "ano": "1944",
-      "rival": "São Paulo",
-      "goles_penarol": 5,
-      "goles_rival": 0,
-      "resultado": "Peñarol 5 - 0 São Paulo",
-      "torneo": "Torneo Cuadrangular Internacional Uruguay-Brasil",
-      "estadio": "Centenario",
-      "goles_detalle": "Lorenzo Pino (P) 23', Lorenzo Pino (P) 60', Julio César Pan (P) 65', Elmo Bovio (P) 70' y Elmo Bovio (P) 77'"
-    },
-    {
-      "fecha": "1939-12-24",
-      "ano": "1939",
-      "rival": "Liverpool",
+      "fecha": "1927-12-25",
+      "ano": "1927",
+      "rival": "Defensor",
       "goles_penarol": 2,
       "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 Liverpool",
+      "resultado": "Peñarol 2 - 1 Defensor",
       "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Francisco Palermo (P) 65', Silvio Pirillo (P) 69' y Víttola (L) 88'"
+      "estadio": "Field de Parque Rodó",
+      "goles_detalle": "B. Duhagón (D) 34', Juan Necchi (P) 60' y Antonio Sacco (P) 83'"
     },
     {
-      "fecha": "1916-12-24",
-      "ano": "1916",
-      "rival": "Rosario Central",
-      "goles_penarol": 3,
+      "fecha": "1921-12-25",
+      "ano": "1921",
+      "rival": "Nacional",
+      "goles_penarol": 2,
+      "goles_rival": 1,
+      "resultado": "Peñarol 2 - 1 Nacional",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Los Pocitos",
+      "goles_detalle": "Andrés Mazzali (N) 23', Pablo Terevinto (P) 58' y Jose Piendibene (P) 75'"
+    },
+    {
+      "fecha": "1919-12-25",
+      "ano": "1919",
+      "rival": "Reformers",
+      "goles_penarol": 1,
       "goles_rival": 0,
-      "resultado": "Peñarol 3 - 0 Rosario Central",
-      "torneo": "The Tie Competition (Copa Competencia; Frank Chevallier Boutell) (Serie Rioplatense)",
-      "estadio": "Field de Racing de Avellaneda",
-      "goles_detalle": "Jose Piendibene (P) 12', Jose Piendibene (P) 28' y Jose Piendibene (P) 80'"
+      "resultado": "Peñarol 1 - 0 Reformers",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Parque Pereira",
+      "goles_detalle": "Juan Olivera (P) 77'"
     }
   ],
   "cumpleanos_glorias": [

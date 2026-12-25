@@ -1,5 +1,5 @@
 {
-  "actualizado": "24/12/2026 07:35",
+  "actualizado": "25/12/2026 07:35",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -66,6 +66,66 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "River y Peñarol, vigentes campeones de Argentina y Uruguay, se enfrentarán en un amistoso de verano - Doble Amarilla",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVXdHQ25QNkZsZEZrX0hvdmgtXzhWbXlKVURVYjZIOHRraWxXQXJRaTNHdzhJaEFueUltT2xaY3c3R0dhY0FYcFBVdzNjYnZBWU9yNEZxT0tDU0lyUFBxbVFFNG1BN3pURFQ1OUtFdkphNF9wUnlESlJ2WWFWQnhzN3RzSHZhZEtJUFJmUkJ4Z21sVk1DWFQzY3REOV9oc3pRUDVsSzVKd3VtN0htTC1EUDloZHp5cS04N0VVbC1PcGVXaEgtUGd1STY1RE13bjhWeDNfMzc2d2dwNGlQNkR0Y2p4cUZkOWo1d21IaTNHUVkyQ3k0MDN4eERB0gGIAkFVX3lxTE1fWkUtVGlvWU9yVnBTb0tFbko1TGJ4VTdZNFRSSnlhVm50T21WeW44eExHZ1NpanFNdFVMc0U0RXBNZllvNnRzN1Vmbnk3X2ZCR0xseWc3aGgyRzhPSGRPb2dNS0hBbDNHM1hYeWVmTGhoMjBxcU9lRjBmVkhMRDRfb2ZDQ0s3bzhNZE4zZFpjbUxpSVFQZzdIdmY1X0s0cE9fVFVkOFFkR2U3NVVGM2F5TERJaEFIZm9ETW9iNFJiVkc2VVNCUmlRcXdENVMwTXI4bkRsSzBmY1Nfb1k3RUZGUGFxVXdhXzFTMk15RlVwSHhWWUNxcl9iUzhOX3dKNFpSNGpKYzBDMA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 24/12/2026 a las 18:09 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "24/12/2026 18:09",
+      "fecha_iso": "2026-12-24T18:09:30-03:00",
+      "fecha_raw": "24/12/2026 18:09 hs",
+      "antiguedad_horas": 13.4,
+      "timestamp": 1798146570.0,
+      "peso": 1.05
+    },
+    {
+      "titulo": "Eric Remedi y Damián García: el mediocampo de Peñarol de Marcelo Méndez para la temporada 2027 que se acerca a un final feliz",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQW5zSmh6TlpiLXdMWmczNTJRekpCVGVmUm4tRXdlSkdYWHljdXRKbXkxdzJiTWpHdnpjM19IOEwtYXF2ZHQ3Y2ZZUHI3RmhqRzJ0RC1BSHVBUUFibHFaQ013MWJtMDZNQmJ3Q1pCZGZWbDlKamtncnh0SUl6UndRTmxQTFU2dDF0Umx0bFh4eE9fVHdTT2Rrb3lhMFBrVy14NWtHcWx4VkdfQ21UaEdObjBDZEJCVEpFdEEyT0dCdTBMY3FQdU9JTEJVdXcyT0dOcVdTbHdIWm14QmRJNXJoWjZ0YnkyRnp5NUHSAe8BQVVfeXFMTmtLMHc2cVNNZzNWNWZVbEttQzJlQVp0ZDNnUkJSSUtZVlE2Ynh3RjIzWVpJOXhJRHBEUTc5UWF4aHpRel9NQk5SM09qaDRJRFpoNWdOYVpGZEJveWd4QXdadDFxS21GWG9BY3JxV054N1hTVTUtVnF6UlJ4S0RHTDZ4TWNVSExxMUwzN05xbEd2SDVFYllQTS10X2tzWGpfWmZXYjZIYlFGREJfbmVEblFOajIwRmZFTEI4REIzWTlPLVpXVG1pU3ljZ1Ixd0g2VzdUYlU5WkdmazhlT0NQcU9MUTF4TDRtLWtaZHg1akU?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 24/12/2026 a las 17:32 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "24/12/2026 17:32",
+      "fecha_iso": "2026-12-24T17:32:00-03:00",
+      "fecha_raw": "24/12/2026 17:32 hs",
+      "antiguedad_horas": 14.1,
+      "timestamp": 1798144320.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol fijó su primer amistoso para 2027: el debut de Marcelo Méndez será ante un grande de América",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN2hTRVlpaVJJa3ZCcTFJamx3bG1qckgxc0hSUlZyNHRESW9GbUZMVEoybHB0TVhFbkVEM1czLTdRQzZEeElBRkdiemJOd2Y4LTI1c0JSZHdTRzlpbktuYjFxNS1SdnRKaXl6SEVjZ05vUnFpbzRKT09CWkdOMjVXQWdSVURORXB2bFRpXzkwNDN4cElLTWYyVm9OTEwyaTJEYUZDcXBTejY1QnNWdENBVGZaMFZEYkhISkVGVjVNVzZUald5cUFMRFJTVVNISVFCdVRUV29ZNA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 24/12/2026 a las 10:26 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "24/12/2026 10:26",
+      "fecha_iso": "2026-12-24T10:26:09-03:00",
+      "fecha_raw": "24/12/2026 10:26 hs",
+      "antiguedad_horas": 21.1,
+      "timestamp": 1798118769.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "La placa que puso Solomita en el Consejo Directivo de Peñarol al asumir la presidencia",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZldJS3hEX2xyVm5sbVBORUVvMFlwdzN3eW85X2xXbXdiNmxwMUtoSEVUQnhCZEJSdVA5cGVNWmkyUVg3TVFxWlpmYWlvSGpCZnFINFREMnJvTi15RjdJd2gxNHVlRzFVMEFfeFhfVlBBWV9UdWlMdGh1a2J1VVdZdVVoQmZLMnlhVDVvX3huMjNGbWE2X29ZTlk0UUZrTGJrRlprWUNUR09ONVprMmxmazQ1UVBzVklBYkV3SjR3MXRJVS1xNEY0TFFyUUxoQ0nSAfMBQVVfeXFMT1F2cWZHWnMyWnIzdjh3SGNMMEtvWTJzT1JiM08yeGUzMUxPbFNTV05lN0EzcTh5NG9NTFl5MnM1clA4Tmd0ajVuVjI4LUFRaXl0QjVkcDV2cm1VcHVJUGd6RThHMENFTFJKaHZpS2pOZFN2VjNpbzljbTFFNEpPNHFyRlNGT05NM2o1RmY3THpVYVFEQXVtMEhlY2xvbFhSRDl1QTVjV19tVEp2eVpIVHBzM3dyWFdhaE03ejFyVFNPM2s1bEZGaksyZTB3enVhVzJWMGZSUXFSaWRIem1USk02eG5MdzBWbExPZVNjNkxwUm5N?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 24/12/2026 a las 09:00 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "24/12/2026 09:00",
+      "fecha_iso": "2026-12-24T09:00:00-03:00",
+      "fecha_raw": "24/12/2026 09:00 hs",
+      "antiguedad_horas": 22.6,
+      "timestamp": 1798113600.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Peñarol recibió US$ 2,5 millones, pagó parte de los atrasos salariales y Marcelo Solomita actualizó cómo viene el mercado de pases",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQblBmVWJQRVpRMDQ5OFp0ejdJN3lZY3ozYWNzTVY4M3Z1TFhZd3ZzS2FWeG1SQTZBMHdxOHVpNUhienRsVTlJYTRyd3Bsb3hxczR6aUVQbVJ0SzJwSXlNN0lldHp4cmJTODVCckIwQjJoSGx2eE5XeVZ3ZTB5NHAteG1FdEQ3ckdiSzZrYUljZWk2TzdEVHdlU1FVRUplbzRldlpTbUtKTGYwakVWZ01CSVM0OTlacC1Tb0hudTRMa3d6MFRmSUVFZmV6cTFlX0p4ZE5RcXZ3NGR4a3B5OVo4QXIzZlpTRmFCVVc3ZmhtTFVGSFVodkdEcXpnZ0EzUdIBgwJBVV95cUxQa0s1a1hJZHhRaDZRMUc5RGdwdlpjSzhZeWZOYUNEWE9sZTJmbUtTTWJDRTJjUHpOUHlvOUgzaEhMMlZ6bDBXdFRrcXNaSldiQnFJa3c2eVhVV1BJSUhGdHQzX1FRdndVM2dNRkJyMTEwU2VJcm5kZmR3TUNUaFpMVFJIa2N4NFoxZ1RGVGcyand3Ml9yOGxldjc2cEhmbW5aRmxQTGJMUkdKR1VENlhTU2MzcElRbUNleEIzVW5FMnpoOFQ0M1IyaDdSa2Z6UWRzc2lSWWVESkNkbmFBRXV1YUpMaGVWS1QydGZ0Z3hVeS1uZUo5ZnJHWkNrcnVTZVdaSS1j?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 24/12/2026 a las 05:00 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "24/12/2026 05:00",
+      "fecha_iso": "2026-12-24T05:00:00-03:00",
+      "fecha_raw": "24/12/2026 05:00 hs",
+      "antiguedad_horas": 26.6,
+      "timestamp": 1798099200.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "Operación retorno de Damián García: qué condiciones pretende Peñarol y cuándo podría llegar",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZVZvOXhDWGZDdjdFaUY4QURyaHlIcS1oWU1HbXpQRnhKQmNJRGQyUFdYVHRqTm0yMEF0N3hmVVVlZzUxY3R2VTI1Z0lkUHM4RHhOSW5fREVaN1kxUFl2M0xEM0VyWGFaaVk1X0hLaGJtTEI2SkhCcDJETG9PY3lXUm9keTZ3MDN3c2k1MlNPSnlWcTZpeWJFeUZhWmE5TDdGU1VQcG5yd2dqb2FKb3pEdmxmUDc3ODg1ZEVDZU9Obl9fekVoWVVRYjVxOA?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 24/12/2026 a las 03:16 hs.",
@@ -73,7 +133,7 @@
       "fecha": "24/12/2026 03:16",
       "fecha_iso": "2026-12-24T03:16:10-03:00",
       "fecha_raw": "24/12/2026 03:16 hs",
-      "antiguedad_horas": 4.3,
+      "antiguedad_horas": 28.3,
       "timestamp": 1798092970.0,
       "peso": 1.25
     },
@@ -85,21 +145,9 @@
       "fecha": "23/12/2026 22:35",
       "fecha_iso": "2026-12-23T22:35:00-03:00",
       "fecha_raw": "23/12/2026 22:35 hs",
-      "antiguedad_horas": 9.0,
+      "antiguedad_horas": 33.0,
       "timestamp": 1798076100.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Solomita habló del mercado de Peñarol: Olivera, Remedi, De la Cruz y los juveniles",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRW5fcm5fSjdqS1ZRNVdmR1d6ZVZNZmhJaXZ2NVpxOWVWbi1CcEtlSzdXRF9tZDlGdVdtVlM4am1ZR25NNWtyQXdtTHZjMlV0QkRKN2hjcmh3cDNUcVRXQWg2bHBPenJqdXZjaTRxUk5uSTZXbTRUTGpENW1hTDRESktIa0lLTkN6WWpvTEVBYVhDWUNncENyU0R3R05VUDhvX0hOZW9Yc1BDNlNpN0EyV0JwWGRRc25mYURUZDNNbHFwVjdSZnfSAeoBQVVfeXFMTjlHTGFJLWVVT0JUN1c5cEd6bnlvUzFNMFJjakkySk51eGlxWS10bEI4MkVnVngwZkVLMTFCc2tOdUU3YU1yUUZqUy1aQWNieF9ibV9nQ3pTXzdmOFUwX2RhZnM0akdtS1lFRlZoc1J1MXFYMWFRaUpHTHpMNGtWU05nM0xfWmMtT0lkTTkwMk9JNUhwUE5tVUxVMU85cGdUblU2SGpxeFhIcl9MNmcyd0NYRW1LN0w0YzlHWlBhd05KY1NYVG5mbjlOZmtCTHYzbXJNSThIMkVMTzRBNHpmaVJwMWM4TDJZRnBB?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 23/12/2026 a las 21:32 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "23/12/2026 21:32",
-      "fecha_iso": "2026-12-23T21:32:00-03:00",
-      "fecha_raw": "23/12/2026 21:32 hs",
-      "antiguedad_horas": 10.1,
-      "timestamp": 1798072320.0,
-      "peso": 1.2
     },
     {
       "titulo": "Asumió el Consejo Directivo de Peñarol, se designaron cargos y habrá reunión con Domínguez",
@@ -109,7 +157,7 @@
       "fecha": "23/12/2026 20:36",
       "fecha_iso": "2026-12-23T20:36:00-03:00",
       "fecha_raw": "23/12/2026 20:36 hs",
-      "antiguedad_horas": 11.0,
+      "antiguedad_horas": 35.0,
       "timestamp": 1798068960.0,
       "peso": 1.2
     },
@@ -121,7 +169,7 @@
       "fecha": "23/12/2026 19:05",
       "fecha_iso": "2026-12-23T19:05:00-03:00",
       "fecha_raw": "23/12/2026 19:05 hs",
-      "antiguedad_horas": 12.5,
+      "antiguedad_horas": 36.5,
       "timestamp": 1798063500.0,
       "peso": 1.25
     },
@@ -133,56 +181,8 @@
       "fecha": "23/12/2026 16:36",
       "fecha_iso": "2026-12-23T16:36:00-03:00",
       "fecha_raw": "23/12/2026 16:36 hs",
-      "antiguedad_horas": 15.0,
+      "antiguedad_horas": 39.0,
       "timestamp": 1798054560.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Juan Pedro Damiani: \"Solomita me sorprendió, creo que puede ser presidente de Peñarol por varios años\"",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbVpNNjBkdHZfRGdyV3VHaHNnQTEtdm9xV2RyM0lzRmZyNjBNX3JmcDVEMjBncVRObUVIZGJXUmV1LTZkM1o4YllnLThfRlpCQ0R3bTg1WE54QXJtcG96OUNFbEFQOUZUbnZCUkl6cVpqTWlTdDRkVjZoZHpNTjFsdXpIeDhIaXB3VVIzQUNSbVU1ak92ZkV4Y2tjbUl4ZFAxbWpocjd6enNySXp1cl9vRU5pVWg4WDRqRmYyOHZwVE5Jekxhd1psX0JlVlptYkJTMktqcUpR?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 23/12/2026 a las 14:43 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "23/12/2026 14:43",
-      "fecha_iso": "2026-12-23T14:43:25-03:00",
-      "fecha_raw": "23/12/2026 14:43 hs",
-      "antiguedad_horas": 16.9,
-      "timestamp": 1798047805.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Ruglio se despidió de su ciclo en Peñarol: foto con 19 trofeos y el repaso de seis años",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMDZsOE9iZGc5bF9PT2NYanB1dFNORkoyWEUwV3JmQWdlWFZ5SlBIbFh4aHNwQmRpdGtXTjBabDUzVEJxSk9LcFJkelVCTG1ndlBQdmlYZUpLUTVBTExuUmx6VlNJVUNGNnVPWm11LXdsaUFyamptaHRKM1ZsWnozYjJ6Ti1yUEhreGdubFZiTUhVbWtLV2hXcHNDWV9qTlkxcUc3U2ZMaDRVZzJpVzFwaUdjeVdMUUNfaGZKNVRhUElvQUVxY2stdzlUcVdxc194Y19EQjlVUWFzMUYwVElaeHdkalNCZHhHd01CTE54MjA1ZTTSAfMBQVVfeXFMUDA2bDhPYmRnOWxfT09jWGpwdXRTTkZKMlhFMFdyZkFnZVhWeUpQSGxYeGhzcEJkaXRrV04wWmw1M1RCcUpPS3BSZHpVQkxtZ3ZQUHZpWGVKS1E1QUxMblJselZTSVVDRjZ1T1ptdS13bGlBcmpqbWh0SjNWbFp6M2Iyek4tclBIa3hnbmxWYk1IVW1rS1doV3BzQ1lfak5ZMXFHN1NmTGg0VWcyaVcxcGlHY3lXTFFDX2hmSjVUYVBJb0FFcWNrLXc5VHFXcXNfeGNfREI5VVFhczFGMFRJWnh3ZGpTQmR4R3dNQkxOeDIwNWU0?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 23/12/2026 a las 14:43 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "23/12/2026 14:43",
-      "fecha_iso": "2026-12-23T14:43:00-03:00",
-      "fecha_raw": "23/12/2026 14:43 hs",
-      "antiguedad_horas": 16.9,
-      "timestamp": 1798047780.0,
-      "peso": 1.05
-    },
-    {
-      "titulo": "Así fue la despedida de Ignacio Ruglio con un video en su estado de Whatsapp tras seis años como presidente de Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYzVuWkI4NlN6RnVfVWE0VUNUWkhwVnNLRHN1X2hwaUF2X0NZSFNGcVNhLUFFLTZpZlVWMVlESWNFSzVjZV93OXdkUk95bkRhNXVQRVNfX3lhcVVKNU5vTFNPMUpJS1Y1bG5PYlllelIyRVhoMG03eFdGak1HTzBoYmc4WDlYdEpmaEJic29oY0lNU0hZNlhMbFU3eFQ4bnI1YTVFWktieVA4TU1BbWNwNUwxUXVNQU1SbVRQNTdabzVqa3hVYzJ0YnN5ZFV4bTM5eXZsaW5VN3ZtaDA4cmfSAeMBQVVfeXFMTWE3YWFjSFVVTy1kam1JYllfdG0zbGs3VElZdERWWGpZdUJuWmZWTW12b3dIeEQyS2hJcjlLT3FURlh6TmhUZWRvcXV3N01KdzVxRGFTQ0lpTEZhX05OSmNGUjZzUDM2YTMxWUhFeUJxWnhQNXJsVFhoVEZBVmpFS0R3YmYwNS1yeV9Td1BiWXl1M2E2WVhXLWZnTmZsNE9NSzkyZElyYmZORWVNWDFITXV4UTdxdldXQ1ItVGdhV0FZM2NiVDJPMkh3QmdEWVBjZTNXTTlNRDY5dnZfNVRNeFdZWW8?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 23/12/2026 a las 14:36 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "23/12/2026 14:36",
-      "fecha_iso": "2026-12-23T14:36:00-03:00",
-      "fecha_raw": "23/12/2026 14:36 hs",
-      "antiguedad_horas": 17.0,
-      "timestamp": 1798047360.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Un refuerzo de lujo en el horizonte: Peñarol negocia a fondo el regreso a préstamo de Damián García",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcWtwY2VSaWR5QWV6R25oQXdQWTFGVE4ydGVlTjVNTGZNaTNBWDZKM1RkcEMtLVI4cG53V1VJT0ZjOFA4emJOWnJuTFpET0ZDQ2IzNzhZaGJFbmNYTUZsNW83UVMzbUxfZnZ4d09Odi1pUnB3Vl9iNUl1STVvT0s2OF9sdVRqdTBqNml4dlppem5NOGdRb3kxSUtFUVYxd1FyTE9DX0s4bndYaDE3cUlIX0FuUE1ieHJmYVBYbXpZZC1FenF6Q3FmWlg2c3FoZ9IB0wFBVV95cUxOZXZxbVFYcDVSQzR0TS11OWFZT2x2Yy1Ra1pmSEMzcjNtLXMybG5SelA5UjlLbVJHTXdiNFNxTTk5VHNuYmV6dTRFYWlSQ3RKWV94T0hjQlluRTVzWkd3LWNqQjFsdU9kLURleEkwcHNNNnF0RU9wZ3JPSWdpQkVnbHVDd3VJSVY5WlIyd3lBeWZNMEliMnVVVjRPWTZGZ2x4eEZ1Q1VWaGhNZEdFNmxfY2tTSjVQSU9tdWsxQUpiM0FXTFRVajR1T3J0bF9vRjNpelRz?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 23/12/2026 a las 12:37 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "23/12/2026 12:37",
-      "fecha_iso": "2026-12-23T12:37:00-03:00",
-      "fecha_raw": "23/12/2026 12:37 hs",
-      "antiguedad_horas": 19.0,
-      "timestamp": 1798040220.0,
       "peso": 1.25
     }
   ]
