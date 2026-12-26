@@ -1,51 +1,44 @@
 {
-  "fecha_consulta": "25/12/2026",
-  "dia_mes": "25 de Diciembre",
+  "fecha_consulta": "26/12/2026",
+  "dia_mes": "26 de Diciembre",
   "fuente": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
   "total_partidos_dia": 3,
   "partidos_historicos": [
     {
-      "fecha": "1927-12-25",
-      "ano": "1927",
-      "rival": "Defensor",
-      "goles_penarol": 2,
-      "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 Defensor",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Field de Parque Rodó",
-      "goles_detalle": "B. Duhagón (D) 34', Juan Necchi (P) 60' y Antonio Sacco (P) 83'"
-    },
-    {
-      "fecha": "1921-12-25",
-      "ano": "1921",
-      "rival": "Nacional",
-      "goles_penarol": 2,
-      "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 Nacional",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Los Pocitos",
-      "goles_detalle": "Andrés Mazzali (N) 23', Pablo Terevinto (P) 58' y Jose Piendibene (P) 75'"
-    },
-    {
-      "fecha": "1919-12-25",
-      "ano": "1919",
-      "rival": "Reformers",
+      "fecha": "1963-12-26",
+      "ano": "1963",
+      "rival": "Selección de Dynamos",
       "goles_penarol": 1,
       "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 Reformers",
+      "resultado": "Peñarol 1 - 0 Selección de Dynamos",
+      "torneo": "Amistoso (internacional)",
+      "estadio": "Centenario",
+      "goles_detalle": "Alberto Spencer 35'"
+    },
+    {
+      "fecha": "1926-12-26",
+      "ano": "1926",
+      "rival": "Nacional",
+      "goles_penarol": 0,
+      "goles_rival": 0,
+      "resultado": "Peñarol 0 - 0 Nacional",
       "torneo": "Campeonato Uruguayo",
-      "estadio": "Parque Pereira",
-      "goles_detalle": "Juan Olivera (P) 77'"
+      "estadio": "Viejo Parque Central",
+      "goles_detalle": null
+    },
+    {
+      "fecha": "1920-12-26",
+      "ano": "1920",
+      "rival": "Dublín",
+      "goles_penarol": 5,
+      "goles_rival": 0,
+      "resultado": "Peñarol 5 - 0 Dublín",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Viejo Parque Central",
+      "goles_detalle": "Pablo Terevinto (P), Pablo Terevinto (P), Pablo Terevinto (P), Antonio Campolo (P) y Carlos Amatto (P)"
     }
   ],
   "cumpleanos_glorias": [
-    {
-      "nombre": "Pablo Terevinto",
-      "fecha_nacimiento": "1899-12-25T00:00:00.000Z",
-      "partidos": null,
-      "goles": null,
-      "titulos": 0
-    },
     {
       "nombre": "José Sasía",
       "fecha_nacimiento": "1933-12-27T00:00:00.000Z",

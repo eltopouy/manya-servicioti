@@ -1,5 +1,5 @@
 {
-  "actualizado": "25/12/2026 07:35",
+  "actualizado": "26/12/2026 07:35",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -66,6 +66,90 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "\"Carboneras\", el grupo apolítico de mujeres de Peñarol que tiene a la tía de Ignacio Ruglio como una de las referentes",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONlNmb1B1bXZoaDNINDVReGZjX1A5UlJkOW90X1JzdzFGOU1PMWQ4b1lZMHgzZFhuSUkwQ1pZbjRrRkI3cmo2ZG9lSkJzZ2xzVWdzZll3aS1oQllCVnFQUUZZTHFNcEpiOHFQcnl1eHhsZmVrN29DT09BVXRUNEhWRjVZM3JLcUZmT0VKSnExTi1oRzl2aWJFR3k4dkhvRGh3Wld6RHN6X1JoMVFQcTVGcXltSi1TUTFaXy1jbFVuaUhpZ1hFXzlyTnVKTVFMWlR3Nm4tbVp1cFpacVRvVUU1VGcwRHRWQzIyUjdrQg?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 26/12/2026 a las 03:20 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "26/12/2026 03:20",
+      "fecha_iso": "2026-12-26T03:20:43-03:00",
+      "fecha_raw": "26/12/2026 03:20 hs",
+      "antiguedad_horas": 4.2,
+      "timestamp": 1798266043.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "El video viral de la fiesta de Navidad en la que coincidieron Marcelo Solomita, presidente de Peñarol, y Guzmán Rodríguez: \"¡Llevalo al club!\"",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbTFKT3N5LUx3QmRqN3dzQ2RWZHlsV3JLTnlncTBaNUtfQ1RhZGUxejRFWUp0OUlkVXk3dExyd21BMTZXLTA0M25hbnRyeHN4LUpqaHVkMWJ3UGp4RzY3VVp6cWRjUkF3eVpPeDhocGU1aDBuSmNOUmN4dDZjc3JETXZkelRoLWhnSXVYNTFyazJRZ3h2eG5sQ0RESWxTZ1MwTmFfeWhJaWdUNUUteXZzRWtFNDNqTzBDWUFZb0hTQUk4TllRZFZUeGFNdFUyakFXY0ZqOTUzbTZmWjZXaVgxT2JZYzBVRUYwRkEyU25Qa0JuZVJfZGpKUXJSNHcxbXhq0gGGAkFVX3lxTE1ySjVmenhSUWxkeGlIY2dDRjl5WFFTYTJ3aDNkSjlYT0piTk84NU1rWFRPSTlIVGotZ1RzWXZoZWotUjY3LWdpLVQ2VDNXWnRwczNMUFdwWXlsT0lXLWNxVWs3NldoODNtSzd2MWc3YU9xRXNhbzA1SUtsNXI2TXo4bXJTWDZKR0l1QkxGQTNFVHJhMlZGZmVtdS1VbzlNVlJ3bV9XNWw0NjVYd1ZocXROYnAxSkNoZzNDWmtTYm1YcGppbUZCX2ZKTUlST3ZON1Y5SkVuY2xzazFGSDZ4bEhPR1BTT1B6M0YzUXlzekFyU2NBU3BUcmQ0QllBbGhQRnBqeEdIdEE?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 25/12/2026 a las 13:18 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "25/12/2026 13:18",
+      "fecha_iso": "2026-12-25T13:18:00-03:00",
+      "fecha_raw": "25/12/2026 13:18 hs",
+      "antiguedad_horas": 18.3,
+      "timestamp": 1798215480.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "El día que Andrés Mazali jugó de 9 y anotó un gol, y un partido duró 15 minutos: así fueron los clásicos entre Nacional y Peñarol en plena Navidad de 1918 y 1921",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQMzZoV01ib2x5bnZNMjloVV9aaE9uWE50R216REtmQmc0dzJVNG5lbzU2bVZGUkVMZG5LZXJZZnFpUlFkM0FlXzlwWFlnSDhMRzlQRmhhc1ljdXdTdlNiU241djEwRGFtSHFzMzN0eXZTQ0V4NTd3aUcxWFVQenhaSUhVbXJzaTc0UVRlMHVhSEcxbDFNcEh5RXBCQ2k2SEQ4c2hheTRWN1lsSVptejF4UXNldFAtZHFXX19lWHVkZGxrRnR1cjA2dnZLSEZPRVBoMGZHMkdQTnYtWEM2TVFIVXQzYXJEYU1YRXN3Wm9vaWstYjZsMGplekNPZEMxOVAwY080eXdnc2lfUVNQRXNVT3dpMNIBmAJBVV95cUxQRmZaM2FYS2xUc01OUkl4czQ4dXozMHRCbzkzbVFfS3U4ZnlMOFo3dzRGVDhXbXZyNDVzOFpuRTdVSHd1ay0xVk5sWkFoWVI2bFhkWlNzVFoySlB1MHVPdS14bUtOUi1JN1VxMEJmNjRMNkpEZVMtRFZHZWdLMm5UX3ZSZXU0NkVfNVFQMUxaeXdtMFFaUW9KQjBLSVpFTlBFZlE3RUtQOERtd2c1ekw5ZG41OVJ2UzBEUGdHOThoMjZZSEFHSFg4VVR3WmVTMDgwQmozS1VyaXZJWkRTR2RqSDZPZ0VmUmxmaGkyZHhUYWprTV9PdVhCM0wySHpWT2h4WnhCQUR6RDhPWk9fM3hSSTdDX2ZhWlR5?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 25/12/2026 a las 12:12 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "25/12/2026 12:12",
+      "fecha_iso": "2026-12-25T12:12:00-03:00",
+      "fecha_raw": "25/12/2026 12:12 hs",
+      "antiguedad_horas": 19.4,
+      "timestamp": 1798211520.0,
+      "peso": 1.05
+    },
+    {
+      "titulo": "Promesa cumplida en Navidad: Leonel Jaime estrenó nuevo look tras ser campeón con Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ2JQWUVBNUdyQkcxYlZHanJja0Vzdl9xeDV4Q3RtUmswOXdWX1R6LTliRFlkN1hvdnhiZ3BhU3FTSjBFejJvSTFTcEZlOVFoaFpWdXdIbUE2dWNQNXROSnQwWXZVUFlvNHZGSzgwMnpJWXp3ek5FbXhVem9fZmFjYVBfNUdrRjBMeDIxTE5qaVEwQXRFRXh4OEc4RldWbmZaSHMwVk9ITXdnaWJ2V21QcFRCMTM0Q1BHQmw5b3lnOTlfajhwOE9jV0FCN3RrMUtNc0tqcdIB2gFBVV95cUxPcGFtZEpDU0N6U0gzb0NWWFdNX3pzVGdFOVpOOTRnVHY2ZmRhWldwY1lVZ2NLc0YzbDBzUlNIS1FIT0pXdllTTWNGTlpGal9wdmFpMU15eG84MC1KZlRYanNVX1NVUTVGU1VqazN5SkN6NVBRWlFTUVJldHlsWUwyT3hoeks4ZXBtaTRoNDNYWjlKSHJXN2laRmZvdVR2b05fLXVHbjU1bUpad2tZVnN0bkZqN0U1N0FSY1B4VDNtcFJGc0FIWTU3bUlUTFBvTzg0bmJaRFhOb3V0Zw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 25/12/2026 a las 10:43 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "25/12/2026 10:43",
+      "fecha_iso": "2026-12-25T10:43:00-03:00",
+      "fecha_raw": "25/12/2026 10:43 hs",
+      "antiguedad_horas": 20.9,
+      "timestamp": 1798206180.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Cuatro jugadores uruguayos entre los “más generosos” de Sudamérica en 2026; dos de Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYWhJbGRnY2dGcTJaUjdtWVBhcmZfZHN5dGFLMXY4eURyLWozWjctQV9faFdOSTFQZmd1elo4S1gyaDRQQi1QanZ5NExLN2Vld2ZESWtnbWdfSzRLVVZlbl9sQ1FXOXJjMXhfY0JxLUZRa3VwTWsxTEVtZTU0cmJRV1FBbFNqc2NtZUxTWURCaXVTMEZxZUpBaE1VMHZ6RF9mdzJra0JVaG5SSktXMzgtUWxta2Vqd0czc2h0czZZV3VjUjl4MVY0MnhZNFA1enV60gH0AUFVX3lxTE4yU0Y4S0RHcjVXV2FqbGlIWDVtYTZfRDAtZlUwUW9yN3dUVGdmZ1IzdXZKT0F5N1k1ZlpZaHJlRG1YSUZJTFMzWUE2c1lTTUlGb3hlXy1MakJLS01fNVV1T1hVaG9tNklmODlQMjN5WTcyZXNTMkc1dEVWRTRPaE1XTHQyUkY4X3pRRlZLcExWaUtaRTRtblFzTEZkUFNZV2Fsckg3RnJzYmdqbW5XMzhuZHFSeXF0TUl0eURGU0tqLW1MNlRMX0xTbUwybmlqMmRMX2tJLTB3ZkYza1ItbjRhWFRlb2xnT3dfQTN1VVhCbkt4NWw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 25/12/2026 a las 10:43 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "25/12/2026 10:43",
+      "fecha_iso": "2026-12-25T10:43:00-03:00",
+      "fecha_raw": "25/12/2026 10:43 hs",
+      "antiguedad_horas": 20.9,
+      "timestamp": 1798206180.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "“¡Que vengan más capítulos!”: Flamengo homenajeó a De la Cruz. ¿Se queda o sueña Peñarol?",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTW5DdUFzd0ZyeTVqaW1nZU5iTU9HX1dxNVlCdzJndjVvYVREUmFNUHpmMkZRMWhVWEtYQzlvd001MTdHcXRtUjNCaW1ucHBwdm8tbm0zZkJ6c0huSnUzenlxVndVNnlXaU1oWVg2cTdyaWZjT2V1M19yTGVYa091Zm5LdGtsLWdZVE1RRXNyblVSM2l0b2RqdS01cmxRUml6RW9GUFVqY3Nfb1FhV2F0ZjJKTXlhQkQwYWd4NjJxRnByelZjeXhoNWRIamQwZw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 25/12/2026 a las 10:17 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "25/12/2026 10:17",
+      "fecha_iso": "2026-12-25T10:17:00-03:00",
+      "fecha_raw": "25/12/2026 10:17 hs",
+      "antiguedad_horas": 21.3,
+      "timestamp": 1798204620.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Serie Río de la Plata 2027: equipos, estadios y dónde ver el torneo que jugará Peñarol, a la espera por Nacional",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOHd5djA3TnlZS3ZKTzJ5aElicmpXaVRYb1ctQVoyd3o0am82Nl9KdmU3T1lvcnpEdmJ4QXNjZnlybUdDLThrbDZGYmtITDlzZUVtOGpDc3R5OWNPUC1VODlGb0ozN1g3Sm9WcG5hVm5nbWhGQU1pWEJ5bVJLaXdsWVBDcnlZbWhGMEZISGlYNVQ1Wi00T0I3SVlDNEZxQ1JoNlNLSkhERjUyWU9YRGNmUVAwMjRaQnZ4RkowQ2FmODFVdEdrWV9pUVgxYTBNdHdCS2d5aHhsaDdLYmRkQnN0SXpmVTc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 25/12/2026 a las 04:02 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "25/12/2026 04:02",
+      "fecha_iso": "2026-12-25T04:02:58-03:00",
+      "fecha_raw": "25/12/2026 04:02 hs",
+      "antiguedad_horas": 27.5,
+      "timestamp": 1798182178.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "River y Peñarol, vigentes campeones de Argentina y Uruguay, se enfrentarán en un amistoso de verano - Doble Amarilla",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVXdHQ25QNkZsZEZrX0hvdmgtXzhWbXlKVURVYjZIOHRraWxXQXJRaTNHdzhJaEFueUltT2xaY3c3R0dhY0FYcFBVdzNjYnZBWU9yNEZxT0tDU0lyUFBxbVFFNG1BN3pURFQ1OUtFdkphNF9wUnlESlJ2WWFWQnhzN3RzSHZhZEtJUFJmUkJ4Z21sVk1DWFQzY3REOV9oc3pRUDVsSzVKd3VtN0htTC1EUDloZHp5cS04N0VVbC1PcGVXaEgtUGd1STY1RE13bjhWeDNfMzc2d2dwNGlQNkR0Y2p4cUZkOWo1d21IaTNHUVkyQ3k0MDN4eERB0gGIAkFVX3lxTE1fWkUtVGlvWU9yVnBTb0tFbko1TGJ4VTdZNFRSSnlhVm50T21WeW44eExHZ1NpanFNdFVMc0U0RXBNZllvNnRzN1Vmbnk3X2ZCR0xseWc3aGgyRzhPSGRPb2dNS0hBbDNHM1hYeWVmTGhoMjBxcU9lRjBmVkhMRDRfb2ZDQ0s3bzhNZE4zZFpjbUxpSVFQZzdIdmY1X0s0cE9fVFVkOFFkR2U3NVVGM2F5TERJaEFIZm9ETW9iNFJiVkc2VVNCUmlRcXdENVMwTXI4bkRsSzBmY1Nfb1k3RUZGUGFxVXdhXzFTMk15RlVwSHhWWUNxcl9iUzhOX3dKNFpSNGpKYzBDMA?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 24/12/2026 a las 18:09 hs.",
@@ -73,7 +157,7 @@
       "fecha": "24/12/2026 18:09",
       "fecha_iso": "2026-12-24T18:09:30-03:00",
       "fecha_raw": "24/12/2026 18:09 hs",
-      "antiguedad_horas": 13.4,
+      "antiguedad_horas": 37.4,
       "timestamp": 1798146570.0,
       "peso": 1.05
     },
@@ -85,20 +169,8 @@
       "fecha": "24/12/2026 17:32",
       "fecha_iso": "2026-12-24T17:32:00-03:00",
       "fecha_raw": "24/12/2026 17:32 hs",
-      "antiguedad_horas": 14.1,
+      "antiguedad_horas": 38.1,
       "timestamp": 1798144320.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol fijó su primer amistoso para 2027: el debut de Marcelo Méndez será ante un grande de América",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN2hTRVlpaVJJa3ZCcTFJamx3bG1qckgxc0hSUlZyNHRESW9GbUZMVEoybHB0TVhFbkVEM1czLTdRQzZEeElBRkdiemJOd2Y4LTI1c0JSZHdTRzlpbktuYjFxNS1SdnRKaXl6SEVjZ05vUnFpbzRKT09CWkdOMjVXQWdSVURORXB2bFRpXzkwNDN4cElLTWYyVm9OTEwyaTJEYUZDcXBTejY1QnNWdENBVGZaMFZEYkhISkVGVjVNVzZUald5cUFMRFJTVVNISVFCdVRUV29ZNA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 24/12/2026 a las 10:26 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "24/12/2026 10:26",
-      "fecha_iso": "2026-12-24T10:26:09-03:00",
-      "fecha_raw": "24/12/2026 10:26 hs",
-      "antiguedad_horas": 21.1,
-      "timestamp": 1798118769.0,
       "peso": 1.25
     },
     {
@@ -109,81 +181,9 @@
       "fecha": "24/12/2026 09:00",
       "fecha_iso": "2026-12-24T09:00:00-03:00",
       "fecha_raw": "24/12/2026 09:00 hs",
-      "antiguedad_horas": 22.6,
+      "antiguedad_horas": 46.6,
       "timestamp": 1798113600.0,
       "peso": 1.2
-    },
-    {
-      "titulo": "Peñarol recibió US$ 2,5 millones, pagó parte de los atrasos salariales y Marcelo Solomita actualizó cómo viene el mercado de pases",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQblBmVWJQRVpRMDQ5OFp0ejdJN3lZY3ozYWNzTVY4M3Z1TFhZd3ZzS2FWeG1SQTZBMHdxOHVpNUhienRsVTlJYTRyd3Bsb3hxczR6aUVQbVJ0SzJwSXlNN0lldHp4cmJTODVCckIwQjJoSGx2eE5XeVZ3ZTB5NHAteG1FdEQ3ckdiSzZrYUljZWk2TzdEVHdlU1FVRUplbzRldlpTbUtKTGYwakVWZ01CSVM0OTlacC1Tb0hudTRMa3d6MFRmSUVFZmV6cTFlX0p4ZE5RcXZ3NGR4a3B5OVo4QXIzZlpTRmFCVVc3ZmhtTFVGSFVodkdEcXpnZ0EzUdIBgwJBVV95cUxQa0s1a1hJZHhRaDZRMUc5RGdwdlpjSzhZeWZOYUNEWE9sZTJmbUtTTWJDRTJjUHpOUHlvOUgzaEhMMlZ6bDBXdFRrcXNaSldiQnFJa3c2eVhVV1BJSUhGdHQzX1FRdndVM2dNRkJyMTEwU2VJcm5kZmR3TUNUaFpMVFJIa2N4NFoxZ1RGVGcyand3Ml9yOGxldjc2cEhmbW5aRmxQTGJMUkdKR1VENlhTU2MzcElRbUNleEIzVW5FMnpoOFQ0M1IyaDdSa2Z6UWRzc2lSWWVESkNkbmFBRXV1YUpMaGVWS1QydGZ0Z3hVeS1uZUo5ZnJHWkNrcnVTZVdaSS1j?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 24/12/2026 a las 05:00 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "24/12/2026 05:00",
-      "fecha_iso": "2026-12-24T05:00:00-03:00",
-      "fecha_raw": "24/12/2026 05:00 hs",
-      "antiguedad_horas": 26.6,
-      "timestamp": 1798099200.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Operación retorno de Damián García: qué condiciones pretende Peñarol y cuándo podría llegar",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZVZvOXhDWGZDdjdFaUY4QURyaHlIcS1oWU1HbXpQRnhKQmNJRGQyUFdYVHRqTm0yMEF0N3hmVVVlZzUxY3R2VTI1Z0lkUHM4RHhOSW5fREVaN1kxUFl2M0xEM0VyWGFaaVk1X0hLaGJtTEI2SkhCcDJETG9PY3lXUm9keTZ3MDN3c2k1MlNPSnlWcTZpeWJFeUZhWmE5TDdGU1VQcG5yd2dqb2FKb3pEdmxmUDc3ODg1ZEVDZU9Obl9fekVoWVVRYjVxOA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 24/12/2026 a las 03:16 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "24/12/2026 03:16",
-      "fecha_iso": "2026-12-24T03:16:10-03:00",
-      "fecha_raw": "24/12/2026 03:16 hs",
-      "antiguedad_horas": 28.3,
-      "timestamp": 1798092970.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "La plaqueta que colocó Marcelo Solomita en su primer consejo directivo como presidente de Peñarol, con una estrofa del Martín Fierro",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMkVibzl0SVlRRGQ4UkRZdDdvdkRud0hVUzFvUXdybGF5TkFfM3ZIaGppWjNWa2tLRnNKNmx6RGJTOFRiT2tKN0RNN2g5eXhsSE9PWGVmcThqWjJIRjZlSFdhMmdOMkc0SVNHNVFCakhxWmlCTmZnZmlhTEF0bk96UGdvbWc5WExSQnRyWjZrTXMwQ3ZTWVZOU0tqcEFnOFRFbmxZV3JSUW9zZHl6UEpENUEtTGtHLUVKSkllYVU4Sk9pQmtXVFREVUhwRHQ2SjFBek1qQW5hQ1VoZEZNMXNEVGF5SVBBOW5CeWlucS11bGlUMVluek9WRXlWdk9ZUdIBgwJBVV95cUxQSUFzTWVRNGh0QTEwRTZqR0Zja1c4ekI2N1VrbUFUNTZTZjVDTzVzblBJVDJJQTR2TEtCTmZyT2d0bHUyQk9aZU9ydmxMQ2p3UEQ0QzlpM2N2cUt0MkU1dUtFNW1qSHJGdzBHWGVOUDNULU1UMVFJNUZLT1l6Wno5OFJubDg5QnRtM2lBQjkwTnNaX1AzUGN2YzRXWk0xV0ZIdGFEd01HcVJLVkhYd00weWVPbklNWHlWUE9OZ0Etcnk4bmZGM0sxMTFiSkRNbHEyNGVUdGlFa1YzaWtqYUV5ekl0MzA4N1lHbHBHRHByU0Z1aUJ1N0xSQXZjUzViU3Z6b3pZ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 23/12/2026 a las 22:35 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "23/12/2026 22:35",
-      "fecha_iso": "2026-12-23T22:35:00-03:00",
-      "fecha_raw": "23/12/2026 22:35 hs",
-      "antiguedad_horas": 33.0,
-      "timestamp": 1798076100.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Asumió el Consejo Directivo de Peñarol, se designaron cargos y habrá reunión con Domínguez",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSGcwSXlicmNLUUtwTVhFRUxNOUZuOXh6WVhZdnp5SnJOTXZpUzEzSzkzSkh1eUpZZERFd2NxUko2WXo0bVRaV0NFYk5BbXExRl9pZU1YR3RnNEJ5Z2h5UGVIcElyS25xY0pRbFptbVFRcnNiVXdKY2JYRkZhTndlWDlnYmFRWS1MSFkzNGtZOElKU1pYQkVhUnNneDZUc3VjbEhWUnl3M3BUOHhXUDZJZFFVekEyWi1lN3ZBVEZNOXJaWmhRYWFDTVlCMFMwUF9vTHIw0gH3AUFVX3lxTE9jWU1JYUdWR0F5R2hYNGlYWnRpLUZZdm81dUl5YnczQmEtdk1aQXBDSmxiOEU1aUNsbmJVYVJhbE9qQmxNc0dKRTZnOEVacXhWamRHQnZ4MmdoekxXeWlqQmhINnRfRks1cmR2bzR2Vzgxai15RDhzRHNWS3R5dUVJVU1qNk5GTldWdFpMTEtibVRQR0g0YmR5b0RnWmlvR1BUSHA5bThmS2d2OVEyV0hsUE5lTVpaMjY4UWFoLXh3Vkk0OGJ2Ynp4emFsdkRYblB0MDBvNXVtQlZrblQ2aVg0eHRCV0w3QVZVWGwtel9XdkVXZGc2RWM?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 23/12/2026 a las 20:36 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "23/12/2026 20:36",
-      "fecha_iso": "2026-12-23T20:36:00-03:00",
-      "fecha_raw": "23/12/2026 20:36 hs",
-      "antiguedad_horas": 35.0,
-      "timestamp": 1798068960.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Una delegada de Freddy García realizó una objeción al proceso electoral en la Asamblea de Socios de Peñarol que presidió Ignacio Ruglio",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNmd1WmE0OFNMSzgzSFpXbzljbno4WGJQd1pDRktWa0hrS1RCZU9TcGVrTTEzdGhRU2VENWFIOFQ4N2doazNiNXQ1X0dEUFowd1VFRzUtbzI5S0hUakU1TjRKSmpLZ0xreU5XMGZPR2xZUjFHQ2VyeHRMMzRIaU1MeldkVkFCZjdxSXRxMU0tNTdzcWE1VTNZa2VnVk1iQ1NES3pCTFRGLU01Tk1GTExnSGg4X2JSX3d4NXJxZW5hX1VPdlRNS2JLLU5VSTA3VlZjaGZQN1FSVU1qWEFtazBiaHdxV25TQ0p6Um1yYWc5aUNJUW82N1l5WUZsRk9zcFp0V1puT0FaTTNGSWZoclJEV0tab0c5d9IBmwJBVV95cUxORmwyek0xODczVjFBb3ZxZVdOOVNfc0pSa3Jkcl80Yjh1Mzh5WllEYm4ySnBLaEozTkZHTFZYaUg3UThmM2lva2ZIUk1Bd2VFZHh5S004d2N4cGFhV05WWGRtZ1dXSE1VbVUxZmhQY3pIc0ZwLWhEZjdqMG1jWHM0Z3lsZGNTc05KOHZFRm9JZ0RmSEM5NXBYSTlZZG5fYmtqUFU5T3RwMXI2QkVaSnNLNHZXdzZIejRmNGhIZGNHQ2JCNTVpWVl6T0w0RW9BMHpUTjNyUjF4eDhnNmhUdW9QTlprcG85bVA1eUZKV0lweU5SeFltYWZzQURpX3plcVRSMTBUYlpLQlhSLXQyUzJwZmxxS1dVRk83aERF?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 23/12/2026 a las 19:05 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "23/12/2026 19:05",
-      "fecha_iso": "2026-12-23T19:05:00-03:00",
-      "fecha_raw": "23/12/2026 19:05 hs",
-      "antiguedad_horas": 36.5,
-      "timestamp": 1798063500.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Así se conformará el nuevo consejo directivo de Peñarol con Marcelo Solomita, Evaristo González, Juan Pedro Damiani y una clara señal de unidad y de cambios en el club",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOVzhhUk5tWGdTMUF1azBLbWlBZTIyanpBQzJJeHNDWGtsVVJITzJFSDFfYTdvWWRFVGhoWEtyQTZVQkROZF92Rm54LU1lc2RtUnJRUmVMV05SRUVEd1BWeTh3N295bTVDQlJPVG5IbUk2c1RIV291aUtPNWlzaElSdFpPS3pZZmYyczgwM05WcHhrYW5CeGFLR1BEY3lLVTRma0tXQlIzek1aSFpsRXdRYmtZZXQ3M014Q0xBaGVvS0JTV3I1eWhsX1BaVkhWUDgzazBYblJoSWpaN0gxR2FEc3lTWnJxWFZIdWxUMEw4RUlhTk93OS0yV013VUdsTjRjMHJVZC12aWZpX3VVLVNGa0RtbkQ4SktERTBuMWNWeWFRdFHSAagCQVVfeXFMT1BiODgxTklwd2hfVlRCN19oSGFKM1AyTi1UQnc1czVYRHRVUTZvcEVTSmNKazNXNXFtajlyQjRHOG9VOTRTamxGTkxvR0lZaFFaMWVOVlM0UlA0SGJPbVpNOFNMYlRYdU1yN0MtWWFHNEN2WjBpaWtlZkxxMFFTRHFqUHB5MDB6bTF0MWx5RngyVTJ3QTBYbHZWQkhtdF9maDlMX0F3MlJxaTkySm9DMC13YVdkY1N6bnIyQmRjTGNBNzZHWElZdUhqajZuNFo0WjBzSHQyX3pUT2pqR2w5Vkxhb09wS0VmX3JSMmxHQ1d3dHFfVk4tZlhXXzI3aEZkanRVZllTM3daV2c2U3k2dmdWUmkzZEQ0MmRRU21tVEFiaXFrRXNCN2M?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 23/12/2026 a las 16:36 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "23/12/2026 16:36",
-      "fecha_iso": "2026-12-23T16:36:00-03:00",
-      "fecha_raw": "23/12/2026 16:36 hs",
-      "antiguedad_horas": 39.0,
-      "timestamp": 1798054560.0,
-      "peso": 1.25
     }
   ]
 }
