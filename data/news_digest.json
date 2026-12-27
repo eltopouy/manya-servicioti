@@ -1,5 +1,5 @@
 {
-  "actualizado": "26/12/2026 07:35",
+  "actualizado": "27/12/2026 07:35",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -66,6 +66,54 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Peñarol en el mercado de pases: el nueve que más seduce a Marcelo Méndez y los jugadores que están por cerrar",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOTFXZEdKX25qYWZ6aUtLdmNVZnVKSllTYjdMS3RnRFo0TmVZelY5anNtNThPQ2RqZXhpMFNfVnF6emFXSzR0Y1RpWHVSVWZlMERDV3hLRDlOeV9kUGJJenlrWnBJam1rR2hmRkdWQTlsS256dTZULWJyR0NSczlZRkNEU1M2WDl0dEZoV2RtZnJDa0pGaFBIUWV5eHBieGlSMmRnVV81SkFiSm5wel9OZjdCckJFWUMyR2oxYVNzSHdzWHVYeFZjcjJ0bFhIUTZqVk1IZ19BWjhPZzFPMFBSSnUtMA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 27/12/2026 a las 03:05 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "27/12/2026 03:05",
+      "fecha_iso": "2026-12-27T03:05:20-03:00",
+      "fecha_raw": "27/12/2026 03:05 hs",
+      "antiguedad_horas": 4.5,
+      "timestamp": 1798351520.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Ranking de asistencia mundial de clubes: el sudamericano que lidera y en qué puestos están Nacional y Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSkJzV0VqQUE0WXY4ZzhDaEE5dUtvZUNPRkZJb1NxQVFpc0RxTlFmRlJiYU5MTTFEcjhyeXR3cXZDOWMxRHBLRlNsSzhKdnB2VHJILTdvVjRyQ0lIYnRqNkdVSlc3T2RSOFBaWHdjVTRWUlhVUER2c0hjZFZiZVB6anpnVHBQUk1XdW5Ia3VEUFQ3Sk5pdGRQaUhyRGRYbUxxWUpZU0VDTENhOE5Qc1N3UVF4NTJDeW0wSVFOZjN2MGw0d1JTcjBwXzNBdi1ydm4xVm9uQWhfMG1PSl92b1Vodm9Qbw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 26/12/2026 a las 17:57 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "26/12/2026 17:57",
+      "fecha_iso": "2026-12-26T17:57:51-03:00",
+      "fecha_raw": "26/12/2026 17:57 hs",
+      "antiguedad_horas": 13.6,
+      "timestamp": 1798318671.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Uruguayo 2026: ¿Qué juez dirigió más a Nacional y Peñarol? ¿Cuál estuvo en más partidos?",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQenp5Qk1PT09PR0Q2alRDdWZ5cVZaZHRZMGhTS3pmZmdvNFlPLWNoY09wRlFJdjJ0Zkt3cjJYYTBHYU5ySXp1NHRvV1FSMm1sUUU2TVJsX3Joemx4Z2otdzVac3pwLVN3U3BoWDVsMEVRT05lZlR3UXUwaXkyVUNQV3o4NzdVbWxnSzhvUndTRnBQRkF3R1dXTml2Szg3c3hxU055WXZ3bm5FOG41bGdkam9GczRrRG1kcWE5TXBHRkE3VDVSRFNPWlpOM1ByZWfSAfMBQVVfeXFMT1QxTG0zN3BfNUY5ZnV3NXNiR2pvMWlvU0Z4cUJSWEMyTzNHVzlBZTY2UFZYeGo1ZkdyMVlsQU5leUxlekxOaWxoa0lvMHdDZEZJblJOV0RvcDBPYkxWaTNfWU9YMGNWZjVXVVBacG4tdXZyM1duQWJxUWk4T0tFRmxFMjJIV2pTSjFaMGVJeHQtbGlJdmUzYmdDU2hEX0ZITzVCaEJMczN1b0M0Qmo5WjVCSW1KMnF0MkVJQmpoWGsybDRsbWZpbmZSWUI3LUM3OGhJNFMwRHdSbmhCcmdIcWpEeEY2clhRRUZlWEhMTDlPSTVB?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 26/12/2026 a las 11:20 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "26/12/2026 11:20",
+      "fecha_iso": "2026-12-26T11:20:00-03:00",
+      "fecha_raw": "26/12/2026 11:20 hs",
+      "antiguedad_horas": 20.3,
+      "timestamp": 1798294800.0,
+      "peso": 1.05
+    },
+    {
+      "titulo": "“De chico me decían Morena, pero hoy no festejo goles de Peñarol ni me peleo por fútbol”",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX21ZNFpObHpDdU40QlBjaVdNa1c1bWpMRVR3anV0bmY4YUFETUx4THRzMnpnWVE4VXNJTkhaUjhxam9TMXZGR2t1R1RFSC1NVjJwcFdZb0dVOXU5SC1wblU3WnhKcnVVbXUxVmdCWXZYRU9Bamo1MGZ1YmhRQ2FuRkFjT3hOejZ5cHA2RFlkUlJhdHE4UndfVFctT2NNczI3ZzR2aVE0aHY2R1BhVnlzdHEwMkhIY0w1dV82Uzd4YzZ4SnhWamxtelA4RWJGV0t20gH0AUFVX3lxTE9OOXZRYUp1SXQwbjRLOXRaeWxzM19vQUIxZmlsM3dhTERnYXNNYTV5LVhSdmxMU19qOWwtNEpUYmNUZlBkRTdRQjcyQ2dJM3hjNVRKQmx0a2doN1dKd21rQ1VDSGI5XzVSMGM3LTdpZ2VORXpfMmNYekFkbzcxc1BlVkdCLTZTNUxNa09aTlM0eHNoY1RfLUdnUndUU2FPbTVLdEVaNUplNWhxOGRGMk9yNU56SnpmZlBBWlRURHBLbDhxSE51bXNSM1M0bGlFQkxpTmR6OTR2OG45T3RiYVd5YVZfSEl6b0EzTTZQb1poUThSYWM?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 26/12/2026 a las 08:00 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "26/12/2026 08:00",
+      "fecha_iso": "2026-12-26T08:00:00-03:00",
+      "fecha_raw": "26/12/2026 08:00 hs",
+      "antiguedad_horas": 23.6,
+      "timestamp": 1798282800.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "\"Carboneras\", el grupo apolítico de mujeres de Peñarol que tiene a la tía de Ignacio Ruglio como una de las referentes",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONlNmb1B1bXZoaDNINDVReGZjX1A5UlJkOW90X1JzdzFGOU1PMWQ4b1lZMHgzZFhuSUkwQ1pZbjRrRkI3cmo2ZG9lSkJzZ2xzVWdzZll3aS1oQllCVnFQUUZZTHFNcEpiOHFQcnl1eHhsZmVrN29DT09BVXRUNEhWRjVZM3JLcUZmT0VKSnExTi1oRzl2aWJFR3k4dkhvRGh3Wld6RHN6X1JoMVFQcTVGcXltSi1TUTFaXy1jbFVuaUhpZ1hFXzlyTnVKTVFMWlR3Nm4tbVp1cFpacVRvVUU1VGcwRHRWQzIyUjdrQg?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 26/12/2026 a las 03:20 hs.",
@@ -73,8 +121,20 @@
       "fecha": "26/12/2026 03:20",
       "fecha_iso": "2026-12-26T03:20:43-03:00",
       "fecha_raw": "26/12/2026 03:20 hs",
-      "antiguedad_horas": 4.2,
+      "antiguedad_horas": 28.2,
       "timestamp": 1798266043.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Un uruguayo fue el mejor creador de chances de gol en Sudamérica 2026 y hay dos de Peñarol en el top 10",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc05wOFM1N29SNk9kN216QVYxelZpck1nNFpHT0FfY2V2Y0NnaDJWNFdia3lzNTNKT0FCdlZNTzV1V0F4ZE82TFo1dk9FSXI0aVR2UmdmczNPTXZiblZlN1RwNUI5YmdaWm5pX1djVldaRjlQcVJqTkRucW4yQm1EWHI5N19aX3ViR3RnSkpWM0VCZWh1bUJ5aDd0VEE2WFdkS1lSNGxZRUNGMzBjZzhlMjBuOFQ5UUpmUFgwN0lzZzdSTE9IMk8wSGxCOEotM3c5bW5iSzJOWUEyWm9N?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 25/12/2026 a las 13:48 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "25/12/2026 13:48",
+      "fecha_iso": "2026-12-25T13:48:26-03:00",
+      "fecha_raw": "25/12/2026 13:48 hs",
+      "antiguedad_horas": 41.8,
+      "timestamp": 1798217306.0,
       "peso": 1.25
     },
     {
@@ -85,21 +145,9 @@
       "fecha": "25/12/2026 13:18",
       "fecha_iso": "2026-12-25T13:18:00-03:00",
       "fecha_raw": "25/12/2026 13:18 hs",
-      "antiguedad_horas": 18.3,
+      "antiguedad_horas": 42.3,
       "timestamp": 1798215480.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "El día que Andrés Mazali jugó de 9 y anotó un gol, y un partido duró 15 minutos: así fueron los clásicos entre Nacional y Peñarol en plena Navidad de 1918 y 1921",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQMzZoV01ib2x5bnZNMjloVV9aaE9uWE50R216REtmQmc0dzJVNG5lbzU2bVZGUkVMZG5LZXJZZnFpUlFkM0FlXzlwWFlnSDhMRzlQRmhhc1ljdXdTdlNiU241djEwRGFtSHFzMzN0eXZTQ0V4NTd3aUcxWFVQenhaSUhVbXJzaTc0UVRlMHVhSEcxbDFNcEh5RXBCQ2k2SEQ4c2hheTRWN1lsSVptejF4UXNldFAtZHFXX19lWHVkZGxrRnR1cjA2dnZLSEZPRVBoMGZHMkdQTnYtWEM2TVFIVXQzYXJEYU1YRXN3Wm9vaWstYjZsMGplekNPZEMxOVAwY080eXdnc2lfUVNQRXNVT3dpMNIBmAJBVV95cUxQRmZaM2FYS2xUc01OUkl4czQ4dXozMHRCbzkzbVFfS3U4ZnlMOFo3dzRGVDhXbXZyNDVzOFpuRTdVSHd1ay0xVk5sWkFoWVI2bFhkWlNzVFoySlB1MHVPdS14bUtOUi1JN1VxMEJmNjRMNkpEZVMtRFZHZWdLMm5UX3ZSZXU0NkVfNVFQMUxaeXdtMFFaUW9KQjBLSVpFTlBFZlE3RUtQOERtd2c1ekw5ZG41OVJ2UzBEUGdHOThoMjZZSEFHSFg4VVR3WmVTMDgwQmozS1VyaXZJWkRTR2RqSDZPZ0VmUmxmaGkyZHhUYWprTV9PdVhCM0wySHpWT2h4WnhCQUR6RDhPWk9fM3hSSTdDX2ZhWlR5?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 25/12/2026 a las 12:12 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "25/12/2026 12:12",
-      "fecha_iso": "2026-12-25T12:12:00-03:00",
-      "fecha_raw": "25/12/2026 12:12 hs",
-      "antiguedad_horas": 19.4,
-      "timestamp": 1798211520.0,
-      "peso": 1.05
     },
     {
       "titulo": "Promesa cumplida en Navidad: Leonel Jaime estrenó nuevo look tras ser campeón con Peñarol",
@@ -109,7 +157,7 @@
       "fecha": "25/12/2026 10:43",
       "fecha_iso": "2026-12-25T10:43:00-03:00",
       "fecha_raw": "25/12/2026 10:43 hs",
-      "antiguedad_horas": 20.9,
+      "antiguedad_horas": 44.9,
       "timestamp": 1798206180.0,
       "peso": 1.25
     },
@@ -121,7 +169,7 @@
       "fecha": "25/12/2026 10:43",
       "fecha_iso": "2026-12-25T10:43:00-03:00",
       "fecha_raw": "25/12/2026 10:43 hs",
-      "antiguedad_horas": 20.9,
+      "antiguedad_horas": 44.9,
       "timestamp": 1798206180.0,
       "peso": 1.2
     },
@@ -133,56 +181,8 @@
       "fecha": "25/12/2026 10:17",
       "fecha_iso": "2026-12-25T10:17:00-03:00",
       "fecha_raw": "25/12/2026 10:17 hs",
-      "antiguedad_horas": 21.3,
+      "antiguedad_horas": 45.3,
       "timestamp": 1798204620.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Serie Río de la Plata 2027: equipos, estadios y dónde ver el torneo que jugará Peñarol, a la espera por Nacional",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOHd5djA3TnlZS3ZKTzJ5aElicmpXaVRYb1ctQVoyd3o0am82Nl9KdmU3T1lvcnpEdmJ4QXNjZnlybUdDLThrbDZGYmtITDlzZUVtOGpDc3R5OWNPUC1VODlGb0ozN1g3Sm9WcG5hVm5nbWhGQU1pWEJ5bVJLaXdsWVBDcnlZbWhGMEZISGlYNVQ1Wi00T0I3SVlDNEZxQ1JoNlNLSkhERjUyWU9YRGNmUVAwMjRaQnZ4RkowQ2FmODFVdEdrWV9pUVgxYTBNdHdCS2d5aHhsaDdLYmRkQnN0SXpmVTc?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 25/12/2026 a las 04:02 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "25/12/2026 04:02",
-      "fecha_iso": "2026-12-25T04:02:58-03:00",
-      "fecha_raw": "25/12/2026 04:02 hs",
-      "antiguedad_horas": 27.5,
-      "timestamp": 1798182178.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "River y Peñarol, vigentes campeones de Argentina y Uruguay, se enfrentarán en un amistoso de verano - Doble Amarilla",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVXdHQ25QNkZsZEZrX0hvdmgtXzhWbXlKVURVYjZIOHRraWxXQXJRaTNHdzhJaEFueUltT2xaY3c3R0dhY0FYcFBVdzNjYnZBWU9yNEZxT0tDU0lyUFBxbVFFNG1BN3pURFQ1OUtFdkphNF9wUnlESlJ2WWFWQnhzN3RzSHZhZEtJUFJmUkJ4Z21sVk1DWFQzY3REOV9oc3pRUDVsSzVKd3VtN0htTC1EUDloZHp5cS04N0VVbC1PcGVXaEgtUGd1STY1RE13bjhWeDNfMzc2d2dwNGlQNkR0Y2p4cUZkOWo1d21IaTNHUVkyQ3k0MDN4eERB0gGIAkFVX3lxTE1fWkUtVGlvWU9yVnBTb0tFbko1TGJ4VTdZNFRSSnlhVm50T21WeW44eExHZ1NpanFNdFVMc0U0RXBNZllvNnRzN1Vmbnk3X2ZCR0xseWc3aGgyRzhPSGRPb2dNS0hBbDNHM1hYeWVmTGhoMjBxcU9lRjBmVkhMRDRfb2ZDQ0s3bzhNZE4zZFpjbUxpSVFQZzdIdmY1X0s0cE9fVFVkOFFkR2U3NVVGM2F5TERJaEFIZm9ETW9iNFJiVkc2VVNCUmlRcXdENVMwTXI4bkRsSzBmY1Nfb1k3RUZGUGFxVXdhXzFTMk15RlVwSHhWWUNxcl9iUzhOX3dKNFpSNGpKYzBDMA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 24/12/2026 a las 18:09 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "24/12/2026 18:09",
-      "fecha_iso": "2026-12-24T18:09:30-03:00",
-      "fecha_raw": "24/12/2026 18:09 hs",
-      "antiguedad_horas": 37.4,
-      "timestamp": 1798146570.0,
-      "peso": 1.05
-    },
-    {
-      "titulo": "Eric Remedi y Damián García: el mediocampo de Peñarol de Marcelo Méndez para la temporada 2027 que se acerca a un final feliz",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQW5zSmh6TlpiLXdMWmczNTJRekpCVGVmUm4tRXdlSkdYWHljdXRKbXkxdzJiTWpHdnpjM19IOEwtYXF2ZHQ3Y2ZZUHI3RmhqRzJ0RC1BSHVBUUFibHFaQ013MWJtMDZNQmJ3Q1pCZGZWbDlKamtncnh0SUl6UndRTmxQTFU2dDF0Umx0bFh4eE9fVHdTT2Rrb3lhMFBrVy14NWtHcWx4VkdfQ21UaEdObjBDZEJCVEpFdEEyT0dCdTBMY3FQdU9JTEJVdXcyT0dOcVdTbHdIWm14QmRJNXJoWjZ0YnkyRnp5NUHSAe8BQVVfeXFMTmtLMHc2cVNNZzNWNWZVbEttQzJlQVp0ZDNnUkJSSUtZVlE2Ynh3RjIzWVpJOXhJRHBEUTc5UWF4aHpRel9NQk5SM09qaDRJRFpoNWdOYVpGZEJveWd4QXdadDFxS21GWG9BY3JxV054N1hTVTUtVnF6UlJ4S0RHTDZ4TWNVSExxMUwzN05xbEd2SDVFYllQTS10X2tzWGpfWmZXYjZIYlFGREJfbmVEblFOajIwRmZFTEI4REIzWTlPLVpXVG1pU3ljZ1Ixd0g2VzdUYlU5WkdmazhlT0NQcU9MUTF4TDRtLWtaZHg1akU?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 24/12/2026 a las 17:32 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "24/12/2026 17:32",
-      "fecha_iso": "2026-12-24T17:32:00-03:00",
-      "fecha_raw": "24/12/2026 17:32 hs",
-      "antiguedad_horas": 38.1,
-      "timestamp": 1798144320.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "La placa que puso Solomita en el Consejo Directivo de Peñarol al asumir la presidencia",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZldJS3hEX2xyVm5sbVBORUVvMFlwdzN3eW85X2xXbXdiNmxwMUtoSEVUQnhCZEJSdVA5cGVNWmkyUVg3TVFxWlpmYWlvSGpCZnFINFREMnJvTi15RjdJd2gxNHVlRzFVMEFfeFhfVlBBWV9UdWlMdGh1a2J1VVdZdVVoQmZLMnlhVDVvX3huMjNGbWE2X29ZTlk0UUZrTGJrRlprWUNUR09ONVprMmxmazQ1UVBzVklBYkV3SjR3MXRJVS1xNEY0TFFyUUxoQ0nSAfMBQVVfeXFMT1F2cWZHWnMyWnIzdjh3SGNMMEtvWTJzT1JiM08yeGUzMUxPbFNTV05lN0EzcTh5NG9NTFl5MnM1clA4Tmd0ajVuVjI4LUFRaXl0QjVkcDV2cm1VcHVJUGd6RThHMENFTFJKaHZpS2pOZFN2VjNpbzljbTFFNEpPNHFyRlNGT05NM2o1RmY3THpVYVFEQXVtMEhlY2xvbFhSRDl1QTVjV19tVEp2eVpIVHBzM3dyWFdhaE03ejFyVFNPM2s1bEZGaksyZTB3enVhVzJWMGZSUXFSaWRIem1USk02eG5MdzBWbExPZVNjNkxwUm5N?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 24/12/2026 a las 09:00 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "24/12/2026 09:00",
-      "fecha_iso": "2026-12-24T09:00:00-03:00",
-      "fecha_raw": "24/12/2026 09:00 hs",
-      "antiguedad_horas": 46.6,
-      "timestamp": 1798113600.0,
       "peso": 1.2
     }
   ]

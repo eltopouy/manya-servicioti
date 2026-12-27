@@ -1,47 +1,109 @@
 {
-  "fecha_consulta": "26/12/2026",
-  "dia_mes": "26 de Diciembre",
+  "fecha_consulta": "27/12/2026",
+  "dia_mes": "27 de Diciembre",
   "fuente": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
-  "total_partidos_dia": 3,
+  "total_partidos_dia": 8,
   "partidos_historicos": [
     {
-      "fecha": "1963-12-26",
-      "ano": "1963",
-      "rival": "Selección de Dynamos",
+      "fecha": "1987-12-27",
+      "ano": "1987",
+      "rival": "Barcelona",
+      "goles_penarol": 3,
+      "goles_rival": 1,
+      "resultado": "Peñarol 3 - 1 Barcelona",
+      "torneo": "Copa Pre-Inauguración (del Estadio de Barcelona S.C.)",
+      "estadio": "Monumental de Guayaquil",
+      "goles_detalle": "Juan José González (P) 12', Juan José González (P) 26', Daniel Vidal (P) 60' y Washington Aires (B) 85'"
+    },
+    {
+      "fecha": "1969-12-27",
+      "ano": "1969",
+      "rival": "Bella Vista",
+      "goles_penarol": 3,
+      "goles_rival": 2,
+      "resultado": "Peñarol 3 - 2 Bella Vista",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Alberto Spencer 23' y Julio Losada (2) 57' y 69'"
+    },
+    {
+      "fecha": "1964-12-27",
+      "ano": "1964",
+      "rival": "Racing",
+      "goles_penarol": 2,
+      "goles_rival": 1,
+      "resultado": "Peñarol 2 - 1 Racing",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Pedro Rocha 5' y Juan Joya 89'"
+    },
+    {
+      "fecha": "1962-12-27",
+      "ano": "1962",
+      "rival": "Nacional",
+      "goles_penarol": 2,
+      "goles_rival": 0,
+      "resultado": "Peñarol 2 - 0 Nacional",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Juan Joya 33' y Alberto Spencer 57'"
+    },
+    {
+      "fecha": "1958-12-27",
+      "ano": "1958",
+      "rival": "Defensor",
+      "goles_penarol": 1,
+      "goles_rival": 1,
+      "resultado": "Peñarol 1 - 1 Defensor",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Juan Eduardo Hohberg 65'"
+    },
+    {
+      "fecha": "1953-12-27",
+      "ano": "1953",
+      "rival": "Danubio",
+      "goles_penarol": 3,
+      "goles_rival": 0,
+      "resultado": "Peñarol 3 - 0 Danubio",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Óscar Míguez 16', Juan Eduardo Hohberg 22' y W. Manghini en contra 26'"
+    },
+    {
+      "fecha": "1942-12-27",
+      "ano": "1942",
+      "rival": "River Plate",
       "goles_penarol": 1,
       "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 Selección de Dynamos",
-      "torneo": "Amistoso (internacional)",
-      "estadio": "Centenario",
-      "goles_detalle": "Alberto Spencer 35'"
+      "resultado": "Peñarol 1 - 0 River Plate",
+      "torneo": "Torneo Triangular de Santiago",
+      "estadio": "Nacional de Santiago de Chile",
+      "goles_detalle": "Amador Regueiro (P) 34'"
     },
     {
-      "fecha": "1926-12-26",
-      "ano": "1926",
-      "rival": "Nacional",
-      "goles_penarol": 0,
-      "goles_rival": 0,
-      "resultado": "Peñarol 0 - 0 Nacional",
+      "fecha": "1923-12-27",
+      "ano": "1923",
+      "rival": "Solferino",
+      "goles_penarol": 3,
+      "goles_rival": 2,
+      "resultado": "Peñarol 3 - 2 Solferino",
       "torneo": "Campeonato Uruguayo",
-      "estadio": "Viejo Parque Central",
-      "goles_detalle": null
-    },
-    {
-      "fecha": "1920-12-26",
-      "ano": "1920",
-      "rival": "Dublín",
-      "goles_penarol": 5,
-      "goles_rival": 0,
-      "resultado": "Peñarol 5 - 0 Dublín",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Viejo Parque Central",
-      "goles_detalle": "Pablo Terevinto (P), Pablo Terevinto (P), Pablo Terevinto (P), Antonio Campolo (P) y Carlos Amatto (P)"
+      "estadio": "Los Pocitos",
+      "goles_detalle": "Ladislao Pérez (P) 11', Pablo Terevinto (P) 25', Jose Piendibene (P) 52', Píriz (S) 70' y Píriz (S) 72'"
     }
   ],
   "cumpleanos_glorias": [
     {
       "nombre": "José Sasía",
       "fecha_nacimiento": "1933-12-27T00:00:00.000Z",
+      "partidos": null,
+      "goles": null,
+      "titulos": 0
+    },
+    {
+      "nombre": "Diego Dorta",
+      "fecha_nacimiento": "1971-12-31T00:00:00.000Z",
       "partidos": null,
       "goles": null,
       "titulos": 0
