@@ -1,106 +1,66 @@
 {
-  "fecha_consulta": "27/12/2026",
-  "dia_mes": "27 de Diciembre",
+  "fecha_consulta": "28/12/2026",
+  "dia_mes": "28 de Diciembre",
   "fuente": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
-  "total_partidos_dia": 8,
+  "total_partidos_dia": 5,
   "partidos_historicos": [
     {
-      "fecha": "1987-12-27",
-      "ano": "1987",
-      "rival": "Barcelona",
-      "goles_penarol": 3,
-      "goles_rival": 1,
-      "resultado": "Peñarol 3 - 1 Barcelona",
-      "torneo": "Copa Pre-Inauguración (del Estadio de Barcelona S.C.)",
-      "estadio": "Monumental de Guayaquil",
-      "goles_detalle": "Juan José González (P) 12', Juan José González (P) 26', Daniel Vidal (P) 60' y Washington Aires (B) 85'"
-    },
-    {
-      "fecha": "1969-12-27",
-      "ano": "1969",
-      "rival": "Bella Vista",
-      "goles_penarol": 3,
-      "goles_rival": 2,
-      "resultado": "Peñarol 3 - 2 Bella Vista",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Alberto Spencer 23' y Julio Losada (2) 57' y 69'"
-    },
-    {
-      "fecha": "1964-12-27",
-      "ano": "1964",
-      "rival": "Racing",
-      "goles_penarol": 2,
-      "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 Racing",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Pedro Rocha 5' y Juan Joya 89'"
-    },
-    {
-      "fecha": "1962-12-27",
-      "ano": "1962",
-      "rival": "Nacional",
-      "goles_penarol": 2,
-      "goles_rival": 0,
-      "resultado": "Peñarol 2 - 0 Nacional",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Juan Joya 33' y Alberto Spencer 57'"
-    },
-    {
-      "fecha": "1958-12-27",
-      "ano": "1958",
-      "rival": "Defensor",
-      "goles_penarol": 1,
-      "goles_rival": 1,
-      "resultado": "Peñarol 1 - 1 Defensor",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Juan Eduardo Hohberg 65'"
-    },
-    {
-      "fecha": "1953-12-27",
-      "ano": "1953",
+      "fecha": "1986-12-28",
+      "ano": "1986",
       "rival": "Danubio",
-      "goles_penarol": 3,
-      "goles_rival": 0,
-      "resultado": "Peñarol 3 - 0 Danubio",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Centenario",
-      "goles_detalle": "Óscar Míguez 16', Juan Eduardo Hohberg 22' y W. Manghini en contra 26'"
-    },
-    {
-      "fecha": "1942-12-27",
-      "ano": "1942",
-      "rival": "River Plate",
       "goles_penarol": 1,
       "goles_rival": 0,
-      "resultado": "Peñarol 1 - 0 River Plate",
-      "torneo": "Torneo Triangular de Santiago",
-      "estadio": "Nacional de Santiago de Chile",
-      "goles_detalle": "Amador Regueiro (P) 34'"
+      "resultado": "Peñarol 1 - 0 Danubio",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Jardines del Hipódromo",
+      "goles_detalle": "Daniel Vidal 20'"
     },
     {
-      "fecha": "1923-12-27",
-      "ano": "1923",
-      "rival": "Solferino",
-      "goles_penarol": 3,
+      "fecha": "1984-12-28",
+      "ano": "1984",
+      "rival": "Bella Vista",
+      "goles_penarol": 2,
       "goles_rival": 2,
-      "resultado": "Peñarol 3 - 2 Solferino",
+      "resultado": "Peñarol 2 - 2 Bella Vista",
+      "torneo": "Torneo Liguilla Pre Libertadores",
+      "estadio": "Centenario",
+      "goles_detalle": "Hebert Revetria 17' y José Luis Zalazar 41' de penal"
+    },
+    {
+      "fecha": "1956-12-28",
+      "ano": "1956",
+      "rival": "Liga Deportiva Alajuelense",
+      "goles_penarol": 2,
+      "goles_rival": 1,
+      "resultado": "Peñarol 2 - 1 Liga Deportiva Alajuelense",
+      "torneo": "Copa Embajada del Uruguay en Costa Rica",
+      "estadio": "San José de Costa Rica",
+      "goles_detalle": "Vivo Quesada en contra 21' y Elio Montaño 77'"
+    },
+    {
+      "fecha": "1932-12-28",
+      "ano": "1932",
+      "rival": "Defensor",
+      "goles_penarol": 3,
+      "goles_rival": 3,
+      "resultado": "Peñarol 3 - 3 Defensor",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Correa (D) 30', Pedro Young (P) 44', Pedro Young (P) 55', Celsi (D) 70', Fedullo (D) 75' y Victoriano Santos Iriarte (P) 88'"
+    },
+    {
+      "fecha": "1924-12-28",
+      "ano": "1924",
+      "rival": "Central F.C.",
+      "goles_penarol": 3,
+      "goles_rival": 1,
+      "resultado": "Peñarol 3 - 1 Central F.C.",
       "torneo": "Campeonato Uruguayo",
       "estadio": "Los Pocitos",
-      "goles_detalle": "Ladislao Pérez (P) 11', Pablo Terevinto (P) 25', Jose Piendibene (P) 52', Píriz (S) 70' y Píriz (S) 72'"
+      "goles_detalle": "Cambón (C), Ladislao Pérez (P), Pascual Ruotta (P) y Antonio Sacco (P)"
     }
   ],
   "cumpleanos_glorias": [
-    {
-      "nombre": "José Sasía",
-      "fecha_nacimiento": "1933-12-27T00:00:00.000Z",
-      "partidos": null,
-      "goles": null,
-      "titulos": 0
-    },
     {
       "nombre": "Diego Dorta",
       "fecha_nacimiento": "1971-12-31T00:00:00.000Z",
