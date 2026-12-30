@@ -1,5 +1,5 @@
 {
-  "actualizado": "29/12/2026 07:35",
+  "actualizado": "30/12/2026 07:35",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -66,6 +66,102 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Nelson Mendiburu, tesorero de Peñarol, tras el Consejo Directivo Mirasol",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CWFlsaHJaWll1VVRtX2NWV1FVY3ZTTGNXX0M5QTY0TUg1UXJ2OHZVcHRqc19NQUoxQXdyY2dWYXI5X2d3U2VWTnhlT0I3bnpyR0p6TVZHU1V2a1BnNmpPRERQVVZtMmt4S3FYaGtUYw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 30/12/2026 a las 04:08 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "30/12/2026 04:08",
+      "fecha_iso": "2026-12-30T04:08:50-03:00",
+      "fecha_raw": "30/12/2026 04:08 hs",
+      "antiguedad_horas": 3.4,
+      "timestamp": 1798614530.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "El \"9\" uruguayo por el que Peñarol entabló conversaciones y las opciones que baraja para reforzar el puesto",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOejZRMTZpS2luaFRRT1FheHoxX3VkR3pBdzVTVUFKNTFsMF9fTm1aRVV6dE9XZ1BvUmhmaF81SDhSaGc3aTE1dFFJX2hJeWd2SmRXRDdqWEFOcDRMcHc4b3JGRXlRRTFhYVlNTjFTZm5lRWp3Y1hZbWhaWkRyQXVNbGJFZEY5Qlp5THB6cUdnR0tuMnlFM3JlZXE0cU51UC1vbThJNXR6SnFlYUI4X3NHOXo1SmtmSGREazBlNUZnRmdkNmNKVTNya0lENmYzZFI0RDdmWExXWUEtWVVXMWZV?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 29/12/2026 a las 21:45 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "29/12/2026 21:45",
+      "fecha_iso": "2026-12-29T21:45:28-03:00",
+      "fecha_raw": "29/12/2026 21:45 hs",
+      "antiguedad_horas": 9.8,
+      "timestamp": 1798591528.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Peñarol: la línea de crédito que finalmente buscará tomar y los pases que se cayeron",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb29WODBwV1dxaVppcmlwN0M5WENiWnRIVHlTUDBrU1BkOHZGeGg4OGU4enUybmNLYmJqb0ZHNzJ0cWUzLUpOV3UtczlzeW5UT2VIUk4zWmlnMVoxZFczMGFveUZmbUdoUFR4SXp2cmRqV0hvZi05bTlRUVdmc1J3Q2I1Ui1rRFJGc3NXTEstVUJwMDg5NzV1UFNtLUN0MzR3Xy1Bd2VzemhMcVNsV21MUkhrYWxMTTVSOXlzdW1ULTdJWlFRb05MclNNUdIB7wFBVV95cUxQSm5GMHNUMnZ4a0NjRWpJdkR1Ykh3WlFpNFFKbGlkS3E5U2ZxcmJUV2xRSEkwLVBRbFlaczB4ZmJLbGw5NFUtUTFKRjR6OUZWZi1Nc2pvMmxNZWgwclc2ZUZoa093RmxmRjlobEtPZlJXOFJtSXBsV2tzRmxmU0t6ZmpmQWNTOFNxLTVIdV9CR0x5cURqRUdsdU8yNHVmem1oVUl1NVNMUHZMczZKdXRGUWN4QmN6bFpnRkFENkFaRWhNNFVuV1gyVTE1VmJtMzJKanVnQTByZGR0cnBXaVE2RHlqY0tkbTFobmZmMnJhTQ?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 29/12/2026 a las 17:27 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "29/12/2026 17:27",
+      "fecha_iso": "2026-12-29T17:27:00-03:00",
+      "fecha_raw": "29/12/2026 17:27 hs",
+      "antiguedad_horas": 14.1,
+      "timestamp": 1798576020.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Se confirmó el amistoso entre Peñarol y River Plate y, ¿qué pasará con Nacional-Boca?",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSTQzRUdmSW1TaHRWYUJYYzlKNXN6REhsOG5DcXRZSWd4UW5VN1M3NzZwMGhYZ2RjNW9QdnFfdnk4b0FFYlUwcHpvN1ZPWmNMaUg1ODNuQ3NWM25kRGVjMnZwY01yYzJra0RNbTZFX0NLQzZjMGZEeXAxUWdIWkpfeTllMjZwcWkzb19IRy1haGViSmZLN09ucExOUHNLZk9NY2VnMFY4Z285UWxwWU91OUsxWm1EczdvV2hxMTFGR0NuZjZKV2lEb01OeGc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 29/12/2026 a las 16:13 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "29/12/2026 16:13",
+      "fecha_iso": "2026-12-29T16:13:00-03:00",
+      "fecha_raw": "29/12/2026 16:13 hs",
+      "antiguedad_horas": 15.4,
+      "timestamp": 1798571580.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "River y Peñarol jugarán un amistoso de pretemporada en Montevideo - TyC Sports",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjlVRl9qRldMS0FibElkLUJZNDQ0Yi1jaDI5Y0tYOHJYZDNwZWZhUlpZNlAtTmdiTU5xcTc2QzU3ZnlyeU1reE41WS12Z25GejFzMC1TeWFwWTNVem1ISHpnRUExUnhRczI2cmJjNUFjMVRPTzlGSTQ2clJ2dmJGQzAwTFg3TjR4SWFDbzFtZjVaVU5sX3FiUVBEd0FLUGM?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 29/12/2026 a las 15:44 hs.",
+      "fuente": "Prensa Deportiva Uruguay",
+      "fecha": "29/12/2026 15:44",
+      "fecha_iso": "2026-12-29T15:44:19-03:00",
+      "fecha_raw": "29/12/2026 15:44 hs",
+      "antiguedad_horas": 15.8,
+      "timestamp": 1798569859.0,
+      "peso": 1.05
+    },
+    {
+      "titulo": "Sorpresa: el Chino Recoba pidió a un futbolista de Peñarol para sumar a Deportivo Táchira de Venezuela",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVk9oaWJtODRpRU0zT1ExTGZod2JsTUlmWHJOS2tqZFRMaktwREZnaWo5MjN4bG5sT0pNMGtoUzVQOGlJcnZoVWhlQl8tXzMzeHU1RXZiVFRxd3F2aGlYLWwxdDRySnNRdkRKdlNfZVNoQUhWZ2lTNmVrbEtYOEItVlNfQnF1QXBjTGphSi1CbjZsZmdhUWZ6WHYwTzVLeEZGS0FGS1k3SFVfZV9wbGtva3c2a05TcHZXR0JIeXFFdXdxd1lpS0JNZWM4azRSaWVGVHVrYUVnQmdLQVdBRkFHWWV30gHnAUFVX3lxTE80R01ZaWpsXzVNTHZ6VjFRWFJ0MzZBb2pjSWdyd3lTNEU0ZnZiT1JILUI2Qk1HbGpDU0VrWUlLamg2YWV3aS1DRjJMWWVTSnpaSzlZUUl2bXZPUDVfUnZVQW9vOHJObkJQNGZXWkNIQk5HOEcxNVZNS3dHU0plZTF4VmNpTWtpRW9zVHVzZzZ2Nm5MUkVXMjBINGhaWng0NWxIcjBGUkRFVXdPcUsxZWZTLXpiZmxGTUp6T2ZuZ2duR2g2MXNJVGxDaktQTlp1V3JFMmFDNzNVR2xKWldXTTB5MjM4SWs3MA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 29/12/2026 a las 12:22 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "29/12/2026 12:22",
+      "fecha_iso": "2026-12-29T12:22:00-03:00",
+      "fecha_raw": "29/12/2026 12:22 hs",
+      "antiguedad_horas": 19.2,
+      "timestamp": 1798557720.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "Acribillaron a un hombre en el barrio Peñarol; familiares dijeron que tuvo un conflicto con dos personas",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUlNva3BJMnY2cmtvdlQ0aDRDZGJaWEFVel9ES0p1RnZEZ01SMV92aWlsYW01RXZnQmlvSVktUW5BcVpMTUVyQkZJTk9zX0pZN2ktNzY0UUdfNmY3YTRXME1YWXhmS1RxUFZkb2p4U1FJVHV2eVdaSTY3akJQVTB1ZmtyNkNJY3BmSEdXMExBZEExWVMxMTZGNXNZdWFYNGJRS2xCWVJUVndVTTZid1hzdFQ3b1R0RWlwcFpTd0lGaFgwUFBnVlVXNXdZLUPSAdIBQVVfeXFMTjRQZVdzcUdqMlh4NE5CeXpuREMtVklNejhuVDBIV0Y0Yk1BVjZlTndHMjBZNHBjQXRvN0dmUDR5US1vYUNwYjZ0U1I4Z0tZTldzbVRFYVJMdzY3QUUtUVBVaXlYT2xuTzFRVU81Ry1KNkJNdmxTdUdYTkJseFg0YWVpNnVZR2Vfa0w2dzNWamdXeVo0WUdjQ3JYWUZfMF9ReU9yMWN4NjdxaFcxTlBqRC00YjJydTdFZDVOci1YdUo1cmFZaVozX2phTG94b0JFV2tB?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Subrayado Deportes el 29/12/2026 a las 09:48 hs.",
+      "fuente": "Subrayado Deportes",
+      "fecha": "29/12/2026 09:48",
+      "fecha_iso": "2026-12-29T09:48:00-03:00",
+      "fecha_raw": "29/12/2026 09:48 hs",
+      "antiguedad_horas": 21.8,
+      "timestamp": 1798548480.0,
+      "peso": 1.1
+    },
+    {
+      "titulo": "Peñarol: qué pasa con la renovación de Maxi Olivera, la compra de Lucas Ferreira y el futuro del Cangrejo Cabrera",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSEJiX3NOZm1LUE5lNUxzRlhlTjh0bEwxU2dWWXZrM2JSSXl6MXliYjhwblVnbzVXbnlzRm8zQS1hbnlZejMtZEJFR2F3dEJ3cVZYTUwtLVFrLVlBOWwtWjJmVlB6ckR5VElQQWRqbUM1MGlVTUpDVkROQzBiMXBEMTVIUmIyeFZUN2VvbUpTOFk3eC1pek42SS1ua0d1ZTA2M3VVNl9lZnFvbXBfaGM4UkdFVGdSVE5WTm5pZnpiZk50dnhBUUxnRmJldS1mV3hfRkh3c0U2cEwyR1RSU3lWWDVOOWdKbU0?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 29/12/2026 a las 08:05 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "29/12/2026 08:05",
+      "fecha_iso": "2026-12-29T08:05:05-03:00",
+      "fecha_raw": "29/12/2026 08:05 hs",
+      "antiguedad_horas": 23.5,
+      "timestamp": 1798542305.0,
+      "peso": 1.25
+    },
+    {
       "titulo": "El primer gran desafío de Marcelo Solomita en Peñarol: mejorar la política de contratación de extranjeros de la era Ignacio Ruglio",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONEJDaWVrRjY3c0kwcC0zd0VFQ1JhSWY2dW1qTlM4VjQxT2ctRlZaU0RnN2EzNXlwOU5xXzFLWGJiLXpVTncyNi1Fdk43NWlIcVE3X2hIN2IzYXJ2WE1tQlUyN2djOERRb1lFQ3RwdFFrR2pCZmM2c2dkVkpOUUM2dmJwMExZVWFQSHVVR1dDMUNzYVFsa244dUg5MU5SV2JSM3Q5akNZZjFpSS1YcjlfR2gxZmd2clJ4a0tKVl8xOGN3d0dxaGRkdTd6WWJQN3BvRGpQV3kzN2lIRnpXdG5HUnozV3VnQ0JxSmJ4RGhhOW9SeUxw0gH6AUFVX3lxTE85OEhDZHRoYU5CLUVqR1lNSm1aZnhvSkFlN3UyUFY3WEpKUVFzSkFFcmxfLUR5Sld6OUN1OUVKQUtSNWI2alhWaEhkODNOMkpXU0tpT0RjbmVhQThOWldXT1pEYVhvbmRhZjNWRXVFTjJBbkhyRFVOLVVLNjlPbnNWTXVMQlVVY0E0Q2pQTHlNYVI0OXVHYU03Qk93N21PdTlaQVJ0ZmZZLXNtRl9fOS15MHdxdU1DeExkb29HOWRlc1o1UWxGSmZSRnc1akNYMVF4dmJKSnd6U0hnQmU1N0w3SjhmTjBhdE9BdnpLVU44N2tjR3RWbVpjY3c?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 29/12/2026 a las 05:00 hs.",
@@ -73,9 +169,9 @@
       "fecha": "29/12/2026 05:00",
       "fecha_iso": "2026-12-29T05:00:00-03:00",
       "fecha_raw": "29/12/2026 05:00 hs",
-      "antiguedad_horas": 2.6,
+      "antiguedad_horas": 26.6,
       "timestamp": 1798531200.0,
-      "peso": 1.05
+      "peso": 1.25
     },
     {
       "titulo": "Peñarol pedirá línea de crédito al BROU para afrontar deudas que limitan el presupuesto de fichajes",
@@ -85,104 +181,8 @@
       "fecha": "29/12/2026 03:20",
       "fecha_iso": "2026-12-29T03:20:21-03:00",
       "fecha_raw": "29/12/2026 03:20 hs",
-      "antiguedad_horas": 4.2,
+      "antiguedad_horas": 28.2,
       "timestamp": 1798525221.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol 2027: las complicaciones que surgieron por Salomón Rodríguez y Damián García, dos nombres pedidos por Marcelo Méndez",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaFRNaFJxTmpSU2lpYjhTT2I1NEZra3ZNc2hBQkFvMFV5SFh4aVZmWUZ5Ukl1VGVLR1Zpb0hCbnBLWW1JdDFOTTFuRE1qY0VCaHZ4aFZPcmxmaWd3WlFyNEN1QWc2U21EanIxcms2UnA5Sm5GNU9VZ2toQ0wxUWFfRGEyN29wV2Q0U05TUjNQSDFObHVobGE3U3hHV1JjMXdBN1l3b3JIa3ZuaFJNUkx0Rk5ZaFo4MlROVmFqZDFIUUJTcjVSaVVzVV95N1o3VDFxQUI1SWJTUG40N3dad0EwM0FVSjFMLW9ZZTdORkpXcGtwM1hh0gH6AUFVX3lxTE9yb1ZVNjJRUkR4ZHFnMlhHbUN6ZlRJcUhrT3lPVDVxdVhLZnM2bXpVWGV6UHdPZ2t0YzllbklmSmt2NmhkWmFKdE8zZ3ZycWY4WUNkVEVuQm5MSjRPb3NaRzNpNG14b0N1NUVFM3h3aGg0blFCXzhiRzY3bmo5N25UU1JCeXIyQUZYMXdjMy11bVdaS0U0d0ZIWEJSTmRvV01PZjlxMUFjdjRENmtxc0wxMUV5b0pUOEpkbEFELW9OMklzYkxUSWhhazFjRkRfODZXQzlnUDZnckpFak5iTUhmNTNYbkhTRjZWODhrVDJMZklFMjhqZWxWT0E?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 28/12/2026 a las 19:27 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "28/12/2026 19:27",
-      "fecha_iso": "2026-12-28T19:27:00-03:00",
-      "fecha_raw": "28/12/2026 19:27 hs",
-      "antiguedad_horas": 12.1,
-      "timestamp": 1798496820.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Diego Aguirre celebró el casamiento de su hija con festejos en modo Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdnJPWHM4ekdyUS03YTQ5TmVQVVJpbHRvZHlzdlBCb0ljMGtsQUJDZG9kMTJGUlNfUEk1ZjJUMkNZbUFHZFZ0bjZHUVZqTjNiWEptS2xBQW5DSnBZanZFVW8yM1JnZ3AzY3lzYllyQ3FDNWJtR0xhQmU2UnNhQ09mMXVFaXJsczdfLWJpVkxZVjRmLXp1eWxFWVhGQTNTamxLVTZIN1FmQ1VqdXgxVUZpSlg0OHRVV0o0UTJ5bTdVQ0fSAeQBQVVfeXFMTkx4Z0tpUTRfMkFGMEhmNmVzbEpzY0xSd3czVWNjd00taHRsVXlYb3oyeW9pa203VlFSU2dwdDE0ekhaTDNMc3BibmN1bUpnZDFzUnRvLUhkaWw4cXhmTmwzTHlnenc2MDdyUlpCNGtCTlQ4YzQybjlxdDRIdjFYNW5jcUZ1VllXSVhfem1FVkV1ZktaUk5VRUFEbGdzZkluNlVEdVo5SnFEZjc1NHRZaEVkS3p6OXZtN242MlpFdzdtSjBjazNtb2o5bVNQaG5UdXB6enktaGtSSVNGMG4tbE1GdGpZ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 28/12/2026 a las 16:35 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "28/12/2026 16:35",
-      "fecha_iso": "2026-12-28T16:35:00-03:00",
-      "fecha_raw": "28/12/2026 16:35 hs",
-      "antiguedad_horas": 15.0,
-      "timestamp": 1798486500.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Damiani rompió el silencio tras elecciones de Peñarol: “Una sorpresa para todo el mundo”",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWW9nMWIwTFNkdFVpZThVb3haSGlMUmtyQ3RpOTl2TDUyWHdNLWRGellRdVV5QnJza1pFTXo3R0I2V1dYNFl4azRxdUlIT1B3M0xNMjZkQVYzRlktb2xEWER3NWFBZGRwZE5EVW94QkNOY3RMdmNiLTFTSzNtLW5PaVVXdEZHQ0ZhWnNySnREVDNuMTJyVVgtTXU2azMzU0xQLUtoZ0pZVDhoLVQwdTdkaEU2TFlPb0wwby1NelB6TUxHMjAxQ0JrejhDOVBiTVBC0gH0AUFVX3lxTFA2V1R1SUFXMGlleUFyd09neGJDMU9Yby1Eb3p3SWRuOVp5bGxVbFdGdEVuUzZaOUNEX282X1NaUHFzQ1p4Smc5N1Z3ZmVuRUEybHBWSGJPRU5EYkE0cHRmZVpvU0dWek1rcmNpeGE2a01CMnZIYjlEeGt3c3RyWmk2WjZpUEpaRFdvLWFTWW1NMTVaVXBxWHpNWXZnOW9UeEM2WVFKU1FBTExGSFBqdHdueWcyNkdVSVRvRHVFbUJPMF9mSmdpeHN4NFJzZUJ6RFE2THpzUEtKY3U3cWd1Y3pTU1o3THJsYk5zM0JFRGgteU04WDk?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 28/12/2026 a las 15:35 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "28/12/2026 15:35",
-      "fecha_iso": "2026-12-28T15:35:00-03:00",
-      "fecha_raw": "28/12/2026 15:35 hs",
-      "antiguedad_horas": 16.0,
-      "timestamp": 1798482900.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "El anuncio de Edgardo Lasalvia y el destino final del argentino Gastón Benedetti que no llegará a Peñarol",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaHpxSk1IN2tFWDVsZDZJc0hldGlWMTN1b0h4cjNRcHFBaS1EMW4zUWhhUEtBQlk4aUM0MTgzMG4xTEVUT2U3aWhPSVRLb28zZjh5WUxGMUNkd2hsUG0yR1h4OHpybHBMc1QyLXYwODNWLXVTMm9xTnROWEVwS2pTUFlMNEI4OGRTajJjUVlQblhFald0aXZ2R2FRTWpKRVF6RTNCcFZUaEQxSEpUbzc3U1FlYmlZbkxHaW9Tajl1Q1h0YTdmcWxwQ2FYZWx4R0t5MGRBMC1xTC1ROTRKU09feC1n0gHnAUFVX3lxTE5ZRFVGT2JxeVhrcnlPU1N0bWVlMTEyVy1ERFM1T2t5MG05OWE3aXVCYVlPU25wZWZ5XzdLbFJVT2ZwYWJSQXpxVjUxcU84UFFtSGd3S3F5djJmRElsOElXZ3QzVWRvSkpqelNncnNIaGEzOG5hd1F4Mmlkd0ZRaTJMYkJKMFFyRTRmRzdwbGctbzA5ajdaa1Ztek10Y1ZQQ1RoOG9VLUJWMVd0UnZ5MXg0dFltVUJEQUlWMVkzOVN5Qy1XbTRxbkc4eHhnbU1JQVRaTzNqemhQMXlIc0J0bUEwM1BHdEk4NA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 28/12/2026 a las 15:34 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "28/12/2026 15:34",
-      "fecha_iso": "2026-12-28T15:34:00-03:00",
-      "fecha_raw": "28/12/2026 15:34 hs",
-      "antiguedad_horas": 16.0,
-      "timestamp": 1798482840.0,
-      "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol llegó a un acuerdo para renovar a Eric Remedi y ultima detalles con Maxi Olivera",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQVN4X0RZN3VPbVpnbGFzbkYydDdPRFdUenRhM2tZeVcyWVBBU2NtajhTWWxpTDBybnlQNEk1NDhPaDl4RDljSDJrQVZObXg2UEVBWnVtd0xHRWotU3Z2Qk4wQ0xYcGJ3X1NaSUxIcmVNa3JGYlJGMVhNVXZnZlJEdWQtd2pFbWxpMlFTVVMxM1l4WGM0SDhyeFZGX2NjbURQMHhLcjFlU2t5YzQ3ODJ6UjNOcW1iTnlUTXhTMXJhcjJ4UGViYkh5Q0c0NGs4VlpBWEHSAfYBQVVfeXFMTzk4RUxLV2x5cnEtQnEyRzZONzBXa2MxSmQtV1ZLdVUxRWpQTFY3ZkU0VGJVSV9oMXBXWTRZeXRKSmdCbl9QWW1UTVdjLTUxWWZudm40LWF2WjhDN2JuOVFMc3NkMlFtOEJLdjhRQW1FeldjZkFaTVNNVHpnU3g1Z08yMWo3MlNtdnNLLVNXTmpOZkMtUTVkcDFrS09IMDEtVENscWxRNDNNdURFZzZrN21rQUFTN0hnSXEyaWRPQzBmYko2dVlDZU11OGU1dXBvN2FIWTB4SnJsRkhzR2w3c0dYUF91ZGxqNVVkeGM5V0x3c0xxUzdR?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 28/12/2026 a las 14:23 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "28/12/2026 14:23",
-      "fecha_iso": "2026-12-28T14:23:00-03:00",
-      "fecha_raw": "28/12/2026 14:23 hs",
-      "antiguedad_horas": 17.2,
-      "timestamp": 1798478580.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Giovanni González abrió la puerta a una posible vuelta a Peñarol - Agencia Noticias Argentinas",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbzdQR3VnS0k0cEgwcmxGZXVwemk4dmNxRWJYdUpyclVVbjlNeDdMZFdaeVh2Q0ltQmE2a3Qyb1BObXlabVRHXzJqTGRtZXFqdW1sYXVCSmZNWmxjSTgxNWJNTjI0cG5ZNUM3aFpKdmdhWlRTTkJKM2JQWm9nUEExUS03cHR5QkNLSGdrSDRHT2tkTWRmRC1IMTBtWkRHd2FTRUZGdlhpMFhXMVF1TllLX2tOQ09yVFpVNkd5X2F0QTJqbEp5R0ZvUktB0gHYAUFVX3lxTFBfS29fN3pUal9vWGYzVzMzVkJsM2Z6Vi1SU0NpcnRlaWNBTnBZUnRlb1VQRExJZ3JnZmF0WFZ2YWpjTFFtOFVFb1hoNFFYRFZtV3hGZl9UNjVPcVFjM1JhdXlfWTN2d0NtSTlLbTBXWlNLR1RLTjlJUnFzOFlDM3ZuaHJXa2ppNVRpRzhRckJDVTlKVDJmUWsyN0Fsd2JyOEQwYWdleDBaZTVvLTU2X0hQWFVzV1pHeFRhYWlVZnMtWDBjaV9hNUdMRDBoNG5FdFBUQ1VxOTJZLQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 28/12/2026 a las 13:25 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "28/12/2026 13:25",
-      "fecha_iso": "2026-12-28T13:25:24-03:00",
-      "fecha_raw": "28/12/2026 13:25 hs",
-      "antiguedad_horas": 18.2,
-      "timestamp": 1798475124.0,
-      "peso": 1.05
-    },
-    {
-      "titulo": "Así será el 2027 de Peñarol y Nacional: cuántos títulos disputarán y el desafío de la Copa Libertadores - DSports",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORElqV2hySnRha2FrVDlyZkltR182QklRTkNSUlVlbEJ1Wjd2S0VNT3J2WnB1U2hWQjFZaDhGQ084Qm5qWFQtMFZzUFZpQi1SQndzR3VjMXFJZzFjcmpNNUYtSE1sTjM4bW1paUF5bkZjWlRqb1RxRWpVcmxKbzJmaWp4LVF6X3V6REZVWEtmWmIwdWhNRk10c1Y4aVd3eFlVdVVoS0NjcE1kVDkxUVdXXzd1MjAtTFhWY2NRZVNVNG1yaWZpc3NBa0hOZFN5R1FjNDVwc3RzWTNtc0g4MnVKRUJaUThnaW1Va0F0U2pVONIB9AFBVV95cUxPXzdDOEpsb1RQS3JDOTZ6LUpsb25tdkJwZnItclJTX3V3UkRQRGVILXRwMWNaU182eUJzRXoteG05NGl1TUdQVHc3XzJaeGVVTGstaVdvNTUzbG9Bc3RnOEVkSzRjOTc5MDByRENPX2xSQi1RUHBjR3F3SFpVX0tKc2tqbktZY1QtUUEtQjBwNHJBTm00bnY1cnJkZThvd1BoZXFfb0pKNVF4blc4SkhKbWFCUTJRZUJwVGZIM1lFZVJURFNKc2VnclJ5UWVmN29NaG1KV3MyNGhOd3hKbXVCVm9JbFZlU21FZEYwczNXODh5LU4w?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 28/12/2026 a las 11:44 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "28/12/2026 11:44",
-      "fecha_iso": "2026-12-28T11:44:43-03:00",
-      "fecha_raw": "28/12/2026 11:44 hs",
-      "antiguedad_horas": 19.8,
-      "timestamp": 1798469083.0,
-      "peso": 1.05
-    },
-    {
-      "titulo": "Jugó con su amigo Luis Suárez, pasó por Peñarol y enfrentó a Cristiano y Messi: la carrera de Braian Rodríguez",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdjg2V0VXUDZWSnNESFY0YTNmNF94ekZ0dEFVSUlvVXJKOGFfODhkaWRLc1FhbFpCMUV2LUF0eG55X2xYUnUyTzF2Z1IwZGVFakhDS1JJVnVqNlgtRG9ubFhjTWhfeWNndG91NFdlRUh0ejlWNm9aYnppVTl3WXB5WlFWMzUtSWE5S2ZQZTl3ZG9YbjJ4bUJGLXNnQ0NjLWV3QWlRUFpVRUU2MkI2bDZ4SElLaU9rNURGbzR5OEVXUWxrbktXc0VVRjZwSnYzWEZ2U2JOVUxZcktfWS1Lb2Y0VUtwZw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 28/12/2026 a las 04:03 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "28/12/2026 04:03",
-      "fecha_iso": "2026-12-28T04:03:42-03:00",
-      "fecha_raw": "28/12/2026 04:03 hs",
-      "antiguedad_horas": 27.5,
-      "timestamp": 1798441422.0,
       "peso": 1.25
     }
   ]
