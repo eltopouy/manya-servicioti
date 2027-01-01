@@ -1,50 +1,31 @@
 {
-  "fecha_consulta": "31/12/2026",
-  "dia_mes": "31 de Diciembre",
+  "fecha_consulta": "01/01/2027",
+  "dia_mes": "1 de Enero",
   "fuente": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
-  "total_partidos_dia": 3,
+  "total_partidos_dia": 2,
   "partidos_historicos": [
     {
-      "fecha": "1960-12-31",
-      "ano": "1960",
-      "rival": "Huracán",
+      "fecha": "1938-01-01",
+      "ano": "1938",
+      "rival": "Bella Vista",
       "goles_penarol": 4,
       "goles_rival": 0,
-      "resultado": "Peñarol 4 - 0 Huracán",
-      "torneo": "Torneo Cuadrangular Feria Mundial del Azúcar",
-      "estadio": "Olímpico de Cali",
-      "goles_detalle": "José Sasía 15', Júpiter Crescio 60', Ernesto Ledesma 64' y José María Iriarte 78'"
+      "resultado": "Peñarol 4 - 0 Bella Vista",
+      "torneo": "Amistoso (local)",
+      "estadio": "Centenario",
+      "goles_detalle": "Pedro Lago (P) 22', Anselmo Lustemberg (P) 50', Pedro Lago (P) 68' y Rogelio Barros (P) 85'"
     },
     {
-      "fecha": "1927-12-31",
-      "ano": "1927",
-      "rival": "Cerro",
-      "goles_penarol": 2,
-      "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 Cerro",
-      "torneo": "Campeonato Uruguayo",
-      "estadio": "Belvedere",
-      "goles_detalle": "Caballero (C), Antonio Sacco (P) y Juan Peregrino Anselmo (P)"
-    },
-    {
-      "fecha": "1921-12-31",
+      "fecha": "1921-01-01",
       "ano": "1921",
       "rival": "Uruguay Onward",
-      "goles_penarol": 4,
-      "goles_rival": 0,
-      "resultado": "Peñarol 4 - 0 Uruguay Onward",
+      "goles_penarol": 2,
+      "goles_rival": 1,
+      "resultado": "Peñarol 2 - 1 Uruguay Onward",
       "torneo": "Campeonato Uruguayo",
-      "estadio": "Los Pocitos",
-      "goles_detalle": "Juan Olivera (P), Juan Olivera (P), Pablo Terevinto (P) y Alberto Bonini (P)"
+      "estadio": "Las Acacias",
+      "goles_detalle": "R. Figueroa (U), Juan Pedro Arremón (P) y Pablo Terevinto (P)"
     }
   ],
-  "cumpleanos_glorias": [
-    {
-      "nombre": "Diego Dorta",
-      "fecha_nacimiento": "1971-12-31T00:00:00.000Z",
-      "partidos": null,
-      "goles": null,
-      "titulos": 0
-    }
-  ]
+  "cumpleanos_glorias": []
 }
