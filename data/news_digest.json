@@ -1,5 +1,5 @@
 {
-  "actualizado": "01/01/2027 07:35",
+  "actualizado": "02/01/2027 07:35",
   "schema_version": "11.0",
   "modelo_ia": "Manya Editorial Engine v11.0 (1891 BD + ESPN + Prensa Verificada)",
   "fase_publicacion": "PREVIA",
@@ -66,6 +66,78 @@
   ],
   "noticias_fuentes": [
     {
+      "titulo": "Peñarol en el mercado: la charla clave pendiente por la renovación de Olivera y los puestos que faltan reforzar",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUWZVaWxHRHF6TUl0cUJzOHktSzNZRk1xTGJyWFZvWmVtTFpic1dYcVRaSW5qal81NHRRUFFTc1g0VDVmRkJtMlctNVdnXzZWM2kxcWtpNm1xRmhzcnc0ZkhMX0paSjdORFpObF9JZWtDUWZGazBzbjdHZU1pUkNnVUpwaDlhbmVCY3c1dkhkbl9kQU1ZNThEZmtBekJpMFI4R1BIV1R6Ry12MVhqOVd0ZmtuYS0tLUtEV0NBMDJ2Rk1ZN09zSTJtY255aHlySWFKUUVrSE9nbFBBSTEwaHp1QzdtU1VPdw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 02/01/2027 a las 03:05 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "02/01/2027 03:05",
+      "fecha_iso": "2027-01-02T03:05:03-03:00",
+      "fecha_raw": "02/01/2027 03:05 hs",
+      "antiguedad_horas": 4.5,
+      "timestamp": 1798869903.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "El picante guiño de Adrián \"Rocky\" Balboa a Peñarol, mientras suena para el carbonero, que no cayó bien en los hinchas de Banfield",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeU9IVzB6SW9SOGtTX24zN3dVYmVrT1VJcUcyRGFidDF3bzJrZjh1VGFTbFcxRmh5cGdYUjNkNjY1V0ZWTjVhLXFRbVFsandTbklyZzNlUFdTZWJJU0xJZTZTYXBvWFNXWXFmcXlfWmJmOS16aGVMX21Vd0NJZ0pPSkpDRlJwMGkxX0pTdDhzcHc4VDVEZnNGLXJ6VGFhRERfcFNHTEdGcE0wMVBMdEdEZXVCZHB2WkdhcUNqYkIxZ0NQVDdISWpHTkJOVDVrRlJqUW1ScUpTWmM2M3MwcDJiYUlzc3BUX1NMOTlSQnJPTdIB9AFBVV95cUxQYW1LeExiZkV3ZnNVU3JMTFZwYkR6TjdJb3FuS1I2SERXSzlhRGg2SGV5Y0FFQ1BrSG1GQ056YWkwRTBpXzlfQmNlS0FrWDNQZFJKSGxLYTFnTVRYdUZKRnpKS2dfeDhXRDJubkFLT3NxcUFkVlBNWFYySnM3ZDJYc3JiTWhROFg0MFRxZWFKQ2ptdTFkVUxXZHY1NDl2V25DWGRXVzdfRWVFclZDOV8tLXZqckpSakJnLUtQaV9ZWEtCZ0R4QVRzdm83cWlCQmlPcEF4d1NlWV9DaFVxY2VUaWx6U0FLSXg1czI2Q1gzNXpJaFda?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 01/01/2027 a las 13:50 hs.",
+      "fuente": "Referí (El Observador)",
+      "fecha": "01/01/2027 13:50",
+      "fecha_iso": "2027-01-01T13:50:00-03:00",
+      "fecha_raw": "01/01/2027 13:50 hs",
+      "antiguedad_horas": 17.8,
+      "timestamp": 1798822200.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "“Que se les cumplan sus sueños”: el posteo de Rocky Balboa con guiño a Peñarol y la respuesta de un exaurinegro",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMUxKbHdPdzlvMzA4LURoZGdMZmlUeXFXV2E2TjVaQ0ZiTDN1aUs0NUJnT1BOSzREWWNzY05nYmdoU2lpOWNyaXpCaDJYbjdzX2sxOTZjSTE0dHYyYXVRZEJDY1QxQlpEUV9mZEJ6ajdiQTM0QUlxUU9pSmI1RXdKWjMtUm9rWnFLeXpaRnFaSEpMWGlyclVYMTFub2NGczdwdHI5RFRhSFRfdWJxWE04MjBPWFUyVzFtQ2tMVVlSMWNQYkZKMzRjQzItWFA2MWlPMjYyV2JZaC1ya3VTYnc?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 01/01/2027 a las 12:15 hs.",
+      "fuente": "Ovación Digital (El País)",
+      "fecha": "01/01/2027 12:15",
+      "fecha_iso": "2027-01-01T12:15:13-03:00",
+      "fecha_raw": "01/01/2027 12:15 hs",
+      "antiguedad_horas": 19.3,
+      "timestamp": 1798816513.0,
+      "peso": 1.25
+    },
+    {
+      "titulo": "“¿No se puede empezar el lunes?”: Aguerre bromeó por inicio de pretemporada en Peñarol",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbWF6dFU3bzhjSFlYbm0yWUtGWlUxbDBmWnJTeFRaNDh4TGRnLXY0NkVWYWtpUERJOUxpbmRvZ3lKdkpWZ1lSbVE4YzRHRkN2TFhlV3FoNC1XbVMtc0ZLOXVEemZJVUtVWjd0SlNFSTVkRVVvWEJJSnlEOGZHSV9HbXRBUjNMaVhPVnE1UWw1bF9lNUdWVUhBa3drMTZCRnJKSjN5WmpqMklHaWlCLVJLZG1zV3hOQmJtVklhZkpGOWllQkhHQzMzbnp4SdIB7wFBVV95cUxOSUFGNU5xY202THptZy1kRlVCWTNkOXpaSFJxdzVENWozdjlFVFA4dzRjV0lSZEdzVV9CM1ZBQTJROWlMVUZZZGxqcHppYXBuNGdySUxiUWZwX0RSZ3VxdUNmcng5aGhhQmNJS3RlNUxIenlWT3dIY2NKTlBFNy1uNkttMm5JMjhrSlJtZUJiOUNPU2poNUJNaVdJNm93SThIb1I2U3N3TGJ3QmpWVmZWOHJCSW8xZVJjb2xhUFRzakZDUjVVUkgwWXdKbXZuQVByRGdhajQ1Rm4xYTdLT0phOHVlemM1MnVXWDNJdmRnOA?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 01/01/2027 a las 11:19 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "01/01/2027 11:19",
+      "fecha_iso": "2027-01-01T11:19:00-03:00",
+      "fecha_raw": "01/01/2027 11:19 hs",
+      "antiguedad_horas": 20.3,
+      "timestamp": 1798813140.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Brasil: Gastón Benedetti, pretendido por Peñarol, fue presentado en Botafogo",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT29IRW96bkNJVmpHUS1vSXAzQU8zM2ZKeEQxbzBJRTJlWUxNanRmbVRSWENjRlhldjBSOEF2ZTVmN011QzMtR3VoSnJpU2ZDdlZ5U1Y0cnpMdW5mdmxPdEx1UFJIWEQ2bEpHNE9uRU0wZjM2ZzA4MGhsVjJyZXp1bHBZNFNXdG1PMGR2bjZ3V1pZRGNGSFJIU3dUbDFnTzB0M29nV0d5enpCci1RV0duU19lYUhCZUlYUzJueVB3?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 01/01/2027 a las 09:44 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "01/01/2027 09:44",
+      "fecha_iso": "2027-01-01T09:44:00-03:00",
+      "fecha_raw": "01/01/2027 09:44 hs",
+      "antiguedad_horas": 21.9,
+      "timestamp": 1798807440.0,
+      "peso": 1.2
+    },
+    {
+      "titulo": "Peñarol llegó a un acuerdo para incorporar a Balboa, que presiona a Banfield: su posteo",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdDdndUp6SmZFUENRYm5KS3U4TXMtb2JYalpXdXRSN0JMTmQ0blJyWUVZSGw5RlM4MDcxTDgtajVEODBYdE5KbnhHSUNndFR5bFh1S1RkUWNwV2JCMHp2S3FpYVF6X20yZTlHVFZHMXViQUtoU29iR3RSQm5vVm5XR09lREJ0NEdOMGNTamt0NGFRVkxHdWd4b0lYZnFXM1ZuRW5xLXhOU3JndnpkM3FaMmF2YXJzeXBoU2RqRExJYzJ4RnVsQ1ZwSXVfYmdqd9IB8gFBVV95cUxQckUxTUQ1QVBzdmVQTU1VSlpFQ0loQ2hEX09Cb2J4NEU4OWVIQmsyMnhvTjhmUXRObGRmODYzSm5wR2JBUjJ3OGpsRjdreDlvMlN1dkptR1dXR1gzVmxtdVIzR0VlWWNQNFZVM2pxUUlzSUUyMXBFaXVSQlQxNDlHQjhmeWYzeWx0ZWZHcjFnSHFQa2wxdTQxbjNQMENDcXJQcDU3MDRDbnRHT2VUQy02eW1EY3BZcWZzNlNXN3pWak1DY1ZBUTF4aVQ2cEtXZEdrb00wZ2NJRWhOZzgwMjNFWG9kU2dKdS1PNHZxTXJsSng4Zw?oc=5",
+      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 01/01/2027 a las 08:21 hs.",
+      "fuente": "FútbolUy (Montevideo Portal)",
+      "fecha": "01/01/2027 08:21",
+      "fecha_iso": "2027-01-01T08:21:00-03:00",
+      "fecha_raw": "01/01/2027 08:21 hs",
+      "antiguedad_horas": 23.2,
+      "timestamp": 1798802460.0,
+      "peso": 1.2
+    },
+    {
       "titulo": "El récord que Matías Arezo buscará alcanzar con Peñarol en 2027, más allá de tener a su competidor en el plantel",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMGFrWFQwMlYyWXdQLUVBU0JnNV9nXzB3Y0xJeElMRVppRy1MM0JoYTRTZEJvOEdzWTd0aFMwelh0WEoxWFNZcFdXVlNaT0F6YmFTNlJNanU4YzV2NDhDN3E5ZUxIbHlfYV9XdEM4Qm8xQnowUWhBUmhqUzd0MkZGc0lJZUJVemdzdXU2UmdiTDhZeUJsZDJ6cmNQSEhiYWtJWEtKb0ZKZFVXbVNqb1JpaVAxQlE1MS1VaEs2aTlicGdPTVFFSWdIWk1OdE0tM25OZ2FhNjVTeEp2MlBLT2c3TXA2UWw2X2s?oc=5",
       "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 01/01/2027 a las 03:31 hs.",
@@ -73,7 +145,7 @@
       "fecha": "01/01/2027 03:31",
       "fecha_iso": "2027-01-01T03:31:46-03:00",
       "fecha_raw": "01/01/2027 03:31 hs",
-      "antiguedad_horas": 4.1,
+      "antiguedad_horas": 28.1,
       "timestamp": 1798785106.0,
       "peso": 1.25
     },
@@ -85,7 +157,7 @@
       "fecha": "31/12/2026 16:51",
       "fecha_iso": "2026-12-31T16:51:58-03:00",
       "fecha_raw": "31/12/2026 16:51 hs",
-      "antiguedad_horas": 14.7,
+      "antiguedad_horas": 38.7,
       "timestamp": 1798746718.0,
       "peso": 1.25
     },
@@ -97,7 +169,7 @@
       "fecha": "31/12/2026 16:32",
       "fecha_iso": "2026-12-31T16:32:00-03:00",
       "fecha_raw": "31/12/2026 16:32 hs",
-      "antiguedad_horas": 15.1,
+      "antiguedad_horas": 39.1,
       "timestamp": 1798745520.0,
       "peso": 1.2
     },
@@ -109,81 +181,9 @@
       "fecha": "31/12/2026 16:30",
       "fecha_iso": "2026-12-31T16:30:00-03:00",
       "fecha_raw": "31/12/2026 16:30 hs",
-      "antiguedad_horas": 15.1,
+      "antiguedad_horas": 39.1,
       "timestamp": 1798745400.0,
       "peso": 1.25
-    },
-    {
-      "titulo": "Peñarol confirmó dos bajas para 2027: quiénes dejan el club - DSports",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTdIVzRGNGVRVXhvcnprcFJFTG5zeXJTbExRVVcxbExCbk5ONGVPWUVzekJxV2hiY1VGU2tBc2xLREphYkROdnRrYm9iU3lxX202V1F2czB0MkRfbnRvYkF4NGpybnE4WkxxVUw0c19rRGxHeGlHOHNkdTZWc3pjdy0ybUVXX1FBRjBhdDZMc2ZIeVZMQlJEdkxaSHlXWExkQTgzQXprWGlBVUNIR2h4SHBqQ0jSAboBQVVfeXFMUFhJUkFlc3ljb2lLd2loZFBlcC11bmVLa2VnaGliVWMwSGhWazMzaF94Uk1leEZQUjVnOGFqb21JM3lEQ1Znb2NHMnRsWU94ZUJ2LTh0bkh6UVo3MnVNd1owM1EwYjNXRURnNWRyNDhTSjJIRWE5NjNkXzE2SFU2eUdOQzBoWE1RejJRaUxkbEwtamtmbDZfck9iYy1KTUpMS0pqVE4zaWpxeGRrel8yM0M1UmdhMEhWMnVR?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Prensa Deportiva Uruguay el 31/12/2026 a las 14:54 hs.",
-      "fuente": "Prensa Deportiva Uruguay",
-      "fecha": "31/12/2026 14:54",
-      "fecha_iso": "2026-12-31T14:54:33-03:00",
-      "fecha_raw": "31/12/2026 14:54 hs",
-      "antiguedad_horas": 16.7,
-      "timestamp": 1798739673.0,
-      "peso": 1.05
-    },
-    {
-      "titulo": "¿Qué club llevó más gente en 2026, Nacional o Peñarol? ¿Y el que menos? ¿Y en el mundo?",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdGZXdWpDOFRXVTRpZTV2VGE1YVh3UUU4a05nV3JnT0ZrUkdha0FxZ0VXNzZXMmYzaTdDRHhtc3ZvbU9WVVdLNDV2NHE1WlBHa28tY2NPcnRtSFotaUllS0piNGlfck9oc0xlS0hRcGl2MjgyZmlJMjJRYlpkZ1ZDOVlvcWs4Z1ZNdjdmaUE2MGNjWWgybUNaUnhENmdEc3djVzFPdlZKX3psa1ZWTlFlRl80TU8zRV96enh0TzNoUVlVOXJxNThOc0R5RzQ?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 31/12/2026 a las 13:41 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "31/12/2026 13:41",
-      "fecha_iso": "2026-12-31T13:41:00-03:00",
-      "fecha_raw": "31/12/2026 13:41 hs",
-      "antiguedad_horas": 17.9,
-      "timestamp": 1798735260.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Peñarol y un 2026 de contrastes: una Libertadores para el olvido y la conquista del Uruguayo",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVmVuRnNfckk3b2FzbEZGdmZyZFRKLTdnNk8zalFfR242ZWx2RjVoMWVCT0EtQm5LMVVoRTd5SG1CUTB1UTBHYjRBNTdBeUdtb2dKaTNybDRFNmRIY2lQVmR6TFhzS0hRZnAwbEROVHdMR29MOTgxQkVXRGVpYTJmYU5vMmtxNTJRWkN5QlMyWlcxemtmVnIzNXMxUjVPbmk3QVM2NW1YdmRBN09MOVVkbkc3SHVfWHFwNVh3WmVQY20zMXpXWExuWDduRTRoYkREY3ZhNWFYenRiTjNRdmFSYUVmUzg?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por ESPN México el 31/12/2026 a las 13:22 hs.",
-      "fuente": "ESPN México",
-      "fecha": "31/12/2026 13:22",
-      "fecha_iso": "2026-12-31T13:22:10-03:00",
-      "fecha_raw": "31/12/2026 13:22 hs",
-      "antiguedad_horas": 18.2,
-      "timestamp": 1798734130.0,
-      "peso": 1.05
-    },
-    {
-      "titulo": "Peñarol: Cepillo González no iba a ser tenido en cuenta por Méndez y rescindió su contrato",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeUpjMEVDdWp1NU5oek4tS19fNzZtZlhROEVLN3NIN1M4aXUydFBMQnQzbXZDRVhBRjBpWkJfdElMazA5RzJOX2ktTEZkekNrYy1naTBFM3pwLUN5MHUzcEt4a1BrVEpSM3lqOFR3MWVGcURidVphUTVHVEVjWGZsc2ctWm9EZGZQb09QS2ZYaTNES2tkaVdTMmVuWFZyR3ZYR2pLR1ZScTVtaVhvWWYwUUFRQmVGc3FBT0xQVnpjWW0xYUI2TldNc0NJZlRFbjczOUtz?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por FútbolUy (Montevideo Portal) el 31/12/2026 a las 12:34 hs.",
-      "fuente": "FútbolUy (Montevideo Portal)",
-      "fecha": "31/12/2026 12:34",
-      "fecha_iso": "2026-12-31T12:34:00-03:00",
-      "fecha_raw": "31/12/2026 12:34 hs",
-      "antiguedad_horas": 19.0,
-      "timestamp": 1798731240.0,
-      "peso": 1.2
-    },
-    {
-      "titulo": "Peñarol anunció que rescindió el vínculo con Franco \"Cepillo\" González: \"Gracias por este tiempo juntos\"",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeU5BcmNtNDdQOHl3WEUzOGJveGVSalZUa2NKdVJBSHhrdkVsUjgtdjFYSkQ5MGNOY1F2WDBOTW9ndkJubW1XdmhYWjNlSUxKRk11VEw4d1NiUDMxUlhlYWlEUWEtSS0wYXVlX2RjLXpFTmlIYmRGQThQVDR0Mks1ZVoxV3hXaEI4SWRCU0dwWDdQSjNBMGJwWEIxU0ZGTk9icm5xb2VvT2dzMVJnVW5sazZlWUYwTnQ5bWxsQ1hRZWlhNHJfczZ0cmFQQktad1pidm5HMVdrYw?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Ovación Digital (El País) el 31/12/2026 a las 11:52 hs.",
-      "fuente": "Ovación Digital (El País)",
-      "fecha": "31/12/2026 11:52",
-      "fecha_iso": "2026-12-31T11:52:23-03:00",
-      "fecha_raw": "31/12/2026 11:52 hs",
-      "antiguedad_horas": 19.7,
-      "timestamp": 1798728743.0,
-      "peso": 1.05
-    },
-    {
-      "titulo": "Dos nuevas bajas confirmadas para Peñarol: el carbonero despidió a Franco González y a Franco Romero en sus redes",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPR3NiOXN0Qkx0bEE0ei04cVV5OHQyNk1uZ3kwSEJ5ZHpTUWE2TzFnNHpmRjJLS3VOSkVGQ2tkZlFLQmNYaGg2dFBkTll4VDMyVmJqRE1OQXVLWmx2ZEdSNHNIYVp6X0pwUHozLXpPMkE3T19YdFUzN01IOVF5SG9BTlRHWHlCcVpPQ29ES1pKSzgtUUJWZUhILXpwVkQzY3Q5RGduRk5SMWxSNFFMVXBVaWx0ZHJKdUxvaERhdy00X1FoVXVjYmJfVWpQbkVCWl9qTjk1MDBwNm1aOEFqbmlmYmlR0gHnAUFVX3lxTFBOd2FPa1pVQ0J3bEY0WF9sMlNXeVhxRG85eV9sU0pKNVJzYUpoSTM5M3dfYzV1V0E3WGZCOUdheExWWFQ2NUNVNUwtSkRRNFpubFNnSEJObUJKMXY0OExnOWhxaVRYak9KYk9IclhrYzdHeVNfNDRfa3c3VGktT3lfNlJjc2FCdFc2Y2R2MkdwV3RkR09XdHpEVC1fSVVWWUJvNkVqYzJSQ1BRbC1oNTNKWFUzVmY3M3R1RjVFM1paVVpWU1JlNUk2aExhRmZwN2FFblptNEk0NjBFVVM4b1Z5OGpaQUp4MA?oc=5",
-      "resumen": "Cobertura deportiva verificada publicada por Referí (El Observador) el 31/12/2026 a las 11:33 hs.",
-      "fuente": "Referí (El Observador)",
-      "fecha": "31/12/2026 11:33",
-      "fecha_iso": "2026-12-31T11:33:00-03:00",
-      "fecha_raw": "31/12/2026 11:33 hs",
-      "antiguedad_horas": 20.0,
-      "timestamp": 1798727580.0,
-      "peso": 1.05
     }
   ]
 }

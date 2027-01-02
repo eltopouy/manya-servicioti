@@ -1,31 +1,39 @@
 {
-  "fecha_consulta": "01/01/2027",
-  "dia_mes": "1 de Enero",
+  "fecha_consulta": "02/01/2027",
+  "dia_mes": "2 de Enero",
   "fuente": "1891 BD — Comisión de Historia y Patrimonio Histórico del Club Atlético Peñarol",
   "total_partidos_dia": 2,
   "partidos_historicos": [
     {
-      "fecha": "1938-01-01",
-      "ano": "1938",
-      "rival": "Bella Vista",
-      "goles_penarol": 4,
-      "goles_rival": 0,
-      "resultado": "Peñarol 4 - 0 Bella Vista",
-      "torneo": "Amistoso (local)",
-      "estadio": "Centenario",
-      "goles_detalle": "Pedro Lago (P) 22', Anselmo Lustemberg (P) 50', Pedro Lago (P) 68' y Rogelio Barros (P) 85'"
-    },
-    {
-      "fecha": "1921-01-01",
-      "ano": "1921",
-      "rival": "Uruguay Onward",
+      "fecha": "1991-01-02",
+      "ano": "1991",
+      "rival": "Montevideo Wanderers",
       "goles_penarol": 2,
       "goles_rival": 1,
-      "resultado": "Peñarol 2 - 1 Uruguay Onward",
+      "resultado": "Peñarol 2 - 1 Montevideo Wanderers",
       "torneo": "Campeonato Uruguayo",
       "estadio": "Las Acacias",
-      "goles_detalle": "R. Figueroa (U), Juan Pedro Arremón (P) y Pablo Terevinto (P)"
+      "goles_detalle": "Mario Rebollo (W e/c) 41', Ramón Castro (W) 87' de penal y Daniel Rodríguez (P) 90'"
+    },
+    {
+      "fecha": "1955-01-02",
+      "ano": "1955",
+      "rival": "Nacional",
+      "goles_penarol": 1,
+      "goles_rival": 0,
+      "resultado": "Peñarol 1 - 0 Nacional",
+      "torneo": "Campeonato Uruguayo",
+      "estadio": "Centenario",
+      "goles_detalle": "Américo Galván (P) 89'"
     }
   ],
-  "cumpleanos_glorias": []
+  "cumpleanos_glorias": [
+    {
+      "nombre": "José Perdomo",
+      "fecha_nacimiento": "1965-01-06T00:00:00.000Z",
+      "partidos": null,
+      "goles": null,
+      "titulos": 0
+    }
+  ]
 }

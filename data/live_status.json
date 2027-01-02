@@ -1,5 +1,5 @@
 {
-  "actualizado": "01/01/2027 07:35",
+  "actualizado": "02/01/2027 07:35",
   "schema_version": "11.0",
   "fase_partido": "PREVIA",
   "estado_ciclo_vida": "PREVIA",
@@ -1123,19 +1123,19 @@
   "clima_campeon_del_siglo": {
     "estadio": "Estadio Campeón del Siglo (Ruta 102 Km 23.500)",
     "coordenadas": "-34.7969, -56.0672",
-    "temperatura_c": 17.3,
-    "sensacion_c": 16.8,
-    "viento_kmh": 10.1,
-    "humedad_pct": 76,
+    "temperatura_c": 18.1,
+    "sensacion_c": 19.0,
+    "viento_kmh": 5.2,
+    "humedad_pct": 83,
     "weather_code": 1,
     "condicion": "Mayormente despejado en el Campeón del Siglo",
     "recomendacion_hincha": "Clima ideal para ir con la aurinegra y campera liviana.",
     "pronostico_partido": {
       "disponible": false,
-      "dias_faltantes": 29,
-      "motivo": "Pronóstico horario Open-Meteo disponible a partir de 7 días antes del partido (faltan 29 días)."
+      "dias_faltantes": 28,
+      "motivo": "Pronóstico horario Open-Meteo disponible a partir de 7 días antes del partido (faltan 28 días)."
     },
-    "actualizado": "01/01/2027 07:35"
+    "actualizado": "02/01/2027 07:35"
   },
   "minuto_a_minuto": [],
   "minuto_a_minuto_event_id": "",
